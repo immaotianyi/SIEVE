@@ -1,0 +1,44 @@
+{
+  "id": "R30-INCUMBENT-INTERFACE-REVIEW-01",
+  "status": "STATIC_CODE_REVIEW_ONLY",
+  "parent": "e3eae3010967165dd6cf7f6aae73cc03d48f9211",
+  "findings": [
+    {
+      "path": "desf-preprod/desf/__main__.py",
+      "blob": "b78c3dfd6c8455547aec3d10430abdecf94f138d",
+      "anchor": "main(), run(out), INPUTS",
+      "observation": "CLI run/probe reads frozen fixtures, verify checks run artifacts, draft generates review plan. No arbitrary research task input or live acquisition transport."
+    },
+    {
+      "path": "desf-preprod/desf/core.py",
+      "blob": "597ce760b7e7eeba01dbdf7b41ee4c4b7e3a5f23",
+      "anchor": "build_dossier(), evidence_records(), audit()",
+      "observation": "Dossier consumes fixed candidates and E2 evidence; explicit offline replay and all adoption blocked. Native historical replay is not open research."
+    },
+    {
+      "path": "desf-preprod/contract.json",
+      "blob": "09ce556e8d48f0a943f395f663e2926a86d23b1d",
+      "observation": "Scope explicitly excludes external search completeness and independently labelled real-world selection superiority."
+    },
+    {
+      "path": "sieve_live/runtime_default_r12.mjs",
+      "blob": "eb9dfb7e6e2eb85fbcab544a2cd1ed1d2562d88c",
+      "anchor": "runDefault(), nativeTransport()",
+      "observation": "Context gate only known-official-runtime-document; official Node pinned source whitelist; other contexts HOLD_UNKNOWN. No general issue resolution interface."
+    },
+    {
+      "path": "sieve_live/complete_research_r15.py",
+      "blob": "820454ad60d34f7468e5a1e546b15057aa37fe38",
+      "anchor": "rank(), proof(), run(q)",
+      "observation": "Catalog and Python source/doc anchors, not general support issue research; capability/license/security/integration remain UNKNOWN."
+    },
+    {
+      "path": "sieve_live/r17_workflow.py",
+      "blob": "1cbd023b198b6bd5ab0a88527c9198449e704f4c",
+      "anchor": "TASKS, run(task_id,policy,cache_dir)",
+      "observation": "Four hard-coded calibration handlers C01-C04; unknown task is not implemented; R17 evaluation was not run. No accepted general default."
+    }
+  ],
+  "decision": "Do not run full-version promotion comparison against a deliberately out-of-scope HOLD_UNKNOWN incumbent. Need one explicit common task interface, real comparable complete reference workflow with clearly distinguished proxy/Champion status, independently evaluated own-code adapter and inherited gate regressions. This is a code review, not an execution result or proof of impossibility.",
+  "scope": "No runtime replays performed. Global Champion, original 70% rule, R17 unsigned scope and all axes retained."
+}

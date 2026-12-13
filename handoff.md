@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R30-F0B frozen, NOT RUN
+[Incumbent interface review](experiments/r30-task-acceptance/incumbent-interface-review.json): actual DESF CLI is fixed offline dossier/probe/draft; R12 scoped Node default refuses unsupported contexts; R15 catalog-specific and R17 four calibration handlers are not accepted general workflows. Static review only. [F0B contract](experiments/r30-task-acceptance/issue-reference-contract.json): distinct GitHub maintainer issue/merged-PR provenance reference feasibility, four predeclared historical slots from two projects, max 18 requests, no replacements or upstream execution. Require explicit closure evidence and pinned changed-file bytes. This is not semantic correctness, promotion or a new R17 attempt. Last reference feasibility path this round; next execute fixed acquisition and archive all failures, then stop or qualify narrow reference. F0 TechQA blocker preserved. Champion and axes unchanged.
+
 ## Current continuation — R30-F0 BLOCKED_REFERENCE_TRANSPORT
 [Recorded feasibility](experiments/r30-task-acceptance/feasibility-results.json): first frozen Hugging Face metadata endpoint read returned inaccessible via the web tool; HTTP status and dataset revision UNKNOWN. Stop per frozen contract; rows endpoint NOT_RUN, zero reference rows, no competition. This is transport failure, not a conclusion about TechQA availability or usefulness. Next: independently inspect executable incumbent capability and seek a separately bounded, accessible pinned reference path with actual accepted task evidence; do not silently swap endpoints or pretend F0 passed. R29 closed, R17 unsigned, Champion and axes unchanged.
 
@@ -296,4 +299,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R30-F0 BLOCKED_REFERENCE_TRANSPORT
 [Recorded feasibility](experiments/r30-task-acceptance/feasibility-results.json): first frozen Hugging Face metadata endpoint read returned inaccessible via the web tool; HTTP status and dataset revision UNKNOWN. Stop per frozen contract; rows endpoint NOT_RUN, zero reference rows, no competition. This is transport failure, not a conclusion about TechQA availability or usefulness. Next: independently inspect executable incumbent capability and seek a separately bounded, accessible pinned reference path with actual accepted task evidence; do not silently swap endpoints or pretend F0 passed. R29 closed, R17 unsigned, Champion and axes unchanged.
+
+
+## Current continuation — R30-F0B frozen, NOT RUN
+[Incumbent interface review](experiments/r30-task-acceptance/incumbent-interface-review.json): actual DESF CLI is fixed offline dossier/probe/draft; R12 scoped Node default refuses unsupported contexts; R15 catalog-specific and R17 four calibration handlers are not accepted general workflows. Static review only. [F0B contract](experiments/r30-task-acceptance/issue-reference-contract.json): distinct GitHub maintainer issue/merged-PR provenance reference feasibility, four predeclared historical slots from two projects, max 18 requests, no replacements or upstream execution. Require explicit closure evidence and pinned changed-file bytes. This is not semantic correctness, promotion or a new R17 attempt. Last reference feasibility path this round; next execute fixed acquisition and archive all failures, then stop or qualify narrow reference. F0 TechQA blocker preserved. Champion and axes unchanged.
 

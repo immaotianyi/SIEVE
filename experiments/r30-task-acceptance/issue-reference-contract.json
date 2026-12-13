@@ -1,0 +1,26 @@
+{
+  "id": "R30-F0B-ISSUE-RESOLUTION-REFERENCE-FEASIBILITY",
+  "status": "FROZEN_NOT_RUN",
+  "parent": "e3eae3010967165dd6cf7f6aae73cc03d48f9211",
+  "reason": "Distinct task reference modality after F0 transport blocker; real developer reports and maintainer merged change records via available GitHub connector, not another TechQA endpoint. No data substitution inside F0. Last reference feasibility path for this R30 round; no full competition until prerequisites met.",
+  "task": "Given repository and original reported issue text, locate the actual issue and document the merged change that explicitly closed it, with an exact pinned changed-file artifact. The acceptance target is provenance of a real maintainer action, not proof of runtime correctness or a broad support answer.",
+  "sampling": {
+    "queries": [
+      "repo:pallets/flask is:issue is:closed reason:completed linked:pr closed:2024-01-01..2024-12-31",
+      "repo:psf/requests is:issue is:closed reason:completed linked:pr closed:2024-01-01..2024-12-31"
+    ],
+    "sort": "created",
+    "order": "asc",
+    "topn": 2,
+    "rule": "Take exactly the first two returned issues from each query, no replacement; no result is an unresolved slot. Exclude security-sensitive content from processing/publishing; blocked slot, never substitution. Historical convenience sample not independent holdout. Selector not executed in F0B."
+  },
+  "acquisition": {
+    "cap": 18,
+    "requests": "2 searches + at most 4 issue timelines + at most 4 PR metadata + at most 4 merge commit metadata + at most 4 pinned changed file reads. Record every attempt including errors. No retries, no third-party execution. If issue timeline unavailable or no single explicit closing relationship, stop affected slot; continue other fixed slots.",
+    "timeline": "GET /repos/{repo}/issues/{n}/timeline?per_page=100. Require exactly one distinct explicit closer PR with same-repo number: prefer closed event source/closer PR or same-repo cross-referenced PR plus closed event commit_id matching PR merge commit. If exactly one cross-referenced same-repo PR and explicit closes/fixes/resolves issue number in PR metadata plus merged_at and closed_at within 300 seconds, qualifies as documented closure relationship, labeled CORROBORATED not causal runtime proof. If multiple candidates and no unique explicit closer, UNKNOWN; do not probe alternate PRs.",
+    "pin": "Require merged=true, nonempty merged_at, 40-hex merge_commit_sha; GET /repos/{repo}/commits/{sha}, exact matching sha, at least one nonremoved text file with valid blob sha; select first such file in lexicographic filename order (skip binary obvious extensions; require path not secret/sensitive), pinned fetch_file, independently verify Git blob SHA1 and size when raw UTF8 accessible. If no file binds, UNKNOWN.",
+    "record": "Only issue/PR identifiers, event IDs, times, commit/file paths and hashes, exact link signals, error and cost counters. No full user-authored issue/body or patch republication. Provider metadata is independent maintainer artifact, not external evaluator acceptance of SIEVE. Judge labels not exposed to any selector."
+  },
+  "gate": "Four predefined slots; at least 3 fully bound references across both repositories, all failures retained, no unsafe processing. Even pass only QUALIFIED_REFERENCE_FEASIBILITY for this narrow task; no broad scope amendment, no M-axis change. If fewer, STOP_BLOCKED; no further F0 reference pivot in this round. Need executable common task interface and strong comparator qualified separately before full competition.",
+  "global": "Champion DESF 0.3.1-preprod; M0 historical; M1-M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED; R17 unsigned."
+}
