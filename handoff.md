@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R32-F0 ingestion implementation frozen, NOT RUN
+[Runner](experiments/r32-real-research-reference/ingest.cjs): exact UTF-8 Git blob and size binding; quoted CSV parser; fixed first two data rows, repo/unique row/discussion checks; only hashes, lengths, checklist structure and safe IDs archived. No model call, no source execution, no task prose redistributed. Next execute 3 fixed dataset reads and 3 upstream commit checks. No replacements or gate change.
+
 ## Current continuation — R31-U1 CLOSED_NO_PROMOTION; R32-F0 reference feasibility frozen
 [U1 Inflection](experiments/r31-u1-temporal/inflection.json): native and controls passed, REG1 retained, REG2 still HOLD despite corrected lifecycle. 2/6 independent references, paired competition NOT_RUN. Do not repeat issue-specific heuristics. [R32 screening](experiments/r32-real-research-reference/screening.json) finds 40/50 dirty RepoProbe snapshots, 10 clean; dirty is not proof of wrong answers but commit-only reproducibility uncertain. [R32-F0 contract](experiments/r32-real-research-reference/contract.json): three metadata-selected clean/no-submodule repositories, first two rows each, independent blob and upstream pin checks, six external read cap. Real developer questions/checklists are potential task references, not general semantic truth. No question/answer text redistributed. Next execute frozen ingestion; only then qualify separate model/judge transport and complete matched workflow. Global M1–M4 unchanged; R17 unsigned, M5 NOT_GIVEN, no promotion.
 
@@ -429,4 +432,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R31-U1 CLOSED_NO_PROMOTION; R32-F0 reference feasibility frozen
 [U1 Inflection](experiments/r31-u1-temporal/inflection.json): native and controls passed, REG1 retained, REG2 still HOLD despite corrected lifecycle. 2/6 independent references, paired competition NOT_RUN. Do not repeat issue-specific heuristics. [R32 screening](experiments/r32-real-research-reference/screening.json) finds 40/50 dirty RepoProbe snapshots, 10 clean; dirty is not proof of wrong answers but commit-only reproducibility uncertain. [R32-F0 contract](experiments/r32-real-research-reference/contract.json): three metadata-selected clean/no-submodule repositories, first two rows each, independent blob and upstream pin checks, six external read cap. Real developer questions/checklists are potential task references, not general semantic truth. No question/answer text redistributed. Next execute frozen ingestion; only then qualify separate model/judge transport and complete matched workflow. Global M1–M4 unchanged; R17 unsigned, M5 NOT_GIVEN, no promotion.
+
+
+## Current continuation — R32-F0 ingestion implementation frozen, NOT RUN
+[Runner](experiments/r32-real-research-reference/ingest.cjs): exact UTF-8 Git blob and size binding; quoted CSV parser; fixed first two data rows, repo/unique row/discussion checks; only hashes, lengths, checklist structure and safe IDs archived. No model call, no source execution, no task prose redistributed. Next execute 3 fixed dataset reads and 3 upstream commit checks. No replacements or gate change.
 
