@@ -1,0 +1,35 @@
+{
+  "id": "OPS-INFRA-008-NETWORK-BOUNDARIES-AND-PUBLIC-CONNECTIVITY",
+  "based_on": "8bdd2c8ac7d16befb40a59f38d701e4dcfa7efd5",
+  "status": "FROZEN_NOT_RUN",
+  "scope": "R13 fixture adapter extended to fixed loopback HTTP and two exact public search endpoint probes. No business tasks, live candidate inspection, package execution or independent acceptance.",
+  "hypothesis": "The same reservation/byte receipt replay broker can govern native sockets, enforce absolute deadline and body cap, stop after transport failure, deny arbitrary egress and retain precise failure reasons. Two public search endpoints may be reachable without opening generalized research egress.",
+  "frozen_criteria": [
+    "49 inherited operational controls and 6 new native network controls, original DESF 28 tests plus verify preserved.",
+    "Actual loopback R13 routes: 15 server requests total, 8 GitHub-shaped and 7 npm-shaped, reservation visible on disk before each request, 15 retained receipts, zero additional socket requests on audit.",
+    "Redirect, stream/declared overcap, unsupported content encoding, 429, timeout despite trickle, expired deadline, connection failure and malformed JSON: preserve typed UNKNOWN, no redirect/fallback, no rejected bodies, no new request after network failure. Reject missing allowlist before reservation and incompatible ledger scope.",
+    "Only after native controls succeed, execute two public HTTPS search probes: exact frozen non-business synthetic query, one request reservation per provider, no candidate/source fetch, no credentials, no retries, 16KiB response limit, 6s request timeout and 7s run deadline. Archive success/failure, request starts, parsed shape, exact digest; archive only small validated empty envelopes, otherwise raw local temporary ledger only. No real provider semantic or channel credit claim.",
+    "No business gate opening, R12/R13 underlying engine change, Champion promotion or M5."
+  ],
+  "public_urls": {
+    "github": "https://api.github.com/search/repositories?q=sieve-infra-transport-probe-ops008-frozen-7f31d9c4%20in%3Aname%2Cdescription%2Creadme&per_page=5&page=1",
+    "npm": "https://registry.npmjs.org/-/v1/search?text=sieve-infra-transport-probe-ops008-frozen-7f31d9c4&size=5"
+  },
+  "budget": {
+    "public_task_acquisitions_max": 2,
+    "retries": 0,
+    "third_party_execution": 0,
+    "paid_calls": 0,
+    "ci_attempts": 1,
+    "response_bytes_max": 16384,
+    "public_request_timeout_ms": 6000,
+    "public_run_timeout_ms": 7000
+  },
+  "limits": [
+    "Loopback fixture network tests use actual local TCP, synthetic bodies. Public queries are connectivity probes, not independent task evaluation or real business research.",
+    "Request start is client initiation, not proof of server receipt; failure may be charged conservatively. Deadline bounds network starts and response handling, not entire journal fsync or CPU audit.",
+    "Public probe successful body limited to 16KiB; no general public egress. Public temporary ledger is not durable across CI, nonempty response bytes not exported; original source authenticity and business selection unproved.",
+    "No global quota/cross-ledger control, independent semantic evaluator, live general task transport or production deployment. M1-M4 unchanged."
+  ],
+  "stop": "One exact native CI attempt. Public probe runs only if controls pass and run_attempt=1. Failure archived; no retry or alternate transport. Even two successful endpoint probes do not open business gate."
+}

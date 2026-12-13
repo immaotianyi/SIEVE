@@ -1,5 +1,7 @@
-// Adapter qualification only: no live network, no package execution, no adoption.
+// Adapter qualification only: fixture/loopback and two frozen public connectivity probes; no business egress, package execution, or adoption.
 import { randomUUID, createHash } from "node:crypto";
+import { performance } from "node:perf_hooks";
+import { PROBE_KEYWORD,PROBE_URLS,FAILURE_REASONS,loopbackRequest,publicProbeRequest } from "./research-transport.mjs";
 import { runOpen } from "../sieve_live/general_research_r13_v2.mjs";
 import { gitBlob } from "../sieve_live/connector_review.mjs";
 import { createLedger,readJournal,append,withLock,staleSeal,canon,same,digest,keys,hex,MAX_SESSION_CALLS } from "./journal.mjs";
@@ -8,6 +10,10 @@ const ENGINE="r13v2:8a34853a49977e1b1e0d19fc0a229ac9736e3f67:29d85f354915fb997e3
 const CAP=15,MAX_BYTES=16384,MAX_FIXTURE_URLS=40;
 const PROMOTION="NONE",APPROVAL="NOT_GIVEN",SCHEMA="SIEVE-RESEARCH-FIXTURE-JOURNAL-1";
 const routes=["github","npm"], sha=b=>createHash("sha256").update(b).digest("hex");
+const NETWORK_SCHEMA="SIEVE-RESEARCH-NETWORK-JOURNAL-1";
+const loopback="LOOPBACK_ONLY",publicProbe="FIXED_PUBLIC_CONNECTIVITY_ONLY";
+const probeTask=()=>({id:"OPS008-PROBE",context:"open-package-research",domain:"non-business-connectivity-probe",request:"Verify transport connectivity only; no candidate selection.",keywords:PROBE_KEYWORD,evidence_groups:[["connectivity probe"]]});
+const publicTaskOK=t=>same(t,probeTask());
 const id=x=>typeof x==="string"&&/^[A-Za-z0-9_-]{1,80}$/.test(x);
 const str=(s,n)=>typeof s==="string"&&s.length>0&&s.length<=n&&!/[\x00-\x1f\x7f]/.test(s);
 const safeSegment=s=>/^[A-Za-z0-9_.-]+$/.test(s)&&s!=="."&&s!=="..";
@@ -59,10 +65,24 @@ function sourceReceipt(bytes){
  if(b.length>MAX_BYTES)throw Error("fixture byte cap");
  return {status:"FETCHED",http:200,bytes:b.length,sha256:sha(b),blob:gitBlob(b),base64:b.toString("base64")};
 }
-function fromReceipt(r){
- if(!receiptOK(r))throw Error("invalid replay receipt");
- if(r.status==="UNKNOWN")throw Error(r.reason);
+function networkReceiptOK(r){
+ if(!r||typeof r!=="object"||typeof r.request_started!=="boolean")return false;
+ if(r.status==="UNKNOWN"){
+  return keys(r,"status,reason,http,request_started")&&FAILURE_REASONS.includes(r.reason)&&(r.http===null||Number.isInteger(r.http)&&r.http>=100&&r.http<=599)&&
+   (r.request_started?r.reason!=="DEADLINE_BEFORE_DISPATCH":r.http===null&&["DEADLINE_BEFORE_DISPATCH","NETWORK_ERROR"].includes(r.reason));
+ }
+ const {request_started,...base}=r;
+ return request_started===true&&base.status==="FETCHED"&&receiptOK(base);
+}
+function fromReceipt(r,network=false){
+ if(!(network?networkReceiptOK(r):receiptOK(r)))throw Error("invalid replay receipt");
+ if(r.status==="UNKNOWN"){const e=Error(r.reason);if(network)e.http=r.http;throw e;}
  return {http:r.http,bytes:Buffer.from(r.base64,"base64")};
+}
+function networkReceipt(r){
+ const out=r.status==="FETCHED"?{...sourceReceipt(r.bytes),request_started:r.request_started}:r;
+ if(!networkReceiptOK(out))throw Error("invalid network response");
+ return out;
 }
 function target(t,route){const {id:_,...rest}=t;return digest({task:rest,route});}
 function semanticReport(report){
@@ -85,11 +105,30 @@ async function initResearch(path,limit=MAX_SESSION_CALLS){
  if(!Number.isInteger(limit)||limit<CAP||limit>MAX_SESSION_CALLS)throw Error("invalid fixture session cap");
  return createLedger(path,{schema:SCHEMA,scope:"OPEN_PACKAGE_FIXTURE_ONLY",ledger_id:randomUUID(),engine:ENGINE,session_cap:limit,transport:"OFFLINE_FIXTURE_BYTES_ONLY",promotion:PROMOTION,human_approval:APPROVAL});
 }
+function networkGenesisOK(p){
+ if(!keys(p,"schema,scope,ledger_id,engine,session_cap,transport,port,request_timeout_ms,run_timeout_ms,promotion,human_approval")||p.schema!==NETWORK_SCHEMA||p.scope!=="NETWORK_INFRA_ONLY"||typeof p.ledger_id!=="string"||!/^[a-f0-9-]{36}$/.test(p.ledger_id)||p.engine!==ENGINE||!Number.isInteger(p.session_cap)||p.session_cap<CAP||p.session_cap>MAX_SESSION_CALLS||p.promotion!==PROMOTION||p.human_approval!==APPROVAL)return false;
+ if(p.transport===publicProbe)return p.port===null&&p.session_cap===30&&p.request_timeout_ms===6000&&p.run_timeout_ms===7000;
+ return p.transport===loopback&&Number.isInteger(p.port)&&p.port>=1024&&p.port<=65535&&Number.isInteger(p.request_timeout_ms)&&p.request_timeout_ms>=20&&p.request_timeout_ms<=2000&&Number.isInteger(p.run_timeout_ms)&&p.run_timeout_ms>=p.request_timeout_ms&&p.run_timeout_ms<=30000;
+}
+async function initNetwork(path,transport,port,limit,timeout,runTimeout){
+ const p={schema:NETWORK_SCHEMA,scope:"NETWORK_INFRA_ONLY",ledger_id:randomUUID(),engine:ENGINE,session_cap:limit,transport,port,request_timeout_ms:timeout,run_timeout_ms:runTimeout,promotion:PROMOTION,human_approval:APPROVAL};
+ if(!networkGenesisOK(p))throw Error("invalid network infrastructure genesis");
+ return createLedger(path,p);
+}
+const initLoopbackResearch=(path,port,limit=40,timeout=500,runTimeout=5000)=>initNetwork(path,loopback,port,limit,timeout,runTimeout);
+const initPublicProbe=path=>initNetwork(path,publicProbe,null,30,6000,7000);
+function allowlistOK(x){return Array.isArray(x)&&x.length>=1&&x.length<=MAX_FIXTURE_URLS&&x.every(urlOK)&&new Set(x).size===x.length;}
+
 function startOK(s,p){
- if(!keys(p,"run_id,task,route,target,fixture_manifest,cap")||!id(p.run_id)||s.ids.has(p.run_id)||!taskOK(p.task)||!routes.includes(p.route)||p.target!==target(p.task,p.route)||s.targets.has(p.target)||p.cap!==CAP||s.remaining<CAP||!Array.isArray(p.fixture_manifest)||p.fixture_manifest.length>MAX_FIXTURE_URLS||p.fixture_manifest.some(x=>!keys(x,"url,receipt_digest")||!urlOK(x.url)||!hex(x.receipt_digest))||new Set(p.fixture_manifest.map(x=>x.url)).size!==p.fixture_manifest.length)throw Error("invalid or repeated research start");
+ if(!keys(p,s.network?"run_id,task,route,target,allowed_urls,cap":"run_id,task,route,target,fixture_manifest,cap")||!id(p.run_id)||s.ids.has(p.run_id)||!taskOK(p.task)||!routes.includes(p.route)||p.target!==target(p.task,p.route)||s.targets.has(p.target)||p.cap!==CAP||s.remaining<CAP)throw Error("invalid or repeated research start");
+ if(s.network){
+  if(!allowlistOK(p.allowed_urls)||s.genesis.transport===publicProbe&&(!publicTaskOK(p.task)||!same(p.allowed_urls,[PROBE_URLS[p.route]])))throw Error("invalid frozen egress");
+ }else if(!Array.isArray(p.fixture_manifest)||p.fixture_manifest.length>MAX_FIXTURE_URLS||p.fixture_manifest.some(x=>!keys(x,"url,receipt_digest")||!urlOK(x.url)||!hex(x.receipt_digest))||new Set(p.fixture_manifest.map(x=>x.url)).size!==p.fixture_manifest.length)throw Error("invalid fixture manifest");
 }
 function reasonFor(q,url){
  if(!urlOK(url))return "UNAPPROVED_URL";
+ if(q.network&&q.calls.some(x=>x.kind==="DENIED"||x.receipt?.status==="UNKNOWN"))return "NETWORK_STOPPED";
+ if(q.network&&!q.allowed_urls.includes(url))return "OUTSIDE_FROZEN_EGRESS";
  if(q.calls.some(x=>x.url===url&&x.kind==="RESERVED"))return "DUPLICATE_URL";
  if(q.reserved>=CAP)return "TASK_CAP";
  return null;
@@ -100,30 +139,37 @@ async function replayRun(q,reported){
   const row=q.calls[i++];
   if(!row||row.url!==url)throw Error("REPLAY_SEQUENCE_MISMATCH");
   if(row.kind==="DENIED")throw Error(row.reason);
-  return fromReceipt(row.receipt);
+  return fromReceipt(row.receipt,q.network);
  },{deadline:Number.MAX_SAFE_INTEGER});
  assertReport(report,q.task,q.route);
  if(i!==q.calls.length||!same(semanticReport(report),reported))throw Error("research report differs from byte receipt replay");
  return report;
 }
 async function replay(events){
- if(!events.length||events[0].type!=="GENESIS"||!genesisOK(events[0].payload))throw Error("wrong research journal genesis");
- const limit=events[0].payload.session_cap;
- const s={limit,remaining:limit,spent:0,ids:new Set(),targets:new Set(),pending:null,halted:false,sealed:false,completed:0,channels:{github:{calls:0,completed:0,unknown:0,source_only:0,critical:0},npm:{calls:0,completed:0,unknown:0,source_only:0,critical:0}},feedback:[]};
+ if(!events.length||events[0].type!=="GENESIS")throw Error("wrong research journal genesis");
+ const genesis=events[0].payload,network=networkGenesisOK(genesis);
+ if(!network&&!genesisOK(genesis))throw Error("wrong research journal genesis");
+ const limit=genesis.session_cap;
+ const s={genesis,network,limit,remaining:limit,spent:0,request_starts:0,network_failures:0,ids:new Set(),targets:new Set(),pending:null,halted:false,sealed:false,completed:0,channels:{github:{calls:0,completed:0,unknown:0,source_only:0,critical:0},npm:{calls:0,completed:0,unknown:0,source_only:0,critical:0}},feedback:[]};
  for(const e of events.slice(1)){
   const p=e.payload,q=s.pending;
   if(s.sealed)throw Error("event after research quarantine");
   if(e.type==="RESEARCH_START"){
    if(q||s.halted)throw Error("research ledger blocked");
-   startOK(s,p);s.ids.add(p.run_id);s.targets.add(p.target);s.pending={...p,calls:[],reserved:0};
+   startOK(s,p);s.ids.add(p.run_id);s.targets.add(p.target);s.pending={...p,calls:[],reserved:0,network:s.network};
   }else if(e.type==="RESEARCH_RESERVED"){
    if(!q||!keys(p,"run_id,ordinal,url")||p.run_id!==q.run_id||p.ordinal!==q.calls.length+1||q.calls.length>=CAP||q.calls.some(x=>x.kind==="RESERVED"&&!x.receipt)||reasonFor(q,p.url)||s.remaining<1)throw Error("invalid research reservation");
    q.calls.push({...p,kind:"RESERVED",receipt:null});q.reserved++;s.spent++;s.remaining--;s.channels[q.route].calls++;
   }else if(e.type==="RESEARCH_RESPONSE"){
    const last=q?.calls.at(-1);
-   if(!last||last.kind!=="RESERVED"||last.receipt!==null||!keys(p,"run_id,ordinal,receipt")||p.run_id!==q.run_id||p.ordinal!==last.ordinal||!receiptOK(p.receipt))throw Error("unbound research response");
-   const pinned=q.fixture_manifest.find(x=>x.url===last.url);
-   if(pinned?digest(p.receipt)!==pinned.receipt_digest:!same(p.receipt,{status:"UNKNOWN",reason:"FIXTURE_MISSING"}))throw Error("fixture response differs from frozen manifest");
+   if(!last||last.kind!=="RESERVED"||last.receipt!==null||!keys(p,"run_id,ordinal,receipt")||p.run_id!==q.run_id||p.ordinal!==last.ordinal||!(s.network?networkReceiptOK(p.receipt):receiptOK(p.receipt)))throw Error("unbound research response");
+   if(s.network){
+    if(p.receipt.request_started)s.request_starts++;
+    if(p.receipt.status==="UNKNOWN")s.network_failures++;
+   }else{
+    const pinned=q.fixture_manifest.find(x=>x.url===last.url);
+    if(pinned?digest(p.receipt)!==pinned.receipt_digest:!same(p.receipt,{status:"UNKNOWN",reason:"FIXTURE_MISSING"}))throw Error("fixture response differs from frozen manifest");
+   }
    last.receipt=p.receipt;
   }else if(e.type==="RESEARCH_DENIED"){
    if(!q||!keys(p,"run_id,ordinal,url,reason")||p.run_id!==q.run_id||p.ordinal!==q.calls.length+1||q.calls.length>=CAP||q.calls.some(x=>x.kind==="RESERVED"&&!x.receipt)||reasonFor(q,p.url)!==p.reason||p.reason===null)throw Error("invalid research denial");
@@ -151,20 +197,33 @@ async function checked(path,head){
 }
 async function auditResearch(path,head){
  const {j,s}=await checked(path,head);
- return {head:j.head,events:j.events.length,locked:j.locked,scope:"OFFLINE_FIXTURE_ONLY",spent:s.spent,remaining:s.remaining,cap:s.limit,completed:s.completed,channels:s.channels,halted:s.halted,sealed:s.sealed,pending:s.pending?{run_id:s.pending.run_id,charged:s.pending.reserved,unresolved:s.pending.calls.filter(x=>x.kind==="RESERVED"&&!x.receipt).length}:null,feedback:s.feedback,semantic_credit:"NOT_MEASURED",promotion:PROMOTION,human_approval:APPROVAL};
+ return {head:j.head,events:j.events.length,locked:j.locked,scope:s.network?s.genesis.transport:"OFFLINE_FIXTURE_ONLY",request_starts:s.request_starts,network_failures:s.network_failures,spent:s.spent,remaining:s.remaining,cap:s.limit,completed:s.completed,channels:s.channels,halted:s.halted,sealed:s.sealed,pending:s.pending?{run_id:s.pending.run_id,charged:s.pending.reserved,unresolved:s.pending.calls.filter(x=>x.kind==="RESERVED"&&!x.receipt).length}:null,feedback:s.feedback,semantic_credit:"NOT_MEASURED",promotion:PROMOTION,human_approval:APPROVAL};
 }
 async function runResearchFixture(path,expected,t,route,runId,fixture){
+ return runResearch(path,expected,t,route,runId,"OFFLINE_FIXTURE_BYTES_ONLY",freezeFixture(fixture));
+}
+async function runResearchLoopback(path,expected,t,route,runId,allowedUrls){
+ if(!allowlistOK(allowedUrls))throw Error("invalid loopback egress");
+ return runResearch(path,expected,t,route,runId,loopback,[...allowedUrls].sort());
+}
+async function runResearchPublicProbe(path,expected,route){
+ if(!routes.includes(route))throw Error("invalid probe route");
+ return runResearch(path,expected,probeTask(),route,"PROBE-"+route,publicProbe,[PROBE_URLS[route]]);
+}
+async function runResearch(path,expected,t,route,runId,mode,data){
  if(!taskOK(t)||!routes.includes(route)||!id(runId))throw Error("invalid frozen research task");
- t=structuredClone(t);const data=freezeFixture(fixture);
+ t=structuredClone(t);
  return withLock(path,async dir=>{
   const {j,s}=await checked(dir,expected);
+  if(s.genesis.transport!==mode)throw Error("research transport scope mismatch");
   if(s.halted||s.pending||s.sealed)throw Error("research ledger blocked");
   if(s.ids.has(runId))throw Error("duplicate research run ID");
   const key=target(t,route);
   if(s.targets.has(key)||s.remaining<CAP)return {head:j.head,decision:s.targets.has(key)?"HOLD_REPEAT":"HOLD_SESSION_BUDGET",charged:0,promotion:PROMOTION};
-  const p={run_id:runId,task:t,route,target:key,fixture_manifest:[...data].map(([url,r])=>({url,receipt_digest:digest(r)})).sort((a,b)=>a.url<b.url?-1:a.url>b.url?1:0),cap:CAP};
+  const p={run_id:runId,task:t,route,target:key,...(s.network?{allowed_urls:data}:{fixture_manifest:[...data].map(([url,r])=>({url,receipt_digest:digest(r)})).sort((a,b)=>a.url<b.url?-1:a.url>b.url?1:0)}),cap:CAP};
   startOK(s,p);await append(j,"RESEARCH_START",p);
-  const q={...p,calls:[],reserved:0};let fatal=false;
+  const q={...p,calls:[],reserved:0,network:s.network};let fatal=false;
+  const deadline=s.network?performance.now()+s.genesis.run_timeout_ms:0;
   const report=await runOpen(t,route,async url=>{
    if(fatal)throw Error("PERSISTENCE_FAILURE");
    const ordinal=q.calls.length+1,reason=reasonFor(q,url);
@@ -176,17 +235,21 @@ async function runResearchFixture(path,expected,t,route,runId,fixture){
    const reserve={run_id:runId,ordinal,url};
    try{await append(j,"RESEARCH_RESERVED",reserve);}catch{fatal=true;throw Error("PERSISTENCE_FAILURE");}
    const row={...reserve,kind:"RESERVED",receipt:null};q.calls.push(row);q.reserved++;
-   const receipt=data.get(url)??{status:"UNKNOWN",reason:"FIXTURE_MISSING"};
-   try{await append(j,"RESEARCH_RESPONSE",{run_id:runId,ordinal,receipt});}catch{fatal=true;throw Error("PERSISTENCE_FAILURE");}
+   let receipt;
+   try{
+    receipt=s.network?networkReceipt(await (mode===loopback?loopbackRequest(s.genesis.port,url,deadline,s.genesis.request_timeout_ms):publicProbeRequest(route,url,deadline,s.genesis.request_timeout_ms))):(data.get(url)??{status:"UNKNOWN",reason:"FIXTURE_MISSING"});
+    await append(j,"RESEARCH_RESPONSE",{run_id:runId,ordinal,receipt});
+   }catch{fatal=true;throw Error("PERSISTENCE_FAILURE");}
    row.receipt=receipt;
-   return fromReceipt(receipt);
+   return fromReceipt(receipt,s.network);
   },{deadline:Number.MAX_SAFE_INTEGER});
   if(fatal)throw Error("research journal persistence failure; incomplete run retained");
   assertReport(report,t,route);
   const normalized=semanticReport(report),feedback=feedbackFor(report,q.calls.filter(x=>x.kind==="DENIED"));
   await replayRun(q,normalized);
   await append(j,"RESEARCH_FINISH",{run_id:runId,report:normalized,feedback,charged:q.reserved,denied:q.calls.length-q.reserved});
-  return {head:j.head,decision:report.status,report:normalized,feedback,charged:q.reserved,denied:q.calls.length-q.reserved,external_requests:0,promotion:PROMOTION,human_approval:APPROVAL};
+  const starts=q.calls.filter(x=>x.receipt?.request_started===true).length;
+  return {head:j.head,decision:report.status,report:normalized,feedback,charged:q.reserved,denied:q.calls.length-q.reserved,external_requests:mode===publicProbe?starts:0,network_request_starts:starts,transport_scope:mode,promotion:PROMOTION,human_approval:APPROVAL};
  });
 }
 async function quarantineResearch(path,expected){
@@ -200,4 +263,4 @@ async function quarantineResearch(path,expected){
  if(peek.locked)return staleSeal(path,expected,seal);
  return withLock(path,async dir=>seal(await readJournal(dir)));
 }
-export {ENGINE,CAP,taskOK,urlOK,sourceReceipt,initResearch,auditResearch,runResearchFixture,quarantineResearch};
+export {ENGINE,CAP,taskOK,urlOK,sourceReceipt,initResearch,initLoopbackResearch,initPublicProbe,auditResearch,runResearchFixture,runResearchLoopback,runResearchPublicProbe,quarantineResearch};
