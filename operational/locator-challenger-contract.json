@@ -1,0 +1,41 @@
+{
+  "id": "OPS-INFLECTION-001-LOCATOR-CHALLENGE",
+  "status": "FROZEN_NOT_RUN",
+  "parent_pilot": "OPS-FLYWHEEL-001",
+  "prior_execution": "020577b017ce558ab0bbc20cc6b446a9763f34e2",
+  "baseline": "operational/pilot-results.json",
+  "hypothesis": "The real-use discrepancy is a missing exact pinned locator rather than an invalid operator hint. A one-document, evidence-bound, explicit challenger can recover the original task without changing the active registry.",
+  "task": {
+    "id": "OPS-ABORT-TIMEOUT-01",
+    "split": "evaluation",
+    "context": "known-official-runtime-document",
+    "doc_hint": "doc/api/globals.md",
+    "allowed_apis": [
+      "AbortSignal.timeout"
+    ]
+  },
+  "expected": {
+    "repo": "nodejs/node",
+    "repo_id": 27193779,
+    "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+    "path": "doc/api/globals.md",
+    "blob": "65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad",
+    "size": 28370,
+    "heading_line": 112,
+    "symbol": "AbortSignal.timeout"
+  },
+  "budget": {
+    "new_external_pinned_reads": 1,
+    "other_external_requests": 0,
+    "retries": 0,
+    "paid_calls": 0,
+    "third_party_execution": 0
+  },
+  "acceptance": [
+    "Use actual archived feedback and independently observed locator; candidate derived by code, no injected prompt or auto-approval.",
+    "Recover exact pinned declaration and source binding within one actual external read; retain all other claims UNKNOWN and adoption BLOCKED.",
+    "Preserve historical failed baseline; this is single original-case recurrence, not fresh independent regression, matched full-version competition, or global gain.",
+    "Test unrelated target, corrupt pin/bytes, failed transport and unchanged default offline; no scope widening or promotion."
+  ],
+  "stop": "If actual byte/anchor verification fails, preserve failure and stop. Otherwise record opt-in challenger feasibility only; independent fresh tasks and acceptance required before any active policy change."
+}

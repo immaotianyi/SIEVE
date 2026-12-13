@@ -1,0 +1,11 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {readFile} from "node:fs/promises";
+import {makeProposal,runLocatorChallenge} from "./locator-challenger.mjs";
+import {OFFICIAL} from "../sieve_live/runtime_default_r12.mjs";
+const record=JSON.parse(await readFile(new URL("./pilot-results.json",import.meta.url),"utf8")),task=record.output.feedback.task;
+test("actual feedback yields only a scoped proposal",()=>{const p=makeProposal(record);assert.equal(p.status,"CHALLENGER_ONLY");assert.equal(p.path,"doc/api/globals.md");assert.equal(Object.hasOwn(OFFICIAL.docs,p.path),false);assert.equal(p.human_approval,"NOT_GIVEN")});
+test("mismatched independent source identity is rejected",()=>{const r=structuredClone(record);r.locator_check.computed_blob="0".repeat(40);assert.throws(()=>makeProposal(r))});
+test("unrelated task never acquires",async()=>{let calls=0;await assert.rejects(runLocatorChallenge(record,{...task,allowed_apis:["fetch"]},async()=>{calls++;throw Error("unexpected")}),/outside exact feedback target/);assert.equal(calls,0)});
+test("mismatched bytes fail closed and do not retry",async()=>{let calls=0;const r=await runLocatorChallenge(record,task,async()=>{calls++;return {sha:"0".repeat(40),content:"YQ=="}});assert.equal(calls,1);assert.equal(r.actual_external_calls,1);assert.equal(r.result.integrity_failure,true);assert.equal(r.result.selected,null);assert.equal(r.result.adoption,"BLOCKED");assert.equal(r.default_modified,false)});
+test("transport failure cannot trigger external fallback",async()=>{let calls=0;const r=await runLocatorChallenge(record,task,async()=>{calls++;throw Error("control failure")});assert.equal(calls,1);assert.equal(r.denied_attempts,1);assert.equal(r.result.decision,"HOLD_UNKNOWN");assert.equal(r.promotion,"NONE")});

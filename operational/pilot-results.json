@@ -1,0 +1,348 @@
+{
+  "schema": "SIEVE-OPS-PILOT-RESULT-1",
+  "contract": "OPS-FLYWHEEL-001",
+  "contract_revision": "020577b017ce558ab0bbc20cc6b446a9763f34e2",
+  "execution": "exact repository function bodies checked against frozen source; executed in Code Mode with actual GitHub connector transport; not native CLI or independent behavioral acceptance",
+  "source_blobs": [
+    {
+      "path": "sieve_live/connector_review.mjs",
+      "sha": "29d85f354915fb997e3ad546f0bb68f02b459e51"
+    },
+    {
+      "path": "sieve_live/runtime_research_r12.mjs",
+      "sha": "0634a1e675b9d0d176965d2279744f4e3b185be5"
+    },
+    {
+      "path": "sieve_live/runtime_default_r12.mjs",
+      "sha": "eb9dfb7e6e2eb85fbcab544a2cd1ed1d2562d88c"
+    },
+    {
+      "path": "operational/feedback.mjs",
+      "sha": "9f047f15bc6b19646728726e47a2efc0d00851e0"
+    },
+    {
+      "path": "operational/pilot-contract.json",
+      "sha": "72781cee6683da5bfa052d59adb0d308464de2cd"
+    }
+  ],
+  "source_checks": [
+    {
+      "name": "sha1",
+      "match": true
+    },
+    {
+      "name": "gitBlob",
+      "match": true
+    },
+    {
+      "name": "require",
+      "match": true
+    },
+    {
+      "name": "decode",
+      "match": true
+    },
+    {
+      "name": "anchor",
+      "match": true
+    },
+    {
+      "name": "chooseRoute",
+      "match": true
+    },
+    {
+      "name": "claims",
+      "match": true
+    },
+    {
+      "name": "runTask",
+      "match": true
+    },
+    {
+      "name": "freeze",
+      "match": true
+    },
+    {
+      "name": "unknown",
+      "match": true
+    },
+    {
+      "name": "hold",
+      "match": true
+    },
+    {
+      "name": "valid",
+      "match": true
+    },
+    {
+      "name": "runDefault",
+      "match": true
+    },
+    {
+      "name": "target",
+      "match": true
+    },
+    {
+      "name": "metaOK",
+      "match": true
+    },
+    {
+      "name": "diagnose",
+      "match": true
+    },
+    {
+      "name": "capture",
+      "match": true
+    },
+    {
+      "name": "queue",
+      "match": true
+    },
+    {
+      "name": "prepare",
+      "match": true
+    },
+    {
+      "name": "use",
+      "match": true
+    }
+  ],
+  "output": {
+    "preflight": {
+      "target": "[\"known-official-runtime-document\",\"doc/api/globals.md\",[\"AbortSignal.timeout\"]]",
+      "advisories": [],
+      "decision": "RUN_BOUNDED",
+      "reason": "No unresolved same-engine feedback for this exact target.",
+      "external_calls_allowed": 3
+    },
+    "feedback": {
+      "schema": "SIEVE-OPERATIONAL-FEEDBACK-1",
+      "run_id": "OPS-ABORT-TIMEOUT-LIVE-01",
+      "revision": "020577b017ce558ab0bbc20cc6b446a9763f34e2",
+      "engine": "r12:eb9dfb7e6e2eb85fbcab544a2cd1ed1d2562d88c:0634a1e675b9d0d176965d2279744f4e3b185be5:29d85f354915fb997e3ad546f0bb68f02b459e51",
+      "target": "[\"known-official-runtime-document\",\"doc/api/globals.md\",[\"AbortSignal.timeout\"]]",
+      "task": {
+        "id": "OPS-ABORT-TIMEOUT-01",
+        "split": "evaluation",
+        "context": "known-official-runtime-document",
+        "doc_hint": "doc/api/globals.md",
+        "allowed_apis": [
+          "AbortSignal.timeout"
+        ]
+      },
+      "observed": {
+        "id": "OPS-ABORT-TIMEOUT-01",
+        "split": "evaluation",
+        "context": "known-official-runtime-document",
+        "policy": "baseline",
+        "route": "code",
+        "attempts": 2,
+        "limit": 3,
+        "trace": [
+          {
+            "ordinal": 1,
+            "kind": "search_code",
+            "args": {
+              "query": "repo:nodejs/node path:doc/api \"AbortSignal.timeout\"",
+              "per_page": 8
+            },
+            "status": "FETCHED",
+            "results": [
+              {
+                "rank": 1,
+                "repo_id": 27193779,
+                "repo": "nodejs/node",
+                "path": "doc/api/util.md",
+                "sha": "d947d7de9d46d006e03a6a1c7ed20db3c812348c",
+                "url": "https://github.com/nodejs/node/blob/f8decb92621dc89a4ec6038c69c103ca551f1df4/doc/api/util.md"
+              },
+              {
+                "rank": 2,
+                "repo_id": 27193779,
+                "repo": "nodejs/node",
+                "path": "doc/api/globals.md",
+                "sha": "1b23fe9bb1e0916ac07b40cd1d296dd3e5750a16",
+                "url": "https://github.com/nodejs/node/blob/f8decb92621dc89a4ec6038c69c103ca551f1df4/doc/api/globals.md"
+              },
+              {
+                "rank": 3,
+                "repo_id": 27193779,
+                "repo": "nodejs/node",
+                "path": "doc/api/readline.md",
+                "sha": "02e56e4c6a322b8a900d68e9858b650bcfe4eb26",
+                "url": "https://github.com/nodejs/node/blob/f8decb92621dc89a4ec6038c69c103ca551f1df4/doc/api/readline.md"
+              }
+            ],
+            "total_count": 3,
+            "incomplete": false,
+            "chosen_hit": {
+              "rank": 1,
+              "repo_id": 27193779,
+              "repo": "nodejs/node",
+              "path": "doc/api/util.md",
+              "sha": "d947d7de9d46d006e03a6a1c7ed20db3c812348c",
+              "url": "https://github.com/nodejs/node/blob/f8decb92621dc89a4ec6038c69c103ca551f1df4/doc/api/util.md"
+            }
+          },
+          {
+            "ordinal": 2,
+            "kind": "pinned_doc",
+            "args": {
+              "repo": "nodejs/node",
+              "path": "doc/api/util.md",
+              "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec"
+            },
+            "status": "FETCHED",
+            "proof": {
+              "path": "doc/api/util.md",
+              "blob_sha": "309428eebdec514c75d02e1be5c88c959decc8fb",
+              "size": 103258,
+              "anchors": []
+            }
+          }
+        ],
+        "source_reviews": [
+          {
+            "path": "doc/api/util.md",
+            "route": "code",
+            "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+            "expected_blob": "309428eebdec514c75d02e1be5c88c959decc8fb",
+            "status": "BOUND",
+            "anchors": [],
+            "blob_sha": "309428eebdec514c75d02e1be5c88c959decc8fb",
+            "size": 103258
+          }
+        ],
+        "selected": null,
+        "claims": {
+          "source_binding": "UNKNOWN",
+          "declared_interface": "UNKNOWN",
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "decision": "HOLD_UNKNOWN",
+        "integrity_failure": false,
+        "adoption": "BLOCKED",
+        "human_approval": "NOT_GIVEN",
+        "scope": "known-official-runtime-document",
+        "default_policy": "SEARCH_FIRST_NO_KNOWN_LOCATOR",
+        "proof": {
+          "contract_blob": "58610262bc6e40c5176fc4a82b463adb6353004e",
+          "credit_blob": "86ec0af9786cb2123be5b564a934810d05868dc4",
+          "competition_blob": "803820f101c30ffab9af591186a7ea000118c8e2",
+          "recurrence_blob": "ac8fc41e0676aa462f553e8f83d6ab90112346ac",
+          "policy_blob": "0634a1e675b9d0d176965d2279744f4e3b185be5",
+          "provenance_blob": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+          "competition_run": 49011063212,
+          "recurrence_run": 49011734598,
+          "scope": "known-official-runtime-document",
+          "status": "SCOPED_DEFAULT_PENDING_INTEGRATION"
+        }
+      },
+      "diagnosis": {
+        "code": "UNRECOGNIZED_LOCATOR",
+        "severity": "GAP",
+        "hypotheses": [
+          "valid document not in the fixed registry",
+          "operator locator wrong",
+          "search transport insufficient"
+        ],
+        "candidate": "Independently verify exact document and symbol; propose a scoped registry/route challenger only if source and applicability are established."
+      },
+      "disposition": "OPEN_UNVERIFIED_HYPOTHESIS",
+      "promotion": "NONE",
+      "human_approval": "NOT_GIVEN"
+    }
+  },
+  "repeat": {
+    "preflight": {
+      "target": "[\"known-official-runtime-document\",\"doc/api/globals.md\",[\"AbortSignal.timeout\"]]",
+      "advisories": [
+        {
+          "target": "[\"known-official-runtime-document\",\"doc/api/globals.md\",[\"AbortSignal.timeout\"]]",
+          "code": "UNRECOGNIZED_LOCATOR",
+          "severity": "GAP",
+          "count": 1,
+          "run_ids": [
+            "OPS-ABORT-TIMEOUT-LIVE-01"
+          ],
+          "engines": [
+            "r12:eb9dfb7e6e2eb85fbcab544a2cd1ed1d2562d88c:0634a1e675b9d0d176965d2279744f4e3b185be5:29d85f354915fb997e3ad546f0bb68f02b459e51"
+          ],
+          "candidate": "Independently verify exact document and symbol; propose a scoped registry/route challenger only if source and applicability are established.",
+          "disposition": "OPEN_UNVERIFIED_HYPOTHESIS"
+        }
+      ],
+      "decision": "HOLD_REPEAT_REQUIRES_REVIEW",
+      "reason": "Same task family and exact runtime code already produced an unresolved gap; no automatic retry or promotion.",
+      "external_calls_allowed": 0
+    },
+    "feedback": null
+  },
+  "locator_check": {
+    "status": "PINNED_DECLARATION_LOCATED",
+    "calls": 1,
+    "repo": "nodejs/node",
+    "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+    "path": "doc/api/globals.md",
+    "connector_blob": "65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad",
+    "computed_blob": "65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad",
+    "size": 28370,
+    "anchor": {
+      "symbol": "AbortSignal.timeout",
+      "line": 112,
+      "heading": "#### Static method: `AbortSignal.timeout(delay)`"
+    },
+    "excerpt": [
+      {
+        "line": 112,
+        "text": "#### Static method: `AbortSignal.timeout(delay)`"
+      },
+      {
+        "line": 113,
+        "text": ""
+      },
+      {
+        "line": 114,
+        "text": "<!-- YAML"
+      },
+      {
+        "line": 115,
+        "text": "added:"
+      },
+      {
+        "line": 116,
+        "text": "  - v17.3.0"
+      },
+      {
+        "line": 117,
+        "text": "  - v16.14.0"
+      },
+      {
+        "line": 118,
+        "text": "-->"
+      },
+      {
+        "line": 119,
+        "text": ""
+      }
+    ],
+    "scope": "separate pinned source read; not independent human acceptance or runtime behavior"
+  },
+  "cost": {
+    "runtime_calls": 2,
+    "repeat_calls": 0,
+    "independent_locator_reads": 1,
+    "transport_errors": [],
+    "third_party_execution": 0,
+    "purchases": 0,
+    "latency": "NOT_MEASURED",
+    "token_cost": "UNKNOWN",
+    "dollar_cost": "UNKNOWN"
+  },
+  "promotion": "NONE",
+  "human_approval": "NOT_GIVEN",
+  "conclusion": "Actual registry coverage gap corroborated by fixed source; scoped locator challenger warranted, not admitted."
+}
