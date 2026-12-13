@@ -34,3 +34,5 @@ node operational/transfer.mjs --task operational/transfer-task.json --ledger /tm
 ```
 
 The frozen public CI trial permits one native read on its first run attempt; do not rerun the live case after a failure or change the contract to reset budget. No full-version or runtime behavior verdict. Future operational acceptance/resolution and rollback of any admitted policy require a separate implementation and independent evidence.
+
+Transfer result accounting: `preflight.external_calls_allowed` is the external cap (1 for eligible, 0 for blocked), while `raw.limit` is the inherited logical attempt cap. A separate `budget` records actual external calls and denied attempts. The earlier native trial showing 3 in its preflight is archived unchanged. Offline post-success preflight is advisory, not a reason to repeat a completed task.

@@ -37,12 +37,16 @@ async function nativeSource(kind,a){
  while(true){const b=await reader.read();if(b.done)break;n+=b.value.length;if(n>400000){await reader.cancel();throw Error("response cap");}parts.push(Buffer.from(b.value));}
  const raw=Buffer.concat(parts);return {sha:gitBlob(new Uint8Array(raw)),content:raw.toString("base64")};
 }
+function prepareTransfer(t,history,meta){
+ const p=prepare(t,history,meta);
+ return {...p,external_calls_allowed:p.decision==="RUN_BOUNDED"?1:0};
+}
 async function runTransfer(feedbackBytes,recoveryBytes,t,history,meta,transport=nativeSource){
  const p=loadExperience(feedbackBytes,recoveryBytes);
  if(!newTask(t,p))throw Error("outside transfer scope or repeated original symbol");
  if(meta.engine!==ENGINE)throw Error("wrong runtime identity");
- const preflight=prepare(t,history,meta);
- if(preflight.decision!=="RUN_BOUNDED")return {preflight,feedback:null,actual_external_calls:0,promotion:"NONE",human_approval:"NOT_GIVEN"};
+ const preflight=prepareTransfer(t,history,meta);
+ if(preflight.decision!=="RUN_BOUNDED")return {preflight,feedback:null,actual_external_calls:0,budget:{external_call_cap:0,logical_attempt_cap:0,actual_external_calls:0,denied_before_transport:0},promotion:"NONE",human_approval:"NOT_GIVEN"};
  const overlay={...OFFICIAL,docs:{...OFFICIAL.docs,[p.path]:{sha:p.blob,size:p.size}}};
  let calls=0,denied=0;
  const bound=async(kind,args)=>{
@@ -53,7 +57,7 @@ async function runTransfer(feedbackBytes,recoveryBytes,t,history,meta,transport=
  const pass=calls===1&&denied===0&&raw.integrity_failure===false&&raw.adoption==="BLOCKED"&&raw.human_approval==="NOT_GIVEN"&&raw.claims?.source_binding==="VERIFIED"&&raw.claims?.declared_interface==="VERIFIED"&&raw.selected?.api===t.allowed_apis[0]&&s?.repo===p.repo&&s?.repo_id===p.repo_id&&s?.commit===p.commit&&s?.path===p.path&&s?.blob_sha===p.blob&&Number.isInteger(s?.line)&&s.line>0&&declaration(s?.heading,t.allowed_apis[0])&&["capability","licence","security","integration"].every(k=>raw.claims[k]==="UNKNOWN");
  const effective=pass?raw:{...raw,selected:null,claims:unknown(),decision:"HOLD_UNKNOWN",reason:"TRANSFER_NOT_VERIFIED"};
  const feedback=capture(t,effective,meta);
- return {preflight,experience:{id:p.id,prior_feedback:PINS.feedback,prior_recovery:PINS.recovery,path:p.path,commit:p.commit,blob:p.blob,old_symbol:p.anchor.symbol,status:"OPT_IN_ACQUISITION_HINT_ONLY"},raw,effective,feedback,actual_external_calls:calls,denied_attempts:denied,verdict:pass?"NEW_DECLARATION_BOUND_NOT_ADMITTED":"HOLD_UNKNOWN",default_modified:false,promotion:"NONE",human_approval:"NOT_GIVEN"};
+ return {preflight,experience:{id:p.id,prior_feedback:PINS.feedback,prior_recovery:PINS.recovery,path:p.path,commit:p.commit,blob:p.blob,old_symbol:p.anchor.symbol,status:"OPT_IN_ACQUISITION_HINT_ONLY"},raw,effective,feedback,actual_external_calls:calls,denied_attempts:denied,budget:{external_call_cap:1,logical_attempt_cap:raw.limit,actual_external_calls:calls,denied_before_transport:denied},verdict:pass?"NEW_DECLARATION_BOUND_NOT_ADMITTED":"HOLD_UNKNOWN",default_modified:false,promotion:"NONE",human_approval:"NOT_GIVEN"};
 }
 async function cli(){
  const a=process.argv.slice(2);
@@ -72,8 +76,8 @@ async function cli(){
  for(const n of names.filter(n=>n.endsWith(".feedback.json")).sort())history.push(JSON.parse(await readFile(join(dir,n),"utf8")));
  for(const n of names.filter(n=>n.endsWith(".intent.json")))if(!names.includes(n.replace(/\.intent\.json$/,".feedback.json"))||!names.includes(n.replace(/\.intent\.json$/,".trial.json")))throw Error("incomplete previous attempt; review manually");
  if(names.some(n=>n.startsWith(meta.run_id+".")))throw Error("run already attempted");
- const preflight=prepare(t,history,meta);
- if(preflight.decision!=="RUN_BOUNDED"){console.log("SIEVE_TRANSFER_RESULT "+JSON.stringify({preflight,feedback:null,actual_external_calls:0,promotion:"NONE"}));return;}
+ const preflight=prepareTransfer(t,history,meta);
+ if(preflight.decision!=="RUN_BOUNDED"){console.log("SIEVE_TRANSFER_RESULT "+JSON.stringify({preflight,feedback:null,actual_external_calls:0,budget:{external_call_cap:0,logical_attempt_cap:0,actual_external_calls:0,denied_before_transport:0},promotion:"NONE"}));return;}
  const write=(suffix,obj)=>writeFile(join(dir,meta.run_id+suffix),JSON.stringify(obj,null,2)+"\n",{flag:"wx",mode:0o600});
  await write(".intent.json",{task:t,meta,preflight,policy_blob:git("rev-parse","HEAD:operational/transfer.mjs"),experience:PINS});
  const out=await runTransfer(f,r,t,history,meta);
@@ -82,4 +86,4 @@ async function cli(){
  console.log("SIEVE_TRANSFER_RESULT "+JSON.stringify(out));
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)await cli();
-export {loadExperience,newTask,declaration,runTransfer,ENGINE};
+export {loadExperience,newTask,declaration,prepareTransfer,runTransfer,ENGINE};

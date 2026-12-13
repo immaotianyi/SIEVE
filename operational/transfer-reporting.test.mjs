@@ -1,0 +1,31 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {readFile} from "node:fs/promises";
+import {prepareTransfer,runTransfer,ENGINE} from "./transfer.mjs";
+const record=JSON.parse(await readFile(new URL("./transfer-results.json",import.meta.url),"utf8"));
+const f=await readFile(new URL("./pilot-results.json",import.meta.url)),r=await readFile(new URL("./locator-challenger-results.json",import.meta.url));
+const t=record.output.feedback.task;
+const m={run_id:"OPS-TRANSFER-OFFLINE-NEXT-01",revision:record.contract_revision,engine:ENGINE};
+test("preserve actual mismatch and correct both first and post-success advisory caps",()=>{
+ assert.equal(record.intent.preflight.external_calls_allowed,3);
+ assert.equal(record.output.preflight.external_calls_allowed,3);
+ assert.equal(record.output.actual_external_calls,1);
+ const initial=prepareTransfer(t,[],m),after=prepareTransfer(t,[record.output.feedback],m);
+ assert.equal(initial.external_calls_allowed,1);
+ assert.equal(after.decision,"RUN_BOUNDED");
+ assert.equal(after.external_calls_allowed,1);
+ console.log("SIEVE_OFFLINE_NEXT_PREFLIGHT "+JSON.stringify(after));
+});
+test("separate allowed external calls from underlying logical attempts and denial",async()=>{
+ let calls=0;const transport=async()=>{calls++;throw Error("offline negative control");};
+ const out=await runTransfer(f,r,t,[],m,transport);
+ assert.equal(calls,1);
+ assert.equal(out.preflight.external_calls_allowed,1);
+ assert.deepEqual(out.budget,{external_call_cap:1,logical_attempt_cap:3,actual_external_calls:1,denied_before_transport:1});
+ assert.equal(out.raw.attempts,2);
+ const next=await runTransfer(f,r,t,[out.feedback],{...m,run_id:"OPS-TRANSFER-OFFLINE-NEXT-02"},transport);
+ assert.equal(calls,1);
+ assert.equal(next.preflight.external_calls_allowed,0);
+ assert.deepEqual(next.budget,{external_call_cap:0,logical_attempt_cap:0,actual_external_calls:0,denied_before_transport:0});
+ assert.equal(next.preflight.decision,"HOLD_REPEAT_REQUIRES_REVIEW");
+});

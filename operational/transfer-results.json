@@ -1,0 +1,456 @@
+{
+  "schema": "SIEVE-OPS-TRANSFER-RESULT-1",
+  "contract": "OPS-INFLECTION-002-LOCATOR-TRANSFER",
+  "contract_revision": "48b4eafe6eac052912a0ccff8bc5eea9e9040422",
+  "contract_blob": "a47012017ec9aa15bf228378e2a96a9bdbed3c49",
+  "runner_blob": "291d339995007436bedceefd0c109cacaf04e827",
+  "execution": {
+    "run_id": 49130128820,
+    "job_id": 151131035921,
+    "run_attempt": 1,
+    "head_sha": "48b4eafe6eac052912a0ccff8bc5eea9e9040422",
+    "conclusion": "success",
+    "url": "https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49130128820",
+    "node_version": "v24.22.3",
+    "transport": "native Node fetch of exact raw.githubusercontent.com pinned document in GitHub Actions; no connector simulation",
+    "log_marker": "2026-12-13T15:49:53.9955821Z SIEVE_TRANSFER_RESULT {\"preflight\":{\"target\":\"[\\\"known-official-runtime-document\\\",\\\"doc/api/globals.md\\\",[\\\"AbortSignal.any\\\"]]\",\"advisories\":[],\"decision\":\"RUN_BOUNDED\",\"reason\":\"No unresolved same-engine feedback for this exact target.\",\"external_calls_allowed\":3},\"experience\":{\"id\":\"LOCATOR-65cdfa78fb49\",\"prior_feedback\":\"211a7c50d71a72091487bc5ea1191f31ec8886b9\",\"prior_recovery\":\"06798ea4c1a095380c3c5fa88a470bfae31cc83a\",\"path\":\"doc/api/globals.md\",\"commit\":\"4e0f2773ff9465148a654dd0a2c1668104c20fec\",\"blob\":\"65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad\",\"old_symbol\":\"AbortSignal.timeout\",\"status\":\"OPT_IN_ACQUISITION_HINT_ONLY\"},\"raw\":{\"id\":\"OPS-TRANSFER-ABORT-ANY-01\",\"split\":\"evaluation\",\"context\":\"known-official-runtime-document\",\"policy\":\"candidate\",\"route\":\"direct\",\"attempts\":1,\"limit\":3,\"trace\":[{\"ordinal\":1,\"kind\":\"pinned_doc\",\"args\":{\"repo\":\"nodejs/node\",\"path\":\"doc/api/globals.md\",\"commit\":\"4e0f2773ff9465148a654dd0a2c1668104c20fec\"},\"status\":\"FETCHED\",\"proof\":{\"path\":\"doc/api/globals.md\",\"blob_sha\":\"65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad\",\"size\":28370,\"anchors\":[{\"symbol\":\"AbortSignal.any\",\"line\":125,\"heading\":\"#### Static method: `AbortSignal.any(signals)`\"}]}}],\"source_reviews\":[{\"path\":\"doc/api/globals.md\",\"route\":\"direct\",\"commit\":\"4e0f2773ff9465148a654dd0a2c1668104c20fec\",\"expected_blob\":\"65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad\",\"status\":\"BOUND\",\"anchors\":[{\"symbol\":\"AbortSignal.any\",\"line\":125,\"heading\":\"#### Static method: `AbortSignal.any(signals)`\"}],\"blob_sha\":\"65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad\",\"size\":28370}],\"selected\":{\"api\":\"AbortSignal.any\",\"source\":{\"repo\":\"nodejs/node\",\"repo_id\":27193779,\"commit\":\"4e0f2773ff9465148a654dd0a2c1668104c20fec\",\"path\":\"doc/api/globals.md\",\"blob_sha\":\"65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad\",\"line\":125,\"heading\":\"#### Static method: `AbortSignal.any(signals)`\"},\"route\":\"direct\"},\"claims\":{\"source_binding\":\"VERIFIED\",\"declared_interface\":\"VERIFIED\",\"capability\":\"UNKNOWN\",\"licence\":\"UNKNOWN\",\"security\":\"UNKNOWN\",\"integration\":\"UNKNOWN\"},\"decision\":\"PENDING_INDEPENDENT_BEHAVIOR\",\"integrity_failure\":false,\"adoption\":\"BLOCKED\",\"human_approval\":\"NOT_GIVEN\"},\"effective\":{\"id\":\"OPS-TRANSFER-ABORT-ANY-01\",\"split\":\"evaluation\",\"context\":\"known-official-runtime-document\",\"policy\":\"candidate\",\"route\":\"direct\",\"attempts\":1,\"limit\":3,\"trace\":[{\"ordinal\":1,\"kind\":\"pinned_doc\",\"args\":{\"repo\":\"nodejs/node\",\"path\":\"doc/api/globals.md\",\"commit\":\"4e0f2773ff9465148a654dd0a2c1668104c20fec\"},\"status\":\"FETCHED\",\"proof\":{\"path\":\"doc/api/globals.md\",\"blob_sha\":\"65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad\",\"size\":28370,\"anchors\":[{\"symbol\":\"AbortSignal.any\",\"line\":125,\"heading\":\"#### Static method: `AbortSignal.any(signals)`\"}]}}],\"source_reviews\":[{\"path\":\"doc/api/globals.md\",\"route\":\"direct\",\"commit\":\"4e0f2773ff9465148a654dd0a2c1668104c20fec\",\"expected_blob\":\"65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad\",\"status\":\"BOUND\",\"anchors\":[{\"symbol\":\"AbortSignal.any\",\"line\":125,\"heading\":\"#### Static method: `AbortSignal.any(signals)`\"}],\"blob_sha\":\"65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad\",\"size\":28370}],\"selected\":{\"api\":\"AbortSignal.any\",\"source\":{\"repo\":\"nodejs/node\",\"repo_id\":27193779,\"commit\":\"4e0f2773ff9465148a654dd0a2c1668104c20fec\",\"path\":\"doc/api/globals.md\",\"blob_sha\":\"65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad\",\"line\":125,\"heading\":\"#### Static method: `AbortSignal.any(signals)`\"},\"route\":\"direct\"},\"claims\":{\"source_binding\":\"VERIFIED\",\"declared_interface\":\"VERIFIED\",\"capability\":\"UNKNOWN\",\"licence\":\"UNKNOWN\",\"security\":\"UNKNOWN\",\"integration\":\"UNKNOWN\"},\"decision\":\"PENDING_INDEPENDENT_BEHAVIOR\",\"integrity_failure\":false,\"adoption\":\"BLOCKED\",\"human_approval\":\"NOT_GIVEN\"},\"feedback\":{\"schema\":\"SIEVE-OPERATIONAL-FEEDBACK-1\",\"run_id\":\"OPS-TRANSFER-LIVE-01\",\"revision\":\"48b4eafe6eac052912a0ccff8bc5eea9e9040422\",\"engine\":\"r12:eb9dfb7e6e2eb85fbcab544a2cd1ed1d2562d88c:0634a1e675b9d0d176965d2279744f4e3b185be5:29d85f354915fb997e3ad546f0bb68f02b459e51\",\"target\":\"[\\\"known-official-runtime-document\\\",\\\"doc/api/globals.md\\\",[\\\"AbortSignal.any\\\"]]\",\"task\":{\"id\":\"OPS-TRANSFER-ABORT-ANY-01\",\"split\":\"evaluation\",\"context\":\"known-official-runtime-document\",\"doc_hint\":\"doc/api/globals.md\",\"allowed_apis\":[\"AbortSignal.any\"]},\"observed\":{\"id\":\"OPS-TRANSFER-ABORT-ANY-01\",\"split\":\"evaluation\",\"context\":\"known-official-runtime-document\",\"policy\":\"candidate\",\"route\":\"direct\",\"attempts\":1,\"limit\":3,\"trace\":[{\"ordinal\":1,\"kind\":\"pinned_doc\",\"args\":{\"repo\":\"nodejs/node\",\"path\":\"doc/api/globals.md\",\"commit\":\"4e0f2773ff9465148a654dd0a2c1668104c20fec\"},\"status\":\"FETCHED\",\"proof\":{\"path\":\"doc/api/globals.md\",\"blob_sha\":\"65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad\",\"size\":28370,\"anchors\":[{\"symbol\":\"AbortSignal.any\",\"line\":125,\"heading\":\"#### Static method: `AbortSignal.any(signals)`\"}]}}],\"source_reviews\":[{\"path\":\"doc/api/globals.md\",\"route\":\"direct\",\"commit\":\"4e0f2773ff9465148a654dd0a2c1668104c20fec\",\"expected_blob\":\"65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad\",\"status\":\"BOUND\",\"anchors\":[{\"symbol\":\"AbortSignal.any\",\"line\":125,\"heading\":\"#### Static method: `AbortSignal.any(signals)`\"}],\"blob_sha\":\"65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad\",\"size\":28370}],\"selected\":{\"api\":\"AbortSignal.any\",\"source\":{\"repo\":\"nodejs/node\",\"repo_id\":27193779,\"commit\":\"4e0f2773ff9465148a654dd0a2c1668104c20fec\",\"path\":\"doc/api/globals.md\",\"blob_sha\":\"65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad\",\"line\":125,\"heading\":\"#### Static method: `AbortSignal.any(signals)`\"},\"route\":\"direct\"},\"claims\":{\"source_binding\":\"VERIFIED\",\"declared_interface\":\"VERIFIED\",\"capability\":\"UNKNOWN\",\"licence\":\"UNKNOWN\",\"security\":\"UNKNOWN\",\"integration\":\"UNKNOWN\"},\"decision\":\"PENDING_INDEPENDENT_BEHAVIOR\",\"integrity_failure\":false,\"adoption\":\"BLOCKED\",\"human_approval\":\"NOT_GIVEN\"},\"diagnosis\":{\"code\":\"BOUND_PENDING_BEHAVIOR\",\"severity\":\"OBSERVATION\",\"hypotheses\":[],\"candidate\":null},\"disposition\":\"OBSERVED_NOT_ACCEPTED\",\"promotion\":\"NONE\",\"human_approval\":\"NOT_GIVEN\"},\"actual_external_calls\":1,\"denied_attempts\":0,\"verdict\":\"NEW_DECLARATION_BOUND_NOT_ADMITTED\",\"default_modified\":false,\"promotion\":\"NONE\",\"human_approval\":\"NOT_GIVEN\"}",
+    "ledger_completion_log": "2026-12-13T15:49:54.0207214Z SIEVE_TRANSFER_LOCAL_LEDGER_COMPLETE",
+    "intent_log": [
+      "{",
+      "  \"task\": {",
+      "    \"id\": \"OPS-TRANSFER-ABORT-ANY-01\",",
+      "    \"split\": \"evaluation\",",
+      "    \"context\": \"known-official-runtime-document\",",
+      "    \"doc_hint\": \"doc/api/globals.md\",",
+      "    \"allowed_apis\": [",
+      "      \"AbortSignal.any\"",
+      "    ]",
+      "  },",
+      "  \"meta\": {",
+      "    \"run_id\": \"OPS-TRANSFER-LIVE-01\",",
+      "    \"revision\": \"48b4eafe6eac052912a0ccff8bc5eea9e9040422\",",
+      "    \"engine\": \"r12:eb9dfb7e6e2eb85fbcab544a2cd1ed1d2562d88c:0634a1e675b9d0d176965d2279744f4e3b185be5:29d85f354915fb997e3ad546f0bb68f02b459e51\"",
+      "  },",
+      "  \"preflight\": {",
+      "    \"target\": \"[\\\"known-official-runtime-document\\\",\\\"doc/api/globals.md\\\",[\\\"AbortSignal.any\\\"]]\",",
+      "    \"advisories\": [],",
+      "    \"decision\": \"RUN_BOUNDED\",",
+      "    \"reason\": \"No unresolved same-engine feedback for this exact target.\",",
+      "    \"external_calls_allowed\": 3",
+      "  },",
+      "  \"policy_blob\": \"291d339995007436bedceefd0c109cacaf04e827\",",
+      "  \"experience\": {",
+      "    \"feedback\": \"211a7c50d71a72091487bc5ea1191f31ec8886b9\",",
+      "    \"recovery\": \"06798ea4c1a095380c3c5fa88a470bfae31cc83a\"",
+      "  }",
+      "}"
+    ],
+    "tests": [
+      "2026-12-13T15:49:53.5923775Z ✔ unknown produces bounded hypothesis; no promotion (3.920294ms)",
+      "2026-12-13T15:49:53.5925985Z ✔ same exact runtime and target not retried (1.931783ms)",
+      "2026-12-13T15:49:53.5927502Z ✔ new task remains eligible (0.325602ms)",
+      "2026-12-13T15:49:53.5928935Z ✔ integrity and budget take priority (0.29906ms)",
+      "2026-12-13T15:49:53.5930517Z ✔ authorization cannot be inferred (0.225897ms)",
+      "2026-12-13T15:49:53.5932367Z ✔ success is observation not an accepted lesson (0.306842ms)",
+      "2026-12-13T15:49:53.5934200Z ✔ tampered and duplicate queue entries rejected (0.508627ms)",
+      "2026-12-13T15:49:53.5935639Z ✔ real execution wrapper emits feedback (0.334346ms)",
+      "2026-12-13T15:49:53.6005422Z ✔ actual feedback yields only a scoped proposal (1.708073ms)",
+      "2026-12-13T15:49:53.6010496Z ✔ mismatched independent source identity is rejected (1.713985ms)",
+      "2026-12-13T15:49:53.6012579Z ✔ unrelated task never acquires (0.772619ms)",
+      "2026-12-13T15:49:53.6014365Z ✔ mismatched bytes fail closed and do not retry (1.600212ms)",
+      "2026-12-13T15:49:53.6016409Z ✔ transport failure cannot trigger external fallback (0.654066ms)",
+      "2026-12-13T15:49:53.6286549Z ✔ actual historical artifacts bind experience only (19.451106ms)",
+      "2026-12-13T15:49:53.6291133Z ✔ changed bytes or swapped artifacts rejected (7.273715ms)",
+      "2026-12-13T15:49:53.6299241Z ✔ exact declaration does not accept mention or prefix (0.425781ms)",
+      "2026-12-13T15:49:53.6300920Z ✔ wrong target or runtime calls nothing (10.558895ms)",
+      "2026-12-13T15:49:53.6302521Z ✔ failed source produces feedback and next-use hold (11.028651ms)",
+      "2026-12-13T15:49:53.6304135Z ✔ wrong source bytes fail closed (2.916397ms)",
+      "2026-12-13T15:49:53.6371688Z ℹ tests 19",
+      "2026-12-13T15:49:53.6374804Z ℹ pass 19",
+      "2026-12-13T15:49:53.6375922Z ℹ fail 0",
+      "2026-12-13T15:49:53.6376954Z ℹ cancelled 0",
+      "2026-12-13T15:49:53.6377986Z ℹ skipped 0",
+      "2026-12-13T15:49:53.6379836Z ℹ todo 0",
+      "2026-12-13T15:49:53.6380600Z ℹ duration_ms 149.371672"
+    ],
+    "job_steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1
+      },
+      {
+        "name": "Checkout frozen own-code",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 2
+      },
+      {
+        "name": "Native feedback and transfer controls",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3
+      },
+      {
+        "name": "Single authorized public source acquisition and local feedback",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 4
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 5
+      }
+    ]
+  },
+  "intent": {
+    "task": {
+      "id": "OPS-TRANSFER-ABORT-ANY-01",
+      "split": "evaluation",
+      "context": "known-official-runtime-document",
+      "doc_hint": "doc/api/globals.md",
+      "allowed_apis": [
+        "AbortSignal.any"
+      ]
+    },
+    "meta": {
+      "run_id": "OPS-TRANSFER-LIVE-01",
+      "revision": "48b4eafe6eac052912a0ccff8bc5eea9e9040422",
+      "engine": "r12:eb9dfb7e6e2eb85fbcab544a2cd1ed1d2562d88c:0634a1e675b9d0d176965d2279744f4e3b185be5:29d85f354915fb997e3ad546f0bb68f02b459e51"
+    },
+    "preflight": {
+      "target": "[\"known-official-runtime-document\",\"doc/api/globals.md\",[\"AbortSignal.any\"]]",
+      "advisories": [],
+      "decision": "RUN_BOUNDED",
+      "reason": "No unresolved same-engine feedback for this exact target.",
+      "external_calls_allowed": 3
+    },
+    "policy_blob": "291d339995007436bedceefd0c109cacaf04e827",
+    "experience": {
+      "feedback": "211a7c50d71a72091487bc5ea1191f31ec8886b9",
+      "recovery": "06798ea4c1a095380c3c5fa88a470bfae31cc83a"
+    }
+  },
+  "output": {
+    "preflight": {
+      "target": "[\"known-official-runtime-document\",\"doc/api/globals.md\",[\"AbortSignal.any\"]]",
+      "advisories": [],
+      "decision": "RUN_BOUNDED",
+      "reason": "No unresolved same-engine feedback for this exact target.",
+      "external_calls_allowed": 3
+    },
+    "experience": {
+      "id": "LOCATOR-65cdfa78fb49",
+      "prior_feedback": "211a7c50d71a72091487bc5ea1191f31ec8886b9",
+      "prior_recovery": "06798ea4c1a095380c3c5fa88a470bfae31cc83a",
+      "path": "doc/api/globals.md",
+      "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+      "blob": "65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad",
+      "old_symbol": "AbortSignal.timeout",
+      "status": "OPT_IN_ACQUISITION_HINT_ONLY"
+    },
+    "raw": {
+      "id": "OPS-TRANSFER-ABORT-ANY-01",
+      "split": "evaluation",
+      "context": "known-official-runtime-document",
+      "policy": "candidate",
+      "route": "direct",
+      "attempts": 1,
+      "limit": 3,
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "pinned_doc",
+          "args": {
+            "repo": "nodejs/node",
+            "path": "doc/api/globals.md",
+            "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec"
+          },
+          "status": "FETCHED",
+          "proof": {
+            "path": "doc/api/globals.md",
+            "blob_sha": "65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad",
+            "size": 28370,
+            "anchors": [
+              {
+                "symbol": "AbortSignal.any",
+                "line": 125,
+                "heading": "#### Static method: `AbortSignal.any(signals)`"
+              }
+            ]
+          }
+        }
+      ],
+      "source_reviews": [
+        {
+          "path": "doc/api/globals.md",
+          "route": "direct",
+          "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+          "expected_blob": "65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad",
+          "status": "BOUND",
+          "anchors": [
+            {
+              "symbol": "AbortSignal.any",
+              "line": 125,
+              "heading": "#### Static method: `AbortSignal.any(signals)`"
+            }
+          ],
+          "blob_sha": "65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad",
+          "size": 28370
+        }
+      ],
+      "selected": {
+        "api": "AbortSignal.any",
+        "source": {
+          "repo": "nodejs/node",
+          "repo_id": 27193779,
+          "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+          "path": "doc/api/globals.md",
+          "blob_sha": "65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad",
+          "line": 125,
+          "heading": "#### Static method: `AbortSignal.any(signals)`"
+        },
+        "route": "direct"
+      },
+      "claims": {
+        "source_binding": "VERIFIED",
+        "declared_interface": "VERIFIED",
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "decision": "PENDING_INDEPENDENT_BEHAVIOR",
+      "integrity_failure": false,
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN"
+    },
+    "effective": {
+      "id": "OPS-TRANSFER-ABORT-ANY-01",
+      "split": "evaluation",
+      "context": "known-official-runtime-document",
+      "policy": "candidate",
+      "route": "direct",
+      "attempts": 1,
+      "limit": 3,
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "pinned_doc",
+          "args": {
+            "repo": "nodejs/node",
+            "path": "doc/api/globals.md",
+            "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec"
+          },
+          "status": "FETCHED",
+          "proof": {
+            "path": "doc/api/globals.md",
+            "blob_sha": "65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad",
+            "size": 28370,
+            "anchors": [
+              {
+                "symbol": "AbortSignal.any",
+                "line": 125,
+                "heading": "#### Static method: `AbortSignal.any(signals)`"
+              }
+            ]
+          }
+        }
+      ],
+      "source_reviews": [
+        {
+          "path": "doc/api/globals.md",
+          "route": "direct",
+          "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+          "expected_blob": "65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad",
+          "status": "BOUND",
+          "anchors": [
+            {
+              "symbol": "AbortSignal.any",
+              "line": 125,
+              "heading": "#### Static method: `AbortSignal.any(signals)`"
+            }
+          ],
+          "blob_sha": "65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad",
+          "size": 28370
+        }
+      ],
+      "selected": {
+        "api": "AbortSignal.any",
+        "source": {
+          "repo": "nodejs/node",
+          "repo_id": 27193779,
+          "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+          "path": "doc/api/globals.md",
+          "blob_sha": "65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad",
+          "line": 125,
+          "heading": "#### Static method: `AbortSignal.any(signals)`"
+        },
+        "route": "direct"
+      },
+      "claims": {
+        "source_binding": "VERIFIED",
+        "declared_interface": "VERIFIED",
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "decision": "PENDING_INDEPENDENT_BEHAVIOR",
+      "integrity_failure": false,
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN"
+    },
+    "feedback": {
+      "schema": "SIEVE-OPERATIONAL-FEEDBACK-1",
+      "run_id": "OPS-TRANSFER-LIVE-01",
+      "revision": "48b4eafe6eac052912a0ccff8bc5eea9e9040422",
+      "engine": "r12:eb9dfb7e6e2eb85fbcab544a2cd1ed1d2562d88c:0634a1e675b9d0d176965d2279744f4e3b185be5:29d85f354915fb997e3ad546f0bb68f02b459e51",
+      "target": "[\"known-official-runtime-document\",\"doc/api/globals.md\",[\"AbortSignal.any\"]]",
+      "task": {
+        "id": "OPS-TRANSFER-ABORT-ANY-01",
+        "split": "evaluation",
+        "context": "known-official-runtime-document",
+        "doc_hint": "doc/api/globals.md",
+        "allowed_apis": [
+          "AbortSignal.any"
+        ]
+      },
+      "observed": {
+        "id": "OPS-TRANSFER-ABORT-ANY-01",
+        "split": "evaluation",
+        "context": "known-official-runtime-document",
+        "policy": "candidate",
+        "route": "direct",
+        "attempts": 1,
+        "limit": 3,
+        "trace": [
+          {
+            "ordinal": 1,
+            "kind": "pinned_doc",
+            "args": {
+              "repo": "nodejs/node",
+              "path": "doc/api/globals.md",
+              "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec"
+            },
+            "status": "FETCHED",
+            "proof": {
+              "path": "doc/api/globals.md",
+              "blob_sha": "65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad",
+              "size": 28370,
+              "anchors": [
+                {
+                  "symbol": "AbortSignal.any",
+                  "line": 125,
+                  "heading": "#### Static method: `AbortSignal.any(signals)`"
+                }
+              ]
+            }
+          }
+        ],
+        "source_reviews": [
+          {
+            "path": "doc/api/globals.md",
+            "route": "direct",
+            "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+            "expected_blob": "65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad",
+            "status": "BOUND",
+            "anchors": [
+              {
+                "symbol": "AbortSignal.any",
+                "line": 125,
+                "heading": "#### Static method: `AbortSignal.any(signals)`"
+              }
+            ],
+            "blob_sha": "65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad",
+            "size": 28370
+          }
+        ],
+        "selected": {
+          "api": "AbortSignal.any",
+          "source": {
+            "repo": "nodejs/node",
+            "repo_id": 27193779,
+            "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+            "path": "doc/api/globals.md",
+            "blob_sha": "65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad",
+            "line": 125,
+            "heading": "#### Static method: `AbortSignal.any(signals)`"
+          },
+          "route": "direct"
+        },
+        "claims": {
+          "source_binding": "VERIFIED",
+          "declared_interface": "VERIFIED",
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "decision": "PENDING_INDEPENDENT_BEHAVIOR",
+        "integrity_failure": false,
+        "adoption": "BLOCKED",
+        "human_approval": "NOT_GIVEN"
+      },
+      "diagnosis": {
+        "code": "BOUND_PENDING_BEHAVIOR",
+        "severity": "OBSERVATION",
+        "hypotheses": [],
+        "candidate": null
+      },
+      "disposition": "OBSERVED_NOT_ACCEPTED",
+      "promotion": "NONE",
+      "human_approval": "NOT_GIVEN"
+    },
+    "actual_external_calls": 1,
+    "denied_attempts": 0,
+    "verdict": "NEW_DECLARATION_BOUND_NOT_ADMITTED",
+    "default_modified": false,
+    "promotion": "NONE",
+    "human_approval": "NOT_GIVEN"
+  },
+  "readback_checks": {
+    "run_identity": true,
+    "task_identity": true,
+    "one_external_request": true,
+    "experience_bound": true,
+    "exact_new_declaration": true,
+    "restricted_claims": true,
+    "ledger_complete": true,
+    "native_controls": true
+  },
+  "verdict": "SCOPED_NEW_TASK_LOCATOR_TRANSFER_OBSERVED_NOT_ADMITTED",
+  "contract_gaps": [
+    {
+      "id": "OPS-INFLECTION-003-BUDGET-REPORT",
+      "observation": "Intent and output preflight.external_calls_allowed both equal 3 although the frozen transfer contract and real transport cap external acquisition at 1. No external cap breach occurred (actual 1). Generic raw.limit 3 is logical attempt capacity, not allowed external requests.",
+      "status": "OBSERVED_REPORTING_DEFECT"
+    },
+    {
+      "id": "NEXT_USE_PREFLIGHT_NOT_OBSERVED",
+      "observation": "The successful live run wrote its feedback but did not explicitly call next-use preflight after writing. Failure recurrence was covered in native offline controls. Do not claim this live criterion completed.",
+      "status": "NOT_RUN"
+    }
+  ],
+  "cost": {
+    "actual_external_pinned_reads": 1,
+    "other_external_acquisitions": 0,
+    "third_party_execution": 0,
+    "retries": 0,
+    "purchases": 0,
+    "token_cost": "UNKNOWN",
+    "dollar_cost": "UNKNOWN",
+    "live_network_latency": "NOT_MEASURED",
+    "ci_tests_duration_ms": 149.371672
+  },
+  "limitations": [
+    "New symbol and task in same previously read document, not blind independent holdout.",
+    "No matching new-task incumbent run, no percentage efficiency improvement inferred.",
+    "Exact interface declaration only; actual behavior on target Node version, licence, security and integration UNKNOWN.",
+    "Native CI temporary ledger existence checked and logs archived; not durable user production ledger.",
+    "No independent acceptance, active policy change, or full version promotion; M1–M4, Champion, R17 and M5 unchanged."
+  ]
+}

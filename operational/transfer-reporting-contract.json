@@ -1,0 +1,18 @@
+{
+  "id": "OPS-INFLECTION-003-BUDGET-REPORT",
+  "based_on": "48b4eafe6eac052912a0ccff8bc5eea9e9040422",
+  "observed_run": 49130128820,
+  "observed_artifact": "operational/transfer-results.json",
+  "status": "FROZEN_OFFLINE_CORRECTION_NOT_RUN",
+  "hypothesis": "The reporting discrepancy comes from reuse of generic feedback.prepare, which allows three requests, while transfer bounds actual transport to one. Correct advisory/intent and result accounting, without changing active runtime or allowing more requests.",
+  "scope": "Operational transfer adapter only",
+  "external_acquisition_budget": 0,
+  "criteria": [
+    "19 inherited native controls pass",
+    "Preserve original actual log and intent fields showing 3 and actual read count 1.",
+    "New transfer preflight shows cap 1 for eligible tasks and 0 for blocked tasks, including post-success preflight derived from exact archived real feedback, not a new live run.",
+    "Separate external request cap from raw logical attempt count and denied attempts; negative control makes exactly one injected offline transport call and blocked repeat makes zero additional calls.",
+    "No active policy, historical artifact, global gate, independent acceptance or promotion change."
+  ],
+  "stop": "One native offline CI run. No live external fetch or R34/transfer replay; preserve failure if controls fail."
+}
