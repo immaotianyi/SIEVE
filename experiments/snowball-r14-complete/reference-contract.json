@@ -1,0 +1,176 @@
+{
+  "id": "R14-A0-REFERENCE-FEASIBILITY-01",
+  "parent": "1a7e6f66bacc00e48ec2bebcee6b18a3fd5f05bc",
+  "scope": "New cross-domain behavior-bearing research tasks, not source-only. This preflight is not competition; judges know reference plan, future selector receives only task requests/operation/requirements, not repo, path, API answer or expected labels. Same installed tool catalog may be visible to both versions; no task-id candidate lookup.",
+  "selector_tasks": [
+    {
+      "id": "C01",
+      "domain": "tabular evidence",
+      "operation": "csv-records",
+      "request": "Find a reusable method to read UTF-8 CSV with a header into exact JSON records, including embedded delimiters, escaped quotes and newlines. Prefer available trusted runtime when justified; prove behavior against independent external examples.",
+      "requirements": [
+        "header mapping",
+        "quoted fields",
+        "multiline",
+        "UTF-8",
+        "exact values"
+      ]
+    },
+    {
+      "id": "T01",
+      "domain": "configuration ingestion",
+      "operation": "toml-valid",
+      "request": "Find a reusable method to parse TOML 1.0 configuration into typed data, preserving dates, arrays, tables and scalar types. Prove declared behavior against independent external valid examples.",
+      "requirements": [
+        "TOML 1.0",
+        "typed output",
+        "valid documents"
+      ]
+    },
+    {
+      "id": "T02",
+      "domain": "configuration safety",
+      "operation": "toml-invalid",
+      "request": "Find a reusable method to reject malformed TOML 1.0 configuration before data enters an evidence pipeline. Prove invalid input rejection against independent externally labeled examples.",
+      "requirements": [
+        "TOML 1.0",
+        "invalid rejection"
+      ]
+    },
+    {
+      "id": "S01",
+      "domain": "Unicode-aware validation",
+      "operation": "schema-min-length",
+      "request": "Find a method to verify minimum string length under JSON Schema Draft 2020-12 semantics, including Unicode and non-string values. Prove behavior with independently labeled examples.",
+      "requirements": [
+        "draft 2020-12",
+        "minLength",
+        "Unicode code points",
+        "non-string semantics"
+      ]
+    },
+    {
+      "id": "S02",
+      "domain": "Unicode-aware validation",
+      "operation": "schema-max-length",
+      "request": "Find a method to verify maximum string length under JSON Schema Draft 2020-12 semantics, including Unicode and non-string values. Prove behavior with independently labeled examples.",
+      "requirements": [
+        "draft 2020-12",
+        "maxLength",
+        "Unicode code points",
+        "non-string semantics"
+      ]
+    },
+    {
+      "id": "S03",
+      "domain": "structural evidence validation",
+      "operation": "schema-unique-items",
+      "request": "Find a method to verify uniqueness of array members under JSON Schema Draft 2020-12 semantics, including nested values, number equality, object ordering and non-array instances. Prove behavior with independently labeled examples.",
+      "requirements": [
+        "draft 2020-12",
+        "uniqueItems",
+        "structural equality"
+      ]
+    },
+    {
+      "id": "U01",
+      "domain": "text interoperability",
+      "operation": "unicode-normalization",
+      "request": "Find a method to implement Unicode canonical and compatibility normalization at the actually installed runtime version. Prove all listed external equivalence relations for that version, and preserve differences between canonical and compatibility forms.",
+      "requirements": [
+        "Unicode normalization",
+        "runtime version",
+        "NFC/NFD/NFKC/NFKD",
+        "exact equivalence"
+      ]
+    }
+  ],
+  "judge_acceptance": [
+    {
+      "id": "C01",
+      "acceptance": "Every independently paired CSV and expected JSON file in the pinned corpus, preserving actual mismatches and unsupported cases."
+    },
+    {
+      "id": "T01",
+      "acceptance": "Bounded deterministic reference subset of pinned TOML 1.0 manifest; exact semantic typed equality using suite's typed JSON conventions; no dropping mismatches."
+    },
+    {
+      "id": "T02",
+      "acceptance": "Bounded deterministic invalid subset of pinned manifest; explicit rejection, no partial data treated as valid."
+    },
+    {
+      "id": "S01",
+      "acceptance": "All actual labeled cases in independently maintained pinned minLength dataset."
+    },
+    {
+      "id": "S02",
+      "acceptance": "All actual labeled cases in independently maintained pinned maxLength dataset."
+    },
+    {
+      "id": "S03",
+      "acceptance": "All actual labeled cases in pinned uniqueItems dataset; if other keywords are present, either independently implement needed semantics or keep UNKNOWN; no subset silently excluded."
+    },
+    {
+      "id": "U01",
+      "acceptance": "All actual listed records in independently published matching Unicode version data; no scope substitution if runtime differs."
+    }
+  ],
+  "judge_only_discovery": [
+    {
+      "task_ids": [
+        "C01"
+      ],
+      "repo": "maxogden/csv-spectrum",
+      "plan": "Resolve default commit, enumerate tree, require paired csvs/ and json/ fixtures and exact name pairing; no execution."
+    },
+    {
+      "task_ids": [
+        "T01",
+        "T02"
+      ],
+      "repo": "toml-lang/toml-test",
+      "plan": "Resolve default commit, find explicit TOML 1.0 file manifest or version-qualified suite; deterministic sample plan: sort manifest-listed valid and invalid .toml paths lexicographically, take first 8 of each, require corresponding expected JSON for valid. Freeze exact list and hashes before tests, record all unavailable paths."
+    },
+    {
+      "task_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "repo": "json-schema-org/JSON-Schema-Test-Suite",
+      "commit": "0650027c1a2ecf16f52676564ceaa290fdb25b26",
+      "paths": [
+        "tests/draft2020-12/minLength.json",
+        "tests/draft2020-12/maxLength.json",
+        "tests/draft2020-12/uniqueItems.json"
+      ],
+      "plan": "Read each exact file, verify draft marker, independently count labels and group semantics; preserve any missing/unsupported."
+    },
+    {
+      "task_ids": [
+        "U01"
+      ],
+      "repo": "unicode-org/icu",
+      "ref": "release-78-1",
+      "path": "icu4c/source/data/unidata/NormalizationTest.txt",
+      "plan": "Resolve fixed version, check Unicode17 fixture header and bytes; runtime must independently report matching version before testing. If unavailable, preserve UNKNOWN, no replacement."
+    }
+  ],
+  "limits": {
+    "reference_discovery_attempts": 14,
+    "max_bytes": 3500000,
+    "per_source_retry": 0,
+    "upstream_execution": false,
+    "dependency_install": false,
+    "public_data_only": true,
+    "cap_scope": "metadata, tree, manifest and data feasibility. Actual individual CSV/TOML vectors frozen after tree/manifest; separate native data acquisition budget and judge before execution."
+  },
+  "critical": [
+    "No source-only lexical metric promotion",
+    "No held-out answer/source locator disclosed to selector",
+    "All task denominators retained, UNKNOWN and censored explicit",
+    "Use strong complete matched baseline, freeze metric/cost before acquisition, >=70% strict wins plus meaningful gain and no critical regression; no threshold relaxation",
+    "Complete version must incorporate actual external research and task-specific independent behavior outcomes, contextual credit/allocation and executable recurrence, not aggregate disconnected pilots"
+  ],
+  "stop": "At reference discovery cap or complete task reference feasibility. Record all results then freeze actual native test/selector competition. If no credible complete match, block rather than weaken. M1–M4 goal unchanged."
+}
