@@ -123,3 +123,6 @@ Exact RFC4231 bytes recovered (run 49049891158); 7 HMAC cases per algorithm, all
 
 ### R16 independent official references frozen
 Run 49050594615, job 150878485183: all 8/8 public GETs HTTP 200 and byte hashes recorded, all 10 tasks frozen, 120 official records and 9 synthetic absent controls. UN 1,488 valid table rows deduplicated to 248 unique countries with disjoint parity partitions. Exact IANA/SPDX/UN/LOC fields and sample locations retained. No candidate search yet. Next implement complete bounded open artifact selector and independent behavior judge, freeze actual costs, calibrate before final execution. No promotion.
+
+### R16 executable open publication workflow frozen
+`execution-contract.json`, `sieve_live/open_artifact_r16.py`, independent `artifact_judge.py`, and runner freeze two real discovery channels, strong npm-first/cache/early-stop incumbent, contextual and metadata-ranked challenger, equal bounded acquisition, exact registry SHA512 archive/member proofs and independent typed lookup adjudication. No package code executed or archive extracted; source repo and adoption gates UNKNOWN/BLOCKED. 6 calibration arms on own isolated caches, 63 inherited tests. Next archive actual arms and freeze ledger, no evaluation before calibration result. No global promotion from this slice.

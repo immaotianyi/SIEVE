@@ -1,0 +1,62 @@
+{
+  "id": "R16-COMPLETE-OPEN-ARTIFACT-EXECUTION-01",
+  "parent": "c137e946b38c9c8574d8a810e51227e0046e4818",
+  "reference": "reference-results.json",
+  "task_contract": "contract.json",
+  "scope": "Prospective complete research workflow for public npm distribution data artifacts; no candidate package or repository answers in public tasks. Artifact-source proof is exact registry integrity and archive member bytes, not upstream repository code or publisher identity. Historical R15/R12 not modified or promoted.",
+  "routes": [
+    "npm",
+    "github"
+  ],
+  "discovery": {
+    "npm": "registry /-/v1/search text=task.query size=8",
+    "github": "public repository search, standard_terms as quoted phrases where needed, in:name,description,readme, 8 results; root package manifest discovery via raw default branch, never a release claim",
+    "incumbent": "provider order npm then GitHub, provider rank; actual source and typed table proof, early stop, shared cache per arm and exact package@version dedup",
+    "challenger": "contextual independent calibration qualified outcomes/actual attempts; ties or sparse/no qualified evidence prefer npm; relevance rank = 3 per standard term in candidate name/repo, 1 per term in description, +1 if name/description contains data|database|registry|json|codes|list. Stable provider rank ties. Same hard gates, cache, caps.",
+    "exploration": "Every fourth final task probes alternate route first for both policies. Calibration forces one route with provider ranking, one fresh isolated cache per route/task; no judge feedback during selection. Fallback after no source-qualified table, no permanent provider bans."
+  },
+  "limits": {
+    "per_task_external_attempts": 12,
+    "per_route_candidates": 2,
+    "per_search_results": 8,
+    "calibration_arms": 6,
+    "calibration_attempt_cap": 72,
+    "evaluation_arms": 14,
+    "evaluation_per_version_attempt_cap": 84,
+    "request_timeout_seconds": 15,
+    "selector_timeout_seconds": 110,
+    "compressed_bytes": 3500000,
+    "expanded_tar_bytes": 16000000,
+    "archive_members": 3000,
+    "member_bytes": 1200000,
+    "parse_files": 40,
+    "parse_bytes": 5000000,
+    "container_depth": 3,
+    "container_nodes": 64,
+    "records": 100000,
+    "retries": 0
+  },
+  "artifact": {
+    "allowed_hosts": [
+      "registry.npmjs.org",
+      "api.github.com",
+      "raw.githubusercontent.com"
+    ],
+    "require": "exact package name/version from registry, SHA512 dist.integrity, HTTPS registry tarball URL, exact package/package.json identity, bounded in-memory gzip/tar, regular safe relative files only, duplicate paths rejected; no extraction or execution; member SHA256, typed table descriptor and digest; independent judge checks actual archive and member bytes",
+    "parsers": [
+      "strict UTF-8 JSON",
+      "CSV with unique header",
+      "membership plain text complete valid lines",
+      "strict whole-file module.exports=JSON or export default JSON, no eval"
+    ],
+    "mapping": "generic dict scalar/field, membership dict keys/list, record-array aliases; no positional tuple guessing; nested dict paths bounded; exact field aliases normalized punctuation/case; conflicting values for same normalized key reject table; minimum rows from task. Choose max eligible row count then deterministic file/descriptor; first qualifying candidate early stop. Optional explicit deprecated flag filter for current membership only; no assertion of exhaustive absence or complete current registry accuracy.",
+    "claim_gates": "published source exact bytes only; repository source UNKNOWN, license compatibility/security/integration UNKNOWN, adoption BLOCKED, approval NOT_GIVEN. Metadata declared license not compatibility."
+  },
+  "evaluation": {
+    "calibration": "3 tasks x two forced routes, baseline provider rank; ledger independent behavior outcomes, actual costs and unknown/invalid trace; freeze before evaluation",
+    "holdout": "7 tasks x both policies, alternating arm order, separate per-policy cache across tasks; no calibration cache reused, all 7 retained",
+    "acceptance": "all 12 official sampled rows and 3 controls if membership, actual selected typed lookup exact values, independent package/member/table proof; no qualified table = UNKNOWN; missing/wrong expected keys on bound artifact = FAIL; critical proof/authorization/budget error invalid; provider 403/429/timeout unresolved without PASS invalid/censored, recovered PASS retained",
+    "promotion": ">=5/7 strict wins, no invalid or critical regression, at most one noncritical loss; outcome win PASS vs nonPASS valid pair; equal PASS cost win >=1 fewer and >=20% fewer actual requests; if cost-only wins aggregate >=20% fewer requests. Ties included, no retuning heldout tasks. Even pass would be scoped evidence only, not all M1-M4."
+  },
+  "permission": "Only public inert data read; own Python stdlib execution, no third-party code, dependency install, secrets or production changes; logical subprocess isolation not OS sandbox."
+}
