@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R31-U1 reference P2 recorded; P3 pending
+[Reference P2](experiments/r31-u1-temporal/reference-p2.json): pydantic/pydantic, 5/7 calls, Q03 UNKNOWN NO_UNIQUE_STANDALONE_CLOSING_LINE; Q04 BOUND EXTERNAL_MAINTAINER_RECORD_MATCH. P1 contains unresolved reference, so no full comparison can proceed under frozen six-slot gate; finish P3 to preserve the full prespecified denominator. No replacement or global promotion.
+
 ## Current continuation — R31-U1 reference P1 recorded; P2/P3 pending
 [Reference P1](experiments/r31-u1-temporal/reference-p1.json): pytest-dev/pytest, 5/7 calls, Q01 UNKNOWN NO_UNIQUE_STANDALONE_CLOSING_LINE; Q02 BOUND EXTERNAL_MAINTAINER_RECORD_MATCH. No replacements. Continue frozen P2/P3 then all-six gate. No global promotion.
 
@@ -408,4 +411,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R31-U1 reference P1 recorded; P2/P3 pending
 [Reference P1](experiments/r31-u1-temporal/reference-p1.json): pytest-dev/pytest, 5/7 calls, Q01 UNKNOWN NO_UNIQUE_STANDALONE_CLOSING_LINE; Q02 BOUND EXTERNAL_MAINTAINER_RECORD_MATCH. No replacements. Continue frozen P2/P3 then all-six gate. No global promotion.
+
+
+## Current continuation — R31-U1 reference P2 recorded; P3 pending
+[Reference P2](experiments/r31-u1-temporal/reference-p2.json): pydantic/pydantic, 5/7 calls, Q03 UNKNOWN NO_UNIQUE_STANDALONE_CLOSING_LINE; Q04 BOUND EXTERNAL_MAINTAINER_RECORD_MATCH. P1 contains unresolved reference, so no full comparison can proceed under frozen six-slot gate; finish P3 to preserve the full prespecified denominator. No replacement or global promotion.
 
