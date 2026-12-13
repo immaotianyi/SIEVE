@@ -1,0 +1,281 @@
+{
+  "id": "R28-MODEL-INDEPENDENT-VERIFICATION-01",
+  "verifiers": [
+    "deepseek-flash"
+  ],
+  "n": 25,
+  "agree": 25,
+  "agreement_rate": 1.0,
+  "model_flags": [],
+  "disagreements": [],
+  "rows": [
+    {
+      "id": "R24-syslog_Message_Severities-0",
+      "set": "R24",
+      "registry": "syslog Message Severities",
+      "value": 0,
+      "expected": "Emergency: system is unusable",
+      "model": "Emergency: system is unusable",
+      "agree": true,
+      "model_flag": false
+    },
+    {
+      "id": "R24-syslog_Message_Severities-1",
+      "set": "R24",
+      "registry": "syslog Message Severities",
+      "value": 1,
+      "expected": "Alert: action must be taken immediately",
+      "model": "Alert: action must be taken immediately",
+      "agree": true,
+      "model_flag": false
+    },
+    {
+      "id": "R24-syslog_Message_Severities-2",
+      "set": "R24",
+      "registry": "syslog Message Severities",
+      "value": 2,
+      "expected": "Critical: critical conditions",
+      "model": "Critical: critical conditions",
+      "agree": true,
+      "model_flag": false
+    },
+    {
+      "id": "R24-syslog_Message_Facilities-0",
+      "set": "R24",
+      "registry": "syslog Message Facilities",
+      "value": 0,
+      "expected": "kernel messages",
+      "model": "kernel messages",
+      "agree": true,
+      "model_flag": false
+    },
+    {
+      "id": "R24-syslog_Message_Facilities-1",
+      "set": "R24",
+      "registry": "syslog Message Facilities",
+      "value": 1,
+      "expected": "user-level messages",
+      "model": "user-level messages",
+      "agree": true,
+      "model_flag": false
+    },
+    {
+      "id": "R24-syslog_Message_Facilities-2",
+      "set": "R24",
+      "registry": "syslog Message Facilities",
+      "value": 2,
+      "expected": "mail system",
+      "model": "mail system",
+      "agree": true,
+      "model_flag": false
+    },
+    {
+      "id": "R24-Character_Sets-3",
+      "set": "R24",
+      "registry": "Character Sets",
+      "value": 3,
+      "expected": "US-ASCII",
+      "model": "US-ASCII",
+      "agree": true,
+      "model_flag": false
+    },
+    {
+      "id": "R24-Character_Sets-4",
+      "set": "R24",
+      "registry": "Character Sets",
+      "value": 4,
+      "expected": "ISO-8859-1",
+      "model": "ISO-8859-1",
+      "agree": true,
+      "model_flag": false
+    },
+    {
+      "id": "R24-Character_Sets-5",
+      "set": "R24",
+      "registry": "Character Sets",
+      "value": 5,
+      "expected": "ISO-8859-2",
+      "model": "ISO-8859-2",
+      "agree": true,
+      "model_flag": false
+    },
+    {
+      "id": "R24-TLS_ExtensionType_Values-0",
+      "set": "R24",
+      "registry": "TLS ExtensionType Values",
+      "value": 0,
+      "expected": "server_name",
+      "model": "server_name",
+      "agree": true,
+      "model_flag": false
+    },
+    {
+      "id": "R24-TLS_ExtensionType_Values-1",
+      "set": "R24",
+      "registry": "TLS ExtensionType Values",
+      "value": 1,
+      "expected": "max_fragment_length",
+      "model": "max_fragment_length",
+      "agree": true,
+      "model_flag": false
+    },
+    {
+      "id": "R24-TLS_ExtensionType_Values-2",
+      "set": "R24",
+      "registry": "TLS ExtensionType Values",
+      "value": 2,
+      "expected": "client_certificate_url",
+      "model": "client_certificate_url",
+      "agree": true,
+      "model_flag": false
+    },
+    {
+      "id": "R24-Service_Name_and_Transport_Protocol_Port_Number_Registry-46",
+      "set": "R24",
+      "registry": "Service Name and Transport Protocol Port Number Registry",
+      "value": 46,
+      "expected": "mpm-snd",
+      "model": "mpm-snd",
+      "agree": true,
+      "model_flag": false
+    },
+    {
+      "id": "R25-Address_Family_Numbers-0",
+      "set": "R25",
+      "registry": "Address Family Numbers",
+      "value": 0,
+      "expected": "Reserved",
+      "model": "Reserved",
+      "agree": true,
+      "model_flag": false
+    },
+    {
+      "id": "R25-Address_Family_Numbers-1",
+      "set": "R25",
+      "registry": "Address Family Numbers",
+      "value": 1,
+      "expected": "IP (IP version 4)",
+      "model": "IP (IP version 4)",
+      "agree": true,
+      "model_flag": false
+    },
+    {
+      "id": "R25-Address_Family_Numbers-2",
+      "set": "R25",
+      "registry": "Address Family Numbers",
+      "value": 2,
+      "expected": "IP6 (IP version 6)",
+      "model": "IP6 (IP version 6)",
+      "agree": true,
+      "model_flag": false
+    },
+    {
+      "id": "R25-TLS_Alerts-0",
+      "set": "R25",
+      "registry": "TLS Alerts",
+      "value": 0,
+      "expected": "close_notify",
+      "model": "close_notify",
+      "agree": true,
+      "model_flag": false
+    },
+    {
+      "id": "R25-TLS_Alerts-10",
+      "set": "R25",
+      "registry": "TLS Alerts",
+      "value": 10,
+      "expected": "unexpected_message",
+      "model": "unexpected_message",
+      "agree": true,
+      "model_flag": false
+    },
+    {
+      "id": "R25-TLS_Alerts-20",
+      "set": "R25",
+      "registry": "TLS Alerts",
+      "value": 20,
+      "expected": "bad_record_mac",
+      "model": "bad_record_mac",
+      "agree": true,
+      "model_flag": false
+    },
+    {
+      "id": "R25-RADIUS_Attribute_Types-1",
+      "set": "R25",
+      "registry": "RADIUS Attribute Types",
+      "value": 1,
+      "expected": "User-Name",
+      "model": "User-Name",
+      "agree": true,
+      "model_flag": false
+    },
+    {
+      "id": "R25-RADIUS_Attribute_Types-2",
+      "set": "R25",
+      "registry": "RADIUS Attribute Types",
+      "value": 2,
+      "expected": "User-Password",
+      "model": "User-Password",
+      "agree": true,
+      "model_flag": false
+    },
+    {
+      "id": "R25-RADIUS_Attribute_Types-3",
+      "set": "R25",
+      "registry": "RADIUS Attribute Types",
+      "value": 3,
+      "expected": "CHAP-Password",
+      "model": "CHAP-Password",
+      "agree": true,
+      "model_flag": false
+    },
+    {
+      "id": "R25-BOOTP_Vendor_Extensions_and_DHCP_Options-0",
+      "set": "R25",
+      "registry": "BOOTP Vendor Extensions and DHCP Options",
+      "value": 0,
+      "expected": "Pad",
+      "model": "Pad",
+      "agree": true,
+      "model_flag": false
+    },
+    {
+      "id": "R25-BOOTP_Vendor_Extensions_and_DHCP_Options-1",
+      "set": "R25",
+      "registry": "BOOTP Vendor Extensions and DHCP Options",
+      "value": 1,
+      "expected": "Subnet Mask",
+      "model": "Subnet Mask",
+      "agree": true,
+      "model_flag": false
+    },
+    {
+      "id": "R25-BOOTP_Vendor_Extensions_and_DHCP_Options-2",
+      "set": "R25",
+      "registry": "BOOTP Vendor Extensions and DHCP Options",
+      "value": 2,
+      "expected": "Time Offset",
+      "model": "Time Offset",
+      "agree": true,
+      "model_flag": false
+    }
+  ],
+  "design": {
+    "model_saw": [
+      "table_text",
+      "value",
+      "name_column",
+      "registry name"
+    ],
+    "model_did_not_see": [
+      "expected name",
+      "chain answer",
+      "verdict"
+    ]
+  },
+  "limits": [
+    "Same cached fragments; the model does not fetch pages itself.",
+    "Three independent model sessions, no shared context.",
+    "Not promotion evidence: this is verifier independence calibration."
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "R17-CALIBRATION-LEDGER-01",
+  "contract": "experiments/snowball-r17-scoped-general/contract.json",
+  "task_set": "experiments/snowball-r17-scoped-general/task-set.json",
+  "calibration_results": "experiments/snowball-r17-scoped-general/calibration-results.json",
+  "calibration_results_sha256": "34f1319a71d58950f4c0b8bf3f52f895d936c977e8445ddee10dd088b9544c6d",
+  "calibration_results_bytes": 15628,
+  "run_id": "20261213T115637",
+  "frozen_at": "2026-12-13T11:57:34+0800",
+  "before_evaluation": true,
+  "totals": {
+    "n": 4,
+    "wins": 3,
+    "ties": 1,
+    "losses": 0,
+    "invalid": 0,
+    "incumbent_pass": 1
+  },
+  "per_task": {
+    "C01": {
+      "incumbent": "PASS",
+      "challenger": "PASS",
+      "verdict": "TIE"
+    },
+    "C02": {
+      "incumbent": "UNKNOWN",
+      "challenger": "PASS",
+      "verdict": "WIN"
+    },
+    "C03": {
+      "incumbent": "FAIL",
+      "challenger": "PASS",
+      "verdict": "WIN"
+    },
+    "C04": {
+      "incumbent": "UNKNOWN",
+      "challenger": "PASS",
+      "verdict": "WIN"
+    }
+  },
+  "attribution": {
+    "C01": "TIE: both arms bound the same CSV. K1 was not exercised; the lookalike was rejected structurally (no key column) rather than semantically.",
+    "C02": "WIN by K2: the incumbent cannot normalize a declared git+ssh URL; the challenger normalizes it.",
+    "C03": "WIN by K3: the incumbent answers UNKNOWN and cites the main branch; the challenger probes the runtime and cites the installed version tag.",
+    "C04": "WIN by K4: the incumbent fails on the documented 302; the challenger follows it and extracts the official HTML table."
+  },
+  "readings": [
+    "3 of 3 wins are feature-delta: the comparator lacks the correction by construction, so the round shows the corrections work, not that selection is better under equal capability.",
+    "K1 (semantic relevance and counterevidence) is UNTESTED at calibration.",
+    "Calibration rule met: incumbent PASS 1 <= 1, wins 3 >= 3, invalid 0.",
+    "Attempts: 8 external requests total (4 per arm), no retries at the arm level, one judge retry due to a transient TLS EOF."
+  ],
+  "decision": "PROCEED_TO_EVALUATION",
+  "caveat": "A promatable evaluation result would still be scoped to correction efficacy unless K1 is exercised on a genuinely ambiguous source choice.",
+  "next": "Implement E01-E08 and run the frozen evaluation, or stop here if the user does not want to spend the evaluation budget."
+}

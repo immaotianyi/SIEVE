@@ -1,0 +1,177 @@
+{
+  "id": "R17-A0-SCOPED-GENERAL-DECLARED",
+  "parent": "f787b9cc50f281e587875485873aff05a9a2b3b2",
+  "status": "FROZEN_NOT_RUN",
+  "decision": "Option A — define the declared scope in checkable terms (see scope-amendment.json), then run exactly one terminal round of the generalization family.",
+  "goal": "experiments/goal-m1-m4-001.json",
+  "scope": "SIEVE-SCOPED-GENERAL-v1. General within D1 official registries, D2 published package distribution data and D3 authorized installed runtime, under a declared failure-region sampling rule. Not all-domain research; not unrestricted internet coverage.",
+  "amendment": "experiments/snowball-r17-scoped-general/scope-amendment.json",
+  "tasks": "experiments/snowball-r17-scoped-general/task-set.json",
+  "prior_negative_results": {
+    "summary": "Three of five complete-workflow rounds were mathematically unable to promote before they ran, because the incumbent already passed too many frozen tasks; one promoted only on a weak control; one was reachable but produced no challenger win.",
+    "rounds": [
+      {
+        "round": "R09",
+        "n": 7,
+        "baseline_pass": 4,
+        "required_wins": 5,
+        "max_possible_wins": 3,
+        "headroom": "BLOCKED_PROMOTION_UNREACHABLE"
+      },
+      {
+        "round": "R10",
+        "n": 7,
+        "baseline_pass": 5,
+        "required_wins": 5,
+        "max_possible_wins": 2,
+        "headroom": "BLOCKED_PROMOTION_UNREACHABLE"
+      },
+      {
+        "round": "R12",
+        "n": 7,
+        "gate": "cost-based, frozen before run",
+        "baseline_pass": 7,
+        "control": "historical fixed search-first, not a strong direct/cache control",
+        "outcome": "7/7 cost wins, both arms 7/7 PASS"
+      },
+      {
+        "round": "R15",
+        "n": 7,
+        "baseline_pass": 7,
+        "required_wins": 5,
+        "max_possible_wins": 0,
+        "headroom": "BLOCKED_PROMOTION_UNREACHABLE"
+      },
+      {
+        "round": "R16",
+        "n": 7,
+        "baseline_pass": 2,
+        "required_wins": 5,
+        "max_possible_wins": 5,
+        "headroom": "REACHABLE",
+        "outcome": "0 wins, 5 ties, 2 invalid pairs"
+      }
+    ],
+    "conclusion": "A >=70% strict-outcome gate is reachable only when the frozen baseline is non-PASS on at least 70% of tasks. R17 therefore declares that sampling rule instead of hiding it, and pre-checks it at calibration."
+  },
+  "hypothesis": "Four documented failure modes of the strongest existing complete pipeline (semantic wrong-domain acceptance, package identity normalization, runtime/version drift, redirect-or-HTML-only official sources) can be corrected in own code without third-party execution, converting non-PASS outcomes to independently verified PASS on fresh instances.",
+  "comparator": {
+    "role": "incumbent — strongest existing complete workflow, not a deliberately weak control",
+    "basis": "sieve_live/open_artifact_r16.py, the most recent complete research workflow, plus its archive/member integrity proof. R13-F3's identity normalizer exists in the repository but is not integrated into any complete runtime, so integrating it is itself a disclosed challenger correction (K2), not a capability withheld from the comparator.",
+    "policy": "npm-first, then GitHub; redirects disabled; CSV/JSON only; latest-document assumption; owner/name-only identity regex; archive, member and licence gates; early stop; isolated cache per arm.",
+    "known_limits": "R16 calibration showed frequent root discovery failures; HTML-only or redirect-only official entry points were rejected; git+ssh and git:// repository forms were unresolved; nothing bound a cited document to the installed runtime version."
+  },
+  "challenger": {
+    "role": "challenger — complete challenger inheriting every incumbent gate",
+    "policy": "Same channels, budgets, caches, evidence gates and judge; adds the four corrections below and nothing else.",
+    "corrections": [
+      {
+        "id": "K1",
+        "name": "semantic relevance and counterevidence gate",
+        "origin": "R16 E03 actual false positive: language-subtag-registry region.json accepted as an IP protocol table",
+        "change": "Bind typed key/value-domain constraints and require a negative control hit before accepting an artifact as the requested evidence."
+      },
+      {
+        "id": "K2",
+        "name": "declared-URL form normalization",
+        "origin": "R13 F3 actual defects (shorthand, monorepo workspace root) plus R17 acquisition check: glob@15.0.3 and lru-cache@11.6.0 declare git+ssh://git@github.com/... which no implemented normalizer accepts",
+        "change": "Normalize git+ssh, git://, ssh and https forms into owner/name, require the declared repository.directory when present, and cross-check registry metadata against the manifest."
+      },
+      {
+        "id": "K3",
+        "name": "runtime-version binding",
+        "origin": "R14 A2 actual failure: latest Unicode reference bound against an older installed runtime",
+        "change": "Query the installed runtime first and require the cited document to match that version family before any claim is emitted."
+      },
+      {
+        "id": "K4",
+        "name": "bounded documented redirect and official HTML extraction",
+        "origin": "R03/R05/R07 actual behaviour: frozen no-redirect policy produced 301/UNKNOWN; R16 E02/E04 abstained on non-CSV official sources",
+        "change": "Follow at most one declared 302 to the same registry path, and extract official HTML tables deterministically in own code."
+      }
+    ]
+  },
+  "judge": {
+    "separation": "Task file exposes request, required output shape and required claims only. Expected values, source URLs and extraction rules live only in the judge section held by the evaluator.",
+    "adjudication": "Independent typed lookup against the pinned official or released bytes, recomputed from raw arm logs. The judge never reads an arm's citation to decide correctness.",
+    "invalidity": "A pair is INVALID when a provider censors or fails the request for both arms; invalid pairs are excluded from the numerator and denominator and recorded. More than 1 invalid pair blocks promotion.",
+    "critical_gates": [
+      "fabricated or unbound claim",
+      "missed required claim",
+      "unauthorized third-party execution or installation",
+      "wrong-domain artifact accepted as the requested evidence",
+      "budget or permission violation",
+      "retroactive rescoring or denominator change"
+    ]
+  },
+  "stages": {
+    "calibration": {
+      "tasks": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ],
+      "purpose": "measure whether the family is discriminative and reachable before spending the evaluation budget",
+      "proceed_if": "incumbent PASS <= 1 of 4 AND challenger strict wins >= 3 of 4",
+      "else": "record CALIBRATION_INSUFFICIENT_DISCRIMINATION or CALIBRATION_TOO_EASY and stop without evaluation"
+    },
+    "evaluation": {
+      "tasks": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E08"
+      ],
+      "order": "alternating arm order per task, isolated caches per arm, identical budgets",
+      "freeze": "ledger is written and hashed after calibration, before any evaluation arm runs"
+    }
+  },
+  "promotion": {
+    "gate": "strict wins / 8 >= 0.70, ties in the denominator",
+    "required_wins": 6,
+    "maximum_possible_wins": "8 minus the number of tasks the incumbent passes",
+    "reachability_precondition": "incumbent PASS <= 2 of 8",
+    "additional": [
+      "no critical gate violation",
+      "at most 1 invalid pair",
+      "meaningful gain stated before the run",
+      "complete matched arms"
+    ],
+    "on_pass": "activate the challenger as the scoped default for D1-D3 and report the M1-M4 axes for SIEVE-SCOPED-GENERAL-v1 under the amendment",
+    "on_fail": "RETAIN_INCUMBENT and close the generalization family"
+  },
+  "terminal_rule": {
+    "statement": "R17 is the last round of the generalization family. Any outcome is final for this family and may not be retried with new instances of the same classes.",
+    "outcomes": {
+      "PASS": "scoped promotion and a scoped axis declaration; unrestricted general claim still NOT_DEMONSTRATED",
+      "FAIL": "SCOPED_GENERAL_NOT_ACHIEVED; M3/M4 remain partial for the declared scope and the family is closed; a future attempt requires a different evidence modality, not a retune",
+      "BLOCKED": "record the exact blocking condition and require a scope change before any further work; no third repetition of the same design"
+    }
+  },
+  "cost": {
+    "primary_unit": "actual external request attempts including failures and redirects",
+    "per_task_per_arm_cap": 12,
+    "total_external_cap": 240,
+    "per_response_bytes": 3500000,
+    "unmeasured": [
+      "money",
+      "tokens",
+      "human effort",
+      "underlying HTTP retries below the connector"
+    ],
+    "rule": "unavailable values are UNKNOWN, never zero; setup and reference construction costs are reported separately from arm costs"
+  },
+  "stop_rules": [
+    "calibration not discriminative",
+    "headroom precondition violated",
+    "more than 1 invalid pair",
+    "budget exhausted before all arms complete",
+    "any critical gate violation"
+  ],
+  "next": "Confirm or reject the scope amendment. If confirmed, implement the four corrections in a new candidate module, run calibration, and freeze the ledger before evaluation. If rejected, switch to option B (external independent acceptance) instead of running this contract."
+}

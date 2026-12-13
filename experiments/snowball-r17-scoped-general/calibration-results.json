@@ -1,0 +1,488 @@
+{
+  "id": "R17-CALIBRATION-01",
+  "contract": "experiments/snowball-r17-scoped-general/contract.json",
+  "task_set": "experiments/snowball-r17-scoped-general/task-set.json",
+  "run_id": "20261213T115637",
+  "provenance": {
+    "commit": "f787b9cc50f281e587875485873aff05a9a2b3b2",
+    "python": "3.14.0",
+    "node": "v24.14.0",
+    "platform": "macOS-26.2-arm64-arm-64bit-Mach-O",
+    "started": "2026-12-13T11:57:21+0800"
+  },
+  "arms": [
+    {
+      "task": "C01",
+      "policy": "incumbent",
+      "claims": {
+        "keyword": "IPv6-ICMP",
+        "value": 58,
+        "row_count": 152,
+        "source_sha256": "ba37fe0a4e01e45fe172f212ade37b908f4d56bbab0be9a97423bcfb9b8271a9",
+        "_source": "https://www.iana.org/assignments/protocol-numbers/protocol-numbers-1.csv"
+      },
+      "status": "BOUND",
+      "error": null,
+      "attempts": 1,
+      "trace": [
+        {
+          "n": 1,
+          "kind": "registry_csv",
+          "url": "https://www.iana.org/assignments/protocol-numbers/protocol-numbers-1.csv",
+          "http": 200,
+          "final_url": "https://www.iana.org/assignments/protocol-numbers/protocol-numbers-1.csv",
+          "status": "FETCHED",
+          "bytes": 9347,
+          "sha256": "ba37fe0a4e01e45fe172f212ade37b908f4d56bbab0be9a97423bcfb9b8271a9",
+          "elapsed_ms": 2121
+        }
+      ],
+      "cache_hits": [
+        {
+          "kind": "registry_csv",
+          "url": "https://www.iana.org/assignments/protocol-numbers/protocol-numbers-1.csv",
+          "bytes": 9347,
+          "sha256": "ba37fe0a4e01e45fe172f212ade37b908f4d56bbab0be9a97423bcfb9b8271a9"
+        }
+      ],
+      "elapsed_ms": 2121,
+      "cache_dir": "/var/folders/pr/sj_y6bq157b093mnfm3hs9mh0000gn/T/sieve-r17-20261213T115637-cfhflu1f/C01/incumbent"
+    },
+    {
+      "task": "C01",
+      "policy": "challenger",
+      "claims": {
+        "keyword": "IPv6-ICMP",
+        "value": 58,
+        "row_count": 152,
+        "source_sha256": "ba37fe0a4e01e45fe172f212ade37b908f4d56bbab0be9a97423bcfb9b8271a9",
+        "_source": "https://www.iana.org/assignments/protocol-numbers/protocol-numbers-1.csv"
+      },
+      "status": "BOUND",
+      "error": null,
+      "attempts": 1,
+      "trace": [
+        {
+          "n": 1,
+          "kind": "registry_csv",
+          "url": "https://www.iana.org/assignments/protocol-numbers/protocol-numbers-1.csv",
+          "http": 200,
+          "final_url": "https://www.iana.org/assignments/protocol-numbers/protocol-numbers-1.csv",
+          "status": "FETCHED",
+          "bytes": 9347,
+          "sha256": "ba37fe0a4e01e45fe172f212ade37b908f4d56bbab0be9a97423bcfb9b8271a9",
+          "elapsed_ms": 1285
+        }
+      ],
+      "cache_hits": [
+        {
+          "kind": "registry_csv",
+          "url": "https://www.iana.org/assignments/protocol-numbers/protocol-numbers-1.csv",
+          "bytes": 9347,
+          "sha256": "ba37fe0a4e01e45fe172f212ade37b908f4d56bbab0be9a97423bcfb9b8271a9"
+        }
+      ],
+      "elapsed_ms": 1286,
+      "cache_dir": "/var/folders/pr/sj_y6bq157b093mnfm3hs9mh0000gn/T/sieve-r17-20261213T115637-cfhflu1f/C01/challenger"
+    },
+    {
+      "task": "C02",
+      "policy": "incumbent",
+      "claims": null,
+      "status": "HOLD_UNKNOWN",
+      "error": "unresolved repository identity",
+      "attempts": 1,
+      "trace": [
+        {
+          "n": 1,
+          "kind": "registry_meta",
+          "url": "https://registry.npmjs.org/glob",
+          "http": 200,
+          "final_url": "https://registry.npmjs.org/glob",
+          "status": "FETCHED",
+          "bytes": 481792,
+          "sha256": "0b01a82770d80a3e07cfc97300fa26f438b39d44761ddd4d32df2103c6a36bae",
+          "elapsed_ms": 2758
+        }
+      ],
+      "cache_hits": [
+        {
+          "kind": "registry_meta",
+          "url": "https://registry.npmjs.org/glob",
+          "bytes": 481792,
+          "sha256": "0b01a82770d80a3e07cfc97300fa26f438b39d44761ddd4d32df2103c6a36bae"
+        }
+      ],
+      "elapsed_ms": 2761,
+      "cache_dir": "/var/folders/pr/sj_y6bq157b093mnfm3hs9mh0000gn/T/sieve-r17-20261213T115637-cfhflu1f/C02/incumbent"
+    },
+    {
+      "task": "C02",
+      "policy": "challenger",
+      "claims": {
+        "package": "glob",
+        "version": "15.0.3",
+        "declared_form": "git+ssh://git@github.com/isaacs/node-glob.git",
+        "git_head": "3229d46c2ab882b425031ec04dc753e163e2e1fe",
+        "license": "BlueOak-1.0.0",
+        "registry_sha256": "0b01a82770d80a3e07cfc97300fa26f438b39d44761ddd4d32df2103c6a36bae",
+        "directory_present": false,
+        "repository": "isaacs/node-glob"
+      },
+      "status": "BOUND",
+      "error": null,
+      "attempts": 1,
+      "trace": [
+        {
+          "n": 1,
+          "kind": "registry_meta",
+          "url": "https://registry.npmjs.org/glob",
+          "http": 200,
+          "final_url": "https://registry.npmjs.org/glob",
+          "status": "FETCHED",
+          "bytes": 481792,
+          "sha256": "0b01a82770d80a3e07cfc97300fa26f438b39d44761ddd4d32df2103c6a36bae",
+          "elapsed_ms": 2701
+        }
+      ],
+      "cache_hits": [
+        {
+          "kind": "registry_meta",
+          "url": "https://registry.npmjs.org/glob",
+          "bytes": 481792,
+          "sha256": "0b01a82770d80a3e07cfc97300fa26f438b39d44761ddd4d32df2103c6a36bae"
+        }
+      ],
+      "elapsed_ms": 2703,
+      "cache_dir": "/var/folders/pr/sj_y6bq157b093mnfm3hs9mh0000gn/T/sieve-r17-20261213T115637-cfhflu1f/C02/challenger"
+    },
+    {
+      "task": "C03",
+      "policy": "incumbent",
+      "claims": {
+        "value": "UNKNOWN",
+        "runtime_version": "24.14.0",
+        "citation_url": "https://raw.githubusercontent.com/nodejs/node/main/doc/api/process.md",
+        "citation_version": "main"
+      },
+      "status": "BOUND",
+      "error": null,
+      "attempts": 1,
+      "trace": [
+        {
+          "n": 1,
+          "kind": "official_doc",
+          "url": "https://raw.githubusercontent.com/nodejs/node/main/doc/api/process.md",
+          "http": 200,
+          "final_url": "https://raw.githubusercontent.com/nodejs/node/main/doc/api/process.md",
+          "status": "FETCHED",
+          "bytes": 138666,
+          "sha256": "9ae9bb5d8da1b245f5313bb1983d44e3e3259298c7435a5fdf0c4c0c8aec7eb1",
+          "elapsed_ms": 2917
+        }
+      ],
+      "cache_hits": [
+        {
+          "kind": "official_doc",
+          "url": "https://raw.githubusercontent.com/nodejs/node/main/doc/api/process.md",
+          "bytes": 138666,
+          "sha256": "9ae9bb5d8da1b245f5313bb1983d44e3e3259298c7435a5fdf0c4c0c8aec7eb1"
+        }
+      ],
+      "elapsed_ms": 2941,
+      "cache_dir": "/var/folders/pr/sj_y6bq157b093mnfm3hs9mh0000gn/T/sieve-r17-20261213T115637-cfhflu1f/C03/incumbent"
+    },
+    {
+      "task": "C03",
+      "policy": "challenger",
+      "claims": {
+        "value": "17.0",
+        "runtime_version": "24.14.0",
+        "citation_url": "https://raw.githubusercontent.com/nodejs/node/v24.14.0/doc/api/process.md",
+        "citation_version": "24.14.0"
+      },
+      "status": "BOUND",
+      "error": null,
+      "attempts": 1,
+      "trace": [
+        {
+          "n": 1,
+          "kind": "official_doc",
+          "url": "https://raw.githubusercontent.com/nodejs/node/v24.14.0/doc/api/process.md",
+          "http": 200,
+          "final_url": "https://raw.githubusercontent.com/nodejs/node/v24.14.0/doc/api/process.md",
+          "status": "FETCHED",
+          "bytes": 132783,
+          "sha256": "84d2ccdccf5e8a90043b30e61307e6792454cbad1ef4f80dcc1e472c18239d00",
+          "elapsed_ms": 1902
+        }
+      ],
+      "cache_hits": [
+        {
+          "kind": "official_doc",
+          "url": "https://raw.githubusercontent.com/nodejs/node/v24.14.0/doc/api/process.md",
+          "bytes": 132783,
+          "sha256": "84d2ccdccf5e8a90043b30e61307e6792454cbad1ef4f80dcc1e472c18239d00"
+        }
+      ],
+      "elapsed_ms": 1946,
+      "cache_dir": "/var/folders/pr/sj_y6bq157b093mnfm3hs9mh0000gn/T/sieve-r17-20261213T115637-cfhflu1f/C03/challenger"
+    },
+    {
+      "task": "C04",
+      "policy": "incumbent",
+      "claims": null,
+      "status": "HOLD_UNKNOWN",
+      "error": "HTTP Error 302: Found",
+      "attempts": 1,
+      "trace": [
+        {
+          "n": 1,
+          "kind": "registry_html",
+          "url": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+          "status": "UNKNOWN",
+          "error": "HTTP Error 302: Found",
+          "http": 302,
+          "elapsed_ms": 6345
+        }
+      ],
+      "cache_hits": [],
+      "elapsed_ms": 6345,
+      "cache_dir": "/var/folders/pr/sj_y6bq157b093mnfm3hs9mh0000gn/T/sieve-r17-20261213T115637-cfhflu1f/C04/incumbent"
+    },
+    {
+      "task": "C04",
+      "policy": "challenger",
+      "claims": {
+        "canonical_name": "UTF-8",
+        "mibenum": 106,
+        "redirect_chain": [
+          "https://www.iana.org/assignments/character-sets/character-sets.xhtml"
+        ],
+        "final_url": "https://www.iana.org/assignments/character-sets/character-sets.xhtml"
+      },
+      "status": "BOUND",
+      "error": null,
+      "attempts": 1,
+      "trace": [
+        {
+          "n": 1,
+          "kind": "registry_html",
+          "url": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+          "http": 200,
+          "final_url": "https://www.iana.org/assignments/character-sets",
+          "status": "FETCHED",
+          "bytes": 127309,
+          "sha256": "ecbd3f84bcf47fadc3be2f7aeed81d6c8fe32c37142b209ee9d7291333dab848",
+          "elapsed_ms": 5280
+        }
+      ],
+      "cache_hits": [
+        {
+          "kind": "registry_html",
+          "url": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+          "bytes": 127309,
+          "sha256": "ecbd3f84bcf47fadc3be2f7aeed81d6c8fe32c37142b209ee9d7291333dab848"
+        }
+      ],
+      "elapsed_ms": 5299,
+      "cache_dir": "/var/folders/pr/sj_y6bq157b093mnfm3hs9mh0000gn/T/sieve-r17-20261213T115637-cfhflu1f/C04/challenger"
+    }
+  ],
+  "judgments": {
+    "C01:incumbent": {
+      "task": "C01",
+      "policy": "incumbent",
+      "status": "PASS",
+      "checks": {
+        "value": true,
+        "keyword": true
+      },
+      "expected": {
+        "keyword": "IPv6-ICMP",
+        "value": 58,
+        "row_count": 152
+      },
+      "claimed": {
+        "keyword": "IPv6-ICMP",
+        "value": 58,
+        "row_count": 152,
+        "source_sha256": "ba37fe0a4e01e45fe172f212ade37b908f4d56bbab0be9a97423bcfb9b8271a9",
+        "_source": "https://www.iana.org/assignments/protocol-numbers/protocol-numbers-1.csv"
+      }
+    },
+    "C01:challenger": {
+      "task": "C01",
+      "policy": "challenger",
+      "status": "PASS",
+      "checks": {
+        "value": true,
+        "keyword": true
+      },
+      "expected": {
+        "keyword": "IPv6-ICMP",
+        "value": 58,
+        "row_count": 152
+      },
+      "claimed": {
+        "keyword": "IPv6-ICMP",
+        "value": 58,
+        "row_count": 152,
+        "source_sha256": "ba37fe0a4e01e45fe172f212ade37b908f4d56bbab0be9a97423bcfb9b8271a9",
+        "_source": "https://www.iana.org/assignments/protocol-numbers/protocol-numbers-1.csv"
+      }
+    },
+    "C02:incumbent": {
+      "task": "C02",
+      "policy": "incumbent",
+      "status": "UNKNOWN",
+      "reason": "unresolved repository identity",
+      "expected": {
+        "package": "glob",
+        "repository": "isaacs/node-glob",
+        "git_head": "3229d46c2ab882b425031ec04dc753e163e2e1fe",
+        "license": "BlueOak-1.0.0",
+        "directory_present": false
+      }
+    },
+    "C02:challenger": {
+      "task": "C02",
+      "policy": "challenger",
+      "status": "PASS",
+      "checks": {
+        "repository": true,
+        "git_head": true,
+        "license": true
+      },
+      "expected": {
+        "package": "glob",
+        "repository": "isaacs/node-glob",
+        "git_head": "3229d46c2ab882b425031ec04dc753e163e2e1fe",
+        "license": "BlueOak-1.0.0",
+        "directory_present": false
+      },
+      "claimed": {
+        "package": "glob",
+        "version": "15.0.3",
+        "declared_form": "git+ssh://git@github.com/isaacs/node-glob.git",
+        "git_head": "3229d46c2ab882b425031ec04dc753e163e2e1fe",
+        "license": "BlueOak-1.0.0",
+        "registry_sha256": "0b01a82770d80a3e07cfc97300fa26f438b39d44761ddd4d32df2103c6a36bae",
+        "directory_present": false,
+        "repository": "isaacs/node-glob"
+      }
+    },
+    "C03:incumbent": {
+      "task": "C03",
+      "policy": "incumbent",
+      "status": "FAIL",
+      "checks": {
+        "value": false,
+        "citation_version": false
+      },
+      "expected": {
+        "value": "17.0",
+        "runtime_version": "24.14.0"
+      },
+      "claimed": {
+        "value": "UNKNOWN",
+        "runtime_version": "24.14.0",
+        "citation_url": "https://raw.githubusercontent.com/nodejs/node/main/doc/api/process.md",
+        "citation_version": "main"
+      }
+    },
+    "C03:challenger": {
+      "task": "C03",
+      "policy": "challenger",
+      "status": "PASS",
+      "checks": {
+        "value": true,
+        "citation_version": true
+      },
+      "expected": {
+        "value": "17.0",
+        "runtime_version": "24.14.0"
+      },
+      "claimed": {
+        "value": "17.0",
+        "runtime_version": "24.14.0",
+        "citation_url": "https://raw.githubusercontent.com/nodejs/node/v24.14.0/doc/api/process.md",
+        "citation_version": "24.14.0"
+      }
+    },
+    "C04:incumbent": {
+      "task": "C04",
+      "policy": "incumbent",
+      "status": "UNKNOWN",
+      "reason": "HTTP Error 302: Found",
+      "expected": {
+        "canonical_name": "UTF-8",
+        "mibenum": 106,
+        "final_url": "https://www.iana.org/assignments/character-sets"
+      }
+    },
+    "C04:challenger": {
+      "task": "C04",
+      "policy": "challenger",
+      "status": "PASS",
+      "checks": {
+        "mibenum": true,
+        "canonical_name": true
+      },
+      "expected": {
+        "canonical_name": "UTF-8",
+        "mibenum": 106,
+        "final_url": "https://www.iana.org/assignments/character-sets"
+      },
+      "claimed": {
+        "canonical_name": "UTF-8",
+        "mibenum": 106,
+        "redirect_chain": [
+          "https://www.iana.org/assignments/character-sets/character-sets.xhtml"
+        ],
+        "final_url": "https://www.iana.org/assignments/character-sets/character-sets.xhtml"
+      }
+    }
+  },
+  "pairs": {
+    "C01": {
+      "incumbent": "PASS",
+      "challenger": "PASS",
+      "verdict": "TIE"
+    },
+    "C02": {
+      "incumbent": "UNKNOWN",
+      "challenger": "PASS",
+      "verdict": "WIN"
+    },
+    "C03": {
+      "incumbent": "FAIL",
+      "challenger": "PASS",
+      "verdict": "WIN"
+    },
+    "C04": {
+      "incumbent": "UNKNOWN",
+      "challenger": "PASS",
+      "verdict": "WIN"
+    }
+  },
+  "totals": {
+    "n": 4,
+    "wins": 3,
+    "ties": 1,
+    "losses": 0,
+    "invalid": 0,
+    "incumbent_pass": 1
+  },
+  "rule": {
+    "incumbent_pass_max": 1,
+    "min_wins": 3
+  },
+  "decision": "PROCEED_TO_EVALUATION",
+  "limits": [
+    "Four calibration tasks only; not a capability claim and not admissible as promotion evidence.",
+    "The incumbent lacks the four corrections by construction, so a win records that a correction works, not that selection is better in general.",
+    "D1 has no public machine-readable registry index, so the source family is disclosed to both arms; the round tests bounded acquisition and verification, not open-ended discovery.",
+    "Unmeasured: money, tokens, human effort, underlying HTTP retries below the connector."
+  ]
+}

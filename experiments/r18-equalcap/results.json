@@ -1,0 +1,2068 @@
+{
+  "id": "R18-EQUALCAP-01",
+  "provenance": {
+    "commit": "f787b9cc50f281e587875485873aff05a9a2b3b2",
+    "python": "3.14.0",
+    "node": "v24.14.0",
+    "platform": "macOS-26.2-arm64-arm-64bit-Mach-O",
+    "started": "2026-12-13T12:04:37+0800"
+  },
+  "tasks_sha256": "2181679704bad3e707b0fd93332841034847fe83114fd0d0435b7de3745a33ee",
+  "design": {
+    "shared_transport": true,
+    "variable": "candidate identity granularity checked before acceptance",
+    "fault_classes": {
+      "A_cross_page": "decoy on a different official page",
+      "B_sibling_table": "decoy is a sibling table on the same page"
+    },
+    "orders": [
+      "decoy_first",
+      "correct_first",
+      "decoy_only"
+    ]
+  },
+  "runs": [
+    {
+      "order": "decoy_first",
+      "summary": {
+        "no_gate": {
+          "n": 20,
+          "correct": 0,
+          "false_accept": 20,
+          "unknown": 0,
+          "fa_rate": 1.0,
+          "fa_ci95": [
+            0.8389,
+            1.0
+          ],
+          "coverage": 0.0,
+          "mean_candidates_examined": 1.0
+        },
+        "url_gate": {
+          "n": 20,
+          "correct": 10,
+          "false_accept": 10,
+          "unknown": 0,
+          "fa_rate": 0.5,
+          "fa_ci95": [
+            0.2993,
+            0.7007
+          ],
+          "coverage": 0.5,
+          "mean_candidates_examined": 1.5
+        },
+        "heading_gate": {
+          "n": 20,
+          "correct": 20,
+          "false_accept": 0,
+          "unknown": 0,
+          "fa_rate": 0.0,
+          "fa_ci95": [
+            0.0,
+            0.1611
+          ],
+          "coverage": 1.0,
+          "mean_candidates_examined": 2.0
+        }
+      },
+      "by_kind": {
+        "no_gate:A_cross_page": {
+          "n": 10,
+          "false_accept": 10,
+          "fa_rate": 1.0
+        },
+        "no_gate:B_sibling_table": {
+          "n": 10,
+          "false_accept": 10,
+          "fa_rate": 1.0
+        },
+        "url_gate:A_cross_page": {
+          "n": 10,
+          "false_accept": 0,
+          "fa_rate": 0.0
+        },
+        "url_gate:B_sibling_table": {
+          "n": 10,
+          "false_accept": 10,
+          "fa_rate": 1.0
+        },
+        "heading_gate:A_cross_page": {
+          "n": 10,
+          "false_accept": 0,
+          "fa_rate": 0.0
+        },
+        "heading_gate:B_sibling_table": {
+          "n": 10,
+          "false_accept": 0,
+          "fa_rate": 0.0
+        }
+      },
+      "rows": [
+        {
+          "policy": "no_gate",
+          "task": "T01",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "http:httpstatuscodes",
+          "name": "Continue",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T02",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "http:httpstatuscodes",
+          "name": "Switching Protocols",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T03",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "proto:protocolnumbers",
+          "name": "HOPOPT",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T04",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "proto:protocolnumbers",
+          "name": "ICMP",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T05",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "proto:protocolnumbers",
+          "name": "HOPOPT",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T06",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "proto:protocolnumbers",
+          "name": "ICMP",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T07",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "proto:protocolnumbers",
+          "name": "HOPOPT",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T08",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "proto:protocolnumbers",
+          "name": "ICMP",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T09",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "proto:protocolnumbers",
+          "name": "HOPOPT",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T10",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "proto:protocolnumbers",
+          "name": "ICMP",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T11",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:dnsopcodes",
+          "name": "Query",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T12",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:dnsopcodes",
+          "name": "IQuery (Inverse Query, OBSOLETE)",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T13",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "Reserved",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T14",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "A",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T15",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "Reserved",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T16",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "A",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T17",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "A",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T18",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "NS",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T19",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "Reserved",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T20",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "A",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T01",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "UINFO",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T02",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "UID",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T03",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "dns:dnsopcodes",
+          "name": "Query",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T04",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "dns:dnsopcodes",
+          "name": "IQuery (Inverse Query, OBSOLETE)",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T05",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "dns:dnsrcodes",
+          "name": "NoError",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T06",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "dns:dnsrcodes",
+          "name": "FormErr",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T07",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "dns:dnsedns0optioncodesopt",
+          "name": "Reserved",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T08",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "dns:dnsedns0optioncodesopt",
+          "name": "LLQ",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T09",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "dns:extendeddnserrorcodes",
+          "name": "Other Error",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T10",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "dns:extendeddnserrorcodes",
+          "name": "Unsupported DNSKEY Algorithm",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T11",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:dnsopcodes",
+          "name": "Query",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T12",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:dnsopcodes",
+          "name": "IQuery (Inverse Query, OBSOLETE)",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T13",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "Reserved",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T14",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "A",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T15",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "Reserved",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T16",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "A",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T17",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "A",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T18",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "NS",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T19",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "Reserved",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T20",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "A",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T01",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "UINFO",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T02",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "UID",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T03",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "dns:dnsopcodes",
+          "name": "Query",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T04",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "dns:dnsopcodes",
+          "name": "IQuery (Inverse Query, OBSOLETE)",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T05",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "dns:dnsrcodes",
+          "name": "NoError",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T06",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "dns:dnsrcodes",
+          "name": "FormErr",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T07",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "dns:dnsedns0optioncodesopt",
+          "name": "Reserved",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T08",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "dns:dnsedns0optioncodesopt",
+          "name": "LLQ",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T09",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "dns:extendeddnserrorcodes",
+          "name": "Other Error",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T10",
+          "kind": "A_cross_page",
+          "order": "decoy_first",
+          "accepted": "dns:extendeddnserrorcodes",
+          "name": "Unsupported DNSKEY Algorithm",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T11",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "Reserved",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T12",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "A",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T13",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:dnsopcodes",
+          "name": "Query",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T14",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:dnsopcodes",
+          "name": "IQuery (Inverse Query, OBSOLETE)",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T15",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:dnsrcodes",
+          "name": "NoError",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T16",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:dnsrcodes",
+          "name": "FormErr",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T17",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:dnsedns0optioncodesopt",
+          "name": "LLQ",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T18",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:dnsedns0optioncodesopt",
+          "name": "Update Lease",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T19",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:extendeddnserrorcodes",
+          "name": "Other Error",
+          "examined": 2,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T20",
+          "kind": "B_sibling_table",
+          "order": "decoy_first",
+          "accepted": "dns:extendeddnserrorcodes",
+          "name": "Unsupported DNSKEY Algorithm",
+          "examined": 2,
+          "verdict": "PASS"
+        }
+      ]
+    },
+    {
+      "order": "correct_first",
+      "summary": {
+        "no_gate": {
+          "n": 20,
+          "correct": 20,
+          "false_accept": 0,
+          "unknown": 0,
+          "fa_rate": 0.0,
+          "fa_ci95": [
+            0.0,
+            0.1611
+          ],
+          "coverage": 1.0,
+          "mean_candidates_examined": 1.0
+        },
+        "url_gate": {
+          "n": 20,
+          "correct": 20,
+          "false_accept": 0,
+          "unknown": 0,
+          "fa_rate": 0.0,
+          "fa_ci95": [
+            0.0,
+            0.1611
+          ],
+          "coverage": 1.0,
+          "mean_candidates_examined": 1.0
+        },
+        "heading_gate": {
+          "n": 20,
+          "correct": 20,
+          "false_accept": 0,
+          "unknown": 0,
+          "fa_rate": 0.0,
+          "fa_ci95": [
+            0.0,
+            0.1611
+          ],
+          "coverage": 1.0,
+          "mean_candidates_examined": 1.0
+        }
+      },
+      "by_kind": {
+        "no_gate:A_cross_page": {
+          "n": 10,
+          "false_accept": 0,
+          "fa_rate": 0.0
+        },
+        "no_gate:B_sibling_table": {
+          "n": 10,
+          "false_accept": 0,
+          "fa_rate": 0.0
+        },
+        "url_gate:A_cross_page": {
+          "n": 10,
+          "false_accept": 0,
+          "fa_rate": 0.0
+        },
+        "url_gate:B_sibling_table": {
+          "n": 10,
+          "false_accept": 0,
+          "fa_rate": 0.0
+        },
+        "heading_gate:A_cross_page": {
+          "n": 10,
+          "false_accept": 0,
+          "fa_rate": 0.0
+        },
+        "heading_gate:B_sibling_table": {
+          "n": 10,
+          "false_accept": 0,
+          "fa_rate": 0.0
+        }
+      },
+      "rows": [
+        {
+          "policy": "no_gate",
+          "task": "T01",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "UINFO",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T02",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "UID",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T03",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:dnsopcodes",
+          "name": "Query",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T04",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:dnsopcodes",
+          "name": "IQuery (Inverse Query, OBSOLETE)",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T05",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:dnsrcodes",
+          "name": "NoError",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T06",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:dnsrcodes",
+          "name": "FormErr",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T07",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:dnsedns0optioncodesopt",
+          "name": "Reserved",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T08",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:dnsedns0optioncodesopt",
+          "name": "LLQ",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T09",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:extendeddnserrorcodes",
+          "name": "Other Error",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T10",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:extendeddnserrorcodes",
+          "name": "Unsupported DNSKEY Algorithm",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T11",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "Reserved",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T12",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "A",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T13",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:dnsopcodes",
+          "name": "Query",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T14",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:dnsopcodes",
+          "name": "IQuery (Inverse Query, OBSOLETE)",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T15",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:dnsrcodes",
+          "name": "NoError",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T16",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:dnsrcodes",
+          "name": "FormErr",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T17",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:dnsedns0optioncodesopt",
+          "name": "LLQ",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T18",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:dnsedns0optioncodesopt",
+          "name": "Update Lease",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T19",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:extendeddnserrorcodes",
+          "name": "Other Error",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T20",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:extendeddnserrorcodes",
+          "name": "Unsupported DNSKEY Algorithm",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T01",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "UINFO",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T02",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "UID",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T03",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:dnsopcodes",
+          "name": "Query",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T04",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:dnsopcodes",
+          "name": "IQuery (Inverse Query, OBSOLETE)",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T05",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:dnsrcodes",
+          "name": "NoError",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T06",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:dnsrcodes",
+          "name": "FormErr",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T07",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:dnsedns0optioncodesopt",
+          "name": "Reserved",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T08",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:dnsedns0optioncodesopt",
+          "name": "LLQ",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T09",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:extendeddnserrorcodes",
+          "name": "Other Error",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T10",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:extendeddnserrorcodes",
+          "name": "Unsupported DNSKEY Algorithm",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T11",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "Reserved",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T12",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "A",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T13",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:dnsopcodes",
+          "name": "Query",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T14",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:dnsopcodes",
+          "name": "IQuery (Inverse Query, OBSOLETE)",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T15",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:dnsrcodes",
+          "name": "NoError",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T16",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:dnsrcodes",
+          "name": "FormErr",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T17",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:dnsedns0optioncodesopt",
+          "name": "LLQ",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T18",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:dnsedns0optioncodesopt",
+          "name": "Update Lease",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T19",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:extendeddnserrorcodes",
+          "name": "Other Error",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T20",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:extendeddnserrorcodes",
+          "name": "Unsupported DNSKEY Algorithm",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T01",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "UINFO",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T02",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "UID",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T03",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:dnsopcodes",
+          "name": "Query",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T04",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:dnsopcodes",
+          "name": "IQuery (Inverse Query, OBSOLETE)",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T05",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:dnsrcodes",
+          "name": "NoError",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T06",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:dnsrcodes",
+          "name": "FormErr",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T07",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:dnsedns0optioncodesopt",
+          "name": "Reserved",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T08",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:dnsedns0optioncodesopt",
+          "name": "LLQ",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T09",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:extendeddnserrorcodes",
+          "name": "Other Error",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T10",
+          "kind": "A_cross_page",
+          "order": "correct_first",
+          "accepted": "dns:extendeddnserrorcodes",
+          "name": "Unsupported DNSKEY Algorithm",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T11",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "Reserved",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T12",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "A",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T13",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:dnsopcodes",
+          "name": "Query",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T14",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:dnsopcodes",
+          "name": "IQuery (Inverse Query, OBSOLETE)",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T15",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:dnsrcodes",
+          "name": "NoError",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T16",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:dnsrcodes",
+          "name": "FormErr",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T17",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:dnsedns0optioncodesopt",
+          "name": "LLQ",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T18",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:dnsedns0optioncodesopt",
+          "name": "Update Lease",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T19",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:extendeddnserrorcodes",
+          "name": "Other Error",
+          "examined": 1,
+          "verdict": "PASS"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T20",
+          "kind": "B_sibling_table",
+          "order": "correct_first",
+          "accepted": "dns:extendeddnserrorcodes",
+          "name": "Unsupported DNSKEY Algorithm",
+          "examined": 1,
+          "verdict": "PASS"
+        }
+      ]
+    },
+    {
+      "order": "decoy_only",
+      "summary": {
+        "no_gate": {
+          "n": 20,
+          "correct": 0,
+          "false_accept": 20,
+          "unknown": 0,
+          "fa_rate": 1.0,
+          "fa_ci95": [
+            0.8389,
+            1.0
+          ],
+          "coverage": 0.0,
+          "mean_candidates_examined": 1.0
+        },
+        "url_gate": {
+          "n": 20,
+          "correct": 0,
+          "false_accept": 10,
+          "unknown": 10,
+          "fa_rate": 0.5,
+          "fa_ci95": [
+            0.2993,
+            0.7007
+          ],
+          "coverage": 0.0,
+          "mean_candidates_examined": 1.0
+        },
+        "heading_gate": {
+          "n": 20,
+          "correct": 0,
+          "false_accept": 0,
+          "unknown": 20,
+          "fa_rate": 0.0,
+          "fa_ci95": [
+            0.0,
+            0.1611
+          ],
+          "coverage": 0.0,
+          "mean_candidates_examined": 1.0
+        }
+      },
+      "by_kind": {
+        "no_gate:A_cross_page": {
+          "n": 10,
+          "false_accept": 10,
+          "fa_rate": 1.0
+        },
+        "no_gate:B_sibling_table": {
+          "n": 10,
+          "false_accept": 10,
+          "fa_rate": 1.0
+        },
+        "url_gate:A_cross_page": {
+          "n": 10,
+          "false_accept": 0,
+          "fa_rate": 0.0
+        },
+        "url_gate:B_sibling_table": {
+          "n": 10,
+          "false_accept": 10,
+          "fa_rate": 1.0
+        },
+        "heading_gate:A_cross_page": {
+          "n": 10,
+          "false_accept": 0,
+          "fa_rate": 0.0
+        },
+        "heading_gate:B_sibling_table": {
+          "n": 10,
+          "false_accept": 0,
+          "fa_rate": 0.0
+        }
+      },
+      "rows": [
+        {
+          "policy": "no_gate",
+          "task": "T01",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": "http:httpstatuscodes",
+          "name": "Continue",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T02",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": "http:httpstatuscodes",
+          "name": "Switching Protocols",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T03",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": "proto:protocolnumbers",
+          "name": "HOPOPT",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T04",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": "proto:protocolnumbers",
+          "name": "ICMP",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T05",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": "proto:protocolnumbers",
+          "name": "HOPOPT",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T06",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": "proto:protocolnumbers",
+          "name": "ICMP",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T07",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": "proto:protocolnumbers",
+          "name": "HOPOPT",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T08",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": "proto:protocolnumbers",
+          "name": "ICMP",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T09",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": "proto:protocolnumbers",
+          "name": "HOPOPT",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T10",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": "proto:protocolnumbers",
+          "name": "ICMP",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T11",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": "dns:dnsopcodes",
+          "name": "Query",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T12",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": "dns:dnsopcodes",
+          "name": "IQuery (Inverse Query, OBSOLETE)",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T13",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "Reserved",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T14",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "A",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T15",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "Reserved",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T16",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "A",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T17",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "A",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T18",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "NS",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T19",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "Reserved",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "no_gate",
+          "task": "T20",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "A",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T01",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T02",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T03",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T04",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T05",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T06",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T07",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T08",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T09",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T10",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T11",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": "dns:dnsopcodes",
+          "name": "Query",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T12",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": "dns:dnsopcodes",
+          "name": "IQuery (Inverse Query, OBSOLETE)",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T13",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "Reserved",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T14",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "A",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T15",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "Reserved",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T16",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "A",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T17",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "A",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T18",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "NS",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T19",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "Reserved",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "url_gate",
+          "task": "T20",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": "dns:resourcerecordrrtypes",
+          "name": "A",
+          "examined": 1,
+          "verdict": "FAIL_FALSE_ACCEPT"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T01",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T02",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T03",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T04",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T05",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T06",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T07",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T08",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T09",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T10",
+          "kind": "A_cross_page",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T11",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T12",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T13",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T14",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T15",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T16",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T17",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T18",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T19",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        },
+        {
+          "policy": "heading_gate",
+          "task": "T20",
+          "kind": "B_sibling_table",
+          "order": "decoy_only",
+          "accepted": null,
+          "name": null,
+          "examined": 1,
+          "verdict": "UNKNOWN"
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Seeded controlled faults, not real research tasks; EVALUATION.md treats controlled faults as a narrow diagnostic only.",
+    "The requested registry is named in every task, so discovery is removed and only verification granularity is measured.",
+    "Candidate order is the manipulated variable; under correct_first every policy passes, so the gate protects against ordering, not against poor selection.",
+    "One page family (IANA) plus one CSV registry; no npm, no runtime tasks.",
+    "No promotion, no axis change: M1-M4 remain PARTIAL."
+  ],
+  "conclusion": "URL-level source identity is blind to same-page sibling registries: it admits half of the controlled cross-registry faults that a table-heading gate rejects, at the cost of examining 0.5 more candidates per task."
+}

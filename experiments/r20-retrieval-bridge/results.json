@@ -1,0 +1,1727 @@
+{
+  "id": "R20-RETRIEVAL-BRIDGE-01",
+  "channel": {
+    "url": "https://www.iana.org/protocols",
+    "links": 2857
+  },
+  "index_sha256": "adaa950611bf7638dcdc6f7897651aef7ab7563d7361755b6161dcc26dbaefab",
+  "tasks_sha256": "cf8e15d218cf1236d13dd07a62808331535c2976b5515877f51b7bdfa7fd5b10",
+  "methods": [
+    "M0_baseline",
+    "M1_stem",
+    "M2_cooccur",
+    "M3_ngram",
+    "M4_oracle_upper_bound"
+  ],
+  "summary": {
+    "M0_baseline:verbatim": {
+      "n": 20,
+      "hit@1": 20,
+      "hit@5": 20,
+      "hit@1_rate": 1.0,
+      "hit@1_ci": [
+        0.839,
+        1.0
+      ]
+    },
+    "M0_baseline:paraphrase": {
+      "n": 20,
+      "hit@1": 5,
+      "hit@5": 7,
+      "hit@1_rate": 0.25,
+      "hit@1_ci": [
+        0.112,
+        0.469
+      ]
+    },
+    "M1_stem:verbatim": {
+      "n": 20,
+      "hit@1": 19,
+      "hit@5": 20,
+      "hit@1_rate": 0.95,
+      "hit@1_ci": [
+        0.764,
+        0.991
+      ]
+    },
+    "M1_stem:paraphrase": {
+      "n": 20,
+      "hit@1": 7,
+      "hit@5": 8,
+      "hit@1_rate": 0.35,
+      "hit@1_ci": [
+        0.181,
+        0.567
+      ]
+    },
+    "M2_cooccur:verbatim": {
+      "n": 20,
+      "hit@1": 17,
+      "hit@5": 20,
+      "hit@1_rate": 0.85,
+      "hit@1_ci": [
+        0.64,
+        0.948
+      ]
+    },
+    "M2_cooccur:paraphrase": {
+      "n": 20,
+      "hit@1": 7,
+      "hit@5": 8,
+      "hit@1_rate": 0.35,
+      "hit@1_ci": [
+        0.181,
+        0.567
+      ]
+    },
+    "M3_ngram:verbatim": {
+      "n": 20,
+      "hit@1": 16,
+      "hit@5": 20,
+      "hit@1_rate": 0.8,
+      "hit@1_ci": [
+        0.584,
+        0.919
+      ]
+    },
+    "M3_ngram:paraphrase": {
+      "n": 20,
+      "hit@1": 3,
+      "hit@5": 6,
+      "hit@1_rate": 0.15,
+      "hit@1_ci": [
+        0.052,
+        0.36
+      ]
+    },
+    "M4_oracle_upper_bound:verbatim": {
+      "n": 20,
+      "hit@1": 19,
+      "hit@5": 20,
+      "hit@1_rate": 0.95,
+      "hit@1_ci": [
+        0.764,
+        0.991
+      ]
+    },
+    "M4_oracle_upper_bound:paraphrase": {
+      "n": 20,
+      "hit@1": 15,
+      "hit@5": 19,
+      "hit@1_rate": 0.75,
+      "hit@1_ci": [
+        0.531,
+        0.888
+      ]
+    }
+  },
+  "rows": [
+    {
+      "id": "V-HTTP Status Codes",
+      "level": "verbatim",
+      "method": "M0_baseline",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/http-status-codes#http-status-codes-1"
+    },
+    {
+      "id": "V-HTTP Status Codes",
+      "level": "verbatim",
+      "method": "M1_stem",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/http-status-codes#http-status-codes-1"
+    },
+    {
+      "id": "V-HTTP Status Codes",
+      "level": "verbatim",
+      "method": "M2_cooccur",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/http-status-codes#http-status-codes-1"
+    },
+    {
+      "id": "V-HTTP Status Codes",
+      "level": "verbatim",
+      "method": "M3_ngram",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/http-status-codes#http-status-codes-1"
+    },
+    {
+      "id": "V-HTTP Status Codes",
+      "level": "verbatim",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/http-status-codes#http-status-codes-1"
+    },
+    {
+      "id": "P-HTTP Status Codes",
+      "level": "paraphrase",
+      "method": "M0_baseline",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/capwap-parameters#capwap-parameters-18"
+    },
+    {
+      "id": "P-HTTP Status Codes",
+      "level": "paraphrase",
+      "method": "M1_stem",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/capwap-parameters#capwap-parameters-18"
+    },
+    {
+      "id": "P-HTTP Status Codes",
+      "level": "paraphrase",
+      "method": "M2_cooccur",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/capwap-parameters#capwap-parameters-18"
+    },
+    {
+      "id": "P-HTTP Status Codes",
+      "level": "paraphrase",
+      "method": "M3_ngram",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/special-registry#special-registry-1"
+    },
+    {
+      "id": "P-HTTP Status Codes",
+      "level": "paraphrase",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": null,
+      "hit@5": 2,
+      "top1": "/assignments/bundle#status-reason"
+    },
+    {
+      "id": "V-DNS RCODEs",
+      "level": "verbatim",
+      "method": "M0_baseline",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#dns-parameters-6"
+    },
+    {
+      "id": "V-DNS RCODEs",
+      "level": "verbatim",
+      "method": "M1_stem",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#dns-parameters-6"
+    },
+    {
+      "id": "V-DNS RCODEs",
+      "level": "verbatim",
+      "method": "M2_cooccur",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#dns-parameters-6"
+    },
+    {
+      "id": "V-DNS RCODEs",
+      "level": "verbatim",
+      "method": "M3_ngram",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#dns-parameters-6"
+    },
+    {
+      "id": "V-DNS RCODEs",
+      "level": "verbatim",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#dns-parameters-6"
+    },
+    {
+      "id": "P-DNS RCODEs",
+      "level": "paraphrase",
+      "method": "M0_baseline",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/mobility-parameters#mobility-parameters-3"
+    },
+    {
+      "id": "P-DNS RCODEs",
+      "level": "paraphrase",
+      "method": "M1_stem",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/gnap#gnap-interaction-mode-responses"
+    },
+    {
+      "id": "P-DNS RCODEs",
+      "level": "paraphrase",
+      "method": "M2_cooccur",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/mobility-parameters#mobility-parameters-3"
+    },
+    {
+      "id": "P-DNS RCODEs",
+      "level": "paraphrase",
+      "method": "M3_ngram",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/c-dns#c-dns-response-flags"
+    },
+    {
+      "id": "P-DNS RCODEs",
+      "level": "paraphrase",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#dns-parameters-6"
+    },
+    {
+      "id": "V-DNS CLASSes",
+      "level": "verbatim",
+      "method": "M0_baseline",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#dns-parameters-2"
+    },
+    {
+      "id": "V-DNS CLASSes",
+      "level": "verbatim",
+      "method": "M1_stem",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#dns-parameters-2"
+    },
+    {
+      "id": "V-DNS CLASSes",
+      "level": "verbatim",
+      "method": "M2_cooccur",
+      "hit@1": null,
+      "hit@5": 2,
+      "top1": "/assignments/iana-dns-class-rr-type"
+    },
+    {
+      "id": "V-DNS CLASSes",
+      "level": "verbatim",
+      "method": "M3_ngram",
+      "hit@1": null,
+      "hit@5": 3,
+      "top1": "/assignments/iana-dns-class-rr-type"
+    },
+    {
+      "id": "V-DNS CLASSes",
+      "level": "verbatim",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#dns-parameters-2"
+    },
+    {
+      "id": "P-DNS CLASSes",
+      "level": "paraphrase",
+      "method": "M0_baseline",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/iana-dns-class-rr-type"
+    },
+    {
+      "id": "P-DNS CLASSes",
+      "level": "paraphrase",
+      "method": "M1_stem",
+      "hit@1": null,
+      "hit@5": 5,
+      "top1": "/assignments/dns-parameters#dns-parameters-4"
+    },
+    {
+      "id": "P-DNS CLASSes",
+      "level": "paraphrase",
+      "method": "M2_cooccur",
+      "hit@1": null,
+      "hit@5": 5,
+      "top1": "/assignments/dns-parameters#dns-parameters-4"
+    },
+    {
+      "id": "P-DNS CLASSes",
+      "level": "paraphrase",
+      "method": "M3_ngram",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/ipsec-registry#ipsec-registry-4"
+    },
+    {
+      "id": "P-DNS CLASSes",
+      "level": "paraphrase",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": null,
+      "hit@5": 5,
+      "top1": "/assignments/dns-parameters#dns-parameters-4"
+    },
+    {
+      "id": "V-Resource Record (R",
+      "level": "verbatim",
+      "method": "M0_baseline",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#dns-parameters-4"
+    },
+    {
+      "id": "V-Resource Record (R",
+      "level": "verbatim",
+      "method": "M1_stem",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#dns-parameters-4"
+    },
+    {
+      "id": "V-Resource Record (R",
+      "level": "verbatim",
+      "method": "M2_cooccur",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#dns-parameters-4"
+    },
+    {
+      "id": "V-Resource Record (R",
+      "level": "verbatim",
+      "method": "M3_ngram",
+      "hit@1": null,
+      "hit@5": 2,
+      "top1": "/assignments/acme#acme-resource-types"
+    },
+    {
+      "id": "V-Resource Record (R",
+      "level": "verbatim",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#dns-parameters-4"
+    },
+    {
+      "id": "P-Resource Record (R",
+      "level": "paraphrase",
+      "method": "M0_baseline",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/mail-parameters#mail-parameters-5"
+    },
+    {
+      "id": "P-Resource Record (R",
+      "level": "paraphrase",
+      "method": "M1_stem",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/mail-parameters#mail-parameters-5"
+    },
+    {
+      "id": "P-Resource Record (R",
+      "level": "paraphrase",
+      "method": "M2_cooccur",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/mail-parameters#mail-parameters-5"
+    },
+    {
+      "id": "P-Resource Record (R",
+      "level": "paraphrase",
+      "method": "M3_ngram",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/bundle#admin-record-types"
+    },
+    {
+      "id": "P-Resource Record (R",
+      "level": "paraphrase",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#dns-parameters-4"
+    },
+    {
+      "id": "V-DNS OpCodes",
+      "level": "verbatim",
+      "method": "M0_baseline",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#dns-parameters-5"
+    },
+    {
+      "id": "V-DNS OpCodes",
+      "level": "verbatim",
+      "method": "M1_stem",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#dns-parameters-5"
+    },
+    {
+      "id": "V-DNS OpCodes",
+      "level": "verbatim",
+      "method": "M2_cooccur",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#dns-parameters-5"
+    },
+    {
+      "id": "V-DNS OpCodes",
+      "level": "verbatim",
+      "method": "M3_ngram",
+      "hit@1": null,
+      "hit@5": 2,
+      "top1": "/assignments/pcp-parameters#opcodes"
+    },
+    {
+      "id": "V-DNS OpCodes",
+      "level": "verbatim",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#dns-parameters-5"
+    },
+    {
+      "id": "P-DNS OpCodes",
+      "level": "paraphrase",
+      "method": "M0_baseline",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/rddp#rdmap-message-operation"
+    },
+    {
+      "id": "P-DNS OpCodes",
+      "level": "paraphrase",
+      "method": "M1_stem",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/rddp#rdmap-message-operation"
+    },
+    {
+      "id": "P-DNS OpCodes",
+      "level": "paraphrase",
+      "method": "M2_cooccur",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/rddp#rdmap-message-operation"
+    },
+    {
+      "id": "P-DNS OpCodes",
+      "level": "paraphrase",
+      "method": "M3_ngram",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/rddp#rdmap-message-operation"
+    },
+    {
+      "id": "P-DNS OpCodes",
+      "level": "paraphrase",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": null,
+      "hit@5": 2,
+      "top1": "/assignments/rddp#rdmap-message-operation"
+    },
+    {
+      "id": "V-Extended DNS Error",
+      "level": "verbatim",
+      "method": "M0_baseline",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#extended-dns-error-codes"
+    },
+    {
+      "id": "V-Extended DNS Error",
+      "level": "verbatim",
+      "method": "M1_stem",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#extended-dns-error-codes"
+    },
+    {
+      "id": "V-Extended DNS Error",
+      "level": "verbatim",
+      "method": "M2_cooccur",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#extended-dns-error-codes"
+    },
+    {
+      "id": "V-Extended DNS Error",
+      "level": "verbatim",
+      "method": "M3_ngram",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#extended-dns-error-codes"
+    },
+    {
+      "id": "V-Extended DNS Error",
+      "level": "verbatim",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#extended-dns-error-codes"
+    },
+    {
+      "id": "P-Extended DNS Error",
+      "level": "paraphrase",
+      "method": "M0_baseline",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#extended-dns-error-codes"
+    },
+    {
+      "id": "P-Extended DNS Error",
+      "level": "paraphrase",
+      "method": "M1_stem",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#extended-dns-error-codes"
+    },
+    {
+      "id": "P-Extended DNS Error",
+      "level": "paraphrase",
+      "method": "M2_cooccur",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#extended-dns-error-codes"
+    },
+    {
+      "id": "P-Extended DNS Error",
+      "level": "paraphrase",
+      "method": "M3_ngram",
+      "hit@1": null,
+      "hit@5": 2,
+      "top1": "/assignments/dns-parameters#dns-resolver-information-keys"
+    },
+    {
+      "id": "P-Extended DNS Error",
+      "level": "paraphrase",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#extended-dns-error-codes"
+    },
+    {
+      "id": "V-DNS EDNS0 Option C",
+      "level": "verbatim",
+      "method": "M0_baseline",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#dns-parameters-11"
+    },
+    {
+      "id": "V-DNS EDNS0 Option C",
+      "level": "verbatim",
+      "method": "M1_stem",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#dns-parameters-11"
+    },
+    {
+      "id": "V-DNS EDNS0 Option C",
+      "level": "verbatim",
+      "method": "M2_cooccur",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#dns-parameters-11"
+    },
+    {
+      "id": "V-DNS EDNS0 Option C",
+      "level": "verbatim",
+      "method": "M3_ngram",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#dns-parameters-11"
+    },
+    {
+      "id": "V-DNS EDNS0 Option C",
+      "level": "verbatim",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#dns-parameters-11"
+    },
+    {
+      "id": "P-DNS EDNS0 Option C",
+      "level": "paraphrase",
+      "method": "M0_baseline",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/dns-sec-alg-numbers#prime-lengths"
+    },
+    {
+      "id": "P-DNS EDNS0 Option C",
+      "level": "paraphrase",
+      "method": "M1_stem",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/dns-parameters#dns-parameters-4"
+    },
+    {
+      "id": "P-DNS EDNS0 Option C",
+      "level": "paraphrase",
+      "method": "M2_cooccur",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/mobility-parameters#mobility-parameters-4"
+    },
+    {
+      "id": "P-DNS EDNS0 Option C",
+      "level": "paraphrase",
+      "method": "M3_ngram",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/special-registry#special-registry-1"
+    },
+    {
+      "id": "P-DNS EDNS0 Option C",
+      "level": "paraphrase",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dns-parameters#dns-parameters-11"
+    },
+    {
+      "id": "V-Character Sets",
+      "level": "verbatim",
+      "method": "M0_baseline",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/character-sets#character-sets-1"
+    },
+    {
+      "id": "V-Character Sets",
+      "level": "verbatim",
+      "method": "M1_stem",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/character-sets#character-sets-1"
+    },
+    {
+      "id": "V-Character Sets",
+      "level": "verbatim",
+      "method": "M2_cooccur",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/character-sets#character-sets-1"
+    },
+    {
+      "id": "V-Character Sets",
+      "level": "verbatim",
+      "method": "M3_ngram",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/character-sets#character-sets-1"
+    },
+    {
+      "id": "V-Character Sets",
+      "level": "verbatim",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/character-sets#character-sets-1"
+    },
+    {
+      "id": "P-Character Sets",
+      "level": "paraphrase",
+      "method": "M0_baseline",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/transfer-encodings#transfer-encodings-1"
+    },
+    {
+      "id": "P-Character Sets",
+      "level": "paraphrase",
+      "method": "M1_stem",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/transfer-encodings#transfer-encodings-1"
+    },
+    {
+      "id": "P-Character Sets",
+      "level": "paraphrase",
+      "method": "M2_cooccur",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/transfer-encodings#transfer-encodings-1"
+    },
+    {
+      "id": "P-Character Sets",
+      "level": "paraphrase",
+      "method": "M3_ngram",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/tzdist-identifiers#identifiers"
+    },
+    {
+      "id": "P-Character Sets",
+      "level": "paraphrase",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/character-sets#character-sets-1"
+    },
+    {
+      "id": "V-Media Types",
+      "level": "verbatim",
+      "method": "M0_baseline",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/media-types"
+    },
+    {
+      "id": "V-Media Types",
+      "level": "verbatim",
+      "method": "M1_stem",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/media-types"
+    },
+    {
+      "id": "V-Media Types",
+      "level": "verbatim",
+      "method": "M2_cooccur",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/media-types"
+    },
+    {
+      "id": "V-Media Types",
+      "level": "verbatim",
+      "method": "M3_ngram",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/media-types"
+    },
+    {
+      "id": "V-Media Types",
+      "level": "verbatim",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/media-types"
+    },
+    {
+      "id": "P-Media Types",
+      "level": "paraphrase",
+      "method": "M0_baseline",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/sip-precond-types#sip-precond-types-1"
+    },
+    {
+      "id": "P-Media Types",
+      "level": "paraphrase",
+      "method": "M1_stem",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/sip-precond-types#sip-precond-types-1"
+    },
+    {
+      "id": "P-Media Types",
+      "level": "paraphrase",
+      "method": "M2_cooccur",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/sip-precond-types#sip-precond-types-1"
+    },
+    {
+      "id": "P-Media Types",
+      "level": "paraphrase",
+      "method": "M3_ngram",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/special-registry#special-registry-1"
+    },
+    {
+      "id": "P-Media Types",
+      "level": "paraphrase",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/sip-precond-types#sip-precond-types-1"
+    },
+    {
+      "id": "V-Service Name and T",
+      "level": "verbatim",
+      "method": "M0_baseline",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/service-names-port-numbers"
+    },
+    {
+      "id": "V-Service Name and T",
+      "level": "verbatim",
+      "method": "M1_stem",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/service-names-port-numbers"
+    },
+    {
+      "id": "V-Service Name and T",
+      "level": "verbatim",
+      "method": "M2_cooccur",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/service-names-port-numbers"
+    },
+    {
+      "id": "V-Service Name and T",
+      "level": "verbatim",
+      "method": "M3_ngram",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/service-names-port-numbers"
+    },
+    {
+      "id": "V-Service Name and T",
+      "level": "verbatim",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/service-names-port-numbers"
+    },
+    {
+      "id": "P-Service Name and T",
+      "level": "paraphrase",
+      "method": "M0_baseline",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/smi-numbers#smi-numbers-12"
+    },
+    {
+      "id": "P-Service Name and T",
+      "level": "paraphrase",
+      "method": "M1_stem",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/smi-numbers#smi-numbers-12"
+    },
+    {
+      "id": "P-Service Name and T",
+      "level": "paraphrase",
+      "method": "M2_cooccur",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/smi-numbers#smi-numbers-12"
+    },
+    {
+      "id": "P-Service Name and T",
+      "level": "paraphrase",
+      "method": "M3_ngram",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/service-names-port-numbers"
+    },
+    {
+      "id": "P-Service Name and T",
+      "level": "paraphrase",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/service-names-port-numbers"
+    },
+    {
+      "id": "V-TLS Cipher Suites",
+      "level": "verbatim",
+      "method": "M0_baseline",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/tls-parameters#tls-parameters-4"
+    },
+    {
+      "id": "V-TLS Cipher Suites",
+      "level": "verbatim",
+      "method": "M1_stem",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/tls-parameters#tls-parameters-4"
+    },
+    {
+      "id": "V-TLS Cipher Suites",
+      "level": "verbatim",
+      "method": "M2_cooccur",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/tls-parameters#tls-parameters-4"
+    },
+    {
+      "id": "V-TLS Cipher Suites",
+      "level": "verbatim",
+      "method": "M3_ngram",
+      "hit@1": null,
+      "hit@5": 5,
+      "top1": "/assignments/iana-tls-cipher-suite-algs"
+    },
+    {
+      "id": "V-TLS Cipher Suites",
+      "level": "verbatim",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/tls-parameters#tls-parameters-4"
+    },
+    {
+      "id": "P-TLS Cipher Suites",
+      "level": "paraphrase",
+      "method": "M0_baseline",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/tls-parameters#tls-parameters-4"
+    },
+    {
+      "id": "P-TLS Cipher Suites",
+      "level": "paraphrase",
+      "method": "M1_stem",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/tls-parameters#tls-parameters-4"
+    },
+    {
+      "id": "P-TLS Cipher Suites",
+      "level": "paraphrase",
+      "method": "M2_cooccur",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/tls-parameters#tls-parameters-4"
+    },
+    {
+      "id": "P-TLS Cipher Suites",
+      "level": "paraphrase",
+      "method": "M3_ngram",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/iana-ssh-encryption-algs"
+    },
+    {
+      "id": "P-TLS Cipher Suites",
+      "level": "paraphrase",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/tls-parameters#tls-parameters-4"
+    },
+    {
+      "id": "V-TLS ExtensionType ",
+      "level": "verbatim",
+      "method": "M0_baseline",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/tls-extensiontype-values#tls-extensiontype-values-1"
+    },
+    {
+      "id": "V-TLS ExtensionType ",
+      "level": "verbatim",
+      "method": "M1_stem",
+      "hit@1": null,
+      "hit@5": 2,
+      "top1": "/assignments/tls-extensiontype-values#tls-extensiontype-values-3"
+    },
+    {
+      "id": "V-TLS ExtensionType ",
+      "level": "verbatim",
+      "method": "M2_cooccur",
+      "hit@1": null,
+      "hit@5": 2,
+      "top1": "/assignments/tls-extensiontype-values#tls-extensiontype-values-3"
+    },
+    {
+      "id": "V-TLS ExtensionType ",
+      "level": "verbatim",
+      "method": "M3_ngram",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/tls-extensiontype-values#tls-extensiontype-values-1"
+    },
+    {
+      "id": "V-TLS ExtensionType ",
+      "level": "verbatim",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": null,
+      "hit@5": 2,
+      "top1": "/assignments/tls-extensiontype-values#tls-extensiontype-values-3"
+    },
+    {
+      "id": "P-TLS ExtensionType ",
+      "level": "paraphrase",
+      "method": "M0_baseline",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/tls-ech-configuration-extensions#tls-echconfig-extension"
+    },
+    {
+      "id": "P-TLS ExtensionType ",
+      "level": "paraphrase",
+      "method": "M1_stem",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/sigtran-adapt#sigtran-adapt-12"
+    },
+    {
+      "id": "P-TLS ExtensionType ",
+      "level": "paraphrase",
+      "method": "M2_cooccur",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/sigtran-adapt#sigtran-adapt-12"
+    },
+    {
+      "id": "P-TLS ExtensionType ",
+      "level": "paraphrase",
+      "method": "M3_ngram",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/reload#message-extensions"
+    },
+    {
+      "id": "P-TLS ExtensionType ",
+      "level": "paraphrase",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": null,
+      "hit@5": 2,
+      "top1": "/assignments/tls-extensiontype-values#tls-extensiontype-values-3"
+    },
+    {
+      "id": "V-TLS SignatureSchem",
+      "level": "verbatim",
+      "method": "M0_baseline",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/tls-parameters#tls-signaturescheme"
+    },
+    {
+      "id": "V-TLS SignatureSchem",
+      "level": "verbatim",
+      "method": "M1_stem",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/tls-parameters#tls-signaturescheme"
+    },
+    {
+      "id": "V-TLS SignatureSchem",
+      "level": "verbatim",
+      "method": "M2_cooccur",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/tls-parameters#tls-signaturescheme"
+    },
+    {
+      "id": "V-TLS SignatureSchem",
+      "level": "verbatim",
+      "method": "M3_ngram",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/tls-parameters#tls-signaturescheme"
+    },
+    {
+      "id": "V-TLS SignatureSchem",
+      "level": "verbatim",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/tls-parameters#tls-signaturescheme"
+    },
+    {
+      "id": "P-TLS SignatureSchem",
+      "level": "paraphrase",
+      "method": "M0_baseline",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/keynote#keynote-3"
+    },
+    {
+      "id": "P-TLS SignatureSchem",
+      "level": "paraphrase",
+      "method": "M1_stem",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/keynote#keynote-3"
+    },
+    {
+      "id": "P-TLS SignatureSchem",
+      "level": "paraphrase",
+      "method": "M2_cooccur",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/keynote#keynote-3"
+    },
+    {
+      "id": "P-TLS SignatureSchem",
+      "level": "paraphrase",
+      "method": "M3_ngram",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/hoba-signature-algorithms#algorithm-names"
+    },
+    {
+      "id": "P-TLS SignatureSchem",
+      "level": "paraphrase",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/tls-parameters#tls-signaturescheme"
+    },
+    {
+      "id": "V-HTTP Method Regist",
+      "level": "verbatim",
+      "method": "M0_baseline",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/http-methods#methods"
+    },
+    {
+      "id": "V-HTTP Method Regist",
+      "level": "verbatim",
+      "method": "M1_stem",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/http-methods#methods"
+    },
+    {
+      "id": "V-HTTP Method Regist",
+      "level": "verbatim",
+      "method": "M2_cooccur",
+      "hit@1": null,
+      "hit@5": 2,
+      "top1": "/assignments/http-authentication-control-parameters#mutual-authentication-host-validation-methods"
+    },
+    {
+      "id": "V-HTTP Method Regist",
+      "level": "verbatim",
+      "method": "M3_ngram",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/http-methods#methods"
+    },
+    {
+      "id": "V-HTTP Method Regist",
+      "level": "verbatim",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/http-methods#methods"
+    },
+    {
+      "id": "P-HTTP Method Regist",
+      "level": "paraphrase",
+      "method": "M0_baseline",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/sip-precond-types#sip-precond-types-1"
+    },
+    {
+      "id": "P-HTTP Method Regist",
+      "level": "paraphrase",
+      "method": "M1_stem",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/sip-precond-types#sip-precond-types-1"
+    },
+    {
+      "id": "P-HTTP Method Regist",
+      "level": "paraphrase",
+      "method": "M2_cooccur",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/sip-precond-types#sip-precond-types-1"
+    },
+    {
+      "id": "P-HTTP Method Regist",
+      "level": "paraphrase",
+      "method": "M3_ngram",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/ppsp-tp#request-type"
+    },
+    {
+      "id": "P-HTTP Method Regist",
+      "level": "paraphrase",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/http-methods#methods"
+    },
+    {
+      "id": "V-syslog Message Fac",
+      "level": "verbatim",
+      "method": "M0_baseline",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/syslog-parameters#syslog-parameters-1"
+    },
+    {
+      "id": "V-syslog Message Fac",
+      "level": "verbatim",
+      "method": "M1_stem",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/syslog-parameters#syslog-parameters-1"
+    },
+    {
+      "id": "V-syslog Message Fac",
+      "level": "verbatim",
+      "method": "M2_cooccur",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/syslog-parameters#syslog-parameters-1"
+    },
+    {
+      "id": "V-syslog Message Fac",
+      "level": "verbatim",
+      "method": "M3_ngram",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/syslog-parameters#syslog-parameters-1"
+    },
+    {
+      "id": "V-syslog Message Fac",
+      "level": "verbatim",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/syslog-parameters#syslog-parameters-1"
+    },
+    {
+      "id": "P-syslog Message Fac",
+      "level": "paraphrase",
+      "method": "M0_baseline",
+      "hit@1": null,
+      "hit@5": 3,
+      "top1": "/assignments/syslog-parameters#syslog-parameters-3"
+    },
+    {
+      "id": "P-syslog Message Fac",
+      "level": "paraphrase",
+      "method": "M1_stem",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/syslog-parameters#syslog-parameters-1"
+    },
+    {
+      "id": "P-syslog Message Fac",
+      "level": "paraphrase",
+      "method": "M2_cooccur",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/syslog-parameters#syslog-parameters-1"
+    },
+    {
+      "id": "P-syslog Message Fac",
+      "level": "paraphrase",
+      "method": "M3_ngram",
+      "hit@1": null,
+      "hit@5": 2,
+      "top1": "/assignments/special-registry#special-registry-1"
+    },
+    {
+      "id": "P-syslog Message Fac",
+      "level": "paraphrase",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/syslog-parameters#syslog-parameters-1"
+    },
+    {
+      "id": "V-syslog Message Sev",
+      "level": "verbatim",
+      "method": "M0_baseline",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/syslog-parameters#syslog-parameters-2"
+    },
+    {
+      "id": "V-syslog Message Sev",
+      "level": "verbatim",
+      "method": "M1_stem",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/syslog-parameters#syslog-parameters-2"
+    },
+    {
+      "id": "V-syslog Message Sev",
+      "level": "verbatim",
+      "method": "M2_cooccur",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/syslog-parameters#syslog-parameters-2"
+    },
+    {
+      "id": "V-syslog Message Sev",
+      "level": "verbatim",
+      "method": "M3_ngram",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/syslog-parameters#syslog-parameters-2"
+    },
+    {
+      "id": "V-syslog Message Sev",
+      "level": "verbatim",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/syslog-parameters#syslog-parameters-2"
+    },
+    {
+      "id": "P-syslog Message Sev",
+      "level": "paraphrase",
+      "method": "M0_baseline",
+      "hit@1": null,
+      "hit@5": 4,
+      "top1": "/assignments/rpl#per-kim-security"
+    },
+    {
+      "id": "P-syslog Message Sev",
+      "level": "paraphrase",
+      "method": "M1_stem",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/syslog-parameters#syslog-parameters-2"
+    },
+    {
+      "id": "P-syslog Message Sev",
+      "level": "paraphrase",
+      "method": "M2_cooccur",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/syslog-parameters#syslog-parameters-2"
+    },
+    {
+      "id": "P-syslog Message Sev",
+      "level": "paraphrase",
+      "method": "M3_ngram",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/syslog-parameters#syslog-parameters-2"
+    },
+    {
+      "id": "P-syslog Message Sev",
+      "level": "paraphrase",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/syslog-parameters#syslog-parameters-2"
+    },
+    {
+      "id": "V-syslog Version Val",
+      "level": "verbatim",
+      "method": "M0_baseline",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/syslog-parameters#syslog-parameters-3"
+    },
+    {
+      "id": "V-syslog Version Val",
+      "level": "verbatim",
+      "method": "M1_stem",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/syslog-parameters#syslog-parameters-3"
+    },
+    {
+      "id": "V-syslog Version Val",
+      "level": "verbatim",
+      "method": "M2_cooccur",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/syslog-parameters#syslog-parameters-3"
+    },
+    {
+      "id": "V-syslog Version Val",
+      "level": "verbatim",
+      "method": "M3_ngram",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/syslog-parameters#syslog-parameters-3"
+    },
+    {
+      "id": "V-syslog Version Val",
+      "level": "verbatim",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/syslog-parameters#syslog-parameters-3"
+    },
+    {
+      "id": "P-syslog Version Val",
+      "level": "paraphrase",
+      "method": "M0_baseline",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/syslog-parameters#syslog-parameters-3"
+    },
+    {
+      "id": "P-syslog Version Val",
+      "level": "paraphrase",
+      "method": "M1_stem",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/syslog-parameters#syslog-parameters-3"
+    },
+    {
+      "id": "P-syslog Version Val",
+      "level": "paraphrase",
+      "method": "M2_cooccur",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/syslog-parameters#syslog-parameters-3"
+    },
+    {
+      "id": "P-syslog Version Val",
+      "level": "paraphrase",
+      "method": "M3_ngram",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/cisco-sla-protocol#version-numbers"
+    },
+    {
+      "id": "P-syslog Version Val",
+      "level": "paraphrase",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/syslog-parameters#syslog-parameters-3"
+    },
+    {
+      "id": "V-TLSA Certificate U",
+      "level": "verbatim",
+      "method": "M0_baseline",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dane-parameters#certificate-usages"
+    },
+    {
+      "id": "V-TLSA Certificate U",
+      "level": "verbatim",
+      "method": "M1_stem",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dane-parameters#certificate-usages"
+    },
+    {
+      "id": "V-TLSA Certificate U",
+      "level": "verbatim",
+      "method": "M2_cooccur",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dane-parameters#certificate-usages"
+    },
+    {
+      "id": "V-TLSA Certificate U",
+      "level": "verbatim",
+      "method": "M3_ngram",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dane-parameters#certificate-usages"
+    },
+    {
+      "id": "V-TLSA Certificate U",
+      "level": "verbatim",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dane-parameters#certificate-usages"
+    },
+    {
+      "id": "P-TLSA Certificate U",
+      "level": "paraphrase",
+      "method": "M0_baseline",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dane-parameters#certificate-usages"
+    },
+    {
+      "id": "P-TLSA Certificate U",
+      "level": "paraphrase",
+      "method": "M1_stem",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dane-parameters#certificate-usages"
+    },
+    {
+      "id": "P-TLSA Certificate U",
+      "level": "paraphrase",
+      "method": "M2_cooccur",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dane-parameters#certificate-usages"
+    },
+    {
+      "id": "P-TLSA Certificate U",
+      "level": "paraphrase",
+      "method": "M3_ngram",
+      "hit@1": null,
+      "hit@5": 2,
+      "top1": "/assignments/sdp-parameters#association-usage-name"
+    },
+    {
+      "id": "P-TLSA Certificate U",
+      "level": "paraphrase",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/dane-parameters#certificate-usages"
+    },
+    {
+      "id": "V-HTTP Alt-Svc Param",
+      "level": "verbatim",
+      "method": "M0_baseline",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/http-alt-svc-parameters#alt-svc-parameters"
+    },
+    {
+      "id": "V-HTTP Alt-Svc Param",
+      "level": "verbatim",
+      "method": "M1_stem",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/http-alt-svc-parameters#alt-svc-parameters"
+    },
+    {
+      "id": "V-HTTP Alt-Svc Param",
+      "level": "verbatim",
+      "method": "M2_cooccur",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/http-alt-svc-parameters#alt-svc-parameters"
+    },
+    {
+      "id": "V-HTTP Alt-Svc Param",
+      "level": "verbatim",
+      "method": "M3_ngram",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/http-alt-svc-parameters#alt-svc-parameters"
+    },
+    {
+      "id": "V-HTTP Alt-Svc Param",
+      "level": "verbatim",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/http-alt-svc-parameters#alt-svc-parameters"
+    },
+    {
+      "id": "P-HTTP Alt-Svc Param",
+      "level": "paraphrase",
+      "method": "M0_baseline",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/gnap#gnap-grant-response-parameters"
+    },
+    {
+      "id": "P-HTTP Alt-Svc Param",
+      "level": "paraphrase",
+      "method": "M1_stem",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/auto-response-parameters#auto-response-parameters-2"
+    },
+    {
+      "id": "P-HTTP Alt-Svc Param",
+      "level": "paraphrase",
+      "method": "M2_cooccur",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/auto-response-parameters#auto-response-parameters-2"
+    },
+    {
+      "id": "P-HTTP Alt-Svc Param",
+      "level": "paraphrase",
+      "method": "M3_ngram",
+      "hit@1": null,
+      "hit@5": null,
+      "top1": "/assignments/rtp-parameters#rtp-parameters-15"
+    },
+    {
+      "id": "P-HTTP Alt-Svc Param",
+      "level": "paraphrase",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/http-alt-svc-parameters#alt-svc-parameters"
+    },
+    {
+      "id": "V-BRSKI Well-Known U",
+      "level": "verbatim",
+      "method": "M0_baseline",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/brski-parameters#brski-well-known-uris"
+    },
+    {
+      "id": "V-BRSKI Well-Known U",
+      "level": "verbatim",
+      "method": "M1_stem",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/brski-parameters#brski-well-known-uris"
+    },
+    {
+      "id": "V-BRSKI Well-Known U",
+      "level": "verbatim",
+      "method": "M2_cooccur",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/brski-parameters#brski-well-known-uris"
+    },
+    {
+      "id": "V-BRSKI Well-Known U",
+      "level": "verbatim",
+      "method": "M3_ngram",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/brski-parameters#brski-well-known-uris"
+    },
+    {
+      "id": "V-BRSKI Well-Known U",
+      "level": "verbatim",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/brski-parameters#brski-well-known-uris"
+    },
+    {
+      "id": "P-BRSKI Well-Known U",
+      "level": "paraphrase",
+      "method": "M0_baseline",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/brski-parameters#brski-well-known-uris"
+    },
+    {
+      "id": "P-BRSKI Well-Known U",
+      "level": "paraphrase",
+      "method": "M1_stem",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/brski-parameters#brski-well-known-uris"
+    },
+    {
+      "id": "P-BRSKI Well-Known U",
+      "level": "paraphrase",
+      "method": "M2_cooccur",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/brski-parameters#brski-well-known-uris"
+    },
+    {
+      "id": "P-BRSKI Well-Known U",
+      "level": "paraphrase",
+      "method": "M3_ngram",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/brski-parameters#brski-well-known-uris"
+    },
+    {
+      "id": "P-BRSKI Well-Known U",
+      "level": "paraphrase",
+      "method": "M4_oracle_upper_bound",
+      "hit@1": 1,
+      "hit@5": 1,
+      "top1": "/assignments/brski-parameters#brski-well-known-uris"
+    }
+  ],
+  "elapsed_ms": 4251,
+  "limits": [
+    "M0 reproduces the R19 tokenizer (no stemming) against link text plus anchor slug; M1 adds suffix folding.",
+    "M4 reads the target registry name and is an upper bound, not a deployable method.",
+    "20 paraphrase requests authored by the same agent; paraphrase difficulty may be mis-estimated.",
+    "hit@k measures registry location only, not value extraction or binding."
+  ]
+}

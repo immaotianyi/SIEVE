@@ -1,0 +1,38 @@
+{
+ "verifier": "deepseek-flash",
+ "n": 8,
+ "verdicts": [
+  {
+   "id": "R24-TLS_ExtensionType_Values-0",
+   "name": "server_name"
+  },
+  {
+   "id": "R24-TLS_ExtensionType_Values-1",
+   "name": "max_fragment_length"
+  },
+  {
+   "id": "R24-TLS_ExtensionType_Values-2",
+   "name": "client_certificate_url"
+  },
+  {
+   "id": "R24-Service_Name_and_Transport_Protocol_Port_Number_Registry-46",
+   "name": "mpm-snd"
+  },
+  {
+   "id": "R25-Address_Family_Numbers-0",
+   "name": "Reserved"
+  },
+  {
+   "id": "R25-Address_Family_Numbers-1",
+   "name": "IP (IP version 4)"
+  },
+  {
+   "id": "R25-Address_Family_Numbers-2",
+   "name": "IP6 (IP version 6)"
+  },
+  {
+   "id": "R25-TLS_Alerts-0",
+   "name": "close_notify"
+  }
+ ]
+}

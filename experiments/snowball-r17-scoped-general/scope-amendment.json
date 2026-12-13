@@ -1,0 +1,58 @@
+{
+  "id": "GOAL-M1-M4-001-AMENDMENT-A",
+  "amends": "experiments/goal-m1-m4-001.json",
+  "status": "DRAFT_AWAITING_COUNTERSIGN",
+  "created": "2026-12-13",
+  "user_selection": "Option A (narrow the declared scope) selected in conversation 2026-12-13. That reply selects a strategy; it is not a countersignature of the exact wording below.",
+  "reason": "The unamended completion rule requires M1-M4 to hold for 'its declared general research scope' but never defines that scope in checkable terms. R13-R16 each narrowed scope or lost reference feasibility, so the axis can only ever stay PARTIAL. This amendment replaces an undefined adjective with a written, testable scope.",
+  "declared_scope": {
+    "id": "SIEVE-SCOPED-GENERAL-v1",
+    "domains": [
+      {
+        "id": "D1",
+        "name": "Official registry and assignment data",
+        "evidence_form": "Inert published bytes (CSV, JSON, or an official HTML registry page reachable through a documented single redirect).",
+        "examples": ["IANA assignments registries", "SPDX license lists"]
+      },
+      {
+        "id": "D2",
+        "name": "Published package distribution data",
+        "evidence_form": "Registry metadata plus released artifact identity (registry integrity, gitHead, declared repository and directory).",
+        "examples": ["npm registry metadata and released members"]
+      },
+      {
+        "id": "D3",
+        "name": "Authorized installed runtime",
+        "evidence_form": "Pinned official documentation for the exact installed version, plus own-code observation of that runtime.",
+        "examples": ["Node process.versions", "Python unicodedata.unidata_version"]
+      }
+    ],
+    "sampling_rule": "Tasks are sampled from the region where a strong direct/cache-first pipeline is already documented to fail: wrong-domain lookalike artifacts, package identity normalization, runtime/version drift, and redirect/HTML-only official sources. Every task instance is fresh relative to R13-R16 development instances, and its correct answer is established independently before either policy runs.",
+    "given_to_selector": ["natural-language request", "required output shape", "required claims", "budget"],
+    "withheld_from_selector": ["expected values", "answer source URL", "repository or file path"],
+    "excluded": [
+      "login-gated or paywalled sources",
+      "installing or executing third-party package code",
+      "paper, vision and free-form semantic NLP research",
+      "arbitrary web-page scraping",
+      "provider-censored responses; these make a pair INVALID, not a loss"
+    ],
+    "claim": "General within D1-D3 under the stated sampling rule. Not all-domain research, not unrestricted internet coverage."
+  },
+  "amended_completion_rule": "M1-M4 are VERIFIED only when all four axes are satisfied for the same accepted complete executable version, the same frozen evaluation, and the declared scope SIEVE-SCOPED-GENERAL-v1 including its sampling rule and exclusions. Global Champion retention, M0 regression, M5 authorization and the separate absolute-preproduction gate are unchanged. An unrestricted general-research claim remains NOT_DEMONSTRATED and must not be inferred.",
+  "consequences": {
+    "promotion": "A scoped promotion under this amendment creates an active scoped default for D1-D3; it does not replace the global Champion unless the full Snowball gate also passes.",
+    "reporting": "The readiness label becomes SCOPED_GENERAL_VERIFIED or SCOPED_GENERAL_NOT_ACHIEVED. Neither label may be reported as 'production ready' or as unrestricted general selection.",
+    "retroactivity": "No prior result is rescored. R12 remains the only activated scoped default until R17 or a later round passes."
+  },
+  "if_rejected": {
+    "option": "B",
+    "summary": "Keep the undefined general scope and replace self-constructed references with external independent acceptance (real user request records, independently authored references, third-party adjudication). Higher cost; the only honest route if the general wording must stand.",
+    "blocking_reason": "Without an external adjudicator, M3 and M5 cannot be closed by the same agent that runs the experiment."
+  },
+  "countersign": {
+    "required_from": "user",
+    "exact_field": "experiments/goal-m1-m4-001.json",
+    "note": "Do not edit the goal file until the user confirms this wording. Until then this file is a proposal only."
+  }
+}

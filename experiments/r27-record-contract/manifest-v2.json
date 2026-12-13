@@ -1,0 +1,1636 @@
+{
+  "id": "R27-EVIDENCE-CONTRACT-V2",
+  "tau": 0.75,
+  "by_set": {
+    "R24": {
+      "n": 13,
+      "accepted": 13,
+      "correct": 13,
+      "disputed": 0,
+      "rejected": 0
+    },
+    "R25": {
+      "n": 15,
+      "accepted": 12,
+      "correct": 12,
+      "disputed": 3,
+      "rejected": 0
+    }
+  },
+  "overall": {
+    "n": 28,
+    "accepted": 25,
+    "correct": 25,
+    "disputed": 3,
+    "rejected": 0
+  },
+  "route_accuracy": 1.0,
+  "records": [
+    {
+      "set": "R24",
+      "registry": "syslog Message Severities",
+      "value": 0,
+      "expected": "Emergency: system is unusable",
+      "request": "I need the official IANA registry for severity levels carried in syslog messages.",
+      "name_column": "Severity",
+      "routed": "/assignments/syslog-parameters#syslog-parameters-2",
+      "route_ok": true,
+      "claims": {
+        "name_column_present": true,
+        "value_unique_in_table": true,
+        "table_choice_unique": true,
+        "identity_supported": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/syslog-parameters",
+        "anchor": "syslog-parameters-2",
+        "page_sha256": "f7ce003b48b11ea3a06822c50b0cdd8207f62b4e9837ab0655f48aea56963731",
+        "anchor_scope": "div_depth",
+        "row": [
+          "0",
+          "Emergency: system is unusable",
+          "RFC 5424"
+        ],
+        "value": 0,
+        "name": "Emergency: system is unusable",
+        "table_rows": 9
+      },
+      "verdict": "ACCEPTED",
+      "identity": {
+        "text": "syslog Message Severities",
+        "source": "section_heading",
+        "coverage": 1.0
+      },
+      "candidates": [
+        {
+          "name": "Emergency: system is unusable",
+          "rows": 9,
+          "header": [
+            "Numerical Code",
+            "Severity",
+            "Reference"
+          ]
+        }
+      ],
+      "page_sha256": "f7ce003b48b11ea3a06822c50b0cdd8207f62b4e9837ab0655f48aea56963731",
+      "reason": null,
+      "judge": "PASS",
+      "judge_rederived": "Emergency: system is unusable"
+    },
+    {
+      "set": "R24",
+      "registry": "syslog Message Severities",
+      "value": 1,
+      "expected": "Alert: action must be taken immediately",
+      "request": "I need the official IANA registry for severity levels carried in syslog messages.",
+      "name_column": "Severity",
+      "routed": "/assignments/syslog-parameters#syslog-parameters-2",
+      "route_ok": true,
+      "claims": {
+        "name_column_present": true,
+        "value_unique_in_table": true,
+        "table_choice_unique": true,
+        "identity_supported": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/syslog-parameters",
+        "anchor": "syslog-parameters-2",
+        "page_sha256": "f7ce003b48b11ea3a06822c50b0cdd8207f62b4e9837ab0655f48aea56963731",
+        "anchor_scope": "div_depth",
+        "row": [
+          "1",
+          "Alert: action must be taken immediately",
+          "RFC 5424"
+        ],
+        "value": 1,
+        "name": "Alert: action must be taken immediately",
+        "table_rows": 9
+      },
+      "verdict": "ACCEPTED",
+      "identity": {
+        "text": "syslog Message Severities",
+        "source": "section_heading",
+        "coverage": 1.0
+      },
+      "candidates": [
+        {
+          "name": "Alert: action must be taken immediately",
+          "rows": 9,
+          "header": [
+            "Numerical Code",
+            "Severity",
+            "Reference"
+          ]
+        }
+      ],
+      "page_sha256": "f7ce003b48b11ea3a06822c50b0cdd8207f62b4e9837ab0655f48aea56963731",
+      "reason": null,
+      "judge": "PASS",
+      "judge_rederived": "Alert: action must be taken immediately"
+    },
+    {
+      "set": "R24",
+      "registry": "syslog Message Severities",
+      "value": 2,
+      "expected": "Critical: critical conditions",
+      "request": "I need the official IANA registry for severity levels carried in syslog messages.",
+      "name_column": "Severity",
+      "routed": "/assignments/syslog-parameters#syslog-parameters-2",
+      "route_ok": true,
+      "claims": {
+        "name_column_present": true,
+        "value_unique_in_table": true,
+        "table_choice_unique": true,
+        "identity_supported": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/syslog-parameters",
+        "anchor": "syslog-parameters-2",
+        "page_sha256": "f7ce003b48b11ea3a06822c50b0cdd8207f62b4e9837ab0655f48aea56963731",
+        "anchor_scope": "div_depth",
+        "row": [
+          "2",
+          "Critical: critical conditions",
+          "RFC 5424"
+        ],
+        "value": 2,
+        "name": "Critical: critical conditions",
+        "table_rows": 9
+      },
+      "verdict": "ACCEPTED",
+      "identity": {
+        "text": "syslog Message Severities",
+        "source": "section_heading",
+        "coverage": 1.0
+      },
+      "candidates": [
+        {
+          "name": "Critical: critical conditions",
+          "rows": 9,
+          "header": [
+            "Numerical Code",
+            "Severity",
+            "Reference"
+          ]
+        }
+      ],
+      "page_sha256": "f7ce003b48b11ea3a06822c50b0cdd8207f62b4e9837ab0655f48aea56963731",
+      "reason": null,
+      "judge": "PASS",
+      "judge_rederived": "Critical: critical conditions"
+    },
+    {
+      "set": "R24",
+      "registry": "syslog Message Facilities",
+      "value": 0,
+      "expected": "kernel messages",
+      "request": "I need the official IANA registry for facility numbers carried in syslog messages.",
+      "name_column": "Facility",
+      "routed": "/assignments/syslog-parameters#syslog-parameters-1",
+      "route_ok": true,
+      "claims": {
+        "name_column_present": true,
+        "value_unique_in_table": true,
+        "table_choice_unique": true,
+        "identity_supported": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/syslog-parameters",
+        "anchor": "syslog-parameters-1",
+        "page_sha256": "f7ce003b48b11ea3a06822c50b0cdd8207f62b4e9837ab0655f48aea56963731",
+        "anchor_scope": "div_depth",
+        "row": [
+          "0",
+          "kernel messages",
+          "RFC 5424"
+        ],
+        "value": 0,
+        "name": "kernel messages",
+        "table_rows": 25
+      },
+      "verdict": "ACCEPTED",
+      "identity": {
+        "text": "syslog Message Facilities",
+        "source": "section_heading",
+        "coverage": 1.0
+      },
+      "candidates": [
+        {
+          "name": "kernel messages",
+          "rows": 25,
+          "header": [
+            "Numerical Code",
+            "Facility",
+            "Reference"
+          ]
+        }
+      ],
+      "page_sha256": "f7ce003b48b11ea3a06822c50b0cdd8207f62b4e9837ab0655f48aea56963731",
+      "reason": null,
+      "judge": "PASS",
+      "judge_rederived": "kernel messages"
+    },
+    {
+      "set": "R24",
+      "registry": "syslog Message Facilities",
+      "value": 1,
+      "expected": "user-level messages",
+      "request": "I need the official IANA registry for facility numbers carried in syslog messages.",
+      "name_column": "Facility",
+      "routed": "/assignments/syslog-parameters#syslog-parameters-1",
+      "route_ok": true,
+      "claims": {
+        "name_column_present": true,
+        "value_unique_in_table": true,
+        "table_choice_unique": true,
+        "identity_supported": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/syslog-parameters",
+        "anchor": "syslog-parameters-1",
+        "page_sha256": "f7ce003b48b11ea3a06822c50b0cdd8207f62b4e9837ab0655f48aea56963731",
+        "anchor_scope": "div_depth",
+        "row": [
+          "1",
+          "user-level messages",
+          "RFC 5424"
+        ],
+        "value": 1,
+        "name": "user-level messages",
+        "table_rows": 25
+      },
+      "verdict": "ACCEPTED",
+      "identity": {
+        "text": "syslog Message Facilities",
+        "source": "section_heading",
+        "coverage": 1.0
+      },
+      "candidates": [
+        {
+          "name": "user-level messages",
+          "rows": 25,
+          "header": [
+            "Numerical Code",
+            "Facility",
+            "Reference"
+          ]
+        }
+      ],
+      "page_sha256": "f7ce003b48b11ea3a06822c50b0cdd8207f62b4e9837ab0655f48aea56963731",
+      "reason": null,
+      "judge": "PASS",
+      "judge_rederived": "user-level messages"
+    },
+    {
+      "set": "R24",
+      "registry": "syslog Message Facilities",
+      "value": 2,
+      "expected": "mail system",
+      "request": "I need the official IANA registry for facility numbers carried in syslog messages.",
+      "name_column": "Facility",
+      "routed": "/assignments/syslog-parameters#syslog-parameters-1",
+      "route_ok": true,
+      "claims": {
+        "name_column_present": true,
+        "value_unique_in_table": true,
+        "table_choice_unique": true,
+        "identity_supported": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/syslog-parameters",
+        "anchor": "syslog-parameters-1",
+        "page_sha256": "f7ce003b48b11ea3a06822c50b0cdd8207f62b4e9837ab0655f48aea56963731",
+        "anchor_scope": "div_depth",
+        "row": [
+          "2",
+          "mail system",
+          "RFC 5424"
+        ],
+        "value": 2,
+        "name": "mail system",
+        "table_rows": 25
+      },
+      "verdict": "ACCEPTED",
+      "identity": {
+        "text": "syslog Message Facilities",
+        "source": "section_heading",
+        "coverage": 1.0
+      },
+      "candidates": [
+        {
+          "name": "mail system",
+          "rows": 25,
+          "header": [
+            "Numerical Code",
+            "Facility",
+            "Reference"
+          ]
+        }
+      ],
+      "page_sha256": "f7ce003b48b11ea3a06822c50b0cdd8207f62b4e9837ab0655f48aea56963731",
+      "reason": null,
+      "judge": "PASS",
+      "judge_rederived": "mail system"
+    },
+    {
+      "set": "R24",
+      "registry": "Character Sets",
+      "value": 3,
+      "expected": "US-ASCII",
+      "request": "I need the official IANA registry for text encodings together with their MIB identifiers.",
+      "name_column": "Preferred MIME Name",
+      "routed": "/assignments/character-sets#character-sets-1",
+      "route_ok": true,
+      "claims": {
+        "name_column_present": true,
+        "value_unique_in_table": true,
+        "table_choice_unique": true,
+        "identity_supported": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/character-sets",
+        "anchor": "character-sets-1",
+        "page_sha256": "ecbd3f84bcf47fadc3be2f7aeed81d6c8fe32c37142b209ee9d7291333dab848",
+        "anchor_scope": "div_depth",
+        "row": [
+          "US-ASCII",
+          "US-ASCII",
+          "3",
+          "ANSI X3.4-1986",
+          "RFC 2046",
+          "iso-ir-6 ANSI_X3.4-1968 ANSI_X3.4-1986 ISO_646.irv:1991 ISO646-US US-ASCII us IBM367 cp367 csASCII",
+          ""
+        ],
+        "value": 3,
+        "name": "US-ASCII",
+        "table_rows": 259
+      },
+      "verdict": "ACCEPTED",
+      "identity": {
+        "text": "Character Sets",
+        "source": "section_heading",
+        "coverage": 1.0
+      },
+      "candidates": [
+        {
+          "name": "US-ASCII",
+          "rows": 259,
+          "header": [
+            "Preferred MIME Name",
+            "Name",
+            "MIBenum",
+            "Source",
+            "Reference"
+          ]
+        }
+      ],
+      "page_sha256": "ecbd3f84bcf47fadc3be2f7aeed81d6c8fe32c37142b209ee9d7291333dab848",
+      "reason": null,
+      "judge": "PASS",
+      "judge_rederived": "US-ASCII"
+    },
+    {
+      "set": "R24",
+      "registry": "Character Sets",
+      "value": 4,
+      "expected": "ISO-8859-1",
+      "request": "I need the official IANA registry for text encodings together with their MIB identifiers.",
+      "name_column": "Preferred MIME Name",
+      "routed": "/assignments/character-sets#character-sets-1",
+      "route_ok": true,
+      "claims": {
+        "name_column_present": true,
+        "value_unique_in_table": true,
+        "table_choice_unique": true,
+        "identity_supported": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/character-sets",
+        "anchor": "character-sets-1",
+        "page_sha256": "ecbd3f84bcf47fadc3be2f7aeed81d6c8fe32c37142b209ee9d7291333dab848",
+        "anchor_scope": "div_depth",
+        "row": [
+          "ISO-8859-1",
+          "ISO_8859-1:1987",
+          "4",
+          "ISO-IR: International Register of Escape Sequences Note: The current registration authority is IPSJ/ITSCJ, Japan.",
+          "RFC 1345; Keld Simonsen",
+          "iso-ir-100 ISO_8859-1 ISO-8859-1 latin1 l1 IBM819 CP819 csISOLatin1",
+          ""
+        ],
+        "value": 4,
+        "name": "ISO-8859-1",
+        "table_rows": 259
+      },
+      "verdict": "ACCEPTED",
+      "identity": {
+        "text": "Character Sets",
+        "source": "section_heading",
+        "coverage": 1.0
+      },
+      "candidates": [
+        {
+          "name": "ISO-8859-1",
+          "rows": 259,
+          "header": [
+            "Preferred MIME Name",
+            "Name",
+            "MIBenum",
+            "Source",
+            "Reference"
+          ]
+        }
+      ],
+      "page_sha256": "ecbd3f84bcf47fadc3be2f7aeed81d6c8fe32c37142b209ee9d7291333dab848",
+      "reason": null,
+      "judge": "PASS",
+      "judge_rederived": "ISO-8859-1"
+    },
+    {
+      "set": "R24",
+      "registry": "Character Sets",
+      "value": 5,
+      "expected": "ISO-8859-2",
+      "request": "I need the official IANA registry for text encodings together with their MIB identifiers.",
+      "name_column": "Preferred MIME Name",
+      "routed": "/assignments/character-sets#character-sets-1",
+      "route_ok": true,
+      "claims": {
+        "name_column_present": true,
+        "value_unique_in_table": true,
+        "table_choice_unique": true,
+        "identity_supported": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/character-sets",
+        "anchor": "character-sets-1",
+        "page_sha256": "ecbd3f84bcf47fadc3be2f7aeed81d6c8fe32c37142b209ee9d7291333dab848",
+        "anchor_scope": "div_depth",
+        "row": [
+          "ISO-8859-2",
+          "ISO_8859-2:1987",
+          "5",
+          "ISO-IR: International Register of Escape Sequences Note: The current registration authority is IPSJ/ITSCJ, Japan.",
+          "RFC 1345; Keld Simonsen",
+          "iso-ir-101 ISO_8859-2 ISO-8859-2 latin2 l2 csISOLatin2",
+          ""
+        ],
+        "value": 5,
+        "name": "ISO-8859-2",
+        "table_rows": 259
+      },
+      "verdict": "ACCEPTED",
+      "identity": {
+        "text": "Character Sets",
+        "source": "section_heading",
+        "coverage": 1.0
+      },
+      "candidates": [
+        {
+          "name": "ISO-8859-2",
+          "rows": 259,
+          "header": [
+            "Preferred MIME Name",
+            "Name",
+            "MIBenum",
+            "Source",
+            "Reference"
+          ]
+        }
+      ],
+      "page_sha256": "ecbd3f84bcf47fadc3be2f7aeed81d6c8fe32c37142b209ee9d7291333dab848",
+      "reason": null,
+      "judge": "PASS",
+      "judge_rederived": "ISO-8859-2"
+    },
+    {
+      "set": "R24",
+      "registry": "TLS ExtensionType Values",
+      "value": 0,
+      "expected": "server_name",
+      "request": "I need the official IANA registry for extension identifiers used in TLS hello messages.",
+      "name_column": "Extension Name",
+      "routed": "/assignments/tls-extensiontype-values#tls-extensiontype-values-1",
+      "route_ok": true,
+      "claims": {
+        "name_column_present": true,
+        "value_unique_in_table": true,
+        "table_choice_unique": true,
+        "identity_supported": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/tls-extensiontype-values",
+        "anchor": "tls-extensiontype-values-1",
+        "page_sha256": "3203a3701daa6d4af9ef0978dd240678b32c83cdf368cb661d172666c62a1d79",
+        "anchor_scope": "div_depth",
+        "row": [
+          "0",
+          "server_name",
+          "CH, EE, CR",
+          "N",
+          "Y",
+          "RFC 6066; RFC 9261",
+          ""
+        ],
+        "value": 0,
+        "name": "server_name",
+        "table_rows": 107
+      },
+      "verdict": "ACCEPTED",
+      "identity": {
+        "text": "TLS ExtensionType Values",
+        "source": "section_heading",
+        "coverage": 1.0
+      },
+      "candidates": [
+        {
+          "name": "server_name",
+          "rows": 107,
+          "header": [
+            "Value",
+            "Extension Name",
+            "TLS 1.3",
+            "DTLS-Only",
+            "Recommended"
+          ]
+        }
+      ],
+      "page_sha256": "3203a3701daa6d4af9ef0978dd240678b32c83cdf368cb661d172666c62a1d79",
+      "reason": null,
+      "judge": "PASS",
+      "judge_rederived": "server_name"
+    },
+    {
+      "set": "R24",
+      "registry": "TLS ExtensionType Values",
+      "value": 1,
+      "expected": "max_fragment_length",
+      "request": "I need the official IANA registry for extension identifiers used in TLS hello messages.",
+      "name_column": "Extension Name",
+      "routed": "/assignments/tls-extensiontype-values#tls-extensiontype-values-1",
+      "route_ok": true,
+      "claims": {
+        "name_column_present": true,
+        "value_unique_in_table": true,
+        "table_choice_unique": true,
+        "identity_supported": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/tls-extensiontype-values",
+        "anchor": "tls-extensiontype-values-1",
+        "page_sha256": "3203a3701daa6d4af9ef0978dd240678b32c83cdf368cb661d172666c62a1d79",
+        "anchor_scope": "div_depth",
+        "row": [
+          "1",
+          "max_fragment_length",
+          "CH, EE",
+          "N",
+          "N",
+          "RFC 6066; RFC 8449",
+          ""
+        ],
+        "value": 1,
+        "name": "max_fragment_length",
+        "table_rows": 107
+      },
+      "verdict": "ACCEPTED",
+      "identity": {
+        "text": "TLS ExtensionType Values",
+        "source": "section_heading",
+        "coverage": 1.0
+      },
+      "candidates": [
+        {
+          "name": "max_fragment_length",
+          "rows": 107,
+          "header": [
+            "Value",
+            "Extension Name",
+            "TLS 1.3",
+            "DTLS-Only",
+            "Recommended"
+          ]
+        }
+      ],
+      "page_sha256": "3203a3701daa6d4af9ef0978dd240678b32c83cdf368cb661d172666c62a1d79",
+      "reason": null,
+      "judge": "PASS",
+      "judge_rederived": "max_fragment_length"
+    },
+    {
+      "set": "R24",
+      "registry": "TLS ExtensionType Values",
+      "value": 2,
+      "expected": "client_certificate_url",
+      "request": "I need the official IANA registry for extension identifiers used in TLS hello messages.",
+      "name_column": "Extension Name",
+      "routed": "/assignments/tls-extensiontype-values#tls-extensiontype-values-1",
+      "route_ok": true,
+      "claims": {
+        "name_column_present": true,
+        "value_unique_in_table": true,
+        "table_choice_unique": true,
+        "identity_supported": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/tls-extensiontype-values",
+        "anchor": "tls-extensiontype-values-1",
+        "page_sha256": "3203a3701daa6d4af9ef0978dd240678b32c83cdf368cb661d172666c62a1d79",
+        "anchor_scope": "div_depth",
+        "row": [
+          "2",
+          "client_certificate_url",
+          "-",
+          "N",
+          "Y",
+          "RFC 6066",
+          ""
+        ],
+        "value": 2,
+        "name": "client_certificate_url",
+        "table_rows": 107
+      },
+      "verdict": "ACCEPTED",
+      "identity": {
+        "text": "TLS ExtensionType Values",
+        "source": "section_heading",
+        "coverage": 1.0
+      },
+      "candidates": [
+        {
+          "name": "client_certificate_url",
+          "rows": 107,
+          "header": [
+            "Value",
+            "Extension Name",
+            "TLS 1.3",
+            "DTLS-Only",
+            "Recommended"
+          ]
+        }
+      ],
+      "page_sha256": "3203a3701daa6d4af9ef0978dd240678b32c83cdf368cb661d172666c62a1d79",
+      "reason": null,
+      "judge": "PASS",
+      "judge_rederived": "client_certificate_url"
+    },
+    {
+      "set": "R24",
+      "registry": "Service Name and Transport Protocol Port Number Registry",
+      "value": 46,
+      "expected": "mpm-snd",
+      "request": "I need the official IANA registry for which port numbers are assigned to which network services.",
+      "name_column": "Service Name",
+      "routed": "/assignments/service-names-port-numbers",
+      "route_ok": true,
+      "claims": {
+        "name_column_present": true,
+        "value_unique_in_table": true,
+        "table_choice_unique": true,
+        "identity_supported": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/service-names-port-numbers",
+        "anchor": null,
+        "page_sha256": "419fb7c67a72ad177731124a78631ba18ea8fd52a57930b734c4fce2754f5096",
+        "anchor_scope": "div_depth",
+        "row": [
+          "mpm-snd",
+          "46",
+          "tcp",
+          "MPM [default send]",
+          "Jon Postel",
+          "Jon Postel",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "value": 46,
+        "name": "mpm-snd",
+        "table_rows": 101
+      },
+      "verdict": "ACCEPTED",
+      "identity": {
+        "text": "Service Name and Transport Protocol Port Number Registry",
+        "source": "page_title",
+        "coverage": 1.0
+      },
+      "candidates": [
+        {
+          "name": "mpm-snd",
+          "rows": 101,
+          "header": [
+            "Service Name",
+            "Port Number",
+            "Transport Protocol",
+            "Description",
+            "Assignee"
+          ]
+        }
+      ],
+      "page_sha256": "419fb7c67a72ad177731124a78631ba18ea8fd52a57930b734c4fce2754f5096",
+      "reason": null,
+      "judge": "PASS",
+      "judge_rederived": "mpm-snd"
+    },
+    {
+      "set": "R25",
+      "registry": "Power State Sets",
+      "value": 0,
+      "expected": "Reserved",
+      "request": "I need the official IANA registry listing system power states together with their numeric values.",
+      "name_column": "Name",
+      "routed": "/assignments/power-state-sets",
+      "route_ok": true,
+      "claims": {
+        "name_column_present": true,
+        "value_unique_in_table": false,
+        "table_choice_unique": false,
+        "identity_supported": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/power-state-sets",
+        "anchor": null,
+        "page_sha256": "be4ce0990c7236b352d5f47c49b432ba25d9ad9f04c9fa168ff3c6a83f5fbfb9",
+        "anchor_scope": "div_depth",
+        "row": [
+          "0",
+          "off",
+          "IEEE1621"
+        ],
+        "value": 0,
+        "name": "off",
+        "table_rows": 5
+      },
+      "verdict": "DISPUTED",
+      "identity": {
+        "text": "Power State Sets",
+        "source": "page_title",
+        "coverage": 1.0
+      },
+      "candidates": [
+        {
+          "name": "off",
+          "rows": 5,
+          "header": [
+            "Value",
+            "Name",
+            "Reference"
+          ]
+        },
+        {
+          "name": "Reserved",
+          "rows": 19,
+          "header": [
+            "Value",
+            "Name",
+            "ACPI",
+            "Reference"
+          ]
+        },
+        {
+          "name": "mechoff",
+          "rows": 14,
+          "header": [
+            "Value",
+            "Name",
+            "Description",
+            "Reference"
+          ]
+        }
+      ],
+      "page_sha256": "be4ce0990c7236b352d5f47c49b432ba25d9ad9f04c9fa168ff3c6a83f5fbfb9",
+      "reason": "ambiguous across tables: Reserved | mechoff | off",
+      "judge": "SKIPPED"
+    },
+    {
+      "set": "R25",
+      "registry": "Power State Sets",
+      "value": 1,
+      "expected": "Reserved",
+      "request": "I need the official IANA registry listing system power states together with their numeric values.",
+      "name_column": "Name",
+      "routed": "/assignments/power-state-sets",
+      "route_ok": true,
+      "claims": {
+        "name_column_present": true,
+        "value_unique_in_table": false,
+        "table_choice_unique": false,
+        "identity_supported": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/power-state-sets",
+        "anchor": null,
+        "page_sha256": "be4ce0990c7236b352d5f47c49b432ba25d9ad9f04c9fa168ff3c6a83f5fbfb9",
+        "anchor_scope": "div_depth",
+        "row": [
+          "1",
+          "sleep",
+          "IEEE1621"
+        ],
+        "value": 1,
+        "name": "sleep",
+        "table_rows": 5
+      },
+      "verdict": "DISPUTED",
+      "identity": {
+        "text": "Power State Sets",
+        "source": "page_title",
+        "coverage": 1.0
+      },
+      "candidates": [
+        {
+          "name": "sleep",
+          "rows": 5,
+          "header": [
+            "Value",
+            "Name",
+            "Reference"
+          ]
+        },
+        {
+          "name": "Reserved",
+          "rows": 19,
+          "header": [
+            "Value",
+            "Name",
+            "ACPI",
+            "Reference"
+          ]
+        },
+        {
+          "name": "softoff",
+          "rows": 14,
+          "header": [
+            "Value",
+            "Name",
+            "Description",
+            "Reference"
+          ]
+        }
+      ],
+      "page_sha256": "be4ce0990c7236b352d5f47c49b432ba25d9ad9f04c9fa168ff3c6a83f5fbfb9",
+      "reason": "ambiguous across tables: Reserved | sleep | softoff",
+      "judge": "SKIPPED"
+    },
+    {
+      "set": "R25",
+      "registry": "Power State Sets",
+      "value": 2,
+      "expected": "ON",
+      "request": "I need the official IANA registry listing system power states together with their numeric values.",
+      "name_column": "Name",
+      "routed": "/assignments/power-state-sets",
+      "route_ok": true,
+      "claims": {
+        "name_column_present": true,
+        "value_unique_in_table": false,
+        "table_choice_unique": false,
+        "identity_supported": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/power-state-sets",
+        "anchor": null,
+        "page_sha256": "be4ce0990c7236b352d5f47c49b432ba25d9ad9f04c9fa168ff3c6a83f5fbfb9",
+        "anchor_scope": "div_depth",
+        "row": [
+          "2",
+          "on",
+          "IEEE1621"
+        ],
+        "value": 2,
+        "name": "on",
+        "table_rows": 5
+      },
+      "verdict": "DISPUTED",
+      "identity": {
+        "text": "Power State Sets",
+        "source": "page_title",
+        "coverage": 1.0
+      },
+      "candidates": [
+        {
+          "name": "on",
+          "rows": 5,
+          "header": [
+            "Value",
+            "Name",
+            "Reference"
+          ]
+        },
+        {
+          "name": "ON",
+          "rows": 19,
+          "header": [
+            "Value",
+            "Name",
+            "ACPI",
+            "Reference"
+          ]
+        },
+        {
+          "name": "hibernate",
+          "rows": 14,
+          "header": [
+            "Value",
+            "Name",
+            "Description",
+            "Reference"
+          ]
+        }
+      ],
+      "page_sha256": "be4ce0990c7236b352d5f47c49b432ba25d9ad9f04c9fa168ff3c6a83f5fbfb9",
+      "reason": "ambiguous across tables: ON | hibernate | on",
+      "judge": "SKIPPED"
+    },
+    {
+      "set": "R25",
+      "registry": "Address Family Numbers",
+      "value": 0,
+      "expected": "Reserved",
+      "request": "I need the official IANA registry of numbers that identify address families used by network sockets.",
+      "name_column": "Description",
+      "routed": "/assignments/address-family-numbers#address-family-numbers-2",
+      "route_ok": true,
+      "claims": {
+        "name_column_present": true,
+        "value_unique_in_table": true,
+        "table_choice_unique": true,
+        "identity_supported": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/address-family-numbers",
+        "anchor": "address-family-numbers-2",
+        "page_sha256": "b6520044d3a6bf703a99b975a7e0aae5361bac0a89e12d218b8ebfa6ebea2a0f",
+        "anchor_scope": "div_depth",
+        "row": [
+          "0",
+          "Reserved",
+          "",
+          ""
+        ],
+        "value": 0,
+        "name": "Reserved",
+        "table_rows": 52
+      },
+      "verdict": "ACCEPTED",
+      "identity": {
+        "text": "Address Family Numbers",
+        "source": "section_heading",
+        "coverage": 1.0
+      },
+      "candidates": [
+        {
+          "name": "Reserved",
+          "rows": 52,
+          "header": [
+            "Number",
+            "Description",
+            "Reference",
+            "Registration Date"
+          ]
+        }
+      ],
+      "page_sha256": "b6520044d3a6bf703a99b975a7e0aae5361bac0a89e12d218b8ebfa6ebea2a0f",
+      "reason": null,
+      "judge": "PASS",
+      "judge_rederived": "Reserved"
+    },
+    {
+      "set": "R25",
+      "registry": "Address Family Numbers",
+      "value": 1,
+      "expected": "IP (IP version 4)",
+      "request": "I need the official IANA registry of numbers that identify address families used by network sockets.",
+      "name_column": "Description",
+      "routed": "/assignments/address-family-numbers#address-family-numbers-2",
+      "route_ok": true,
+      "claims": {
+        "name_column_present": true,
+        "value_unique_in_table": true,
+        "table_choice_unique": true,
+        "identity_supported": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/address-family-numbers",
+        "anchor": "address-family-numbers-2",
+        "page_sha256": "b6520044d3a6bf703a99b975a7e0aae5361bac0a89e12d218b8ebfa6ebea2a0f",
+        "anchor_scope": "div_depth",
+        "row": [
+          "1",
+          "IP (IP version 4)",
+          "",
+          ""
+        ],
+        "value": 1,
+        "name": "IP (IP version 4)",
+        "table_rows": 52
+      },
+      "verdict": "ACCEPTED",
+      "identity": {
+        "text": "Address Family Numbers",
+        "source": "section_heading",
+        "coverage": 1.0
+      },
+      "candidates": [
+        {
+          "name": "IP (IP version 4)",
+          "rows": 52,
+          "header": [
+            "Number",
+            "Description",
+            "Reference",
+            "Registration Date"
+          ]
+        }
+      ],
+      "page_sha256": "b6520044d3a6bf703a99b975a7e0aae5361bac0a89e12d218b8ebfa6ebea2a0f",
+      "reason": null,
+      "judge": "PASS",
+      "judge_rederived": "IP (IP version 4)"
+    },
+    {
+      "set": "R25",
+      "registry": "Address Family Numbers",
+      "value": 2,
+      "expected": "IP6 (IP version 6)",
+      "request": "I need the official IANA registry of numbers that identify address families used by network sockets.",
+      "name_column": "Description",
+      "routed": "/assignments/address-family-numbers#address-family-numbers-2",
+      "route_ok": true,
+      "claims": {
+        "name_column_present": true,
+        "value_unique_in_table": true,
+        "table_choice_unique": true,
+        "identity_supported": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/address-family-numbers",
+        "anchor": "address-family-numbers-2",
+        "page_sha256": "b6520044d3a6bf703a99b975a7e0aae5361bac0a89e12d218b8ebfa6ebea2a0f",
+        "anchor_scope": "div_depth",
+        "row": [
+          "2",
+          "IP6 (IP version 6)",
+          "",
+          ""
+        ],
+        "value": 2,
+        "name": "IP6 (IP version 6)",
+        "table_rows": 52
+      },
+      "verdict": "ACCEPTED",
+      "identity": {
+        "text": "Address Family Numbers",
+        "source": "section_heading",
+        "coverage": 1.0
+      },
+      "candidates": [
+        {
+          "name": "IP6 (IP version 6)",
+          "rows": 52,
+          "header": [
+            "Number",
+            "Description",
+            "Reference",
+            "Registration Date"
+          ]
+        }
+      ],
+      "page_sha256": "b6520044d3a6bf703a99b975a7e0aae5361bac0a89e12d218b8ebfa6ebea2a0f",
+      "reason": null,
+      "judge": "PASS",
+      "judge_rederived": "IP6 (IP version 6)"
+    },
+    {
+      "set": "R25",
+      "registry": "TLS Alerts",
+      "value": 0,
+      "expected": "close_notify",
+      "request": "I need the official IANA registry of alert codes that a TLS implementation can send.",
+      "name_column": "Description",
+      "routed": "/assignments/tls-parameters#tls-parameters-6",
+      "route_ok": true,
+      "claims": {
+        "name_column_present": true,
+        "value_unique_in_table": true,
+        "table_choice_unique": true,
+        "identity_supported": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/tls-parameters",
+        "anchor": "tls-parameters-6",
+        "page_sha256": "34313ef674e716dcc3510004f6a1327e050bd0d1d6140767c354a62545b70e84",
+        "anchor_scope": "div_depth",
+        "row": [
+          "0",
+          "close_notify",
+          "Y",
+          "RFC 9846; RFC Errata 7303",
+          ""
+        ],
+        "value": 0,
+        "name": "close_notify",
+        "table_rows": 51
+      },
+      "verdict": "ACCEPTED",
+      "identity": {
+        "text": "TLS Alerts",
+        "source": "section_heading",
+        "coverage": 1.0
+      },
+      "candidates": [
+        {
+          "name": "close_notify",
+          "rows": 51,
+          "header": [
+            "Value",
+            "Description",
+            "DTLS-OK",
+            "Reference",
+            "Comment"
+          ]
+        }
+      ],
+      "page_sha256": "34313ef674e716dcc3510004f6a1327e050bd0d1d6140767c354a62545b70e84",
+      "reason": null,
+      "judge": "PASS",
+      "judge_rederived": "close_notify"
+    },
+    {
+      "set": "R25",
+      "registry": "TLS Alerts",
+      "value": 10,
+      "expected": "unexpected_message",
+      "request": "I need the official IANA registry of alert codes that a TLS implementation can send.",
+      "name_column": "Description",
+      "routed": "/assignments/tls-parameters#tls-parameters-6",
+      "route_ok": true,
+      "claims": {
+        "name_column_present": true,
+        "value_unique_in_table": true,
+        "table_choice_unique": true,
+        "identity_supported": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/tls-parameters",
+        "anchor": "tls-parameters-6",
+        "page_sha256": "34313ef674e716dcc3510004f6a1327e050bd0d1d6140767c354a62545b70e84",
+        "anchor_scope": "div_depth",
+        "row": [
+          "10",
+          "unexpected_message",
+          "Y",
+          "RFC 9846",
+          ""
+        ],
+        "value": 10,
+        "name": "unexpected_message",
+        "table_rows": 51
+      },
+      "verdict": "ACCEPTED",
+      "identity": {
+        "text": "TLS Alerts",
+        "source": "section_heading",
+        "coverage": 1.0
+      },
+      "candidates": [
+        {
+          "name": "unexpected_message",
+          "rows": 51,
+          "header": [
+            "Value",
+            "Description",
+            "DTLS-OK",
+            "Reference",
+            "Comment"
+          ]
+        }
+      ],
+      "page_sha256": "34313ef674e716dcc3510004f6a1327e050bd0d1d6140767c354a62545b70e84",
+      "reason": null,
+      "judge": "PASS",
+      "judge_rederived": "unexpected_message"
+    },
+    {
+      "set": "R25",
+      "registry": "TLS Alerts",
+      "value": 20,
+      "expected": "bad_record_mac",
+      "request": "I need the official IANA registry of alert codes that a TLS implementation can send.",
+      "name_column": "Description",
+      "routed": "/assignments/tls-parameters#tls-parameters-6",
+      "route_ok": true,
+      "claims": {
+        "name_column_present": true,
+        "value_unique_in_table": true,
+        "table_choice_unique": true,
+        "identity_supported": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/tls-parameters",
+        "anchor": "tls-parameters-6",
+        "page_sha256": "34313ef674e716dcc3510004f6a1327e050bd0d1d6140767c354a62545b70e84",
+        "anchor_scope": "div_depth",
+        "row": [
+          "20",
+          "bad_record_mac",
+          "Y",
+          "RFC 9846",
+          ""
+        ],
+        "value": 20,
+        "name": "bad_record_mac",
+        "table_rows": 51
+      },
+      "verdict": "ACCEPTED",
+      "identity": {
+        "text": "TLS Alerts",
+        "source": "section_heading",
+        "coverage": 1.0
+      },
+      "candidates": [
+        {
+          "name": "bad_record_mac",
+          "rows": 51,
+          "header": [
+            "Value",
+            "Description",
+            "DTLS-OK",
+            "Reference",
+            "Comment"
+          ]
+        }
+      ],
+      "page_sha256": "34313ef674e716dcc3510004f6a1327e050bd0d1d6140767c354a62545b70e84",
+      "reason": null,
+      "judge": "PASS",
+      "judge_rederived": "bad_record_mac"
+    },
+    {
+      "set": "R25",
+      "registry": "RADIUS Attribute Types",
+      "value": 1,
+      "expected": "User-Name",
+      "request": "I need the official IANA registry of attribute type numbers carried in RADIUS authentication packets.",
+      "name_column": "Description",
+      "routed": "/assignments/radius-types#radius-types-2",
+      "route_ok": true,
+      "claims": {
+        "name_column_present": true,
+        "value_unique_in_table": true,
+        "table_choice_unique": true,
+        "identity_supported": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/radius-types",
+        "anchor": "radius-types-2",
+        "page_sha256": "61d63978e28738af62a373becca37ac413501d06b5c77f0dbf33be3b024a6ef5",
+        "anchor_scope": "div_depth",
+        "row": [
+          "1",
+          "User-Name",
+          "text",
+          "RFC 2865"
+        ],
+        "value": 1,
+        "name": "User-Name",
+        "table_rows": 241
+      },
+      "verdict": "ACCEPTED",
+      "identity": {
+        "text": "RADIUS Attribute Types",
+        "source": "section_heading",
+        "coverage": 1.0
+      },
+      "candidates": [
+        {
+          "name": "User-Name",
+          "rows": 241,
+          "header": [
+            "Value",
+            "Description",
+            "Data Type",
+            "Reference"
+          ]
+        }
+      ],
+      "page_sha256": "61d63978e28738af62a373becca37ac413501d06b5c77f0dbf33be3b024a6ef5",
+      "reason": null,
+      "judge": "PASS",
+      "judge_rederived": "User-Name"
+    },
+    {
+      "set": "R25",
+      "registry": "RADIUS Attribute Types",
+      "value": 2,
+      "expected": "User-Password",
+      "request": "I need the official IANA registry of attribute type numbers carried in RADIUS authentication packets.",
+      "name_column": "Description",
+      "routed": "/assignments/radius-types#radius-types-2",
+      "route_ok": true,
+      "claims": {
+        "name_column_present": true,
+        "value_unique_in_table": true,
+        "table_choice_unique": true,
+        "identity_supported": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/radius-types",
+        "anchor": "radius-types-2",
+        "page_sha256": "61d63978e28738af62a373becca37ac413501d06b5c77f0dbf33be3b024a6ef5",
+        "anchor_scope": "div_depth",
+        "row": [
+          "2",
+          "User-Password",
+          "string",
+          "RFC 2865"
+        ],
+        "value": 2,
+        "name": "User-Password",
+        "table_rows": 241
+      },
+      "verdict": "ACCEPTED",
+      "identity": {
+        "text": "RADIUS Attribute Types",
+        "source": "section_heading",
+        "coverage": 1.0
+      },
+      "candidates": [
+        {
+          "name": "User-Password",
+          "rows": 241,
+          "header": [
+            "Value",
+            "Description",
+            "Data Type",
+            "Reference"
+          ]
+        }
+      ],
+      "page_sha256": "61d63978e28738af62a373becca37ac413501d06b5c77f0dbf33be3b024a6ef5",
+      "reason": null,
+      "judge": "PASS",
+      "judge_rederived": "User-Password"
+    },
+    {
+      "set": "R25",
+      "registry": "RADIUS Attribute Types",
+      "value": 3,
+      "expected": "CHAP-Password",
+      "request": "I need the official IANA registry of attribute type numbers carried in RADIUS authentication packets.",
+      "name_column": "Description",
+      "routed": "/assignments/radius-types#radius-types-2",
+      "route_ok": true,
+      "claims": {
+        "name_column_present": true,
+        "value_unique_in_table": true,
+        "table_choice_unique": true,
+        "identity_supported": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/radius-types",
+        "anchor": "radius-types-2",
+        "page_sha256": "61d63978e28738af62a373becca37ac413501d06b5c77f0dbf33be3b024a6ef5",
+        "anchor_scope": "div_depth",
+        "row": [
+          "3",
+          "CHAP-Password",
+          "string",
+          "RFC 2865"
+        ],
+        "value": 3,
+        "name": "CHAP-Password",
+        "table_rows": 241
+      },
+      "verdict": "ACCEPTED",
+      "identity": {
+        "text": "RADIUS Attribute Types",
+        "source": "section_heading",
+        "coverage": 1.0
+      },
+      "candidates": [
+        {
+          "name": "CHAP-Password",
+          "rows": 241,
+          "header": [
+            "Value",
+            "Description",
+            "Data Type",
+            "Reference"
+          ]
+        }
+      ],
+      "page_sha256": "61d63978e28738af62a373becca37ac413501d06b5c77f0dbf33be3b024a6ef5",
+      "reason": null,
+      "judge": "PASS",
+      "judge_rederived": "CHAP-Password"
+    },
+    {
+      "set": "R25",
+      "registry": "BOOTP Vendor Extensions and DHCP Options",
+      "value": 0,
+      "expected": "Pad",
+      "request": "I need the official IANA registry of option tags used in BOOTP and DHCP configuration messages.",
+      "name_column": "Name",
+      "routed": "/assignments/bootp-dhcp-parameters#options",
+      "route_ok": true,
+      "claims": {
+        "name_column_present": true,
+        "value_unique_in_table": true,
+        "table_choice_unique": true,
+        "identity_supported": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/bootp-dhcp-parameters",
+        "anchor": "options",
+        "page_sha256": "85c7759fb1d6cbbd2f6bfd700adc22dbbc5cb149633ac2b994369b1769c5695e",
+        "anchor_scope": "div_depth",
+        "row": [
+          "0",
+          "Pad",
+          "0",
+          "None",
+          "RFC 2132"
+        ],
+        "value": 0,
+        "name": "Pad",
+        "table_rows": 191
+      },
+      "verdict": "ACCEPTED",
+      "identity": {
+        "text": "BOOTP Vendor Extensions and DHCP Options",
+        "source": "section_heading",
+        "coverage": 1.0
+      },
+      "candidates": [
+        {
+          "name": "Pad",
+          "rows": 191,
+          "header": [
+            "Tag",
+            "Name",
+            "Data Length",
+            "Meaning",
+            "Reference"
+          ]
+        }
+      ],
+      "page_sha256": "85c7759fb1d6cbbd2f6bfd700adc22dbbc5cb149633ac2b994369b1769c5695e",
+      "reason": null,
+      "judge": "PASS",
+      "judge_rederived": "Pad"
+    },
+    {
+      "set": "R25",
+      "registry": "BOOTP Vendor Extensions and DHCP Options",
+      "value": 1,
+      "expected": "Subnet Mask",
+      "request": "I need the official IANA registry of option tags used in BOOTP and DHCP configuration messages.",
+      "name_column": "Name",
+      "routed": "/assignments/bootp-dhcp-parameters#options",
+      "route_ok": true,
+      "claims": {
+        "name_column_present": true,
+        "value_unique_in_table": true,
+        "table_choice_unique": true,
+        "identity_supported": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/bootp-dhcp-parameters",
+        "anchor": "options",
+        "page_sha256": "85c7759fb1d6cbbd2f6bfd700adc22dbbc5cb149633ac2b994369b1769c5695e",
+        "anchor_scope": "div_depth",
+        "row": [
+          "1",
+          "Subnet Mask",
+          "4",
+          "Subnet Mask Value",
+          "RFC 2132"
+        ],
+        "value": 1,
+        "name": "Subnet Mask",
+        "table_rows": 191
+      },
+      "verdict": "ACCEPTED",
+      "identity": {
+        "text": "BOOTP Vendor Extensions and DHCP Options",
+        "source": "section_heading",
+        "coverage": 1.0
+      },
+      "candidates": [
+        {
+          "name": "Subnet Mask",
+          "rows": 191,
+          "header": [
+            "Tag",
+            "Name",
+            "Data Length",
+            "Meaning",
+            "Reference"
+          ]
+        }
+      ],
+      "page_sha256": "85c7759fb1d6cbbd2f6bfd700adc22dbbc5cb149633ac2b994369b1769c5695e",
+      "reason": null,
+      "judge": "PASS",
+      "judge_rederived": "Subnet Mask"
+    },
+    {
+      "set": "R25",
+      "registry": "BOOTP Vendor Extensions and DHCP Options",
+      "value": 2,
+      "expected": "Time Offset",
+      "request": "I need the official IANA registry of option tags used in BOOTP and DHCP configuration messages.",
+      "name_column": "Name",
+      "routed": "/assignments/bootp-dhcp-parameters#options",
+      "route_ok": true,
+      "claims": {
+        "name_column_present": true,
+        "value_unique_in_table": true,
+        "table_choice_unique": true,
+        "identity_supported": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/bootp-dhcp-parameters",
+        "anchor": "options",
+        "page_sha256": "85c7759fb1d6cbbd2f6bfd700adc22dbbc5cb149633ac2b994369b1769c5695e",
+        "anchor_scope": "div_depth",
+        "row": [
+          "2",
+          "Time Offset",
+          "4",
+          "Time Offset in Seconds from UTC (note: deprecated by 100 and 101)",
+          "RFC 2132"
+        ],
+        "value": 2,
+        "name": "Time Offset",
+        "table_rows": 191
+      },
+      "verdict": "ACCEPTED",
+      "identity": {
+        "text": "BOOTP Vendor Extensions and DHCP Options",
+        "source": "section_heading",
+        "coverage": 1.0
+      },
+      "candidates": [
+        {
+          "name": "Time Offset",
+          "rows": 191,
+          "header": [
+            "Tag",
+            "Name",
+            "Data Length",
+            "Meaning",
+            "Reference"
+          ]
+        }
+      ],
+      "page_sha256": "85c7759fb1d6cbbd2f6bfd700adc22dbbc5cb149633ac2b994369b1769c5695e",
+      "reason": null,
+      "judge": "PASS",
+      "judge_rederived": "Time Offset"
+    }
+  ],
+  "elapsed_ms": 207,
+  "changes_vs_R26": [
+    "div-depth section boundary",
+    "table_choice_unique claim",
+    "DISPUTED verdict instead of silent acceptance"
+  ],
+  "limits": [
+    "Same tasks and author; second-implementation check is a separate script.",
+    "No promotion: contract quality is not research quality."
+  ]
+}

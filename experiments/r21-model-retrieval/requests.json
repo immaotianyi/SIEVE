@@ -1,0 +1,167 @@
+{
+  "id": "R21-REQUESTS-01",
+  "note": "request text only; targets withheld from the model",
+  "n": 40,
+  "requests": [
+    {
+      "id": "V-HTTP Status Codes",
+      "request": "Where does IANA register the HTTP Status Codes?"
+    },
+    {
+      "id": "P-HTTP Status Codes",
+      "request": "I need the official IANA registry for numeric codes returned by web servers together with their reason phrases."
+    },
+    {
+      "id": "V-DNS RCODEs",
+      "request": "Where does IANA register the DNS RCODEs?"
+    },
+    {
+      "id": "P-DNS RCODEs",
+      "request": "I need the official IANA registry for error and status results returned in DNS responses."
+    },
+    {
+      "id": "V-DNS CLASSes",
+      "request": "Where does IANA register the DNS CLASSes?"
+    },
+    {
+      "id": "P-DNS CLASSes",
+      "request": "I need the official IANA registry for the class field values carried in DNS resource records."
+    },
+    {
+      "id": "V-Resource Record (R",
+      "request": "Where does IANA register the Resource Record (RR) TYPEs?"
+    },
+    {
+      "id": "P-Resource Record (R",
+      "request": "I need the official IANA registry for record types such as address records or mail exchange records."
+    },
+    {
+      "id": "V-DNS OpCodes",
+      "request": "Where does IANA register the DNS OpCodes?"
+    },
+    {
+      "id": "P-DNS OpCodes",
+      "request": "I need the official IANA registry for the operation codes carried in DNS message headers."
+    },
+    {
+      "id": "V-Extended DNS Error",
+      "request": "Where does IANA register the Extended DNS Error Codes?"
+    },
+    {
+      "id": "P-Extended DNS Error",
+      "request": "I need the official IANA registry for extended error information attached to DNS responses."
+    },
+    {
+      "id": "V-DNS EDNS0 Option C",
+      "request": "Where does IANA register the DNS EDNS0 Option Codes (OPT)?"
+    },
+    {
+      "id": "P-DNS EDNS0 Option C",
+      "request": "I need the official IANA registry for optional pseudo record codes carried in DNS queries."
+    },
+    {
+      "id": "V-Character Sets",
+      "request": "Where does IANA register the Character Sets?"
+    },
+    {
+      "id": "P-Character Sets",
+      "request": "I need the official IANA registry for text encodings together with their MIB identifiers."
+    },
+    {
+      "id": "V-Media Types",
+      "request": "Where does IANA register the Media Types?"
+    },
+    {
+      "id": "P-Media Types",
+      "request": "I need the official IANA registry for file content types used on the web."
+    },
+    {
+      "id": "V-Service Name and T",
+      "request": "Where does IANA register the Service Name and Transport Protocol Port Number Registry?"
+    },
+    {
+      "id": "P-Service Name and T",
+      "request": "I need the official IANA registry for which port numbers are assigned to which network services."
+    },
+    {
+      "id": "V-TLS Cipher Suites",
+      "request": "Where does IANA register the TLS Cipher Suites?"
+    },
+    {
+      "id": "P-TLS Cipher Suites",
+      "request": "I need the official IANA registry for encryption suites negotiated during a TLS handshake."
+    },
+    {
+      "id": "V-TLS ExtensionType ",
+      "request": "Where does IANA register the TLS ExtensionType Values?"
+    },
+    {
+      "id": "P-TLS ExtensionType ",
+      "request": "I need the official IANA registry for extension identifiers used in TLS hello messages."
+    },
+    {
+      "id": "V-TLS SignatureSchem",
+      "request": "Where does IANA register the TLS SignatureScheme?"
+    },
+    {
+      "id": "P-TLS SignatureSchem",
+      "request": "I need the official IANA registry for signature algorithm identifiers used by TLS."
+    },
+    {
+      "id": "V-HTTP Method Regist",
+      "request": "Where does IANA register the HTTP Method Registry?"
+    },
+    {
+      "id": "P-HTTP Method Regist",
+      "request": "I need the official IANA registry for verbs such as GET and POST used in HTTP requests."
+    },
+    {
+      "id": "V-syslog Message Fac",
+      "request": "Where does IANA register the syslog Message Facilities?"
+    },
+    {
+      "id": "P-syslog Message Fac",
+      "request": "I need the official IANA registry for facility numbers carried in syslog messages."
+    },
+    {
+      "id": "V-syslog Message Sev",
+      "request": "Where does IANA register the syslog Message Severities?"
+    },
+    {
+      "id": "P-syslog Message Sev",
+      "request": "I need the official IANA registry for severity levels carried in syslog messages."
+    },
+    {
+      "id": "V-syslog Version Val",
+      "request": "Where does IANA register the syslog Version Values?"
+    },
+    {
+      "id": "P-syslog Version Val",
+      "request": "I need the official IANA registry for version numbers used in syslog protocol headers."
+    },
+    {
+      "id": "V-TLSA Certificate U",
+      "request": "Where does IANA register the TLSA Certificate Usages?"
+    },
+    {
+      "id": "P-TLSA Certificate U",
+      "request": "I need the official IANA registry for association usage values for TLSA certificate records."
+    },
+    {
+      "id": "V-HTTP Alt-Svc Param",
+      "request": "Where does IANA register the HTTP Alt-Svc Parameter Registry?"
+    },
+    {
+      "id": "P-HTTP Alt-Svc Param",
+      "request": "I need the official IANA registry for parameters used with alternative service response headers."
+    },
+    {
+      "id": "V-BRSKI Well-Known U",
+      "request": "Where does IANA register the BRSKI Well-Known URIs?"
+    },
+    {
+      "id": "P-BRSKI Well-Known U",
+      "request": "I need the official IANA registry for well known URI paths defined for BRSKI bootstrapping."
+    }
+  ]
+}

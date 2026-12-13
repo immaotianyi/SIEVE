@@ -1,0 +1,319 @@
+{
+  "id": "R26B-INDEPENDENT-REDERIVATION-01",
+  "n": 28,
+  "agree": 22,
+  "disagree": [
+    {
+      "set": "R25",
+      "registry": "Power State Sets",
+      "value": 0,
+      "expected": "Reserved",
+      "rederived": null,
+      "why": "ambiguous across tables: Reserved | mechoff | off",
+      "agree": false
+    },
+    {
+      "set": "R25",
+      "registry": "Power State Sets",
+      "value": 1,
+      "expected": "Reserved",
+      "rederived": null,
+      "why": "ambiguous across tables: Reserved | sleep | softoff",
+      "agree": false
+    },
+    {
+      "set": "R25",
+      "registry": "Power State Sets",
+      "value": 2,
+      "expected": "ON",
+      "rederived": null,
+      "why": "ambiguous across tables: ON | hibernate | on",
+      "agree": false
+    },
+    {
+      "set": "R25",
+      "registry": "BOOTP Vendor Extensions and DHCP Options",
+      "value": 0,
+      "expected": "Pad",
+      "rederived": null,
+      "why": "ambiguous across tables: End | Pad | Rapid Commit",
+      "agree": false
+    },
+    {
+      "set": "R25",
+      "registry": "BOOTP Vendor Extensions and DHCP Options",
+      "value": 1,
+      "expected": "Subnet Mask",
+      "rederived": null,
+      "why": "ambiguous across tables: DHCP Msg Type | Default IP TTL | Default TCP TTL | Ethernet | FORCERENEW_NONCE_CAPABLE | Forward On/Off | Keepalive Data | MTU Subnet | Mask Discovery | Mask Supplier | NETBIOS Node Type | Overload | Router Discovery | SrcRte On/Off | Subnet Mask | Trailers | data-source | dhcp-state",
+      "agree": false
+    },
+    {
+      "set": "R25",
+      "registry": "BOOTP Vendor Extensions and DHCP Options",
+      "value": 2,
+      "expected": "Time Offset",
+      "rederived": null,
+      "why": "ambiguous across tables: Boot File Size | DHCP Max Msg Size | MTU Interface | Max DG Assembly | Time Offset",
+      "agree": false
+    }
+  ],
+  "method": "regex <tr>/<td> scanner, no shared parser helpers",
+  "limits": [
+    "Same author and cache; second implementation, not an external authority."
+  ],
+  "results": [
+    {
+      "set": "R24",
+      "registry": "syslog Message Severities",
+      "value": 0,
+      "expected": "Emergency: system is unusable",
+      "rederived": "Emergency: system is unusable",
+      "why": "ok",
+      "agree": true
+    },
+    {
+      "set": "R24",
+      "registry": "syslog Message Severities",
+      "value": 1,
+      "expected": "Alert: action must be taken immediately",
+      "rederived": "Alert: action must be taken immediately",
+      "why": "ok",
+      "agree": true
+    },
+    {
+      "set": "R24",
+      "registry": "syslog Message Severities",
+      "value": 2,
+      "expected": "Critical: critical conditions",
+      "rederived": "Critical: critical conditions",
+      "why": "ok",
+      "agree": true
+    },
+    {
+      "set": "R24",
+      "registry": "syslog Message Facilities",
+      "value": 0,
+      "expected": "kernel messages",
+      "rederived": "kernel messages",
+      "why": "ok",
+      "agree": true
+    },
+    {
+      "set": "R24",
+      "registry": "syslog Message Facilities",
+      "value": 1,
+      "expected": "user-level messages",
+      "rederived": "user-level messages",
+      "why": "ok",
+      "agree": true
+    },
+    {
+      "set": "R24",
+      "registry": "syslog Message Facilities",
+      "value": 2,
+      "expected": "mail system",
+      "rederived": "mail system",
+      "why": "ok",
+      "agree": true
+    },
+    {
+      "set": "R24",
+      "registry": "Character Sets",
+      "value": 3,
+      "expected": "US-ASCII",
+      "rederived": "US-ASCII",
+      "why": "ok",
+      "agree": true
+    },
+    {
+      "set": "R24",
+      "registry": "Character Sets",
+      "value": 4,
+      "expected": "ISO-8859-1",
+      "rederived": "ISO-8859-1",
+      "why": "ok",
+      "agree": true
+    },
+    {
+      "set": "R24",
+      "registry": "Character Sets",
+      "value": 5,
+      "expected": "ISO-8859-2",
+      "rederived": "ISO-8859-2",
+      "why": "ok",
+      "agree": true
+    },
+    {
+      "set": "R24",
+      "registry": "TLS ExtensionType Values",
+      "value": 0,
+      "expected": "server_name",
+      "rederived": "server_name",
+      "why": "ok",
+      "agree": true
+    },
+    {
+      "set": "R24",
+      "registry": "TLS ExtensionType Values",
+      "value": 1,
+      "expected": "max_fragment_length",
+      "rederived": "max_fragment_length",
+      "why": "ok",
+      "agree": true
+    },
+    {
+      "set": "R24",
+      "registry": "TLS ExtensionType Values",
+      "value": 2,
+      "expected": "client_certificate_url",
+      "rederived": "client_certificate_url",
+      "why": "ok",
+      "agree": true
+    },
+    {
+      "set": "R24",
+      "registry": "Service Name and Transport Protocol Port Number Registry",
+      "value": 46,
+      "expected": "mpm-snd",
+      "rederived": "mpm-snd",
+      "why": "ok",
+      "agree": true
+    },
+    {
+      "set": "R25",
+      "registry": "Power State Sets",
+      "value": 0,
+      "expected": "Reserved",
+      "rederived": null,
+      "why": "ambiguous across tables: Reserved | mechoff | off",
+      "agree": false
+    },
+    {
+      "set": "R25",
+      "registry": "Power State Sets",
+      "value": 1,
+      "expected": "Reserved",
+      "rederived": null,
+      "why": "ambiguous across tables: Reserved | sleep | softoff",
+      "agree": false
+    },
+    {
+      "set": "R25",
+      "registry": "Power State Sets",
+      "value": 2,
+      "expected": "ON",
+      "rederived": null,
+      "why": "ambiguous across tables: ON | hibernate | on",
+      "agree": false
+    },
+    {
+      "set": "R25",
+      "registry": "Address Family Numbers",
+      "value": 0,
+      "expected": "Reserved",
+      "rederived": "Reserved",
+      "why": "ok",
+      "agree": true
+    },
+    {
+      "set": "R25",
+      "registry": "Address Family Numbers",
+      "value": 1,
+      "expected": "IP (IP version 4)",
+      "rederived": "IP (IP version 4)",
+      "why": "ok",
+      "agree": true
+    },
+    {
+      "set": "R25",
+      "registry": "Address Family Numbers",
+      "value": 2,
+      "expected": "IP6 (IP version 6)",
+      "rederived": "IP6 (IP version 6)",
+      "why": "ok",
+      "agree": true
+    },
+    {
+      "set": "R25",
+      "registry": "TLS Alerts",
+      "value": 0,
+      "expected": "close_notify",
+      "rederived": "close_notify",
+      "why": "ok",
+      "agree": true
+    },
+    {
+      "set": "R25",
+      "registry": "TLS Alerts",
+      "value": 10,
+      "expected": "unexpected_message",
+      "rederived": "unexpected_message",
+      "why": "ok",
+      "agree": true
+    },
+    {
+      "set": "R25",
+      "registry": "TLS Alerts",
+      "value": 20,
+      "expected": "bad_record_mac",
+      "rederived": "bad_record_mac",
+      "why": "ok",
+      "agree": true
+    },
+    {
+      "set": "R25",
+      "registry": "RADIUS Attribute Types",
+      "value": 1,
+      "expected": "User-Name",
+      "rederived": "User-Name",
+      "why": "ok",
+      "agree": true
+    },
+    {
+      "set": "R25",
+      "registry": "RADIUS Attribute Types",
+      "value": 2,
+      "expected": "User-Password",
+      "rederived": "User-Password",
+      "why": "ok",
+      "agree": true
+    },
+    {
+      "set": "R25",
+      "registry": "RADIUS Attribute Types",
+      "value": 3,
+      "expected": "CHAP-Password",
+      "rederived": "CHAP-Password",
+      "why": "ok",
+      "agree": true
+    },
+    {
+      "set": "R25",
+      "registry": "BOOTP Vendor Extensions and DHCP Options",
+      "value": 0,
+      "expected": "Pad",
+      "rederived": null,
+      "why": "ambiguous across tables: End | Pad | Rapid Commit",
+      "agree": false
+    },
+    {
+      "set": "R25",
+      "registry": "BOOTP Vendor Extensions and DHCP Options",
+      "value": 1,
+      "expected": "Subnet Mask",
+      "rederived": null,
+      "why": "ambiguous across tables: DHCP Msg Type | Default IP TTL | Default TCP TTL | Ethernet | FORCERENEW_NONCE_CAPABLE | Forward On/Off | Keepalive Data | MTU Subnet | Mask Discovery | Mask Supplier | NETBIOS Node Type | Overload | Router Discovery | SrcRte On/Off | Subnet Mask | Trailers | data-source | dhcp-state",
+      "agree": false
+    },
+    {
+      "set": "R25",
+      "registry": "BOOTP Vendor Extensions and DHCP Options",
+      "value": 2,
+      "expected": "Time Offset",
+      "rederived": null,
+      "why": "ambiguous across tables: Boot File Size | DHCP Max Msg Size | MTU Interface | Max DG Assembly | Time Offset",
+      "agree": false
+    }
+  ]
+}

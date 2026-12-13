@@ -1,0 +1,247 @@
+{
+  "id": "R25B-ROUTER-CORRECTION-01",
+  "correction": "supported_title coverage-weighted ranking",
+  "summary": {
+    "R24": {
+      "n": 13,
+      "baseline_hit@1": 13,
+      "supported_hit@1": 13
+    },
+    "R25": {
+      "n": 15,
+      "baseline_hit@1": 6,
+      "supported_hit@1": 15
+    }
+  },
+  "rows": [
+    {
+      "set": "R24",
+      "registry": "syslog Message Severities",
+      "baseline_top1": "/assignments/syslog-parameters#syslog-parameters-2",
+      "supported_top1": "/assignments/syslog-parameters#syslog-parameters-2",
+      "baseline_hit": true,
+      "supported_hit": true
+    },
+    {
+      "set": "R24",
+      "registry": "syslog Message Severities",
+      "baseline_top1": "/assignments/syslog-parameters#syslog-parameters-2",
+      "supported_top1": "/assignments/syslog-parameters#syslog-parameters-2",
+      "baseline_hit": true,
+      "supported_hit": true
+    },
+    {
+      "set": "R24",
+      "registry": "syslog Message Severities",
+      "baseline_top1": "/assignments/syslog-parameters#syslog-parameters-2",
+      "supported_top1": "/assignments/syslog-parameters#syslog-parameters-2",
+      "baseline_hit": true,
+      "supported_hit": true
+    },
+    {
+      "set": "R24",
+      "registry": "syslog Message Facilities",
+      "baseline_top1": "/assignments/syslog-parameters#syslog-parameters-1",
+      "supported_top1": "/assignments/syslog-parameters#syslog-parameters-1",
+      "baseline_hit": true,
+      "supported_hit": true
+    },
+    {
+      "set": "R24",
+      "registry": "syslog Message Facilities",
+      "baseline_top1": "/assignments/syslog-parameters#syslog-parameters-1",
+      "supported_top1": "/assignments/syslog-parameters#syslog-parameters-1",
+      "baseline_hit": true,
+      "supported_hit": true
+    },
+    {
+      "set": "R24",
+      "registry": "syslog Message Facilities",
+      "baseline_top1": "/assignments/syslog-parameters#syslog-parameters-1",
+      "supported_top1": "/assignments/syslog-parameters#syslog-parameters-1",
+      "baseline_hit": true,
+      "supported_hit": true
+    },
+    {
+      "set": "R24",
+      "registry": "Character Sets",
+      "baseline_top1": "/assignments/character-sets#character-sets-1",
+      "supported_top1": "/assignments/character-sets#character-sets-1",
+      "baseline_hit": true,
+      "supported_hit": true
+    },
+    {
+      "set": "R24",
+      "registry": "Character Sets",
+      "baseline_top1": "/assignments/character-sets#character-sets-1",
+      "supported_top1": "/assignments/character-sets#character-sets-1",
+      "baseline_hit": true,
+      "supported_hit": true
+    },
+    {
+      "set": "R24",
+      "registry": "Character Sets",
+      "baseline_top1": "/assignments/character-sets#character-sets-1",
+      "supported_top1": "/assignments/character-sets#character-sets-1",
+      "baseline_hit": true,
+      "supported_hit": true
+    },
+    {
+      "set": "R24",
+      "registry": "TLS ExtensionType Values",
+      "baseline_top1": "/assignments/tls-extensiontype-values#tls-extensiontype-values-1",
+      "supported_top1": "/assignments/tls-extensiontype-values#tls-extensiontype-values-1",
+      "baseline_hit": true,
+      "supported_hit": true
+    },
+    {
+      "set": "R24",
+      "registry": "TLS ExtensionType Values",
+      "baseline_top1": "/assignments/tls-extensiontype-values#tls-extensiontype-values-1",
+      "supported_top1": "/assignments/tls-extensiontype-values#tls-extensiontype-values-1",
+      "baseline_hit": true,
+      "supported_hit": true
+    },
+    {
+      "set": "R24",
+      "registry": "TLS ExtensionType Values",
+      "baseline_top1": "/assignments/tls-extensiontype-values#tls-extensiontype-values-1",
+      "supported_top1": "/assignments/tls-extensiontype-values#tls-extensiontype-values-1",
+      "baseline_hit": true,
+      "supported_hit": true
+    },
+    {
+      "set": "R24",
+      "registry": "Service Name and Transport Protocol Port Number Registry",
+      "baseline_top1": "/assignments/service-names-port-numbers",
+      "supported_top1": "/assignments/service-names-port-numbers",
+      "baseline_hit": true,
+      "supported_hit": true
+    },
+    {
+      "set": "R25",
+      "registry": "Power State Sets",
+      "baseline_top1": "/assignments/power-state-sets",
+      "supported_top1": "/assignments/power-state-sets",
+      "baseline_hit": true,
+      "supported_hit": true
+    },
+    {
+      "set": "R25",
+      "registry": "Power State Sets",
+      "baseline_top1": "/assignments/power-state-sets",
+      "supported_top1": "/assignments/power-state-sets",
+      "baseline_hit": true,
+      "supported_hit": true
+    },
+    {
+      "set": "R25",
+      "registry": "Power State Sets",
+      "baseline_top1": "/assignments/power-state-sets",
+      "supported_top1": "/assignments/power-state-sets",
+      "baseline_hit": true,
+      "supported_hit": true
+    },
+    {
+      "set": "R25",
+      "registry": "Address Family Numbers",
+      "baseline_top1": "/assignments/multicast-addresses#multicast-addresses-13",
+      "supported_top1": "/assignments/address-family-numbers#address-family-numbers-2",
+      "baseline_hit": false,
+      "supported_hit": true
+    },
+    {
+      "set": "R25",
+      "registry": "Address Family Numbers",
+      "baseline_top1": "/assignments/multicast-addresses#multicast-addresses-13",
+      "supported_top1": "/assignments/address-family-numbers#address-family-numbers-2",
+      "baseline_hit": false,
+      "supported_hit": true
+    },
+    {
+      "set": "R25",
+      "registry": "Address Family Numbers",
+      "baseline_top1": "/assignments/multicast-addresses#multicast-addresses-13",
+      "supported_top1": "/assignments/address-family-numbers#address-family-numbers-2",
+      "baseline_hit": false,
+      "supported_hit": true
+    },
+    {
+      "set": "R25",
+      "registry": "TLS Alerts",
+      "baseline_top1": "/assignments/perc#perc-dtls-tunnel-message-types",
+      "supported_top1": "/assignments/tls-parameters#tls-parameters-6",
+      "baseline_hit": false,
+      "supported_hit": true
+    },
+    {
+      "set": "R25",
+      "registry": "TLS Alerts",
+      "baseline_top1": "/assignments/perc#perc-dtls-tunnel-message-types",
+      "supported_top1": "/assignments/tls-parameters#tls-parameters-6",
+      "baseline_hit": false,
+      "supported_hit": true
+    },
+    {
+      "set": "R25",
+      "registry": "TLS Alerts",
+      "baseline_top1": "/assignments/perc#perc-dtls-tunnel-message-types",
+      "supported_top1": "/assignments/tls-parameters#tls-parameters-6",
+      "baseline_hit": false,
+      "supported_hit": true
+    },
+    {
+      "set": "R25",
+      "registry": "RADIUS Attribute Types",
+      "baseline_top1": "/assignments/radius-types#radius-types-27",
+      "supported_top1": "/assignments/radius-types#radius-types-2",
+      "baseline_hit": false,
+      "supported_hit": true
+    },
+    {
+      "set": "R25",
+      "registry": "RADIUS Attribute Types",
+      "baseline_top1": "/assignments/radius-types#radius-types-27",
+      "supported_top1": "/assignments/radius-types#radius-types-2",
+      "baseline_hit": false,
+      "supported_hit": true
+    },
+    {
+      "set": "R25",
+      "registry": "RADIUS Attribute Types",
+      "baseline_top1": "/assignments/radius-types#radius-types-27",
+      "supported_top1": "/assignments/radius-types#radius-types-2",
+      "baseline_hit": false,
+      "supported_hit": true
+    },
+    {
+      "set": "R25",
+      "registry": "BOOTP Vendor Extensions and DHCP Options",
+      "baseline_top1": "/assignments/bootp-dhcp-parameters#options",
+      "supported_top1": "/assignments/bootp-dhcp-parameters#options",
+      "baseline_hit": true,
+      "supported_hit": true
+    },
+    {
+      "set": "R25",
+      "registry": "BOOTP Vendor Extensions and DHCP Options",
+      "baseline_top1": "/assignments/bootp-dhcp-parameters#options",
+      "supported_top1": "/assignments/bootp-dhcp-parameters#options",
+      "baseline_hit": true,
+      "supported_hit": true
+    },
+    {
+      "set": "R25",
+      "registry": "BOOTP Vendor Extensions and DHCP Options",
+      "baseline_top1": "/assignments/bootp-dhcp-parameters#options",
+      "supported_top1": "/assignments/bootp-dhcp-parameters#options",
+      "baseline_hit": true,
+      "supported_hit": true
+    }
+  ],
+  "limits": [
+    "Routing only; no extraction, no claims.",
+    "Same frozen queries as R24/R25.",
+    "Two datasets, 28 cases total; no tuning of the coverage exponent."
+  ]
+}

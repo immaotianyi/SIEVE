@@ -1,0 +1,27 @@
+{
+  "id": "R25-REQUESTS-01",
+  "note": "request text only; targets withheld",
+  "n": 5,
+  "requests": [
+    {
+      "id": "P-Power State Sets",
+      "request": "I need the official IANA registry listing system power states together with their numeric values."
+    },
+    {
+      "id": "P-Address Family Numbers",
+      "request": "I need the official IANA registry of numbers that identify address families used by network sockets."
+    },
+    {
+      "id": "P-TLS Alerts",
+      "request": "I need the official IANA registry of alert codes that a TLS implementation can send."
+    },
+    {
+      "id": "P-RADIUS Attribute Types",
+      "request": "I need the official IANA registry of attribute type numbers carried in RADIUS authentication packets."
+    },
+    {
+      "id": "P-BOOTP Vendor Extensions and DHCP Options",
+      "request": "I need the official IANA registry of option tags used in BOOTP and DHCP configuration messages."
+    }
+  ]
+}

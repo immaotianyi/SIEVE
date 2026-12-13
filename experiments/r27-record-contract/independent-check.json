@@ -1,0 +1,10 @@
+{
+  "id": "R27B-SECOND-IMPLEMENTATION-01",
+  "n": 25,
+  "agree": 25,
+  "disagree": [],
+  "method": "registry-chunk split + regex row scanner, no shared helpers",
+  "limits": [
+    "Same author and cache; second implementation, not an external authority."
+  ]
+}

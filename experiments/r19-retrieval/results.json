@@ -1,0 +1,1284 @@
+{
+  "id": "R19-RETRIEVAL-YIELD-01",
+  "channel": {
+    "url": "http://www.iana.org/protocols",
+    "links": 2857,
+    "unique_paths": 643
+  },
+  "index_sha256": "adaa950611bf7638dcdc6f7897651aef7ab7563d7361755b6161dcc26dbaefab",
+  "design": {
+    "routers": [
+      "name_only",
+      "fielded"
+    ],
+    "levels": [
+      "verbatim",
+      "paraphrase"
+    ],
+    "scoring": "idf-weighted binary token overlap; tie-break shorter link text",
+    "frozen_before_run": true
+  },
+  "summary": {
+    "name_only:verbatim": {
+      "n": 20,
+      "hit@1": 20,
+      "hit@3": 20,
+      "hit@5": 20,
+      "hit@1_rate": 1.0,
+      "hit@1_ci": [
+        0.839,
+        1.0
+      ],
+      "mrr": 1.0
+    },
+    "name_only:paraphrase": {
+      "n": 20,
+      "hit@1": 5,
+      "hit@3": 6,
+      "hit@5": 7,
+      "hit@1_rate": 0.25,
+      "hit@1_ci": [
+        0.112,
+        0.469
+      ],
+      "mrr": 0.25
+    },
+    "fielded:verbatim": {
+      "n": 20,
+      "hit@1": 19,
+      "hit@3": 20,
+      "hit@5": 20,
+      "hit@1_rate": 0.95,
+      "hit@1_ci": [
+        0.764,
+        0.991
+      ],
+      "mrr": 0.95
+    },
+    "fielded:paraphrase": {
+      "n": 20,
+      "hit@1": 5,
+      "hit@3": 6,
+      "hit@5": 7,
+      "hit@1_rate": 0.25,
+      "hit@1_ci": [
+        0.112,
+        0.469
+      ],
+      "mrr": 0.25
+    }
+  },
+  "rows": [
+    {
+      "id": "V-HTTP Status Codes",
+      "level": "verbatim",
+      "target": [
+        "/assignments/http-status-codes#http-status-codes-1"
+      ],
+      "name": "HTTP Status Codes",
+      "text": "Where does IANA register the HTTP Status Codes?",
+      "router": "name_only",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "HTTP Status Codes",
+      "top1_url": "/assignments/http-status-codes#http-status-codes-1"
+    },
+    {
+      "id": "V-HTTP Status Codes",
+      "level": "verbatim",
+      "target": [
+        "/assignments/http-status-codes#http-status-codes-1"
+      ],
+      "name": "HTTP Status Codes",
+      "text": "Where does IANA register the HTTP Status Codes?",
+      "router": "fielded",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "HTTP Status Codes",
+      "top1_url": "/assignments/http-status-codes#http-status-codes-1"
+    },
+    {
+      "id": "P-HTTP Status Codes",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/http-status-codes#http-status-codes-1"
+      ],
+      "name": "HTTP Status Codes",
+      "text": "I need the official IANA registry for numeric codes returned by web servers together with their reason phrases.",
+      "router": "name_only",
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "top1": "Returned Message Element Reason",
+      "top1_url": "/assignments/capwap-parameters#capwap-parameters-18"
+    },
+    {
+      "id": "P-HTTP Status Codes",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/http-status-codes#http-status-codes-1"
+      ],
+      "name": "HTTP Status Codes",
+      "text": "I need the official IANA registry for numeric codes returned by web servers together with their reason phrases.",
+      "router": "fielded",
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "top1": "Returned Message Element Reason",
+      "top1_url": "/assignments/capwap-parameters#capwap-parameters-18"
+    },
+    {
+      "id": "V-DNS RCODEs",
+      "level": "verbatim",
+      "target": [
+        "/assignments/dns-parameters#dns-parameters-6"
+      ],
+      "name": "DNS RCODEs",
+      "text": "Where does IANA register the DNS RCODEs?",
+      "router": "name_only",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "DNS RCODEs",
+      "top1_url": "/assignments/dns-parameters#dns-parameters-6"
+    },
+    {
+      "id": "V-DNS RCODEs",
+      "level": "verbatim",
+      "target": [
+        "/assignments/dns-parameters#dns-parameters-6"
+      ],
+      "name": "DNS RCODEs",
+      "text": "Where does IANA register the DNS RCODEs?",
+      "router": "fielded",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "DNS RCODEs",
+      "top1_url": "/assignments/dns-parameters#dns-parameters-6"
+    },
+    {
+      "id": "P-DNS RCODEs",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/dns-parameters#dns-parameters-6"
+      ],
+      "name": "DNS RCODEs",
+      "text": "I need the official IANA registry for error and status results returned in DNS responses.",
+      "router": "name_only",
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "top1": "Status Codes (DNS Update Mobility Option)",
+      "top1_url": "/assignments/mobility-parameters#mobility-parameters-3"
+    },
+    {
+      "id": "P-DNS RCODEs",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/dns-parameters#dns-parameters-6"
+      ],
+      "name": "DNS RCODEs",
+      "text": "I need the official IANA registry for error and status results returned in DNS responses.",
+      "router": "fielded",
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "top1": "Status Codes (DNS Update Mobility Option)",
+      "top1_url": "/assignments/mobility-parameters#mobility-parameters-3"
+    },
+    {
+      "id": "V-DNS CLASSes",
+      "level": "verbatim",
+      "target": [
+        "/assignments/dns-parameters#dns-parameters-2"
+      ],
+      "name": "DNS CLASSes",
+      "text": "Where does IANA register the DNS CLASSes?",
+      "router": "name_only",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "DNS CLASSes",
+      "top1_url": "/assignments/dns-parameters#dns-parameters-2"
+    },
+    {
+      "id": "V-DNS CLASSes",
+      "level": "verbatim",
+      "target": [
+        "/assignments/dns-parameters#dns-parameters-2"
+      ],
+      "name": "DNS CLASSes",
+      "text": "Where does IANA register the DNS CLASSes?",
+      "router": "fielded",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "DNS CLASSes",
+      "top1_url": "/assignments/dns-parameters#dns-parameters-2"
+    },
+    {
+      "id": "P-DNS CLASSes",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/dns-parameters#dns-parameters-2"
+      ],
+      "name": "DNS CLASSes",
+      "text": "I need the official IANA registry for the class field values carried in DNS resource records.",
+      "router": "name_only",
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "top1": "iana-dns-class-rr-type YANG Module",
+      "top1_url": "/assignments/iana-dns-class-rr-type"
+    },
+    {
+      "id": "P-DNS CLASSes",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/dns-parameters#dns-parameters-2"
+      ],
+      "name": "DNS CLASSes",
+      "text": "I need the official IANA registry for the class field values carried in DNS resource records.",
+      "router": "fielded",
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "top1": "Resource Record (RR) TYPEs",
+      "top1_url": "/assignments/dns-parameters#dns-parameters-4"
+    },
+    {
+      "id": "V-Resource Record (R",
+      "level": "verbatim",
+      "target": [
+        "/assignments/dns-parameters#dns-parameters-4"
+      ],
+      "name": "Resource Record (RR) TYPEs",
+      "text": "Where does IANA register the Resource Record (RR) TYPEs?",
+      "router": "name_only",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "Resource Record (RR) TYPEs",
+      "top1_url": "/assignments/dns-parameters#dns-parameters-4"
+    },
+    {
+      "id": "V-Resource Record (R",
+      "level": "verbatim",
+      "target": [
+        "/assignments/dns-parameters#dns-parameters-4"
+      ],
+      "name": "Resource Record (RR) TYPEs",
+      "text": "Where does IANA register the Resource Record (RR) TYPEs?",
+      "router": "fielded",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "Resource Record (RR) TYPEs",
+      "top1_url": "/assignments/dns-parameters#dns-parameters-4"
+    },
+    {
+      "id": "P-Resource Record (R",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/dns-parameters#dns-parameters-4"
+      ],
+      "name": "Resource Record (RR) TYPEs",
+      "text": "I need the official IANA registry for record types such as address records or mail exchange records.",
+      "router": "name_only",
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "top1": "IKEv2 Exchange Types",
+      "top1_url": "/assignments/ikev2-parameters#ikev2-parameters-1"
+    },
+    {
+      "id": "P-Resource Record (R",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/dns-parameters#dns-parameters-4"
+      ],
+      "name": "Resource Record (RR) TYPEs",
+      "text": "I need the official IANA registry for record types such as address records or mail exchange records.",
+      "router": "fielded",
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "top1": "IKEv2 Exchange Types",
+      "top1_url": "/assignments/ikev2-parameters#ikev2-parameters-1"
+    },
+    {
+      "id": "V-DNS OpCodes",
+      "level": "verbatim",
+      "target": [
+        "/assignments/dns-parameters#dns-parameters-5"
+      ],
+      "name": "DNS OpCodes",
+      "text": "Where does IANA register the DNS OpCodes?",
+      "router": "name_only",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "DNS OpCodes",
+      "top1_url": "/assignments/dns-parameters#dns-parameters-5"
+    },
+    {
+      "id": "V-DNS OpCodes",
+      "level": "verbatim",
+      "target": [
+        "/assignments/dns-parameters#dns-parameters-5"
+      ],
+      "name": "DNS OpCodes",
+      "text": "Where does IANA register the DNS OpCodes?",
+      "router": "fielded",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "DNS OpCodes",
+      "top1_url": "/assignments/dns-parameters#dns-parameters-5"
+    },
+    {
+      "id": "P-DNS OpCodes",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/dns-parameters#dns-parameters-5"
+      ],
+      "name": "DNS OpCodes",
+      "text": "I need the official IANA registry for the operation codes carried in DNS message headers.",
+      "router": "name_only",
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "top1": "RDMAP Message Operation Codes",
+      "top1_url": "/assignments/rddp#rdmap-message-operation"
+    },
+    {
+      "id": "P-DNS OpCodes",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/dns-parameters#dns-parameters-5"
+      ],
+      "name": "DNS OpCodes",
+      "text": "I need the official IANA registry for the operation codes carried in DNS message headers.",
+      "router": "fielded",
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "top1": "RDMAP Message Operation Codes",
+      "top1_url": "/assignments/rddp#rdmap-message-operation"
+    },
+    {
+      "id": "V-Extended DNS Error",
+      "level": "verbatim",
+      "target": [
+        "/assignments/dns-parameters#extended-dns-error-codes"
+      ],
+      "name": "Extended DNS Error Codes",
+      "text": "Where does IANA register the Extended DNS Error Codes?",
+      "router": "name_only",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "Extended DNS Error Codes",
+      "top1_url": "/assignments/dns-parameters#extended-dns-error-codes"
+    },
+    {
+      "id": "V-Extended DNS Error",
+      "level": "verbatim",
+      "target": [
+        "/assignments/dns-parameters#extended-dns-error-codes"
+      ],
+      "name": "Extended DNS Error Codes",
+      "text": "Where does IANA register the Extended DNS Error Codes?",
+      "router": "fielded",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "Extended DNS Error Codes",
+      "top1_url": "/assignments/dns-parameters#extended-dns-error-codes"
+    },
+    {
+      "id": "P-Extended DNS Error",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/dns-parameters#extended-dns-error-codes"
+      ],
+      "name": "Extended DNS Error Codes",
+      "text": "I need the official IANA registry for extended error information attached to DNS responses.",
+      "router": "name_only",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "Extended DNS Error Codes",
+      "top1_url": "/assignments/dns-parameters#extended-dns-error-codes"
+    },
+    {
+      "id": "P-Extended DNS Error",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/dns-parameters#extended-dns-error-codes"
+      ],
+      "name": "Extended DNS Error Codes",
+      "text": "I need the official IANA registry for extended error information attached to DNS responses.",
+      "router": "fielded",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "Extended DNS Error Codes",
+      "top1_url": "/assignments/dns-parameters#extended-dns-error-codes"
+    },
+    {
+      "id": "V-DNS EDNS0 Option C",
+      "level": "verbatim",
+      "target": [
+        "/assignments/dns-parameters#dns-parameters-11"
+      ],
+      "name": "DNS EDNS0 Option Codes (OPT)",
+      "text": "Where does IANA register the DNS EDNS0 Option Codes (OPT)?",
+      "router": "name_only",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "DNS EDNS0 Option Codes (OPT)",
+      "top1_url": "/assignments/dns-parameters#dns-parameters-11"
+    },
+    {
+      "id": "V-DNS EDNS0 Option C",
+      "level": "verbatim",
+      "target": [
+        "/assignments/dns-parameters#dns-parameters-11"
+      ],
+      "name": "DNS EDNS0 Option Codes (OPT)",
+      "text": "Where does IANA register the DNS EDNS0 Option Codes (OPT)?",
+      "router": "fielded",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "DNS EDNS0 Option Codes (OPT)",
+      "top1_url": "/assignments/dns-parameters#dns-parameters-11"
+    },
+    {
+      "id": "P-DNS EDNS0 Option C",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/dns-parameters#dns-parameters-11"
+      ],
+      "name": "DNS EDNS0 Option Codes (OPT)",
+      "text": "I need the official IANA registry for optional pseudo record codes carried in DNS queries.",
+      "router": "name_only",
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "top1": "DNS KEY Record Diffie-Hellman Prime Lengths",
+      "top1_url": "/assignments/dns-sec-alg-numbers#prime-lengths"
+    },
+    {
+      "id": "P-DNS EDNS0 Option C",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/dns-parameters#dns-parameters-11"
+      ],
+      "name": "DNS EDNS0 Option Codes (OPT)",
+      "text": "I need the official IANA registry for optional pseudo record codes carried in DNS queries.",
+      "router": "fielded",
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "top1": "Resource Record (RR) TYPEs",
+      "top1_url": "/assignments/dns-parameters#dns-parameters-4"
+    },
+    {
+      "id": "V-Character Sets",
+      "level": "verbatim",
+      "target": [
+        "/assignments/character-sets#character-sets-1",
+        "/assignments/character-sets"
+      ],
+      "name": "Character Sets",
+      "text": "Where does IANA register the Character Sets?",
+      "router": "name_only",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "Character Sets",
+      "top1_url": "/assignments/character-sets#character-sets-1"
+    },
+    {
+      "id": "V-Character Sets",
+      "level": "verbatim",
+      "target": [
+        "/assignments/character-sets#character-sets-1",
+        "/assignments/character-sets"
+      ],
+      "name": "Character Sets",
+      "text": "Where does IANA register the Character Sets?",
+      "router": "fielded",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "Character Sets",
+      "top1_url": "/assignments/character-sets#character-sets-1"
+    },
+    {
+      "id": "P-Character Sets",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/character-sets#character-sets-1",
+        "/assignments/character-sets"
+      ],
+      "name": "Character Sets",
+      "text": "I need the official IANA registry for text encodings together with their MIB identifiers.",
+      "router": "name_only",
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "top1": "Transfer Encodings",
+      "top1_url": "/assignments/transfer-encodings#transfer-encodings-1"
+    },
+    {
+      "id": "P-Character Sets",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/character-sets#character-sets-1",
+        "/assignments/character-sets"
+      ],
+      "name": "Character Sets",
+      "text": "I need the official IANA registry for text encodings together with their MIB identifiers.",
+      "router": "fielded",
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "top1": "Transfer Encodings",
+      "top1_url": "/assignments/transfer-encodings#transfer-encodings-1"
+    },
+    {
+      "id": "V-Media Types",
+      "level": "verbatim",
+      "target": [
+        "/assignments/media-types"
+      ],
+      "name": "Media Types",
+      "text": "Where does IANA register the Media Types?",
+      "router": "name_only",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "Media Types",
+      "top1_url": "/assignments/media-types"
+    },
+    {
+      "id": "V-Media Types",
+      "level": "verbatim",
+      "target": [
+        "/assignments/media-types"
+      ],
+      "name": "Media Types",
+      "text": "Where does IANA register the Media Types?",
+      "router": "fielded",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "Media Types",
+      "top1_url": "/assignments/media-types"
+    },
+    {
+      "id": "P-Media Types",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/media-types"
+      ],
+      "name": "Media Types",
+      "text": "I need the official IANA registry for file content types used on the web.",
+      "router": "name_only",
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "top1": "Precondition Types Used with SIP",
+      "top1_url": "/assignments/sip-precond-types#sip-precond-types-1"
+    },
+    {
+      "id": "P-Media Types",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/media-types"
+      ],
+      "name": "Media Types",
+      "text": "I need the official IANA registry for file content types used on the web.",
+      "router": "fielded",
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "top1": "Precondition Types Used with SIP",
+      "top1_url": "/assignments/sip-precond-types#sip-precond-types-1"
+    },
+    {
+      "id": "V-Service Name and T",
+      "level": "verbatim",
+      "target": [
+        "/assignments/service-names-port-numbers"
+      ],
+      "name": "Service Name and Transport Protocol Port Number Registry",
+      "text": "Where does IANA register the Service Name and Transport Protocol Port Number Registry?",
+      "router": "name_only",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "Service Name and Transport Protocol Port Number Registry",
+      "top1_url": "/assignments/service-names-port-numbers"
+    },
+    {
+      "id": "V-Service Name and T",
+      "level": "verbatim",
+      "target": [
+        "/assignments/service-names-port-numbers"
+      ],
+      "name": "Service Name and Transport Protocol Port Number Registry",
+      "text": "Where does IANA register the Service Name and Transport Protocol Port Number Registry?",
+      "router": "fielded",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "Service Name and Transport Protocol Port Number Registry",
+      "top1_url": "/assignments/service-names-port-numbers"
+    },
+    {
+      "id": "P-Service Name and T",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/service-names-port-numbers"
+      ],
+      "name": "Service Name and Transport Protocol Port Number Registry",
+      "text": "I need the official IANA registry for which port numbers are assigned to which network services.",
+      "router": "name_only",
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "top1": "Internet-standard MIB - Network Services Monitoring",
+      "top1_url": "/assignments/smi-numbers#smi-numbers-12"
+    },
+    {
+      "id": "P-Service Name and T",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/service-names-port-numbers"
+      ],
+      "name": "Service Name and Transport Protocol Port Number Registry",
+      "text": "I need the official IANA registry for which port numbers are assigned to which network services.",
+      "router": "fielded",
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "top1": "Internet-standard MIB - Network Services Monitoring",
+      "top1_url": "/assignments/smi-numbers#smi-numbers-12"
+    },
+    {
+      "id": "V-TLS Cipher Suites",
+      "level": "verbatim",
+      "target": [
+        "/assignments/tls-parameters#tls-parameters-4"
+      ],
+      "name": "TLS Cipher Suites",
+      "text": "Where does IANA register the TLS Cipher Suites?",
+      "router": "name_only",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "TLS Cipher Suites",
+      "top1_url": "/assignments/tls-parameters#tls-parameters-4"
+    },
+    {
+      "id": "V-TLS Cipher Suites",
+      "level": "verbatim",
+      "target": [
+        "/assignments/tls-parameters#tls-parameters-4"
+      ],
+      "name": "TLS Cipher Suites",
+      "text": "Where does IANA register the TLS Cipher Suites?",
+      "router": "fielded",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "TLS Cipher Suites",
+      "top1_url": "/assignments/tls-parameters#tls-parameters-4"
+    },
+    {
+      "id": "P-TLS Cipher Suites",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/tls-parameters#tls-parameters-4"
+      ],
+      "name": "TLS Cipher Suites",
+      "text": "I need the official IANA registry for encryption suites negotiated during a TLS handshake.",
+      "router": "name_only",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "TLS Cipher Suites",
+      "top1_url": "/assignments/tls-parameters#tls-parameters-4"
+    },
+    {
+      "id": "P-TLS Cipher Suites",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/tls-parameters#tls-parameters-4"
+      ],
+      "name": "TLS Cipher Suites",
+      "text": "I need the official IANA registry for encryption suites negotiated during a TLS handshake.",
+      "router": "fielded",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "TLS Cipher Suites",
+      "top1_url": "/assignments/tls-parameters#tls-parameters-4"
+    },
+    {
+      "id": "V-TLS ExtensionType ",
+      "level": "verbatim",
+      "target": [
+        "/assignments/tls-extensiontype-values#tls-extensiontype-values-1"
+      ],
+      "name": "TLS ExtensionType Values",
+      "text": "Where does IANA register the TLS ExtensionType Values?",
+      "router": "name_only",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "TLS ExtensionType Values",
+      "top1_url": "/assignments/tls-extensiontype-values#tls-extensiontype-values-1"
+    },
+    {
+      "id": "V-TLS ExtensionType ",
+      "level": "verbatim",
+      "target": [
+        "/assignments/tls-extensiontype-values#tls-extensiontype-values-1"
+      ],
+      "name": "TLS ExtensionType Values",
+      "text": "Where does IANA register the TLS ExtensionType Values?",
+      "router": "fielded",
+      "hit@1": null,
+      "hit@3": 2,
+      "hit@5": 2,
+      "top1": "TLS Certificate Types",
+      "top1_url": "/assignments/tls-extensiontype-values#tls-extensiontype-values-3"
+    },
+    {
+      "id": "P-TLS ExtensionType ",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/tls-extensiontype-values#tls-extensiontype-values-1"
+      ],
+      "name": "TLS ExtensionType Values",
+      "text": "I need the official IANA registry for extension identifiers used in TLS hello messages.",
+      "router": "name_only",
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "top1": "TLS ECHConfig Extension",
+      "top1_url": "/assignments/tls-ech-configuration-extensions#tls-echconfig-extension"
+    },
+    {
+      "id": "P-TLS ExtensionType ",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/tls-extensiontype-values#tls-extensiontype-values-1"
+      ],
+      "name": "TLS ExtensionType Values",
+      "text": "I need the official IANA registry for extension identifiers used in TLS hello messages.",
+      "router": "fielded",
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "top1": "TLS ECHConfig Extension",
+      "top1_url": "/assignments/tls-ech-configuration-extensions#tls-echconfig-extension"
+    },
+    {
+      "id": "V-TLS SignatureSchem",
+      "level": "verbatim",
+      "target": [
+        "/assignments/tls-parameters#tls-signaturescheme"
+      ],
+      "name": "TLS SignatureScheme",
+      "text": "Where does IANA register the TLS SignatureScheme?",
+      "router": "name_only",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "TLS SignatureScheme",
+      "top1_url": "/assignments/tls-parameters#tls-signaturescheme"
+    },
+    {
+      "id": "V-TLS SignatureSchem",
+      "level": "verbatim",
+      "target": [
+        "/assignments/tls-parameters#tls-signaturescheme"
+      ],
+      "name": "TLS SignatureScheme",
+      "text": "Where does IANA register the TLS SignatureScheme?",
+      "router": "fielded",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "TLS SignatureScheme",
+      "top1_url": "/assignments/tls-parameters#tls-signaturescheme"
+    },
+    {
+      "id": "P-TLS SignatureSchem",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/tls-parameters#tls-signaturescheme"
+      ],
+      "name": "TLS SignatureScheme",
+      "text": "I need the official IANA registry for signature algorithm identifiers used by TLS.",
+      "router": "name_only",
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "top1": "KeyNote Signature Algorithm Identifiers",
+      "top1_url": "/assignments/keynote#keynote-3"
+    },
+    {
+      "id": "P-TLS SignatureSchem",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/tls-parameters#tls-signaturescheme"
+      ],
+      "name": "TLS SignatureScheme",
+      "text": "I need the official IANA registry for signature algorithm identifiers used by TLS.",
+      "router": "fielded",
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "top1": "KeyNote Signature Algorithm Identifiers",
+      "top1_url": "/assignments/keynote#keynote-3"
+    },
+    {
+      "id": "V-HTTP Method Regist",
+      "level": "verbatim",
+      "target": [
+        "/assignments/http-methods#methods"
+      ],
+      "name": "HTTP Method Registry",
+      "text": "Where does IANA register the HTTP Method Registry?",
+      "router": "name_only",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "HTTP Method Registry",
+      "top1_url": "/assignments/http-methods#methods"
+    },
+    {
+      "id": "V-HTTP Method Regist",
+      "level": "verbatim",
+      "target": [
+        "/assignments/http-methods#methods"
+      ],
+      "name": "HTTP Method Registry",
+      "text": "Where does IANA register the HTTP Method Registry?",
+      "router": "fielded",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "HTTP Method Registry",
+      "top1_url": "/assignments/http-methods#methods"
+    },
+    {
+      "id": "P-HTTP Method Regist",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/http-methods#methods"
+      ],
+      "name": "HTTP Method Registry",
+      "text": "I need the official IANA registry for verbs such as GET and POST used in HTTP requests.",
+      "router": "name_only",
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "top1": "Precondition Types Used with SIP",
+      "top1_url": "/assignments/sip-precond-types#sip-precond-types-1"
+    },
+    {
+      "id": "P-HTTP Method Regist",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/http-methods#methods"
+      ],
+      "name": "HTTP Method Registry",
+      "text": "I need the official IANA registry for verbs such as GET and POST used in HTTP requests.",
+      "router": "fielded",
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "top1": "Precondition Types Used with SIP",
+      "top1_url": "/assignments/sip-precond-types#sip-precond-types-1"
+    },
+    {
+      "id": "V-syslog Message Fac",
+      "level": "verbatim",
+      "target": [
+        "/assignments/syslog-parameters#syslog-parameters-1"
+      ],
+      "name": "syslog Message Facilities",
+      "text": "Where does IANA register the syslog Message Facilities?",
+      "router": "name_only",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "syslog Message Facilities",
+      "top1_url": "/assignments/syslog-parameters#syslog-parameters-1"
+    },
+    {
+      "id": "V-syslog Message Fac",
+      "level": "verbatim",
+      "target": [
+        "/assignments/syslog-parameters#syslog-parameters-1"
+      ],
+      "name": "syslog Message Facilities",
+      "text": "Where does IANA register the syslog Message Facilities?",
+      "router": "fielded",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "syslog Message Facilities",
+      "top1_url": "/assignments/syslog-parameters#syslog-parameters-1"
+    },
+    {
+      "id": "P-syslog Message Fac",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/syslog-parameters#syslog-parameters-1"
+      ],
+      "name": "syslog Message Facilities",
+      "text": "I need the official IANA registry for facility numbers carried in syslog messages.",
+      "router": "name_only",
+      "hit@1": null,
+      "hit@3": 3,
+      "hit@5": 3,
+      "top1": "syslog Version Values",
+      "top1_url": "/assignments/syslog-parameters#syslog-parameters-3"
+    },
+    {
+      "id": "P-syslog Message Fac",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/syslog-parameters#syslog-parameters-1"
+      ],
+      "name": "syslog Message Facilities",
+      "text": "I need the official IANA registry for facility numbers carried in syslog messages.",
+      "router": "fielded",
+      "hit@1": null,
+      "hit@3": 3,
+      "hit@5": 3,
+      "top1": "syslog Version Values",
+      "top1_url": "/assignments/syslog-parameters#syslog-parameters-3"
+    },
+    {
+      "id": "V-syslog Message Sev",
+      "level": "verbatim",
+      "target": [
+        "/assignments/syslog-parameters#syslog-parameters-2"
+      ],
+      "name": "syslog Message Severities",
+      "text": "Where does IANA register the syslog Message Severities?",
+      "router": "name_only",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "syslog Message Severities",
+      "top1_url": "/assignments/syslog-parameters#syslog-parameters-2"
+    },
+    {
+      "id": "V-syslog Message Sev",
+      "level": "verbatim",
+      "target": [
+        "/assignments/syslog-parameters#syslog-parameters-2"
+      ],
+      "name": "syslog Message Severities",
+      "text": "Where does IANA register the syslog Message Severities?",
+      "router": "fielded",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "syslog Message Severities",
+      "top1_url": "/assignments/syslog-parameters#syslog-parameters-2"
+    },
+    {
+      "id": "P-syslog Message Sev",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/syslog-parameters#syslog-parameters-2"
+      ],
+      "name": "syslog Message Severities",
+      "text": "I need the official IANA registry for severity levels carried in syslog messages.",
+      "router": "name_only",
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": 4,
+      "top1": "Per-KIM Security Levels",
+      "top1_url": "/assignments/rpl#per-kim-security"
+    },
+    {
+      "id": "P-syslog Message Sev",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/syslog-parameters#syslog-parameters-2"
+      ],
+      "name": "syslog Message Severities",
+      "text": "I need the official IANA registry for severity levels carried in syslog messages.",
+      "router": "fielded",
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": 4,
+      "top1": "Per-KIM Security Levels",
+      "top1_url": "/assignments/rpl#per-kim-security"
+    },
+    {
+      "id": "V-syslog Version Val",
+      "level": "verbatim",
+      "target": [
+        "/assignments/syslog-parameters#syslog-parameters-3"
+      ],
+      "name": "syslog Version Values",
+      "text": "Where does IANA register the syslog Version Values?",
+      "router": "name_only",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "syslog Version Values",
+      "top1_url": "/assignments/syslog-parameters#syslog-parameters-3"
+    },
+    {
+      "id": "V-syslog Version Val",
+      "level": "verbatim",
+      "target": [
+        "/assignments/syslog-parameters#syslog-parameters-3"
+      ],
+      "name": "syslog Version Values",
+      "text": "Where does IANA register the syslog Version Values?",
+      "router": "fielded",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "syslog Version Values",
+      "top1_url": "/assignments/syslog-parameters#syslog-parameters-3"
+    },
+    {
+      "id": "P-syslog Version Val",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/syslog-parameters#syslog-parameters-3"
+      ],
+      "name": "syslog Version Values",
+      "text": "I need the official IANA registry for version numbers used in syslog protocol headers.",
+      "router": "name_only",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "syslog Version Values",
+      "top1_url": "/assignments/syslog-parameters#syslog-parameters-3"
+    },
+    {
+      "id": "P-syslog Version Val",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/syslog-parameters#syslog-parameters-3"
+      ],
+      "name": "syslog Version Values",
+      "text": "I need the official IANA registry for version numbers used in syslog protocol headers.",
+      "router": "fielded",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "syslog Version Values",
+      "top1_url": "/assignments/syslog-parameters#syslog-parameters-3"
+    },
+    {
+      "id": "V-TLSA Certificate U",
+      "level": "verbatim",
+      "target": [
+        "/assignments/dane-parameters#certificate-usages"
+      ],
+      "name": "TLSA Certificate Usages",
+      "text": "Where does IANA register the TLSA Certificate Usages?",
+      "router": "name_only",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "TLSA Certificate Usages",
+      "top1_url": "/assignments/dane-parameters#certificate-usages"
+    },
+    {
+      "id": "V-TLSA Certificate U",
+      "level": "verbatim",
+      "target": [
+        "/assignments/dane-parameters#certificate-usages"
+      ],
+      "name": "TLSA Certificate Usages",
+      "text": "Where does IANA register the TLSA Certificate Usages?",
+      "router": "fielded",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "TLSA Certificate Usages",
+      "top1_url": "/assignments/dane-parameters#certificate-usages"
+    },
+    {
+      "id": "P-TLSA Certificate U",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/dane-parameters#certificate-usages"
+      ],
+      "name": "TLSA Certificate Usages",
+      "text": "I need the official IANA registry for association usage values for TLSA certificate records.",
+      "router": "name_only",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "TLSA Certificate Usages",
+      "top1_url": "/assignments/dane-parameters#certificate-usages"
+    },
+    {
+      "id": "P-TLSA Certificate U",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/dane-parameters#certificate-usages"
+      ],
+      "name": "TLSA Certificate Usages",
+      "text": "I need the official IANA registry for association usage values for TLSA certificate records.",
+      "router": "fielded",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "TLSA Certificate Usages",
+      "top1_url": "/assignments/dane-parameters#certificate-usages"
+    },
+    {
+      "id": "V-HTTP Alt-Svc Param",
+      "level": "verbatim",
+      "target": [
+        "/assignments/http-alt-svc-parameters#alt-svc-parameters"
+      ],
+      "name": "HTTP Alt-Svc Parameter Registry",
+      "text": "Where does IANA register the HTTP Alt-Svc Parameter Registry?",
+      "router": "name_only",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "HTTP Alt-Svc Parameter Registry",
+      "top1_url": "/assignments/http-alt-svc-parameters#alt-svc-parameters"
+    },
+    {
+      "id": "V-HTTP Alt-Svc Param",
+      "level": "verbatim",
+      "target": [
+        "/assignments/http-alt-svc-parameters#alt-svc-parameters"
+      ],
+      "name": "HTTP Alt-Svc Parameter Registry",
+      "text": "Where does IANA register the HTTP Alt-Svc Parameter Registry?",
+      "router": "fielded",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "HTTP Alt-Svc Parameter Registry",
+      "top1_url": "/assignments/http-alt-svc-parameters#alt-svc-parameters"
+    },
+    {
+      "id": "P-HTTP Alt-Svc Param",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/http-alt-svc-parameters#alt-svc-parameters"
+      ],
+      "name": "HTTP Alt-Svc Parameter Registry",
+      "text": "I need the official IANA registry for parameters used with alternative service response headers.",
+      "router": "name_only",
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "top1": "Precondition Types Used with SIP",
+      "top1_url": "/assignments/sip-precond-types#sip-precond-types-1"
+    },
+    {
+      "id": "P-HTTP Alt-Svc Param",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/http-alt-svc-parameters#alt-svc-parameters"
+      ],
+      "name": "HTTP Alt-Svc Parameter Registry",
+      "text": "I need the official IANA registry for parameters used with alternative service response headers.",
+      "router": "fielded",
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "top1": "Precondition Types Used with SIP",
+      "top1_url": "/assignments/sip-precond-types#sip-precond-types-1"
+    },
+    {
+      "id": "V-BRSKI Well-Known U",
+      "level": "verbatim",
+      "target": [
+        "/assignments/brski-parameters#brski-well-known-uris"
+      ],
+      "name": "BRSKI Well-Known URIs",
+      "text": "Where does IANA register the BRSKI Well-Known URIs?",
+      "router": "name_only",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "BRSKI Well-Known URIs",
+      "top1_url": "/assignments/brski-parameters#brski-well-known-uris"
+    },
+    {
+      "id": "V-BRSKI Well-Known U",
+      "level": "verbatim",
+      "target": [
+        "/assignments/brski-parameters#brski-well-known-uris"
+      ],
+      "name": "BRSKI Well-Known URIs",
+      "text": "Where does IANA register the BRSKI Well-Known URIs?",
+      "router": "fielded",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "BRSKI Well-Known URIs",
+      "top1_url": "/assignments/brski-parameters#brski-well-known-uris"
+    },
+    {
+      "id": "P-BRSKI Well-Known U",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/brski-parameters#brski-well-known-uris"
+      ],
+      "name": "BRSKI Well-Known URIs",
+      "text": "I need the official IANA registry for well known URI paths defined for BRSKI bootstrapping.",
+      "router": "name_only",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "BRSKI Well-Known URIs",
+      "top1_url": "/assignments/brski-parameters#brski-well-known-uris"
+    },
+    {
+      "id": "P-BRSKI Well-Known U",
+      "level": "paraphrase",
+      "target": [
+        "/assignments/brski-parameters#brski-well-known-uris"
+      ],
+      "name": "BRSKI Well-Known URIs",
+      "text": "I need the official IANA registry for well known URI paths defined for BRSKI bootstrapping.",
+      "router": "fielded",
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "top1": "BRSKI Well-Known URIs",
+      "top1_url": "/assignments/brski-parameters#brski-well-known-uris"
+    }
+  ],
+  "limits": [
+    "Only one channel (the IANA index) and one router family; no embeddings, no model, no query expansion.",
+    "Paraphrases were authored by the same agent that wrote the routers, so they may be systematically easy or hard.",
+    "hit@k measures registry location only; it does not measure value extraction or claim binding.",
+    "No promotion: locating a registry is not evidence of capability."
+  ],
+  "elapsed_ms": 6458
+}

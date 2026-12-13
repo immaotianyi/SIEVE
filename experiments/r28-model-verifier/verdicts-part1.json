@@ -1,0 +1,42 @@
+{
+ "verifier": "deepseek-flash",
+ "n": 9,
+ "verdicts": [
+  {
+   "id": "R24-syslog_Message_Severities-0",
+   "name": "Emergency: system is unusable"
+  },
+  {
+   "id": "R24-syslog_Message_Severities-1",
+   "name": "Alert: action must be taken immediately"
+  },
+  {
+   "id": "R24-syslog_Message_Severities-2",
+   "name": "Critical: critical conditions"
+  },
+  {
+   "id": "R24-syslog_Message_Facilities-0",
+   "name": "kernel messages"
+  },
+  {
+   "id": "R24-syslog_Message_Facilities-1",
+   "name": "user-level messages"
+  },
+  {
+   "id": "R24-syslog_Message_Facilities-2",
+   "name": "mail system"
+  },
+  {
+   "id": "R24-Character_Sets-3",
+   "name": "US-ASCII"
+  },
+  {
+   "id": "R24-Character_Sets-4",
+   "name": "ISO-8859-1"
+  },
+  {
+   "id": "R24-Character_Sets-5",
+   "name": "ISO-8859-2"
+  }
+ ]
+}

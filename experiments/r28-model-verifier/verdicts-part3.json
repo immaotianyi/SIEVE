@@ -1,0 +1,38 @@
+{
+ "verifier": "deepseek-flash",
+ "n": 8,
+ "verdicts": [
+  {
+   "id": "R25-TLS_Alerts-10",
+   "name": "unexpected_message"
+  },
+  {
+   "id": "R25-TLS_Alerts-20",
+   "name": "bad_record_mac"
+  },
+  {
+   "id": "R25-RADIUS_Attribute_Types-1",
+   "name": "User-Name"
+  },
+  {
+   "id": "R25-RADIUS_Attribute_Types-2",
+   "name": "User-Password"
+  },
+  {
+   "id": "R25-RADIUS_Attribute_Types-3",
+   "name": "CHAP-Password"
+  },
+  {
+   "id": "R25-BOOTP_Vendor_Extensions_and_DHCP_Options-0",
+   "name": "Pad"
+  },
+  {
+   "id": "R25-BOOTP_Vendor_Extensions_and_DHCP_Options-1",
+   "name": "Subnet Mask"
+  },
+  {
+   "id": "R25-BOOTP_Vendor_Extensions_and_DHCP_Options-2",
+   "name": "Time Offset"
+  }
+ ]
+}

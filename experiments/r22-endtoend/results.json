@@ -1,0 +1,740 @@
+{
+  "id": "R22-END-TO-END-01",
+  "n": 20,
+  "passed": 20,
+  "pass_rate": 1.0,
+  "stages": {
+    "BOUND": 20
+  },
+  "route_accuracy": 1.0,
+  "index_sha256": "adaa950611bf7638dcdc6f7897651aef7ab7563d7361755b6161dcc26dbaefab",
+  "rows": [
+    {
+      "task": "T01",
+      "registry": "Resource Record (RR) TYPEs",
+      "value": 100,
+      "expected": "UINFO",
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-4",
+      "top3": [
+        "/assignments/dns-parameters#dns-parameters-4",
+        "/assignments/cert-rr-types#cert-rr-types-2",
+        "/assignments/dns-sshfp-rr-parameters#dns-sshfp-rr-parameters-2"
+      ],
+      "routed_anchor": "/assignments/dns-parameters#dns-parameters-4",
+      "route_ok": true,
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "dns-parameters-4",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_sha256": "38f696321b35fc198557f5219a02df74337defeb565cc78d770bba70ea8f3016",
+        "row": [
+          "UINFO",
+          "100",
+          "",
+          "IANA-Reserved",
+          "",
+          ""
+        ],
+        "value": 100,
+        "name": "UINFO"
+      },
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "value": true,
+        "judge_name": "UINFO"
+      }
+    },
+    {
+      "task": "T02",
+      "registry": "Resource Record (RR) TYPEs",
+      "value": 101,
+      "expected": "UID",
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-4",
+      "top3": [
+        "/assignments/dns-parameters#dns-parameters-4",
+        "/assignments/radius-types#radius-types-18",
+        "/assignments/cert-rr-types#cert-rr-types-2"
+      ],
+      "routed_anchor": "/assignments/dns-parameters#dns-parameters-4",
+      "route_ok": true,
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "dns-parameters-4",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_sha256": "38f696321b35fc198557f5219a02df74337defeb565cc78d770bba70ea8f3016",
+        "row": [
+          "UID",
+          "101",
+          "",
+          "IANA-Reserved",
+          "",
+          ""
+        ],
+        "value": 101,
+        "name": "UID"
+      },
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "value": true,
+        "judge_name": "UID"
+      }
+    },
+    {
+      "task": "T03",
+      "registry": "DNS OpCodes",
+      "value": 0,
+      "expected": "Query",
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-5",
+      "top3": [
+        "/assignments/dns-parameters#dns-parameters-5",
+        "/assignments/pcp-parameters#opcodes",
+        "/assignments/iscsi-parameters#iscsi-parameters-15"
+      ],
+      "routed_anchor": "/assignments/dns-parameters#dns-parameters-5",
+      "route_ok": true,
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "dns-parameters-5",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_sha256": "3f774a41a29476fad74bfffd569518aef50ec2631bd095b15dd9e0c6da0d1b5d",
+        "row": [
+          "0",
+          "Query",
+          "RFC 1035"
+        ],
+        "value": 0,
+        "name": "Query"
+      },
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "value": true,
+        "judge_name": "Query"
+      }
+    },
+    {
+      "task": "T04",
+      "registry": "DNS OpCodes",
+      "value": 1,
+      "expected": "IQuery (Inverse Query, OBSOLETE)",
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-5",
+      "top3": [
+        "/assignments/dns-parameters#dns-parameters-5",
+        "/assignments/pcp-parameters#opcodes",
+        "/assignments/iscsi-parameters#iscsi-parameters-15"
+      ],
+      "routed_anchor": "/assignments/dns-parameters#dns-parameters-5",
+      "route_ok": true,
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "dns-parameters-5",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_sha256": "3f774a41a29476fad74bfffd569518aef50ec2631bd095b15dd9e0c6da0d1b5d",
+        "row": [
+          "1",
+          "IQuery (Inverse Query, OBSOLETE)",
+          "RFC 3425"
+        ],
+        "value": 1,
+        "name": "IQuery (Inverse Query, OBSOLETE)"
+      },
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "value": true,
+        "judge_name": "IQuery (Inverse Query, OBSOLETE)"
+      }
+    },
+    {
+      "task": "T05",
+      "registry": "DNS RCODEs",
+      "value": 0,
+      "expected": "NoError",
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-6",
+      "top3": [
+        "/assignments/dns-parameters#dns-parameters-6",
+        "/assignments/dns-parameters#dns-parameters-5",
+        "/assignments/dns-parameters#dns-parameters-2"
+      ],
+      "routed_anchor": "/assignments/dns-parameters#dns-parameters-6",
+      "route_ok": true,
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "dns-parameters-6",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_sha256": "d3c13bd63dca1944d3b01df30892973491f19ea9ec5f125e13fcfbade2e9e045",
+        "row": [
+          "0",
+          "NoError",
+          "No Error",
+          "RFC 1035"
+        ],
+        "value": 0,
+        "name": "NoError"
+      },
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "value": true,
+        "judge_name": "NoError"
+      }
+    },
+    {
+      "task": "T06",
+      "registry": "DNS RCODEs",
+      "value": 1,
+      "expected": "FormErr",
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-6",
+      "top3": [
+        "/assignments/dns-parameters#dns-parameters-6",
+        "/assignments/dns-parameters#dns-parameters-5",
+        "/assignments/dns-parameters#dns-parameters-2"
+      ],
+      "routed_anchor": "/assignments/dns-parameters#dns-parameters-6",
+      "route_ok": true,
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "dns-parameters-6",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_sha256": "d3c13bd63dca1944d3b01df30892973491f19ea9ec5f125e13fcfbade2e9e045",
+        "row": [
+          "1",
+          "FormErr",
+          "Format Error",
+          "RFC 1035"
+        ],
+        "value": 1,
+        "name": "FormErr"
+      },
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "value": true,
+        "judge_name": "FormErr"
+      }
+    },
+    {
+      "task": "T07",
+      "registry": "DNS EDNS0 Option Codes (OPT)",
+      "value": 0,
+      "expected": "Reserved",
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-11",
+      "top3": [
+        "/assignments/dns-parameters#dns-parameters-11",
+        "/assignments/mobility-parameters#mobility-parameters-3",
+        "/assignments/dns-parameters#extended-dns-error-codes"
+      ],
+      "routed_anchor": "/assignments/dns-parameters#dns-parameters-11",
+      "route_ok": true,
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "dns-parameters-11",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_sha256": "fdcb3c87cd407c8704cbf295c4b6e34decd82ab1007878b769531fc872f3b113",
+        "row": [
+          "0",
+          "Reserved",
+          "",
+          "RFC 6891"
+        ],
+        "value": 0,
+        "name": "Reserved"
+      },
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "value": true,
+        "judge_name": "Reserved"
+      }
+    },
+    {
+      "task": "T08",
+      "registry": "DNS EDNS0 Option Codes (OPT)",
+      "value": 1,
+      "expected": "LLQ",
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-11",
+      "top3": [
+        "/assignments/dns-parameters#dns-parameters-11",
+        "/assignments/mobility-parameters#mobility-parameters-3",
+        "/assignments/dns-parameters#extended-dns-error-codes"
+      ],
+      "routed_anchor": "/assignments/dns-parameters#dns-parameters-11",
+      "route_ok": true,
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "dns-parameters-11",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_sha256": "fdcb3c87cd407c8704cbf295c4b6e34decd82ab1007878b769531fc872f3b113",
+        "row": [
+          "1",
+          "LLQ",
+          "Optional",
+          "RFC 8764"
+        ],
+        "value": 1,
+        "name": "LLQ"
+      },
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "value": true,
+        "judge_name": "LLQ"
+      }
+    },
+    {
+      "task": "T09",
+      "registry": "Extended DNS Error Codes",
+      "value": 0,
+      "expected": "Other Error",
+      "correct_anchor": "/assignments/dns-parameters#extended-dns-error-codes",
+      "top3": [
+        "/assignments/dns-parameters#extended-dns-error-codes",
+        "/assignments/dns-parameters#extended-dns-sub-error-codes",
+        "/assignments/dns-parameters#dns-quic-error-codes"
+      ],
+      "routed_anchor": "/assignments/dns-parameters#extended-dns-error-codes",
+      "route_ok": true,
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "extended-dns-error-codes",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_sha256": "84318fcee331d4e0bba2b87e3dab0d7f660b92d2fccc6ed465e1c1f4b35279d4",
+        "row": [
+          "0",
+          "Other Error",
+          "RFC 8914, Section 4.1"
+        ],
+        "value": 0,
+        "name": "Other Error"
+      },
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "value": true,
+        "judge_name": "Other Error"
+      }
+    },
+    {
+      "task": "T10",
+      "registry": "Extended DNS Error Codes",
+      "value": 1,
+      "expected": "Unsupported DNSKEY Algorithm",
+      "correct_anchor": "/assignments/dns-parameters#extended-dns-error-codes",
+      "top3": [
+        "/assignments/dns-parameters#extended-dns-error-codes",
+        "/assignments/dns-parameters#extended-dns-sub-error-codes",
+        "/assignments/dns-parameters#dns-quic-error-codes"
+      ],
+      "routed_anchor": "/assignments/dns-parameters#extended-dns-error-codes",
+      "route_ok": true,
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "extended-dns-error-codes",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_sha256": "84318fcee331d4e0bba2b87e3dab0d7f660b92d2fccc6ed465e1c1f4b35279d4",
+        "row": [
+          "1",
+          "Unsupported DNSKEY Algorithm",
+          "RFC 8914, Section 4.2"
+        ],
+        "value": 1,
+        "name": "Unsupported DNSKEY Algorithm"
+      },
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "value": true,
+        "judge_name": "Unsupported DNSKEY Algorithm"
+      }
+    },
+    {
+      "task": "T11",
+      "registry": "Resource Record (RR) TYPEs",
+      "value": 0,
+      "expected": "Reserved",
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-4",
+      "top3": [
+        "/assignments/dns-parameters#dns-parameters-4",
+        "/assignments/cert-rr-types#cert-rr-types-2",
+        "/assignments/dns-sshfp-rr-parameters#dns-sshfp-rr-parameters-2"
+      ],
+      "routed_anchor": "/assignments/dns-parameters#dns-parameters-4",
+      "route_ok": true,
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "dns-parameters-4",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_sha256": "38f696321b35fc198557f5219a02df74337defeb565cc78d770bba70ea8f3016",
+        "row": [
+          "Reserved",
+          "0",
+          "",
+          "RFC 6895",
+          "",
+          "2021-03-08"
+        ],
+        "value": 0,
+        "name": "Reserved"
+      },
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "value": true,
+        "judge_name": "Reserved"
+      }
+    },
+    {
+      "task": "T12",
+      "registry": "Resource Record (RR) TYPEs",
+      "value": 1,
+      "expected": "A",
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-4",
+      "top3": [
+        "/assignments/dns-parameters#dns-parameters-4",
+        "/assignments/cert-rr-types#cert-rr-types-2",
+        "/assignments/dns-sshfp-rr-parameters#dns-sshfp-rr-parameters-2"
+      ],
+      "routed_anchor": "/assignments/dns-parameters#dns-parameters-4",
+      "route_ok": true,
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "dns-parameters-4",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_sha256": "38f696321b35fc198557f5219a02df74337defeb565cc78d770bba70ea8f3016",
+        "row": [
+          "A",
+          "1",
+          "a host address",
+          "RFC 1035",
+          "",
+          ""
+        ],
+        "value": 1,
+        "name": "A"
+      },
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "value": true,
+        "judge_name": "A"
+      }
+    },
+    {
+      "task": "T13",
+      "registry": "DNS OpCodes",
+      "value": 0,
+      "expected": "Query",
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-5",
+      "top3": [
+        "/assignments/dns-parameters#dns-parameters-5",
+        "/assignments/pcp-parameters#opcodes",
+        "/assignments/iscsi-parameters#iscsi-parameters-15"
+      ],
+      "routed_anchor": "/assignments/dns-parameters#dns-parameters-5",
+      "route_ok": true,
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "dns-parameters-5",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_sha256": "3f774a41a29476fad74bfffd569518aef50ec2631bd095b15dd9e0c6da0d1b5d",
+        "row": [
+          "0",
+          "Query",
+          "RFC 1035"
+        ],
+        "value": 0,
+        "name": "Query"
+      },
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "value": true,
+        "judge_name": "Query"
+      }
+    },
+    {
+      "task": "T14",
+      "registry": "DNS OpCodes",
+      "value": 1,
+      "expected": "IQuery (Inverse Query, OBSOLETE)",
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-5",
+      "top3": [
+        "/assignments/dns-parameters#dns-parameters-5",
+        "/assignments/pcp-parameters#opcodes",
+        "/assignments/iscsi-parameters#iscsi-parameters-15"
+      ],
+      "routed_anchor": "/assignments/dns-parameters#dns-parameters-5",
+      "route_ok": true,
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "dns-parameters-5",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_sha256": "3f774a41a29476fad74bfffd569518aef50ec2631bd095b15dd9e0c6da0d1b5d",
+        "row": [
+          "1",
+          "IQuery (Inverse Query, OBSOLETE)",
+          "RFC 3425"
+        ],
+        "value": 1,
+        "name": "IQuery (Inverse Query, OBSOLETE)"
+      },
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "value": true,
+        "judge_name": "IQuery (Inverse Query, OBSOLETE)"
+      }
+    },
+    {
+      "task": "T15",
+      "registry": "DNS RCODEs",
+      "value": 0,
+      "expected": "NoError",
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-6",
+      "top3": [
+        "/assignments/dns-parameters#dns-parameters-6",
+        "/assignments/dns-parameters#dns-parameters-5",
+        "/assignments/dns-parameters#dns-parameters-2"
+      ],
+      "routed_anchor": "/assignments/dns-parameters#dns-parameters-6",
+      "route_ok": true,
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "dns-parameters-6",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_sha256": "d3c13bd63dca1944d3b01df30892973491f19ea9ec5f125e13fcfbade2e9e045",
+        "row": [
+          "0",
+          "NoError",
+          "No Error",
+          "RFC 1035"
+        ],
+        "value": 0,
+        "name": "NoError"
+      },
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "value": true,
+        "judge_name": "NoError"
+      }
+    },
+    {
+      "task": "T16",
+      "registry": "DNS RCODEs",
+      "value": 1,
+      "expected": "FormErr",
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-6",
+      "top3": [
+        "/assignments/dns-parameters#dns-parameters-6",
+        "/assignments/dns-parameters#dns-parameters-5",
+        "/assignments/dns-parameters#dns-parameters-2"
+      ],
+      "routed_anchor": "/assignments/dns-parameters#dns-parameters-6",
+      "route_ok": true,
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "dns-parameters-6",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_sha256": "d3c13bd63dca1944d3b01df30892973491f19ea9ec5f125e13fcfbade2e9e045",
+        "row": [
+          "1",
+          "FormErr",
+          "Format Error",
+          "RFC 1035"
+        ],
+        "value": 1,
+        "name": "FormErr"
+      },
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "value": true,
+        "judge_name": "FormErr"
+      }
+    },
+    {
+      "task": "T17",
+      "registry": "DNS EDNS0 Option Codes (OPT)",
+      "value": 1,
+      "expected": "LLQ",
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-11",
+      "top3": [
+        "/assignments/dns-parameters#dns-parameters-11",
+        "/assignments/mobility-parameters#mobility-parameters-3",
+        "/assignments/dns-parameters#extended-dns-error-codes"
+      ],
+      "routed_anchor": "/assignments/dns-parameters#dns-parameters-11",
+      "route_ok": true,
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "dns-parameters-11",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_sha256": "fdcb3c87cd407c8704cbf295c4b6e34decd82ab1007878b769531fc872f3b113",
+        "row": [
+          "1",
+          "LLQ",
+          "Optional",
+          "RFC 8764"
+        ],
+        "value": 1,
+        "name": "LLQ"
+      },
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "value": true,
+        "judge_name": "LLQ"
+      }
+    },
+    {
+      "task": "T18",
+      "registry": "DNS EDNS0 Option Codes (OPT)",
+      "value": 2,
+      "expected": "Update Lease",
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-11",
+      "top3": [
+        "/assignments/dns-parameters#dns-parameters-11",
+        "/assignments/mobility-parameters#mobility-parameters-3",
+        "/assignments/dns-parameters#extended-dns-error-codes"
+      ],
+      "routed_anchor": "/assignments/dns-parameters#dns-parameters-11",
+      "route_ok": true,
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "dns-parameters-11",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_sha256": "fdcb3c87cd407c8704cbf295c4b6e34decd82ab1007878b769531fc872f3b113",
+        "row": [
+          "2",
+          "Update Lease",
+          "Standard",
+          "RFC 9664"
+        ],
+        "value": 2,
+        "name": "Update Lease"
+      },
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "value": true,
+        "judge_name": "Update Lease"
+      }
+    },
+    {
+      "task": "T19",
+      "registry": "Extended DNS Error Codes",
+      "value": 0,
+      "expected": "Other Error",
+      "correct_anchor": "/assignments/dns-parameters#extended-dns-error-codes",
+      "top3": [
+        "/assignments/dns-parameters#extended-dns-error-codes",
+        "/assignments/dns-parameters#extended-dns-sub-error-codes",
+        "/assignments/dns-parameters#dns-quic-error-codes"
+      ],
+      "routed_anchor": "/assignments/dns-parameters#extended-dns-error-codes",
+      "route_ok": true,
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "extended-dns-error-codes",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_sha256": "84318fcee331d4e0bba2b87e3dab0d7f660b92d2fccc6ed465e1c1f4b35279d4",
+        "row": [
+          "0",
+          "Other Error",
+          "RFC 8914, Section 4.1"
+        ],
+        "value": 0,
+        "name": "Other Error"
+      },
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "value": true,
+        "judge_name": "Other Error"
+      }
+    },
+    {
+      "task": "T20",
+      "registry": "Extended DNS Error Codes",
+      "value": 1,
+      "expected": "Unsupported DNSKEY Algorithm",
+      "correct_anchor": "/assignments/dns-parameters#extended-dns-error-codes",
+      "top3": [
+        "/assignments/dns-parameters#extended-dns-error-codes",
+        "/assignments/dns-parameters#extended-dns-sub-error-codes",
+        "/assignments/dns-parameters#dns-quic-error-codes"
+      ],
+      "routed_anchor": "/assignments/dns-parameters#extended-dns-error-codes",
+      "route_ok": true,
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "extended-dns-error-codes",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_sha256": "84318fcee331d4e0bba2b87e3dab0d7f660b92d2fccc6ed465e1c1f4b35279d4",
+        "row": [
+          "1",
+          "Unsupported DNSKEY Algorithm",
+          "RFC 8914, Section 4.2"
+        ],
+        "value": 1,
+        "name": "Unsupported DNSKEY Algorithm"
+      },
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "value": true,
+        "judge_name": "Unsupported DNSKEY Algorithm"
+      }
+    }
+  ],
+  "elapsed_ms": 10873,
+  "limits": [
+    "Requests name their registry, so this measures the chain, not open discovery; R21 covers discovery.",
+    "Only five registries and 20 rows; table shapes are HTML Value/Name tables.",
+    "The judge re-derives with the same parser family, so a systematic parser error could survive.",
+    "No promotion: binding a value is evidence of a working chain, not of research quality."
+  ]
+}

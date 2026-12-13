@@ -1,0 +1,355 @@
+{
+  "id": "R25-TASKS-01",
+  "fresh_relative_to": [
+    "R18",
+    "R22",
+    "R23",
+    "R24"
+  ],
+  "construction": "official row printed from the page; name column chosen explicitly; raw row retained",
+  "n": 15,
+  "tasks": [
+    {
+      "registry": "Power State Sets",
+      "anchor": "",
+      "page_url": "https://www.iana.org/assignments/power-state-sets",
+      "id_source": "page_title",
+      "identity_text": "Power State Sets",
+      "value": 0,
+      "expected": "Reserved",
+      "name_column": "Name",
+      "header": [
+        "Value",
+        "Name",
+        "ACPI",
+        "Reference"
+      ],
+      "row": [
+        "0",
+        "Reserved",
+        "",
+        "RFC 7326"
+      ]
+    },
+    {
+      "registry": "Power State Sets",
+      "anchor": "",
+      "page_url": "https://www.iana.org/assignments/power-state-sets",
+      "id_source": "page_title",
+      "identity_text": "Power State Sets",
+      "value": 1,
+      "expected": "Reserved",
+      "name_column": "Name",
+      "header": [
+        "Value",
+        "Name",
+        "ACPI",
+        "Reference"
+      ],
+      "row": [
+        "1",
+        "Reserved",
+        "",
+        "RFC 7326"
+      ]
+    },
+    {
+      "registry": "Power State Sets",
+      "anchor": "",
+      "page_url": "https://www.iana.org/assignments/power-state-sets",
+      "id_source": "page_title",
+      "identity_text": "Power State Sets",
+      "value": 2,
+      "expected": "ON",
+      "name_column": "Name",
+      "header": [
+        "Value",
+        "Name",
+        "ACPI",
+        "Reference"
+      ],
+      "row": [
+        "2",
+        "ON",
+        "G0-S0",
+        "RFC 7326"
+      ]
+    },
+    {
+      "registry": "Address Family Numbers",
+      "anchor": "address-family-numbers-2",
+      "page_url": "https://www.iana.org/assignments/address-family-numbers",
+      "id_source": "section_heading",
+      "identity_text": "Address Family Numbers",
+      "value": 0,
+      "expected": "Reserved",
+      "name_column": "Description",
+      "header": [
+        "Number",
+        "Description",
+        "Reference",
+        "Registration Date"
+      ],
+      "row": [
+        "0",
+        "Reserved",
+        "",
+        ""
+      ]
+    },
+    {
+      "registry": "Address Family Numbers",
+      "anchor": "address-family-numbers-2",
+      "page_url": "https://www.iana.org/assignments/address-family-numbers",
+      "id_source": "section_heading",
+      "identity_text": "Address Family Numbers",
+      "value": 1,
+      "expected": "IP (IP version 4)",
+      "name_column": "Description",
+      "header": [
+        "Number",
+        "Description",
+        "Reference",
+        "Registration Date"
+      ],
+      "row": [
+        "1",
+        "IP (IP version 4)",
+        "",
+        ""
+      ]
+    },
+    {
+      "registry": "Address Family Numbers",
+      "anchor": "address-family-numbers-2",
+      "page_url": "https://www.iana.org/assignments/address-family-numbers",
+      "id_source": "section_heading",
+      "identity_text": "Address Family Numbers",
+      "value": 2,
+      "expected": "IP6 (IP version 6)",
+      "name_column": "Description",
+      "header": [
+        "Number",
+        "Description",
+        "Reference",
+        "Registration Date"
+      ],
+      "row": [
+        "2",
+        "IP6 (IP version 6)",
+        "",
+        ""
+      ]
+    },
+    {
+      "registry": "TLS Alerts",
+      "anchor": "tls-parameters-6",
+      "page_url": "https://www.iana.org/assignments/tls-parameters",
+      "id_source": "section_heading",
+      "identity_text": "TLS Alerts",
+      "value": 0,
+      "expected": "close_notify",
+      "name_column": "Description",
+      "header": [
+        "Value",
+        "Description",
+        "DTLS-OK",
+        "Reference",
+        "Comment"
+      ],
+      "row": [
+        "0",
+        "close_notify",
+        "Y",
+        "RFC 9846; RFC Errata 7303",
+        ""
+      ]
+    },
+    {
+      "registry": "TLS Alerts",
+      "anchor": "tls-parameters-6",
+      "page_url": "https://www.iana.org/assignments/tls-parameters",
+      "id_source": "section_heading",
+      "identity_text": "TLS Alerts",
+      "value": 10,
+      "expected": "unexpected_message",
+      "name_column": "Description",
+      "header": [
+        "Value",
+        "Description",
+        "DTLS-OK",
+        "Reference",
+        "Comment"
+      ],
+      "row": [
+        "10",
+        "unexpected_message",
+        "Y",
+        "RFC 9846",
+        ""
+      ]
+    },
+    {
+      "registry": "TLS Alerts",
+      "anchor": "tls-parameters-6",
+      "page_url": "https://www.iana.org/assignments/tls-parameters",
+      "id_source": "section_heading",
+      "identity_text": "TLS Alerts",
+      "value": 20,
+      "expected": "bad_record_mac",
+      "name_column": "Description",
+      "header": [
+        "Value",
+        "Description",
+        "DTLS-OK",
+        "Reference",
+        "Comment"
+      ],
+      "row": [
+        "20",
+        "bad_record_mac",
+        "Y",
+        "RFC 9846",
+        ""
+      ]
+    },
+    {
+      "registry": "RADIUS Attribute Types",
+      "anchor": "radius-types-2",
+      "page_url": "https://www.iana.org/assignments/radius-types",
+      "id_source": "section_heading",
+      "identity_text": "RADIUS Attribute Types",
+      "value": 1,
+      "expected": "User-Name",
+      "name_column": "Description",
+      "header": [
+        "Value",
+        "Description",
+        "Data Type",
+        "Reference"
+      ],
+      "row": [
+        "1",
+        "User-Name",
+        "text",
+        "RFC 2865"
+      ]
+    },
+    {
+      "registry": "RADIUS Attribute Types",
+      "anchor": "radius-types-2",
+      "page_url": "https://www.iana.org/assignments/radius-types",
+      "id_source": "section_heading",
+      "identity_text": "RADIUS Attribute Types",
+      "value": 2,
+      "expected": "User-Password",
+      "name_column": "Description",
+      "header": [
+        "Value",
+        "Description",
+        "Data Type",
+        "Reference"
+      ],
+      "row": [
+        "2",
+        "User-Password",
+        "string",
+        "RFC 2865"
+      ]
+    },
+    {
+      "registry": "RADIUS Attribute Types",
+      "anchor": "radius-types-2",
+      "page_url": "https://www.iana.org/assignments/radius-types",
+      "id_source": "section_heading",
+      "identity_text": "RADIUS Attribute Types",
+      "value": 3,
+      "expected": "CHAP-Password",
+      "name_column": "Description",
+      "header": [
+        "Value",
+        "Description",
+        "Data Type",
+        "Reference"
+      ],
+      "row": [
+        "3",
+        "CHAP-Password",
+        "string",
+        "RFC 2865"
+      ]
+    },
+    {
+      "registry": "BOOTP Vendor Extensions and DHCP Options",
+      "anchor": "options",
+      "page_url": "https://www.iana.org/assignments/bootp-dhcp-parameters",
+      "id_source": "section_heading",
+      "identity_text": "BOOTP Vendor Extensions and DHCP Options",
+      "value": 0,
+      "expected": "Pad",
+      "name_column": "Name",
+      "header": [
+        "Tag",
+        "Name",
+        "Data Length",
+        "Meaning",
+        "Reference"
+      ],
+      "row": [
+        "0",
+        "Pad",
+        "0",
+        "None",
+        "RFC 2132"
+      ]
+    },
+    {
+      "registry": "BOOTP Vendor Extensions and DHCP Options",
+      "anchor": "options",
+      "page_url": "https://www.iana.org/assignments/bootp-dhcp-parameters",
+      "id_source": "section_heading",
+      "identity_text": "BOOTP Vendor Extensions and DHCP Options",
+      "value": 1,
+      "expected": "Subnet Mask",
+      "name_column": "Name",
+      "header": [
+        "Tag",
+        "Name",
+        "Data Length",
+        "Meaning",
+        "Reference"
+      ],
+      "row": [
+        "1",
+        "Subnet Mask",
+        "4",
+        "Subnet Mask Value",
+        "RFC 2132"
+      ]
+    },
+    {
+      "registry": "BOOTP Vendor Extensions and DHCP Options",
+      "anchor": "options",
+      "page_url": "https://www.iana.org/assignments/bootp-dhcp-parameters",
+      "id_source": "section_heading",
+      "identity_text": "BOOTP Vendor Extensions and DHCP Options",
+      "value": 2,
+      "expected": "Time Offset",
+      "name_column": "Name",
+      "header": [
+        "Tag",
+        "Name",
+        "Data Length",
+        "Meaning",
+        "Reference"
+      ],
+      "row": [
+        "2",
+        "Time Offset",
+        "4",
+        "Time Offset in Seconds from UTC (note: deprecated by 100 and 101)",
+        "RFC 2132"
+      ]
+    }
+  ]
+}

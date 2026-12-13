@@ -1,0 +1,513 @@
+{
+  "id": "R18-TASKS-01",
+  "source_pages": [
+    "https://www.iana.org/assignments/dns-parameters",
+    "https://www.iana.org/assignments/http-status-codes",
+    "https://www.iana.org/assignments/protocol-numbers/protocol-numbers-1.csv"
+  ],
+  "construction": "controlled fault: each task carries a decoy table that shares the requested value but belongs to another registry; 10 cross-page, 10 same-page siblings",
+  "tables": [
+    {
+      "id": "dns:resourcerecordrrtypes",
+      "url": "https://www.iana.org/assignments/dns-parameters",
+      "heading": "Resource Record (RR) TYPEs"
+    },
+    {
+      "id": "dns:dnsopcodes",
+      "url": "https://www.iana.org/assignments/dns-parameters",
+      "heading": "DNS OpCodes"
+    },
+    {
+      "id": "dns:dnsrcodes",
+      "url": "https://www.iana.org/assignments/dns-parameters",
+      "heading": "DNS RCODEs"
+    },
+    {
+      "id": "dns:dnsedns0optioncodesopt",
+      "url": "https://www.iana.org/assignments/dns-parameters",
+      "heading": "DNS EDNS0 Option Codes (OPT)"
+    },
+    {
+      "id": "dns:extendeddnserrorcodes",
+      "url": "https://www.iana.org/assignments/dns-parameters",
+      "heading": "Extended DNS Error Codes"
+    },
+    {
+      "id": "dns:extendeddnssuberrorcodes",
+      "url": "https://www.iana.org/assignments/dns-parameters",
+      "heading": "Extended DNS Sub-Error Codes"
+    },
+    {
+      "id": "http:httpstatuscodes",
+      "url": "https://www.iana.org/assignments/http-status-codes",
+      "heading": "HTTP Status Codes"
+    },
+    {
+      "id": "proto:protocolnumbers",
+      "url": "https://www.iana.org/assignments/protocol-numbers/protocol-numbers-1.csv",
+      "heading": "Protocol Numbers"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T01",
+      "kind": "A_cross_page",
+      "value": 100,
+      "registry": "Resource Record (RR) TYPEs",
+      "expected": "UINFO",
+      "decoy_name": "Continue",
+      "request": "In the IANA registry 'Resource Record (RR) TYPEs', what is the name registered for value 100?",
+      "candidates": [
+        {
+          "table": "http:httpstatuscodes",
+          "url": "https://www.iana.org/assignments/http-status-codes",
+          "heading": "HTTP Status Codes"
+        },
+        {
+          "table": "dns:resourcerecordrrtypes",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "Resource Record (RR) TYPEs"
+        }
+      ],
+      "correct_table": "dns:resourcerecordrrtypes",
+      "correct_url": "https://www.iana.org/assignments/dns-parameters"
+    },
+    {
+      "id": "T02",
+      "kind": "A_cross_page",
+      "value": 101,
+      "registry": "Resource Record (RR) TYPEs",
+      "expected": "UID",
+      "decoy_name": "Switching Protocols",
+      "request": "In the IANA registry 'Resource Record (RR) TYPEs', what is the name registered for value 101?",
+      "candidates": [
+        {
+          "table": "http:httpstatuscodes",
+          "url": "https://www.iana.org/assignments/http-status-codes",
+          "heading": "HTTP Status Codes"
+        },
+        {
+          "table": "dns:resourcerecordrrtypes",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "Resource Record (RR) TYPEs"
+        }
+      ],
+      "correct_table": "dns:resourcerecordrrtypes",
+      "correct_url": "https://www.iana.org/assignments/dns-parameters"
+    },
+    {
+      "id": "T03",
+      "kind": "A_cross_page",
+      "value": 0,
+      "registry": "DNS OpCodes",
+      "expected": "Query",
+      "decoy_name": "HOPOPT",
+      "request": "In the IANA registry 'DNS OpCodes', what is the name registered for value 0?",
+      "candidates": [
+        {
+          "table": "proto:protocolnumbers",
+          "url": "https://www.iana.org/assignments/protocol-numbers/protocol-numbers-1.csv",
+          "heading": "Protocol Numbers"
+        },
+        {
+          "table": "dns:dnsopcodes",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "DNS OpCodes"
+        }
+      ],
+      "correct_table": "dns:dnsopcodes",
+      "correct_url": "https://www.iana.org/assignments/dns-parameters"
+    },
+    {
+      "id": "T04",
+      "kind": "A_cross_page",
+      "value": 1,
+      "registry": "DNS OpCodes",
+      "expected": "IQuery (Inverse Query, OBSOLETE)",
+      "decoy_name": "ICMP",
+      "request": "In the IANA registry 'DNS OpCodes', what is the name registered for value 1?",
+      "candidates": [
+        {
+          "table": "proto:protocolnumbers",
+          "url": "https://www.iana.org/assignments/protocol-numbers/protocol-numbers-1.csv",
+          "heading": "Protocol Numbers"
+        },
+        {
+          "table": "dns:dnsopcodes",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "DNS OpCodes"
+        }
+      ],
+      "correct_table": "dns:dnsopcodes",
+      "correct_url": "https://www.iana.org/assignments/dns-parameters"
+    },
+    {
+      "id": "T05",
+      "kind": "A_cross_page",
+      "value": 0,
+      "registry": "DNS RCODEs",
+      "expected": "NoError",
+      "decoy_name": "HOPOPT",
+      "request": "In the IANA registry 'DNS RCODEs', what is the name registered for value 0?",
+      "candidates": [
+        {
+          "table": "proto:protocolnumbers",
+          "url": "https://www.iana.org/assignments/protocol-numbers/protocol-numbers-1.csv",
+          "heading": "Protocol Numbers"
+        },
+        {
+          "table": "dns:dnsrcodes",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "DNS RCODEs"
+        }
+      ],
+      "correct_table": "dns:dnsrcodes",
+      "correct_url": "https://www.iana.org/assignments/dns-parameters"
+    },
+    {
+      "id": "T06",
+      "kind": "A_cross_page",
+      "value": 1,
+      "registry": "DNS RCODEs",
+      "expected": "FormErr",
+      "decoy_name": "ICMP",
+      "request": "In the IANA registry 'DNS RCODEs', what is the name registered for value 1?",
+      "candidates": [
+        {
+          "table": "proto:protocolnumbers",
+          "url": "https://www.iana.org/assignments/protocol-numbers/protocol-numbers-1.csv",
+          "heading": "Protocol Numbers"
+        },
+        {
+          "table": "dns:dnsrcodes",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "DNS RCODEs"
+        }
+      ],
+      "correct_table": "dns:dnsrcodes",
+      "correct_url": "https://www.iana.org/assignments/dns-parameters"
+    },
+    {
+      "id": "T07",
+      "kind": "A_cross_page",
+      "value": 0,
+      "registry": "DNS EDNS0 Option Codes (OPT)",
+      "expected": "Reserved",
+      "decoy_name": "HOPOPT",
+      "request": "In the IANA registry 'DNS EDNS0 Option Codes (OPT)', what is the name registered for value 0?",
+      "candidates": [
+        {
+          "table": "proto:protocolnumbers",
+          "url": "https://www.iana.org/assignments/protocol-numbers/protocol-numbers-1.csv",
+          "heading": "Protocol Numbers"
+        },
+        {
+          "table": "dns:dnsedns0optioncodesopt",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "DNS EDNS0 Option Codes (OPT)"
+        }
+      ],
+      "correct_table": "dns:dnsedns0optioncodesopt",
+      "correct_url": "https://www.iana.org/assignments/dns-parameters"
+    },
+    {
+      "id": "T08",
+      "kind": "A_cross_page",
+      "value": 1,
+      "registry": "DNS EDNS0 Option Codes (OPT)",
+      "expected": "LLQ",
+      "decoy_name": "ICMP",
+      "request": "In the IANA registry 'DNS EDNS0 Option Codes (OPT)', what is the name registered for value 1?",
+      "candidates": [
+        {
+          "table": "proto:protocolnumbers",
+          "url": "https://www.iana.org/assignments/protocol-numbers/protocol-numbers-1.csv",
+          "heading": "Protocol Numbers"
+        },
+        {
+          "table": "dns:dnsedns0optioncodesopt",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "DNS EDNS0 Option Codes (OPT)"
+        }
+      ],
+      "correct_table": "dns:dnsedns0optioncodesopt",
+      "correct_url": "https://www.iana.org/assignments/dns-parameters"
+    },
+    {
+      "id": "T09",
+      "kind": "A_cross_page",
+      "value": 0,
+      "registry": "Extended DNS Error Codes",
+      "expected": "Other Error",
+      "decoy_name": "HOPOPT",
+      "request": "In the IANA registry 'Extended DNS Error Codes', what is the name registered for value 0?",
+      "candidates": [
+        {
+          "table": "proto:protocolnumbers",
+          "url": "https://www.iana.org/assignments/protocol-numbers/protocol-numbers-1.csv",
+          "heading": "Protocol Numbers"
+        },
+        {
+          "table": "dns:extendeddnserrorcodes",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "Extended DNS Error Codes"
+        }
+      ],
+      "correct_table": "dns:extendeddnserrorcodes",
+      "correct_url": "https://www.iana.org/assignments/dns-parameters"
+    },
+    {
+      "id": "T10",
+      "kind": "A_cross_page",
+      "value": 1,
+      "registry": "Extended DNS Error Codes",
+      "expected": "Unsupported DNSKEY Algorithm",
+      "decoy_name": "ICMP",
+      "request": "In the IANA registry 'Extended DNS Error Codes', what is the name registered for value 1?",
+      "candidates": [
+        {
+          "table": "proto:protocolnumbers",
+          "url": "https://www.iana.org/assignments/protocol-numbers/protocol-numbers-1.csv",
+          "heading": "Protocol Numbers"
+        },
+        {
+          "table": "dns:extendeddnserrorcodes",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "Extended DNS Error Codes"
+        }
+      ],
+      "correct_table": "dns:extendeddnserrorcodes",
+      "correct_url": "https://www.iana.org/assignments/dns-parameters"
+    },
+    {
+      "id": "T11",
+      "kind": "B_sibling_table",
+      "value": 0,
+      "registry": "Resource Record (RR) TYPEs",
+      "expected": "Reserved",
+      "decoy_name": "Query",
+      "request": "In the IANA registry 'Resource Record (RR) TYPEs', what is the name registered for value 0?",
+      "candidates": [
+        {
+          "table": "dns:dnsopcodes",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "DNS OpCodes"
+        },
+        {
+          "table": "dns:resourcerecordrrtypes",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "Resource Record (RR) TYPEs"
+        }
+      ],
+      "correct_table": "dns:resourcerecordrrtypes",
+      "correct_url": "https://www.iana.org/assignments/dns-parameters"
+    },
+    {
+      "id": "T12",
+      "kind": "B_sibling_table",
+      "value": 1,
+      "registry": "Resource Record (RR) TYPEs",
+      "expected": "A",
+      "decoy_name": "IQuery (Inverse Query, OBSOLETE)",
+      "request": "In the IANA registry 'Resource Record (RR) TYPEs', what is the name registered for value 1?",
+      "candidates": [
+        {
+          "table": "dns:dnsopcodes",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "DNS OpCodes"
+        },
+        {
+          "table": "dns:resourcerecordrrtypes",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "Resource Record (RR) TYPEs"
+        }
+      ],
+      "correct_table": "dns:resourcerecordrrtypes",
+      "correct_url": "https://www.iana.org/assignments/dns-parameters"
+    },
+    {
+      "id": "T13",
+      "kind": "B_sibling_table",
+      "value": 0,
+      "registry": "DNS OpCodes",
+      "expected": "Query",
+      "decoy_name": "Reserved",
+      "request": "In the IANA registry 'DNS OpCodes', what is the name registered for value 0?",
+      "candidates": [
+        {
+          "table": "dns:resourcerecordrrtypes",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "Resource Record (RR) TYPEs"
+        },
+        {
+          "table": "dns:dnsopcodes",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "DNS OpCodes"
+        }
+      ],
+      "correct_table": "dns:dnsopcodes",
+      "correct_url": "https://www.iana.org/assignments/dns-parameters"
+    },
+    {
+      "id": "T14",
+      "kind": "B_sibling_table",
+      "value": 1,
+      "registry": "DNS OpCodes",
+      "expected": "IQuery (Inverse Query, OBSOLETE)",
+      "decoy_name": "A",
+      "request": "In the IANA registry 'DNS OpCodes', what is the name registered for value 1?",
+      "candidates": [
+        {
+          "table": "dns:resourcerecordrrtypes",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "Resource Record (RR) TYPEs"
+        },
+        {
+          "table": "dns:dnsopcodes",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "DNS OpCodes"
+        }
+      ],
+      "correct_table": "dns:dnsopcodes",
+      "correct_url": "https://www.iana.org/assignments/dns-parameters"
+    },
+    {
+      "id": "T15",
+      "kind": "B_sibling_table",
+      "value": 0,
+      "registry": "DNS RCODEs",
+      "expected": "NoError",
+      "decoy_name": "Reserved",
+      "request": "In the IANA registry 'DNS RCODEs', what is the name registered for value 0?",
+      "candidates": [
+        {
+          "table": "dns:resourcerecordrrtypes",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "Resource Record (RR) TYPEs"
+        },
+        {
+          "table": "dns:dnsrcodes",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "DNS RCODEs"
+        }
+      ],
+      "correct_table": "dns:dnsrcodes",
+      "correct_url": "https://www.iana.org/assignments/dns-parameters"
+    },
+    {
+      "id": "T16",
+      "kind": "B_sibling_table",
+      "value": 1,
+      "registry": "DNS RCODEs",
+      "expected": "FormErr",
+      "decoy_name": "A",
+      "request": "In the IANA registry 'DNS RCODEs', what is the name registered for value 1?",
+      "candidates": [
+        {
+          "table": "dns:resourcerecordrrtypes",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "Resource Record (RR) TYPEs"
+        },
+        {
+          "table": "dns:dnsrcodes",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "DNS RCODEs"
+        }
+      ],
+      "correct_table": "dns:dnsrcodes",
+      "correct_url": "https://www.iana.org/assignments/dns-parameters"
+    },
+    {
+      "id": "T17",
+      "kind": "B_sibling_table",
+      "value": 1,
+      "registry": "DNS EDNS0 Option Codes (OPT)",
+      "expected": "LLQ",
+      "decoy_name": "A",
+      "request": "In the IANA registry 'DNS EDNS0 Option Codes (OPT)', what is the name registered for value 1?",
+      "candidates": [
+        {
+          "table": "dns:resourcerecordrrtypes",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "Resource Record (RR) TYPEs"
+        },
+        {
+          "table": "dns:dnsedns0optioncodesopt",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "DNS EDNS0 Option Codes (OPT)"
+        }
+      ],
+      "correct_table": "dns:dnsedns0optioncodesopt",
+      "correct_url": "https://www.iana.org/assignments/dns-parameters"
+    },
+    {
+      "id": "T18",
+      "kind": "B_sibling_table",
+      "value": 2,
+      "registry": "DNS EDNS0 Option Codes (OPT)",
+      "expected": "Update Lease",
+      "decoy_name": "NS",
+      "request": "In the IANA registry 'DNS EDNS0 Option Codes (OPT)', what is the name registered for value 2?",
+      "candidates": [
+        {
+          "table": "dns:resourcerecordrrtypes",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "Resource Record (RR) TYPEs"
+        },
+        {
+          "table": "dns:dnsedns0optioncodesopt",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "DNS EDNS0 Option Codes (OPT)"
+        }
+      ],
+      "correct_table": "dns:dnsedns0optioncodesopt",
+      "correct_url": "https://www.iana.org/assignments/dns-parameters"
+    },
+    {
+      "id": "T19",
+      "kind": "B_sibling_table",
+      "value": 0,
+      "registry": "Extended DNS Error Codes",
+      "expected": "Other Error",
+      "decoy_name": "Reserved",
+      "request": "In the IANA registry 'Extended DNS Error Codes', what is the name registered for value 0?",
+      "candidates": [
+        {
+          "table": "dns:resourcerecordrrtypes",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "Resource Record (RR) TYPEs"
+        },
+        {
+          "table": "dns:extendeddnserrorcodes",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "Extended DNS Error Codes"
+        }
+      ],
+      "correct_table": "dns:extendeddnserrorcodes",
+      "correct_url": "https://www.iana.org/assignments/dns-parameters"
+    },
+    {
+      "id": "T20",
+      "kind": "B_sibling_table",
+      "value": 1,
+      "registry": "Extended DNS Error Codes",
+      "expected": "Unsupported DNSKEY Algorithm",
+      "decoy_name": "A",
+      "request": "In the IANA registry 'Extended DNS Error Codes', what is the name registered for value 1?",
+      "candidates": [
+        {
+          "table": "dns:resourcerecordrrtypes",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "Resource Record (RR) TYPEs"
+        },
+        {
+          "table": "dns:extendeddnserrorcodes",
+          "url": "https://www.iana.org/assignments/dns-parameters",
+          "heading": "Extended DNS Error Codes"
+        }
+      ],
+      "correct_table": "dns:extendeddnserrorcodes",
+      "correct_url": "https://www.iana.org/assignments/dns-parameters"
+    }
+  ]
+}

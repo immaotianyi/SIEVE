@@ -1,0 +1,4 @@
+experiments/.pagecache/
+experiments/*/.cache/
+__pycache__/
+*.pyc

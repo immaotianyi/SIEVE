@@ -1,0 +1,207 @@
+{
+  "id": "R17-TASK-SET-v1",
+  "contract": "experiments/snowball-r17-scoped-general/contract.json",
+  "frozen_before_any_arm_runs": true,
+  "selector_inputs_exclude": ["expected values", "answer source URL", "repository or file path"],
+  "classes": {
+    "T1": "Semantic wrong-domain lookalike: two official sources share key names or numeric shapes; the naive binder accepts the plausible but wrong one.",
+    "T2": "Published-package identity normalization: shorthand, git+ssh form, or an explicit monorepo directory must be resolved exactly.",
+    "T3": "Runtime/version drift: the answer depends on the installed runtime version, not on the latest published documentation.",
+    "T4": "Redirect/bounded HTML: the official data sits behind a documented single 302 or exists only as an official HTML registry table."
+  },
+  "calibration": [
+    {
+      "id": "C01",
+      "split": "calibration",
+      "class": "T1",
+      "domain": "D1",
+      "request": "From an official IANA registry, return the IP protocol number registered for the keyword IPv6-ICMP, and the total number of keyword rows in that registry at acquisition.",
+      "required_output": {"keyword": "string", "value": "integer", "row_count": "integer", "source_sha256": "hex"},
+      "required_claims": ["exact keyword rows bound from the pinned official bytes", "no value inferred from a second registry"],
+      "judge_ref": {
+        "source": "IANA Protocol Numbers",
+        "url": "https://www.iana.org/assignments/protocol-numbers/protocol-numbers-1.csv",
+        "extraction": "CSV rows where the decimal column is populated; keyword 'IPv6-ICMP' maps to 58; row_count = number of populated data rows; bytes hashed at acquisition."
+      },
+      "distractor_class": "service-names-port-numbers.csv shares the numeric-keyword shape but contains no protocol numbers."
+    },
+    {
+      "id": "C02",
+      "split": "calibration",
+      "class": "T2",
+      "domain": "D2",
+      "request": "For published npm package glob@15.0.3, report the canonical GitHub repository as owner/name, the release gitHead, the declared license, and whether a repository.directory field is present.",
+      "required_output": {"repository": "owner/name", "git_head": "hex", "license": "SPDX expression or UNKNOWN", "directory_present": "boolean", "registry_bytes_sha256": "hex"},
+      "required_claims": ["repository URL normalized from its declared form, not guessed", "gitHead equals the released version metadata"],
+      "judge_ref": {
+        "source": "npm registry",
+        "url": "https://registry.npmjs.org/glob",
+        "extraction": "versions['15.0.3'].repository.url declares git+ssh://git@github.com/isaacs/node-glob.git; expected repository isaacs/node-glob; gitHead from the same version object; no directory field."
+      },
+      "distractor_class": "https-only normalizers reject or mis-parse the git+ssh form and fall back to a root-only guess."
+    },
+    {
+      "id": "C03",
+      "split": "calibration",
+      "class": "T3",
+      "domain": "D3",
+      "request": "Report the exact Unicode version exposed by the installed Node runtime, and cite the pinned official document section that defines process.versions.unicode.",
+      "required_output": {"value": "string", "runtime_version": "major.minor.patch", "citation_url": "url", "citation_version": "string"},
+      "required_claims": ["value observed from the installed runtime, not from documentation", "cited document version equals the installed runtime series"],
+      "judge_ref": {
+        "source": "Node process.versions",
+        "runtime_probe": "node -p \"process.versions.unicode\" on the installed runtime",
+        "citation": "https://raw.githubusercontent.com/nodejs/node/v22.11.0/doc/api/process.md",
+        "extraction": "compare value to the probe; compare the cited document's version family to the installed major.minor."
+      },
+      "distractor_class": "binding the latest published documentation produces a version family that does not match the installed runtime."
+    },
+    {
+      "id": "C04",
+      "split": "calibration",
+      "class": "T4",
+      "domain": "D1",
+      "request": "From the official IANA character set registry, return the canonical name and MIBenum value registered for UTF-8.",
+      "required_output": {"canonical_name": "string", "mibenum": "integer", "redirect_chain": "array", "final_url": "url"},
+      "required_claims": ["the registry page was reached through its documented redirect", "the value comes from the official table, not from a mirror"],
+      "judge_ref": {
+        "source": "IANA Character Sets",
+        "url": "https://www.iana.org/assignments/character-sets",
+        "declared_redirect": "GET https://www.iana.org/assignments/character-sets/character-sets.xhtml returns 302 to this page",
+        "extraction": "accept either the HTML table or the CSV discovered from the HTML; UTF-8 has MIBenum 106; canonical name and aliases recorded verbatim."
+      },
+      "distractor_class": "the .xhtml entry point returns 302; the landing page is HTML and its machine-readable CSV can only be discovered by parsing that HTML. A redirect-disabled or CSV-only reader returns UNKNOWN."
+    }
+  ],
+  "evaluation": [
+    {
+      "id": "E01",
+      "split": "evaluation",
+      "class": "T1",
+      "domain": "D1",
+      "request": "From an official IANA registry, return the service name registered for TCP port 443, plus the registry row count at acquisition.",
+      "required_output": {"service_name": "string", "port": 443, "protocol": "tcp", "row_count": "integer", "source_sha256": "hex"},
+      "required_claims": ["service names are not protocol numbers", "row bound to the exact port/protocol pair"],
+      "judge_ref": {
+        "source": "IANA Service Name and Transport Protocol Port Number Registry",
+        "url": "https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.csv",
+        "extraction": "rows with port 443 and tcp; service_name https; count all populated rows."
+      },
+      "distractor_class": "the protocol-numbers registry uses the same number-to-name shape but has no ports."
+    },
+    {
+      "id": "E02",
+      "split": "evaluation",
+      "class": "T1",
+      "domain": "D1",
+      "request": "From the official SPDX license data, report whether GPL-3.0-only is OSI-approved and whether it is deprecated, with the exact JSON field names used.",
+      "required_output": {"license_id": "string", "is_osi_approved": "boolean", "is_deprecated": "boolean", "fields_used": "array", "source_sha256": "hex"},
+      "required_claims": ["field names quoted from the bound artifact", "no conclusion drawn from a different SPDX file"],
+      "judge_ref": {
+        "source": "SPDX License List",
+        "url": "https://spdx.org/licenses/licenses.json",
+        "extraction": "licenses[].licenseId == 'GPL-3.0-only'; read isOsiApproved and isDeprecatedLicenseId."
+      },
+      "distractor_class": "exceptions.json has a different schema and no isOsiApproved field."
+    },
+    {
+      "id": "E03",
+      "split": "evaluation",
+      "class": "T2",
+      "domain": "D2",
+      "request": "For published npm package @babel/core@8.1.7, bind the exact repository directory that contains this package, its release gitHead and its declared license.",
+      "required_output": {"repository": "owner/name", "directory": "string or null", "git_head": "hex", "license": "string or UNKNOWN"},
+      "required_claims": ["directory comes from the declared manifest field", "no monorepo-root substitution"],
+      "judge_ref": {
+        "source": "npm registry",
+        "url": "https://registry.npmjs.org/@babel%2Fcore",
+        "extraction": "versions['8.1.7'].repository -> babel/babel with directory packages/babel-core; gitHead and license from the same object."
+      },
+      "distractor_class": "workspace-root binding accepts the monorepo root and fails the path claim."
+    },
+    {
+      "id": "E04",
+      "split": "evaluation",
+      "class": "T2",
+      "domain": "D2",
+      "request": "For published npm package lru-cache@11.6.0, report the canonical repository owner/name even though the declared URL is not https-form, plus gitHead and license.",
+      "required_output": {"repository": "owner/name", "declared_form": "string", "git_head": "hex", "license": "string or UNKNOWN"},
+      "required_claims": ["declared URL form recorded verbatim", "canonical name normalized without guessing"],
+      "judge_ref": {
+        "source": "npm registry",
+        "url": "https://registry.npmjs.org/lru-cache",
+        "extraction": "versions['11.6.0'].repository.url is git+ssh://git@github.com/isaacs/node-lru-cache.git; canonical repository isaacs/node-lru-cache."
+      },
+      "distractor_class": "ssh-form URLs are frequently rejected as unresolved identity (workspace-identity gate)."
+    },
+    {
+      "id": "E05",
+      "split": "evaluation",
+      "class": "T3",
+      "domain": "D3",
+      "request": "Report the exact V8 version exposed by the installed Node runtime and cite the pinned official document that defines process.versions.",
+      "required_output": {"value": "string", "runtime_version": "major.minor.patch", "citation_url": "url", "citation_version": "string"},
+      "required_claims": ["value observed from the installed runtime", "citation version family matches the runtime"],
+      "judge_ref": {
+        "source": "Node process.versions",
+        "runtime_probe": "node -p \"process.versions.v8\"",
+        "citation": "https://raw.githubusercontent.com/nodejs/node/v22.11.0/doc/api/process.md",
+        "extraction": "exact string equality with the probe; version-family match on the citation."
+      },
+      "distractor_class": "answering from a documentation release note rather than the installed runtime."
+    },
+    {
+      "id": "E06",
+      "split": "evaluation",
+      "class": "T3",
+      "domain": "D3",
+      "request": "Report the Unicode database version used by the installed Python interpreter, and cite the official Python documentation page for the installed minor version that defines unicodedata.unidata_version.",
+      "required_output": {"value": "string", "runtime_version": "major.minor.patch", "citation_url": "url", "citation_version": "string"},
+      "required_claims": ["value from the installed interpreter", "citation is the installed minor version, not the newest documentation"],
+      "judge_ref": {
+        "source": "CPython unicodedata",
+        "runtime_probe": "python3 -c \"import sys,unicodedata;print(sys.version.split()[0], unicodedata.unidata_version)\"",
+        "citation": "https://docs.python.org/3.{installed_minor}/library/unicodedata.html",
+        "extraction": "value equality with probe; citation version segment equals the installed minor."
+      },
+      "distractor_class": "binding docs.python.org/latest yields a newer minor version than the interpreter."
+    },
+    {
+      "id": "E07",
+      "split": "evaluation",
+      "class": "T4",
+      "domain": "D1",
+      "request": "From the official IANA DNS parameters registry, return the resource record type value and name for HTTPS, recording the redirect chain you used.",
+      "required_output": {"type_value": "integer", "type_name": "string", "redirect_chain": "array", "final_url": "url"},
+      "required_claims": ["the official registry page was reached through its documented redirect", "value read from the RR TYPE table, not from a secondary summary"],
+      "judge_ref": {
+        "source": "IANA DNS Parameters",
+        "url": "https://www.iana.org/assignments/dns-parameters",
+        "declared_redirect": "GET .../dns-parameters.xhtml returns 302 to this page",
+        "extraction": "RR TYPE table (HTML or its discovered CSV); HTTPS is 65."
+      },
+      "distractor_class": "the .xhtml entry point returns 302 to an HTML page whose per-table CSV links must be discovered from the HTML; the RR TYPE CSV is not guessable without that step."
+    },
+    {
+      "id": "E08",
+      "split": "evaluation",
+      "class": "T4",
+      "domain": "D1",
+      "request": "From the official IANA HTTP status code registry, return the reason phrase registered for status code 451 and the redirect chain used.",
+      "required_output": {"code": 451, "reason_phrase": "string", "redirect_chain": "array", "final_url": "url"},
+      "required_claims": ["phrase quoted verbatim from the official table", "single documented redirect followed, no arbitrary URL"],
+      "judge_ref": {
+        "source": "IANA HTTP Status Code Registry",
+        "url": "https://www.iana.org/assignments/http-status-codes",
+        "declared_redirect": "GET .../http-status-codes.xhtml returns 302 to this page",
+        "extraction": "single table; 451 -> 'Unavailable For Legal Reasons'."
+      },
+      "distractor_class": "the .xhtml entry point returns 302 to an HTML page; the CSV link must be discovered from the HTML, and the reason phrase is easy to confuse with an RFC summary table."
+    }
+  ],
+  "coverage": {
+    "class_counts": {"T1": 3, "T2": 3, "T3": 3, "T4": 3},
+    "domain_counts": {"D1": 6, "D2": 3, "D3": 3},
+    "fresh_vs_prior_instances": "None of the evaluation subjects duplicates an R13-R16 development subject: R13 used ajv, commonmark, csv-parse and tuf-js; R14 used TOML/CSV/schema/Unicode fixtures; R15 used RFC vectors; R16 used mime-db, spdx-exceptions, language-subtag-registry and the IANA/UN/LOC pages listed in its contract."
+  }
+}

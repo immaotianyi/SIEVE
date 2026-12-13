@@ -1,0 +1,968 @@
+{
+  "id": "R23-PARAPHRASE-CHAIN-01",
+  "n": 20,
+  "passed": 12,
+  "pass_rate": 0.6,
+  "route_accuracy": 0.8,
+  "accepted": 12,
+  "abstained": 8,
+  "stages": {
+    "BOUND": 12,
+    "ROW_MISS": 4,
+    "CLAIM_REJECTED_HEADING": 4
+  },
+  "index_sha256": "adaa950611bf7638dcdc6f7897651aef7ab7563d7361755b6161dcc26dbaefab",
+  "rows": [
+    {
+      "task": "T01",
+      "registry": "Resource Record (RR) TYPEs",
+      "value": 100,
+      "expected": "UINFO",
+      "request": "I need the official IANA registry for record types such as address records or mail exchange records.",
+      "expansion_terms": [
+        "dns resource record types",
+        "resource record types",
+        "rr types",
+        "mail exchange records",
+        "dns record types",
+        "resource records"
+      ],
+      "top3": [
+        "/assignments/dns-parameters#dns-parameters-4",
+        "/assignments/dns-key-rr#dns-key-rr-1",
+        "/assignments/iana-dns-class-rr-type"
+      ],
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-4",
+      "routed_anchor": "/assignments/dns-parameters#dns-parameters-4",
+      "route_ok": true,
+      "heading": "Resource Record (RR) TYPEs",
+      "claims": {
+        "registry_located": true,
+        "heading_supported_by_query": true,
+        "value_unique": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "dns-parameters-4",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_rows": 113,
+        "row": [
+          "UINFO",
+          "100",
+          "",
+          "IANA-Reserved",
+          "",
+          ""
+        ],
+        "value": 100,
+        "name": "UINFO"
+      },
+      "value_found": "UINFO",
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "judge_name": "UINFO"
+      }
+    },
+    {
+      "task": "T02",
+      "registry": "Resource Record (RR) TYPEs",
+      "value": 101,
+      "expected": "UID",
+      "request": "I need the official IANA registry for record types such as address records or mail exchange records.",
+      "expansion_terms": [
+        "dns resource record types",
+        "resource record types",
+        "rr types",
+        "mail exchange records",
+        "dns record types",
+        "resource records"
+      ],
+      "top3": [
+        "/assignments/dns-parameters#dns-parameters-4",
+        "/assignments/dns-key-rr#dns-key-rr-1",
+        "/assignments/iana-dns-class-rr-type"
+      ],
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-4",
+      "routed_anchor": "/assignments/dns-parameters#dns-parameters-4",
+      "route_ok": true,
+      "heading": "Resource Record (RR) TYPEs",
+      "claims": {
+        "registry_located": true,
+        "heading_supported_by_query": true,
+        "value_unique": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "dns-parameters-4",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_rows": 113,
+        "row": [
+          "UID",
+          "101",
+          "",
+          "IANA-Reserved",
+          "",
+          ""
+        ],
+        "value": 101,
+        "name": "UID"
+      },
+      "value_found": "UID",
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "judge_name": "UID"
+      }
+    },
+    {
+      "task": "T03",
+      "registry": "DNS OpCodes",
+      "value": 0,
+      "expected": "Query",
+      "request": "I need the official IANA registry for the operation codes carried in DNS message headers.",
+      "expansion_terms": [
+        "dns opcodes",
+        "domain name system opcodes",
+        "opcodes registry",
+        "dns header opcodes",
+        "opcodes",
+        "domain name system"
+      ],
+      "top3": [
+        "/assignments/rddp#rdmap-message-operation",
+        "/assignments/dns-parameters#dns-parameters-5",
+        "/assignments/rddp#rdmap-message-atomic"
+      ],
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-5",
+      "routed_anchor": "/assignments/rddp#rdmap-message-operation",
+      "route_ok": false,
+      "heading": "RDMAP Message Operation Codes",
+      "stage": "ROW_MISS",
+      "status": "UNKNOWN",
+      "judge": "SKIPPED"
+    },
+    {
+      "task": "T04",
+      "registry": "DNS OpCodes",
+      "value": 1,
+      "expected": "IQuery (Inverse Query, OBSOLETE)",
+      "request": "I need the official IANA registry for the operation codes carried in DNS message headers.",
+      "expansion_terms": [
+        "dns opcodes",
+        "domain name system opcodes",
+        "opcodes registry",
+        "dns header opcodes",
+        "opcodes",
+        "domain name system"
+      ],
+      "top3": [
+        "/assignments/rddp#rdmap-message-operation",
+        "/assignments/dns-parameters#dns-parameters-5",
+        "/assignments/rddp#rdmap-message-atomic"
+      ],
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-5",
+      "routed_anchor": "/assignments/rddp#rdmap-message-operation",
+      "route_ok": false,
+      "heading": "RDMAP Message Operation Codes",
+      "stage": "ROW_MISS",
+      "status": "UNKNOWN",
+      "judge": "SKIPPED"
+    },
+    {
+      "task": "T05",
+      "registry": "DNS RCODEs",
+      "value": 0,
+      "expected": "NoError",
+      "request": "I need the official IANA registry for error and status results returned in DNS responses.",
+      "expansion_terms": [
+        "dns rcodes",
+        "domain name system rcodes",
+        "rcodes registry",
+        "dns rcodes response",
+        "rcodes",
+        "domain name system"
+      ],
+      "top3": [
+        "/assignments/dns-parameters#dns-parameters-6",
+        "/assignments/iodef2#domaindata-system-status",
+        "/assignments/iodef2#domaindata-domain-status"
+      ],
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-6",
+      "routed_anchor": "/assignments/dns-parameters#dns-parameters-6",
+      "route_ok": true,
+      "heading": "DNS RCODEs",
+      "claims": {
+        "registry_located": true,
+        "heading_supported_by_query": true,
+        "value_unique": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "dns-parameters-6",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_rows": 28,
+        "row": [
+          "0",
+          "NoError",
+          "No Error",
+          "RFC 1035"
+        ],
+        "value": 0,
+        "name": "NoError"
+      },
+      "value_found": "NoError",
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "judge_name": "NoError"
+      }
+    },
+    {
+      "task": "T06",
+      "registry": "DNS RCODEs",
+      "value": 1,
+      "expected": "FormErr",
+      "request": "I need the official IANA registry for error and status results returned in DNS responses.",
+      "expansion_terms": [
+        "dns rcodes",
+        "domain name system rcodes",
+        "rcodes registry",
+        "dns rcodes response",
+        "rcodes",
+        "domain name system"
+      ],
+      "top3": [
+        "/assignments/dns-parameters#dns-parameters-6",
+        "/assignments/iodef2#domaindata-system-status",
+        "/assignments/iodef2#domaindata-domain-status"
+      ],
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-6",
+      "routed_anchor": "/assignments/dns-parameters#dns-parameters-6",
+      "route_ok": true,
+      "heading": "DNS RCODEs",
+      "claims": {
+        "registry_located": true,
+        "heading_supported_by_query": true,
+        "value_unique": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "dns-parameters-6",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_rows": 28,
+        "row": [
+          "1",
+          "FormErr",
+          "Format Error",
+          "RFC 1035"
+        ],
+        "value": 1,
+        "name": "FormErr"
+      },
+      "value_found": "FormErr",
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "judge_name": "FormErr"
+      }
+    },
+    {
+      "task": "T07",
+      "registry": "DNS EDNS0 Option Codes (OPT)",
+      "value": 0,
+      "expected": "Reserved",
+      "request": "I need the official IANA registry for optional pseudo record codes carried in DNS queries.",
+      "expansion_terms": [
+        "edns0 option codes",
+        "dns edns0 options",
+        "edns0 option registry",
+        "opt codes",
+        "edns0",
+        "dns edns0"
+      ],
+      "top3": [
+        "/assignments/dns-parameters#dns-parameters-11",
+        "/assignments/mobility-parameters#mobility-parameters-3",
+        "/assignments/dns-sec-alg-numbers#prime-lengths"
+      ],
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-11",
+      "routed_anchor": "/assignments/dns-parameters#dns-parameters-11",
+      "route_ok": true,
+      "heading": "DNS EDNS0 Option Codes (OPT)",
+      "claims": {
+        "registry_located": true,
+        "heading_supported_by_query": true,
+        "value_unique": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "dns-parameters-11",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_rows": 35,
+        "row": [
+          "0",
+          "Reserved",
+          "",
+          "RFC 6891"
+        ],
+        "value": 0,
+        "name": "Reserved"
+      },
+      "value_found": "Reserved",
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "judge_name": "Reserved"
+      }
+    },
+    {
+      "task": "T08",
+      "registry": "DNS EDNS0 Option Codes (OPT)",
+      "value": 1,
+      "expected": "LLQ",
+      "request": "I need the official IANA registry for optional pseudo record codes carried in DNS queries.",
+      "expansion_terms": [
+        "edns0 option codes",
+        "dns edns0 options",
+        "edns0 option registry",
+        "opt codes",
+        "edns0",
+        "dns edns0"
+      ],
+      "top3": [
+        "/assignments/dns-parameters#dns-parameters-11",
+        "/assignments/mobility-parameters#mobility-parameters-3",
+        "/assignments/dns-sec-alg-numbers#prime-lengths"
+      ],
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-11",
+      "routed_anchor": "/assignments/dns-parameters#dns-parameters-11",
+      "route_ok": true,
+      "heading": "DNS EDNS0 Option Codes (OPT)",
+      "claims": {
+        "registry_located": true,
+        "heading_supported_by_query": true,
+        "value_unique": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "dns-parameters-11",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_rows": 35,
+        "row": [
+          "1",
+          "LLQ",
+          "Optional",
+          "RFC 8764"
+        ],
+        "value": 1,
+        "name": "LLQ"
+      },
+      "value_found": "LLQ",
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "judge_name": "LLQ"
+      }
+    },
+    {
+      "task": "T09",
+      "registry": "Extended DNS Error Codes",
+      "value": 0,
+      "expected": "Other Error",
+      "request": "I need the official IANA registry for extended error information attached to DNS responses.",
+      "expansion_terms": [
+        "extended dns errors",
+        "extended dns error",
+        "dns extended errors",
+        "extended errors",
+        "dns error",
+        "extended dns error registry"
+      ],
+      "top3": [
+        "/assignments/dns-parameters#extended-dns-error-codes",
+        "/assignments/dns-parameters#extended-dns-sub-error-codes",
+        "/assignments/dns-parameters#dns-resolver-information-keys"
+      ],
+      "correct_anchor": "/assignments/dns-parameters#extended-dns-error-codes",
+      "routed_anchor": "/assignments/dns-parameters#extended-dns-error-codes",
+      "route_ok": true,
+      "heading": "Extended DNS Error Codes",
+      "claims": {
+        "registry_located": true,
+        "heading_supported_by_query": false,
+        "value_unique": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "extended-dns-error-codes",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_rows": 39,
+        "row": [
+          "0",
+          "Other Error",
+          "RFC 8914, Section 4.1"
+        ],
+        "value": 0,
+        "name": "Other Error"
+      },
+      "value_found": "Other Error",
+      "stage": "CLAIM_REJECTED_HEADING",
+      "status": "UNKNOWN",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "judge_name": "Other Error"
+      }
+    },
+    {
+      "task": "T10",
+      "registry": "Extended DNS Error Codes",
+      "value": 1,
+      "expected": "Unsupported DNSKEY Algorithm",
+      "request": "I need the official IANA registry for extended error information attached to DNS responses.",
+      "expansion_terms": [
+        "extended dns errors",
+        "extended dns error",
+        "dns extended errors",
+        "extended errors",
+        "dns error",
+        "extended dns error registry"
+      ],
+      "top3": [
+        "/assignments/dns-parameters#extended-dns-error-codes",
+        "/assignments/dns-parameters#extended-dns-sub-error-codes",
+        "/assignments/dns-parameters#dns-resolver-information-keys"
+      ],
+      "correct_anchor": "/assignments/dns-parameters#extended-dns-error-codes",
+      "routed_anchor": "/assignments/dns-parameters#extended-dns-error-codes",
+      "route_ok": true,
+      "heading": "Extended DNS Error Codes",
+      "claims": {
+        "registry_located": true,
+        "heading_supported_by_query": false,
+        "value_unique": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "extended-dns-error-codes",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_rows": 39,
+        "row": [
+          "1",
+          "Unsupported DNSKEY Algorithm",
+          "RFC 8914, Section 4.2"
+        ],
+        "value": 1,
+        "name": "Unsupported DNSKEY Algorithm"
+      },
+      "value_found": "Unsupported DNSKEY Algorithm",
+      "stage": "CLAIM_REJECTED_HEADING",
+      "status": "UNKNOWN",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "judge_name": "Unsupported DNSKEY Algorithm"
+      }
+    },
+    {
+      "task": "T11",
+      "registry": "Resource Record (RR) TYPEs",
+      "value": 0,
+      "expected": "Reserved",
+      "request": "I need the official IANA registry for record types such as address records or mail exchange records.",
+      "expansion_terms": [
+        "dns resource record types",
+        "resource record types",
+        "rr types",
+        "mail exchange records",
+        "dns record types",
+        "resource records"
+      ],
+      "top3": [
+        "/assignments/dns-parameters#dns-parameters-4",
+        "/assignments/dns-key-rr#dns-key-rr-1",
+        "/assignments/iana-dns-class-rr-type"
+      ],
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-4",
+      "routed_anchor": "/assignments/dns-parameters#dns-parameters-4",
+      "route_ok": true,
+      "heading": "Resource Record (RR) TYPEs",
+      "claims": {
+        "registry_located": true,
+        "heading_supported_by_query": true,
+        "value_unique": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "dns-parameters-4",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_rows": 113,
+        "row": [
+          "Reserved",
+          "0",
+          "",
+          "RFC 6895",
+          "",
+          "2021-03-08"
+        ],
+        "value": 0,
+        "name": "Reserved"
+      },
+      "value_found": "Reserved",
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "judge_name": "Reserved"
+      }
+    },
+    {
+      "task": "T12",
+      "registry": "Resource Record (RR) TYPEs",
+      "value": 1,
+      "expected": "A",
+      "request": "I need the official IANA registry for record types such as address records or mail exchange records.",
+      "expansion_terms": [
+        "dns resource record types",
+        "resource record types",
+        "rr types",
+        "mail exchange records",
+        "dns record types",
+        "resource records"
+      ],
+      "top3": [
+        "/assignments/dns-parameters#dns-parameters-4",
+        "/assignments/dns-key-rr#dns-key-rr-1",
+        "/assignments/iana-dns-class-rr-type"
+      ],
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-4",
+      "routed_anchor": "/assignments/dns-parameters#dns-parameters-4",
+      "route_ok": true,
+      "heading": "Resource Record (RR) TYPEs",
+      "claims": {
+        "registry_located": true,
+        "heading_supported_by_query": true,
+        "value_unique": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "dns-parameters-4",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_rows": 113,
+        "row": [
+          "A",
+          "1",
+          "a host address",
+          "RFC 1035",
+          "",
+          ""
+        ],
+        "value": 1,
+        "name": "A"
+      },
+      "value_found": "A",
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "judge_name": "A"
+      }
+    },
+    {
+      "task": "T13",
+      "registry": "DNS OpCodes",
+      "value": 0,
+      "expected": "Query",
+      "request": "I need the official IANA registry for the operation codes carried in DNS message headers.",
+      "expansion_terms": [
+        "dns opcodes",
+        "domain name system opcodes",
+        "opcodes registry",
+        "dns header opcodes",
+        "opcodes",
+        "domain name system"
+      ],
+      "top3": [
+        "/assignments/rddp#rdmap-message-operation",
+        "/assignments/dns-parameters#dns-parameters-5",
+        "/assignments/rddp#rdmap-message-atomic"
+      ],
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-5",
+      "routed_anchor": "/assignments/rddp#rdmap-message-operation",
+      "route_ok": false,
+      "heading": "RDMAP Message Operation Codes",
+      "stage": "ROW_MISS",
+      "status": "UNKNOWN",
+      "judge": "SKIPPED"
+    },
+    {
+      "task": "T14",
+      "registry": "DNS OpCodes",
+      "value": 1,
+      "expected": "IQuery (Inverse Query, OBSOLETE)",
+      "request": "I need the official IANA registry for the operation codes carried in DNS message headers.",
+      "expansion_terms": [
+        "dns opcodes",
+        "domain name system opcodes",
+        "opcodes registry",
+        "dns header opcodes",
+        "opcodes",
+        "domain name system"
+      ],
+      "top3": [
+        "/assignments/rddp#rdmap-message-operation",
+        "/assignments/dns-parameters#dns-parameters-5",
+        "/assignments/rddp#rdmap-message-atomic"
+      ],
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-5",
+      "routed_anchor": "/assignments/rddp#rdmap-message-operation",
+      "route_ok": false,
+      "heading": "RDMAP Message Operation Codes",
+      "stage": "ROW_MISS",
+      "status": "UNKNOWN",
+      "judge": "SKIPPED"
+    },
+    {
+      "task": "T15",
+      "registry": "DNS RCODEs",
+      "value": 0,
+      "expected": "NoError",
+      "request": "I need the official IANA registry for error and status results returned in DNS responses.",
+      "expansion_terms": [
+        "dns rcodes",
+        "domain name system rcodes",
+        "rcodes registry",
+        "dns rcodes response",
+        "rcodes",
+        "domain name system"
+      ],
+      "top3": [
+        "/assignments/dns-parameters#dns-parameters-6",
+        "/assignments/iodef2#domaindata-system-status",
+        "/assignments/iodef2#domaindata-domain-status"
+      ],
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-6",
+      "routed_anchor": "/assignments/dns-parameters#dns-parameters-6",
+      "route_ok": true,
+      "heading": "DNS RCODEs",
+      "claims": {
+        "registry_located": true,
+        "heading_supported_by_query": true,
+        "value_unique": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "dns-parameters-6",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_rows": 28,
+        "row": [
+          "0",
+          "NoError",
+          "No Error",
+          "RFC 1035"
+        ],
+        "value": 0,
+        "name": "NoError"
+      },
+      "value_found": "NoError",
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "judge_name": "NoError"
+      }
+    },
+    {
+      "task": "T16",
+      "registry": "DNS RCODEs",
+      "value": 1,
+      "expected": "FormErr",
+      "request": "I need the official IANA registry for error and status results returned in DNS responses.",
+      "expansion_terms": [
+        "dns rcodes",
+        "domain name system rcodes",
+        "rcodes registry",
+        "dns rcodes response",
+        "rcodes",
+        "domain name system"
+      ],
+      "top3": [
+        "/assignments/dns-parameters#dns-parameters-6",
+        "/assignments/iodef2#domaindata-system-status",
+        "/assignments/iodef2#domaindata-domain-status"
+      ],
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-6",
+      "routed_anchor": "/assignments/dns-parameters#dns-parameters-6",
+      "route_ok": true,
+      "heading": "DNS RCODEs",
+      "claims": {
+        "registry_located": true,
+        "heading_supported_by_query": true,
+        "value_unique": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "dns-parameters-6",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_rows": 28,
+        "row": [
+          "1",
+          "FormErr",
+          "Format Error",
+          "RFC 1035"
+        ],
+        "value": 1,
+        "name": "FormErr"
+      },
+      "value_found": "FormErr",
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "judge_name": "FormErr"
+      }
+    },
+    {
+      "task": "T17",
+      "registry": "DNS EDNS0 Option Codes (OPT)",
+      "value": 1,
+      "expected": "LLQ",
+      "request": "I need the official IANA registry for optional pseudo record codes carried in DNS queries.",
+      "expansion_terms": [
+        "edns0 option codes",
+        "dns edns0 options",
+        "edns0 option registry",
+        "opt codes",
+        "edns0",
+        "dns edns0"
+      ],
+      "top3": [
+        "/assignments/dns-parameters#dns-parameters-11",
+        "/assignments/mobility-parameters#mobility-parameters-3",
+        "/assignments/dns-sec-alg-numbers#prime-lengths"
+      ],
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-11",
+      "routed_anchor": "/assignments/dns-parameters#dns-parameters-11",
+      "route_ok": true,
+      "heading": "DNS EDNS0 Option Codes (OPT)",
+      "claims": {
+        "registry_located": true,
+        "heading_supported_by_query": true,
+        "value_unique": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "dns-parameters-11",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_rows": 35,
+        "row": [
+          "1",
+          "LLQ",
+          "Optional",
+          "RFC 8764"
+        ],
+        "value": 1,
+        "name": "LLQ"
+      },
+      "value_found": "LLQ",
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "judge_name": "LLQ"
+      }
+    },
+    {
+      "task": "T18",
+      "registry": "DNS EDNS0 Option Codes (OPT)",
+      "value": 2,
+      "expected": "Update Lease",
+      "request": "I need the official IANA registry for optional pseudo record codes carried in DNS queries.",
+      "expansion_terms": [
+        "edns0 option codes",
+        "dns edns0 options",
+        "edns0 option registry",
+        "opt codes",
+        "edns0",
+        "dns edns0"
+      ],
+      "top3": [
+        "/assignments/dns-parameters#dns-parameters-11",
+        "/assignments/mobility-parameters#mobility-parameters-3",
+        "/assignments/dns-sec-alg-numbers#prime-lengths"
+      ],
+      "correct_anchor": "/assignments/dns-parameters#dns-parameters-11",
+      "routed_anchor": "/assignments/dns-parameters#dns-parameters-11",
+      "route_ok": true,
+      "heading": "DNS EDNS0 Option Codes (OPT)",
+      "claims": {
+        "registry_located": true,
+        "heading_supported_by_query": true,
+        "value_unique": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "dns-parameters-11",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_rows": 35,
+        "row": [
+          "2",
+          "Update Lease",
+          "Standard",
+          "RFC 9664"
+        ],
+        "value": 2,
+        "name": "Update Lease"
+      },
+      "value_found": "Update Lease",
+      "stage": "BOUND",
+      "status": "PASS",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "judge_name": "Update Lease"
+      }
+    },
+    {
+      "task": "T19",
+      "registry": "Extended DNS Error Codes",
+      "value": 0,
+      "expected": "Other Error",
+      "request": "I need the official IANA registry for extended error information attached to DNS responses.",
+      "expansion_terms": [
+        "extended dns errors",
+        "extended dns error",
+        "dns extended errors",
+        "extended errors",
+        "dns error",
+        "extended dns error registry"
+      ],
+      "top3": [
+        "/assignments/dns-parameters#extended-dns-error-codes",
+        "/assignments/dns-parameters#extended-dns-sub-error-codes",
+        "/assignments/dns-parameters#dns-resolver-information-keys"
+      ],
+      "correct_anchor": "/assignments/dns-parameters#extended-dns-error-codes",
+      "routed_anchor": "/assignments/dns-parameters#extended-dns-error-codes",
+      "route_ok": true,
+      "heading": "Extended DNS Error Codes",
+      "claims": {
+        "registry_located": true,
+        "heading_supported_by_query": false,
+        "value_unique": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "extended-dns-error-codes",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_rows": 39,
+        "row": [
+          "0",
+          "Other Error",
+          "RFC 8914, Section 4.1"
+        ],
+        "value": 0,
+        "name": "Other Error"
+      },
+      "value_found": "Other Error",
+      "stage": "CLAIM_REJECTED_HEADING",
+      "status": "UNKNOWN",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "judge_name": "Other Error"
+      }
+    },
+    {
+      "task": "T20",
+      "registry": "Extended DNS Error Codes",
+      "value": 1,
+      "expected": "Unsupported DNSKEY Algorithm",
+      "request": "I need the official IANA registry for extended error information attached to DNS responses.",
+      "expansion_terms": [
+        "extended dns errors",
+        "extended dns error",
+        "dns extended errors",
+        "extended errors",
+        "dns error",
+        "extended dns error registry"
+      ],
+      "top3": [
+        "/assignments/dns-parameters#extended-dns-error-codes",
+        "/assignments/dns-parameters#extended-dns-sub-error-codes",
+        "/assignments/dns-parameters#dns-resolver-information-keys"
+      ],
+      "correct_anchor": "/assignments/dns-parameters#extended-dns-error-codes",
+      "routed_anchor": "/assignments/dns-parameters#extended-dns-error-codes",
+      "route_ok": true,
+      "heading": "Extended DNS Error Codes",
+      "claims": {
+        "registry_located": true,
+        "heading_supported_by_query": false,
+        "value_unique": true,
+        "source_pinned": true
+      },
+      "evidence": {
+        "page_url": "https://www.iana.org/assignments/dns-parameters",
+        "anchor": "extended-dns-error-codes",
+        "page_sha256": "00acb117b0a153c4c0289664cff8d39714b554118c71eb8358cb953b55753294",
+        "table_rows": 39,
+        "row": [
+          "1",
+          "Unsupported DNSKEY Algorithm",
+          "RFC 8914, Section 4.2"
+        ],
+        "value": 1,
+        "name": "Unsupported DNSKEY Algorithm"
+      },
+      "value_found": "Unsupported DNSKEY Algorithm",
+      "stage": "CLAIM_REJECTED_HEADING",
+      "status": "UNKNOWN",
+      "judge": "PASS",
+      "judge_detail": {
+        "hash": true,
+        "judge_name": "Unsupported DNSKEY Algorithm"
+      }
+    }
+  ],
+  "elapsed_ms": 13986,
+  "limits": [
+    "Requests are the frozen R21 paraphrases; the model vocabulary was produced earlier and is not re-tuned here.",
+    "Five registries and one table shape; expected names come from R18's independently verified rows.",
+    "The heading-support rule is deliberately strict, so abstention is expected and is not counted as success.",
+    "No promotion: passing here is chain evidence, not research quality."
+  ]
+}

@@ -1,0 +1,446 @@
+{
+  "model": "deepseek-flash",
+  "n": 40,
+  "expansions": [
+    {
+      "id": "V-HTTP Status Codes",
+      "terms": [
+        "http status codes",
+        "status code registry",
+        "http status code registry",
+        "hypertext transfer protocol status",
+        "status codes",
+        "http status"
+      ]
+    },
+    {
+      "id": "P-HTTP Status Codes",
+      "terms": [
+        "http status codes",
+        "status code registry",
+        "hypertext transfer protocol",
+        "status codes",
+        "server response codes",
+        "http status"
+      ]
+    },
+    {
+      "id": "V-DNS RCODEs",
+      "terms": [
+        "dns rcodes",
+        "domain name system rcodes",
+        "rcodes registry",
+        "dns response codes",
+        "rcodes",
+        "domain name system"
+      ]
+    },
+    {
+      "id": "P-DNS RCODEs",
+      "terms": [
+        "dns rcodes",
+        "domain name system rcodes",
+        "rcodes registry",
+        "dns rcodes response",
+        "rcodes",
+        "domain name system"
+      ]
+    },
+    {
+      "id": "V-DNS CLASSes",
+      "terms": [
+        "dns classes",
+        "domain name system classes",
+        "class registry",
+        "dns class values",
+        "classes",
+        "dns class"
+      ]
+    },
+    {
+      "id": "P-DNS CLASSes",
+      "terms": [
+        "dns classes",
+        "domain name system classes",
+        "class field values",
+        "dns class",
+        "classes registry",
+        "domain name system class"
+      ]
+    },
+    {
+      "id": "V-Resource Record (R",
+      "terms": [
+        "dns resource record types",
+        "resource record types",
+        "rr types",
+        "record types",
+        "domain name system records",
+        "resource record type registry"
+      ]
+    },
+    {
+      "id": "P-Resource Record (R",
+      "terms": [
+        "dns resource record types",
+        "resource record types",
+        "rr types",
+        "mail exchange records",
+        "dns record types",
+        "resource records"
+      ]
+    },
+    {
+      "id": "V-DNS OpCodes",
+      "terms": [
+        "dns opcodes",
+        "domain name system opcodes",
+        "opcodes registry",
+        "dns opcodes registry",
+        "opcodes",
+        "dns opcode values"
+      ]
+    },
+    {
+      "id": "P-DNS OpCodes",
+      "terms": [
+        "dns opcodes",
+        "domain name system opcodes",
+        "opcodes registry",
+        "dns header opcodes",
+        "opcodes",
+        "domain name system"
+      ]
+    },
+    {
+      "id": "V-Extended DNS Error",
+      "terms": [
+        "extended dns errors",
+        "extended dns error",
+        "dns errors",
+        "extended errors",
+        "extended dns error registry",
+        "dns extended error"
+      ]
+    },
+    {
+      "id": "P-Extended DNS Error",
+      "terms": [
+        "extended dns errors",
+        "extended dns error",
+        "dns extended errors",
+        "extended errors",
+        "dns error",
+        "extended dns error registry"
+      ]
+    },
+    {
+      "id": "V-DNS EDNS0 Option C",
+      "terms": [
+        "edns0 option codes",
+        "dns edns0 options",
+        "edns0 option registry",
+        "option codes",
+        "edns0",
+        "dns edns0"
+      ]
+    },
+    {
+      "id": "P-DNS EDNS0 Option C",
+      "terms": [
+        "edns0 option codes",
+        "dns edns0 options",
+        "edns0 option registry",
+        "opt codes",
+        "edns0",
+        "dns edns0"
+      ]
+    },
+    {
+      "id": "V-Character Sets",
+      "terms": [
+        "character sets",
+        "character set registry",
+        "character set",
+        "charset registry",
+        "mibenum",
+        "character sets mibenum"
+      ]
+    },
+    {
+      "id": "P-Character Sets",
+      "terms": [
+        "character sets",
+        "character set",
+        "mibenum",
+        "mib identifiers",
+        "text encodings",
+        "character encodings"
+      ]
+    },
+    {
+      "id": "V-Media Types",
+      "terms": [
+        "media types",
+        "media type registry",
+        "mime types",
+        "media type",
+        "content types",
+        "top level media types"
+      ]
+    },
+    {
+      "id": "P-Media Types",
+      "terms": [
+        "media types",
+        "media type registry",
+        "mime types",
+        "content types",
+        "file content types",
+        "web content types"
+      ]
+    },
+    {
+      "id": "V-Service Name and T",
+      "terms": [
+        "service names",
+        "port numbers",
+        "transport protocol ports",
+        "service port number registry",
+        "service ports",
+        "assigned port numbers"
+      ]
+    },
+    {
+      "id": "P-Service Name and T",
+      "terms": [
+        "service names",
+        "port numbers",
+        "transport protocol ports",
+        "network service ports",
+        "port number registry",
+        "service port"
+      ]
+    },
+    {
+      "id": "V-TLS Cipher Suites",
+      "terms": [
+        "tls cipher suites",
+        "cipher suites",
+        "tls cipher suites registry",
+        "tls ciphers",
+        "cipher suite names",
+        "tls cipher"
+      ]
+    },
+    {
+      "id": "P-TLS Cipher Suites",
+      "terms": [
+        "tls cipher suites",
+        "cipher suites",
+        "tls ciphers",
+        "cipher suite registry",
+        "tls handshake ciphers",
+        "encryption suites"
+      ]
+    },
+    {
+      "id": "V-TLS ExtensionType ",
+      "terms": [
+        "tls extensiontype values",
+        "tls extensiontype",
+        "extensiontype values",
+        "extensiontype",
+        "tls extension types",
+        "tls extensions"
+      ]
+    },
+    {
+      "id": "P-TLS ExtensionType ",
+      "terms": [
+        "tls extensiontype values",
+        "tls extensiontype",
+        "extensiontype",
+        "tls hello extensions",
+        "extension identifiers",
+        "tls extensions"
+      ]
+    },
+    {
+      "id": "V-TLS SignatureSchem",
+      "terms": [
+        "tls signaturescheme",
+        "signaturescheme",
+        "tls signature schemes",
+        "signature schemes",
+        "tls signaturescheme values",
+        "tls signature"
+      ]
+    },
+    {
+      "id": "P-TLS SignatureSchem",
+      "terms": [
+        "tls signaturescheme",
+        "signaturescheme",
+        "signature algorithms",
+        "tls signature schemes",
+        "signature algorithm identifiers",
+        "tls signaturescheme registry"
+      ]
+    },
+    {
+      "id": "V-HTTP Method Regist",
+      "terms": [
+        "http method registry",
+        "http methods",
+        "http method",
+        "hypertext transfer protocol method",
+        "request methods",
+        "http method values"
+      ]
+    },
+    {
+      "id": "P-HTTP Method Regist",
+      "terms": [
+        "http method registry",
+        "http methods",
+        "http method",
+        "request methods",
+        "http verbs",
+        "hypertext transfer protocol method"
+      ]
+    },
+    {
+      "id": "V-syslog Message Fac",
+      "terms": [
+        "syslog message facilities",
+        "syslog facilities",
+        "message facilities",
+        "syslog facility",
+        "syslog message facility",
+        "facility values"
+      ]
+    },
+    {
+      "id": "P-syslog Message Fac",
+      "terms": [
+        "syslog message facilities",
+        "syslog facilities",
+        "facility numbers",
+        "syslog facility",
+        "message facilities",
+        "syslog facility numbers"
+      ]
+    },
+    {
+      "id": "V-syslog Message Sev",
+      "terms": [
+        "syslog message severities",
+        "syslog severities",
+        "message severities",
+        "syslog severity",
+        "syslog message severity",
+        "severity values"
+      ]
+    },
+    {
+      "id": "P-syslog Message Sev",
+      "terms": [
+        "syslog message severities",
+        "syslog severities",
+        "severity levels",
+        "syslog severity",
+        "message severity",
+        "syslog severity values"
+      ]
+    },
+    {
+      "id": "V-syslog Version Val",
+      "terms": [
+        "syslog version values",
+        "syslog versions",
+        "syslog version",
+        "syslog protocol version",
+        "version values",
+        "syslog version numbers"
+      ]
+    },
+    {
+      "id": "P-syslog Version Val",
+      "terms": [
+        "syslog version values",
+        "syslog versions",
+        "protocol version values",
+        "syslog version",
+        "version numbers",
+        "syslog protocol version"
+      ]
+    },
+    {
+      "id": "V-TLSA Certificate U",
+      "terms": [
+        "tlsa certificate usages",
+        "tlsa usages",
+        "certificate usages",
+        "tlsa certificate",
+        "tlsa",
+        "certificate usage values"
+      ]
+    },
+    {
+      "id": "P-TLSA Certificate U",
+      "terms": [
+        "tlsa certificate usages",
+        "tlsa usages",
+        "certificate usages",
+        "association usage values",
+        "tlsa certificate usage",
+        "tlsa certificate"
+      ]
+    },
+    {
+      "id": "V-HTTP Alt-Svc Param",
+      "terms": [
+        "alt svc parameter registry",
+        "alternative services",
+        "alt svc parameters",
+        "http alternative services",
+        "alt svc",
+        "alternative service parameters"
+      ]
+    },
+    {
+      "id": "P-HTTP Alt-Svc Param",
+      "terms": [
+        "alt svc parameter registry",
+        "alternative services",
+        "alt svc parameters",
+        "http alternative services",
+        "alternative service parameters",
+        "alt svc parameter"
+      ]
+    },
+    {
+      "id": "V-BRSKI Well-Known U",
+      "terms": [
+        "brski well known uris",
+        "brski",
+        "well known uris",
+        "well known uri",
+        "brski bootstrapping",
+        "well known uri paths"
+      ]
+    },
+    {
+      "id": "P-BRSKI Well-Known U",
+      "terms": [
+        "brski well known uris",
+        "brski",
+        "well known uris",
+        "well known uri paths",
+        "brski bootstrapping",
+        "well known uri"
+      ]
+    }
+  ]
+}
