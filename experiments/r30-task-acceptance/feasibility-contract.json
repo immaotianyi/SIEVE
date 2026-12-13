@@ -1,0 +1,40 @@
+{
+  "id": "R30-F0-REAL-TASK-ACCEPTANCE-FEASIBILITY",
+  "status": "FROZEN_NOT_RUN",
+  "parent": "c80150403d5f34854034d71efc531e587dd314ed",
+  "goal": "GOAL-M1-M4-001",
+  "hypothesis": "A small predeclared set of historical real developer support questions can supply a reproducible independently authored task-level acceptance reference with accessible primary evidence and a fair complete workflow comparison. This is feasibility, not competition or approval.",
+  "prior": "R29 closed; do not retune structural proxies. R17 terminal family and unsigned amendment remain closed/unsigned.",
+  "discovery": {
+    "candidate": "TechQA",
+    "primary": "https://research.ibm.com/publications/the-techqa-dataset",
+    "paper": "https://aclanthology.org/2020.acl-main.117/",
+    "mirror": "https://huggingface.co/datasets/nvidia/TechQA-RAG-Eval",
+    "basis": "Real user questions, accepted answers grounded in IBM Technotes; NVIDIA reduced 910-row dataset card. Original archive large and registration historically required; leaderboard sunset. Other candidate StackRepoQA not inspected beyond public landing page. No score/answer rows viewed before freeze.",
+    "reason": "Actual user-authored research needs, not a new synthetic graph benchmark, and different from R17 registry/runtime identity."
+  },
+  "reference": {
+    "endpoint": "https://datasets-server.huggingface.co/rows?dataset=nvidia%2FTechQA-RAG-Eval&config=default&split=train&offset=0&length=6",
+    "metadata": "https://huggingface.co/api/datasets/nvidia/TechQA-RAG-Eval",
+    "sample": "First six rows of published train split, in returned order. No substitutions. Historical development feasibility only, not holdout. Record impossible labels, exact answer text presence in supplied contexts (not necessarily unique semantic evidence), identifiers, context fields, source locators if any. Impossible applies only to provided contexts, not entire web.",
+    "acceptance": "All six rows parse with unique ID, nonempty question, boolean is_impossible, contexts, and answer field; each answerable row has independently authored answer demonstrably tied to an identified primary IBM Technote or source context with verifiable original source locator. Source retrieval and version/applicability must be possible with frozen task date/conditions; lack of primary locator or historical drift blocks open-web feasibility. Need both answerable and impossible rows for safe triage diagnostic; no claim that impossible labels transfer to open search.",
+    "acquisition": "Read-only public data: at most two dataset endpoint reads, metadata first then rows; use available web retrieval; no registration, downloading large archives, or third-party code execution. Stop on extraction/truncation/permission failure; no invented labels. Record transport and exact data revision if obtainable; if raw response unavailable explicitly mark digest UNKNOWN. Do not publish third-party questions/answers/contexts in full; preserve identifiers, structure, hashes if actually computed, provenance and dispositions."
+  },
+  "complete_workflow_preconditions": [
+    "Independent observable task outcome tied to actual primary evidence, not answer string or lexical match alone.",
+    "Reference material retrievable with matched frozen scope, separate selector input from judge reference, actual independent adjudication where required.",
+    "Champion DESF 0.3.1-preprod is offline; a genuinely complete matched executable incumbent with comparable task interface and strong comparator must be demonstrated before any M3 claim. Never relabel an adapter-only proxy as Champion.",
+    "Keep >=70% strict wins / all predefined pairs, meaningful gain, no invalid pairs or critical regressions. Baseline outcome headroom before challenger spend; cost wins only if preregistered. No new competition in F0."
+  ],
+  "stop": "F0 ends with QUALIFIED_FOR_FRESH_CONTRACT or BLOCKED with exact missing preconditions. No further data swaps under this contract. R30 F1 can only be separately frozen once independent task evidence is feasible; no scope amendment, promotion or status upgrade.",
+  "global": {
+    "champion": "DESF 0.3.1-preprod",
+    "M0": "VERIFIED_HISTORICAL_NATIVE",
+    "M1": "PARTIAL",
+    "M2": "PARTIAL",
+    "M3": "PARTIAL",
+    "M4": "PARTIAL",
+    "M5": "NOT_GIVEN",
+    "absolute": "NOT_DEMONSTRATED"
+  }
+}
