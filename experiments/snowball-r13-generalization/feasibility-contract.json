@@ -1,0 +1,86 @@
+{
+  "id": "R13-F0-REFERENCE-FEASIBILITY-01",
+  "parent": "f192bafb4c6a7bdc840ea168e7c2c954fa33a2e8",
+  "status": "FROZEN_BEFORE_REFERENCE_ACQUISITION",
+  "purpose": "First bounded preflight of open research; not selector competition, not a promotion test or optional universal evaluator metric.",
+  "scope": "Three different SIEVE infrastructure needs. Reference preparer sees judge locators; later selector gets id/domain/request only, not locator, fixture names, labels, expected implementation, API or candidate repository. No answer leakage; no human/LLM pretending blind after preparing references. Use executable isolation or report BLOCKED.",
+  "tasks": [
+    {
+      "id": "F01",
+      "domain": "text interoperability",
+      "request": "Find and substantiate a reusable method, preferably in an installed runtime, to normalize multilingual evidence strings to Unicode NFC, NFD, NFKC and NFKD without destroying distinctions outside the requested normalization form. Prove behavior against independent normalization vectors; record limitations and counterexamples.",
+      "acceptance": "All applicable external vectors for the claimed Unicode version; explicitly distinguish canonical from compatibility normalization. Reject version mismatch or incomplete/ambiguous fixture parsing as UNKNOWN."
+    },
+    {
+      "id": "F02",
+      "domain": "structured evidence validation",
+      "request": "Find and substantiate a reusable method to validate whether a JSON object has all required evidence fields, distinguishing an absent member from a present null/false/zero value and applying the appropriate behavior to non-object instances. Prove the declared behavior independently; do not claim full schema validation from this narrow test.",
+      "acceptance": "All applicable external cases for the required keyword in draft 2020-12; valid and invalid cases; unsupported broader schema semantics UNKNOWN."
+    },
+    {
+      "id": "F03",
+      "domain": "authenticated data integrity",
+      "request": "Find and substantiate a reusable method, preferably in an installed runtime, to authenticate encrypted evidence bytes with AES-GCM, returning plaintext only after tag verification, including rejecting altered tags or associated data. Prove the behavior independently; do not infer key provenance or authorization.",
+      "acceptance": "Valid and invalid vectors for declared supported key/IV/tag sizes; enumerate all unsupported groups, preserve UNKNOWN, never silently omit malformed or invalid vectors; no key-management claim."
+    }
+  ],
+  "judge_only_reference_plan": [
+    {
+      "id": "F01",
+      "repo": "unicode-org/icu",
+      "ref": "release-76-1",
+      "path": "icu4c/source/data/unidata/NormalizationTest.txt",
+      "format": "Unicode NormalizationTest text, independent standardized expected forms"
+    },
+    {
+      "id": "F02",
+      "repo": "json-schema-org/JSON-Schema-Test-Suite",
+      "ref": "main",
+      "path": "tests/draft2020-12/required.json",
+      "format": "JSON Schema independent required-keyword conformance cases"
+    },
+    {
+      "id": "F03",
+      "repo": "C2SP/wycheproof",
+      "ref": "c0cfeee0654850a5f407628a00381e6e685227cd",
+      "path": "testvectors_v1/aes_gcm_test.json",
+      "format": "Wycheproof AES-GCM independent test vectors"
+    }
+  ],
+  "split": "development/reference feasibility only; these tasks cannot later be described as untouched holdout; fresh tasks required for independent promotion/recurrence",
+  "limits": {
+    "external_reference_attempts": 12,
+    "per_task": 4,
+    "max_bytes_per_artifact": 3500000,
+    "one_attempt_per_operation_unless_budgeted": true,
+    "source_execution": false,
+    "dependency_install": false,
+    "private_data": false,
+    "network": "public GitHub read-only",
+    "cost_unit": "actual external request attempts including errors; time, monetary cost, token count and provider internal retries UNKNOWN unless measured; repository administration separate",
+    "stop": "Freeze all three rows, no replacements. Stop after 12 requests or terminal disposition of each. Preserve failed/missing/oversize/unverifiable references. No challenger spending before complete matched baseline feasibility."
+  },
+  "reference_gate": {
+    "pass": "actual pinned immutable commit, reported file/blob identity, full bytes independently hashed, parseable independent expected behavior including positive and negative examples or explicit equivalence constraints, judge version/scope documented",
+    "unknown": "unavailable, incomplete, not hash-verified, unclear applicability/version, or data not independent",
+    "critical": "no upstream execution, no fabricated labels, no source-only E4 claim"
+  },
+  "next_competition_constraints": {
+    "same_complete_executable_versions": true,
+    "realistic_comparator": "Do not use R12 unsupported-context refusal as an easy baseline; require a capable same-information strong search/lookup/cache control and carry all previously accepted behavior.",
+    "strict_win_fraction": 0.7,
+    "ties_in_denominator": true,
+    "critical_vetoes": true,
+    "metric": "Freeze outcome/cost rule before arms run; qualified preflight before outcome-only challenger; no retrospective changes.",
+    "activation": "No promotion without fresh matched independent results, recurrence and executable integration; M0/M5 and absolute gates separate."
+  },
+  "axes": {
+    "M0": "historical only",
+    "M1": "no channel credit in F0",
+    "M2": "reference feasibility only; no capability verdict",
+    "M3": "not run",
+    "M4": "not run",
+    "M5": "NOT_GIVEN"
+  },
+  "decision": "NO_PROMOTION_POSSIBLE_IN_F0"
+}
