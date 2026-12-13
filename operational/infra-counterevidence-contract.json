@@ -1,0 +1,34 @@
+{
+  "id": "OPS-INFRA-010-COUNTEREVIDENCE-REOPEN-LIFECYCLE",
+  "based_on": "433de2209cc4fdccf7a8357eda74aba11f1c56df",
+  "status": "FROZEN_NOT_RUN",
+  "scope": "Author-defined synthetic R13 fixture hold policy diagnostic, not general research or a Snowball promotion round. Existing V1 entrypoint is incumbent behavior for active holds; V2 is explicitly opt-in development.",
+  "observed_source_risk": "The signed V1 hold binds target/route but ignores new fixture input. Same target may be permanently suppressed until manual revocation, even when later search yields a source-bound candidate. Existing OPS009 test already passes positive fixture to held target; no distinction. Need actual runtime counterexample, not assumption of global failure.",
+  "hypotheses": [
+    "Detect exact search receipt change, distinguish same/missing evidence from counterevidence-review-required, zero dispatch in both. Do not treat changed bytes as proof.",
+    "A separate replayed successful no-hit source and same-target/route changed search leading to source-only release binding qualifies a narrow correction; reject same/empty/other/critical/missing-term evidence.",
+    "Externally signed counterevidence revocation binds both capsules, runtime, exact approved fixture manifest and one destination ledger/head/run. Consume permit durably before dispatch; permit cannot be reused or old entrypoint used to evade it. No automatic approval."
+  ],
+  "criteria": [
+    "61 inherited operational controls plus 4 native lifecycle tests; DESF verify and 28 tests. Existing archived source identity and historical readback preserved.",
+    "Actual V1/V2 same changed fixture diagnostic: V1 HOLD_REVIEWED_EXACT_TARGET, V2 HOLD_COUNTEREVIDENCE_REVIEW_REQUIRED, unchanged/missing remains HOLD, zero charged and untouched target ledger.",
+    "Reject six specified evidence cases: same original, separate no-hit, wrong route, unrelated target, missing lexical terms, critical integrity. Accept only new source-only replayed counterexample with changed exact search hash, no capability/adoption claim.",
+    "Wrong/absent signature, destination substitution, missing evidence, old entrypoint and fixture snapshot change fail closed. Exact bound new run 7 fixture calls, source-only, UNKNOWN and BLOCKED. Signed revoke retained and consumed once, next attempt zero, no readmission.",
+    "Simulated persisted consumption checkpoint without dispatch cannot resume, target genesis only; not a real crash test. No external requests, no business integration, no promotion."
+  ],
+  "budget": {
+    "external_task_acquisitions": 0,
+    "public_probe_retries": 0,
+    "third_party_execution": 0,
+    "paid_calls": 0,
+    "ci_attempts": 1,
+    "per_fixture_task_cap": 15
+  },
+  "limits": [
+    "Author-defined no-hit vs positive fixture change; proves only lifecycle behavior and narrow counterexample, not independent real semantic/effectiveness or M4 improvement. Existing global champion and scoped R12 default unchanged.",
+    "V2 requires successful synthetic no-hit source; loopback/error-only cases stay conservatively held. No automatic positive advice or generalized live reopening. Challenge obtained in separately bounded fixture ledger, not real independent acquisition.",
+    "One exact destination and fixture permit; consumed before dispatch, no resume on interruption. Separate journals not a distributed transaction. Trusted same UID, external expected heads, local test keys only; direct historical library calls not a security sandbox.",
+    "No real reviewer trust root, durable real public evidence approval, independent task evaluator or business readiness. Original npm body unavailable and probe budget exhausted."
+  ],
+  "stop": "One exact native CI attempt; preserve failure if any. Correct only new evidenced defect under separate finite contract. No real business tasks, no retry of exhausted public probes, no M1-M4 promotion."
+}
