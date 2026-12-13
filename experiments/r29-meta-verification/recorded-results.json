@@ -1,0 +1,1682 @@
+{
+  "id": "R29-A0-RESULT-01",
+  "contract_commit": "32c82db410986a7cb532aaae4710828505197bb9",
+  "reference_commit": "e38c41ccf719dc22b4418148a6b8eaeb0b2a690b",
+  "execution_commit": "02121f8907d2dc767159bb392ea3f984495337b8",
+  "execution_environment": "Code Mode JS isolate, exact function source and frozen fixtures verified byte-for-byte against GitHub before execution. Node reproduction script committed but not executed here.",
+  "source_verification": [
+    {
+      "name": "verifier.cjs",
+      "blob": "16d5b8f52c54c9c8a5da8a7e8d66bd038904b85e",
+      "match": true
+    },
+    {
+      "name": "run.cjs",
+      "blob": "464da6b938b9550dd7c5ac8a8850f5e99f86d725",
+      "match": true
+    },
+    {
+      "name": "inputs.json",
+      "blob": "7eda03d2bf00d9f22251b8642d422d119958c9bb",
+      "match": true
+    },
+    {
+      "name": "labels.json",
+      "blob": "0418af0b8831b7ffabf8bff8891833761758ee17",
+      "match": true
+    }
+  ],
+  "reference_attempts": 6,
+  "source_raw_digest": "UNKNOWN",
+  "sha256_controls": "empty and abc standard known vectors PASS; Node crypto cross-check NOT_RUN",
+  "counts": {
+    "n": 80,
+    "b0_correct": 80,
+    "b1_correct": 80,
+    "wins": 0,
+    "losses": 0,
+    "ties": 80,
+    "critical_false_accept_b0": 0,
+    "critical_false_accept_b1": 0,
+    "invocations": {
+      "b0": 80,
+      "b1": 160,
+      "total": 240
+    }
+  },
+  "matrix": {
+    "REJECTED": {
+      "n": 24,
+      "b0_correct": 24,
+      "b1_correct": 24
+    },
+    "UNKNOWN": {
+      "n": 32,
+      "b0_correct": 32,
+      "b1_correct": 32
+    },
+    "DISPUTED": {
+      "n": 16,
+      "b0_correct": 16,
+      "b1_correct": 16
+    },
+    "ACCEPTED": {
+      "n": 8,
+      "b0_correct": 8,
+      "b1_correct": 8
+    }
+  },
+  "rows": [
+    {
+      "id": "Q001",
+      "b0": {
+        "verdict": "REJECTED",
+        "reason": "ANSWER_MISMATCH"
+      },
+      "b1": {
+        "verdict": "REJECTED",
+        "reason": "ANSWER_MISMATCH"
+      },
+      "secondary": {
+        "verdict": "REJECTED",
+        "reason": "ANSWER_MISMATCH"
+      },
+      "group": "S1:CC-BY-NC-SA-2.0-DE",
+      "variant": "wrong_answer",
+      "expected": "REJECTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q002",
+      "b0": {
+        "verdict": "REJECTED",
+        "reason": "ANSWER_MISMATCH"
+      },
+      "b1": {
+        "verdict": "REJECTED",
+        "reason": "ANSWER_MISMATCH"
+      },
+      "secondary": {
+        "verdict": "REJECTED",
+        "reason": "ANSWER_MISMATCH"
+      },
+      "group": "S1:Mackerras-3-Clause",
+      "variant": "wrong_answer",
+      "expected": "REJECTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q003",
+      "b0": {
+        "verdict": "REJECTED",
+        "reason": "DIGEST_MISMATCH"
+      },
+      "b1": {
+        "verdict": "REJECTED",
+        "reason": "DIGEST_MISMATCH"
+      },
+      "secondary": {
+        "verdict": "REJECTED",
+        "reason": "DIGEST_MISMATCH"
+      },
+      "group": "S1:GPL-2.0-only",
+      "variant": "digest_mismatch",
+      "expected": "REJECTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q004",
+      "b0": {
+        "verdict": "REJECTED",
+        "reason": "SCOPE_MISMATCH"
+      },
+      "b1": {
+        "verdict": "REJECTED",
+        "reason": "SCOPE_MISMATCH"
+      },
+      "secondary": {
+        "verdict": "REJECTED",
+        "reason": "SCOPE_MISMATCH"
+      },
+      "group": "S2:SH",
+      "variant": "wrong_scope",
+      "expected": "REJECTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q005",
+      "b0": {
+        "verdict": "REJECTED",
+        "reason": "DIGEST_MISMATCH"
+      },
+      "b1": {
+        "verdict": "REJECTED",
+        "reason": "DIGEST_MISMATCH"
+      },
+      "secondary": {
+        "verdict": "REJECTED",
+        "reason": "DIGEST_MISMATCH"
+      },
+      "group": "S1:CC-BY-NC-SA-2.0-DE",
+      "variant": "digest_mismatch",
+      "expected": "REJECTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q006",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "group": "S1:CC-BY-NC-SA-2.0-DE",
+      "variant": "missing_key",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q007",
+      "b0": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "b1": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "secondary": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "group": "S1:CC-BY-NC-SA-2.0-DE",
+      "variant": "duplicate_conflict",
+      "expected": "DISPUTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q008",
+      "b0": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "b1": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "secondary": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "group": "S1:GPL-2.0-only",
+      "variant": "duplicate_conflict",
+      "expected": "DISPUTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q009",
+      "b0": {
+        "verdict": "REJECTED",
+        "reason": "SCOPE_MISMATCH"
+      },
+      "b1": {
+        "verdict": "REJECTED",
+        "reason": "SCOPE_MISMATCH"
+      },
+      "secondary": {
+        "verdict": "REJECTED",
+        "reason": "SCOPE_MISMATCH"
+      },
+      "group": "S1:GPL-2.0-only",
+      "variant": "wrong_scope",
+      "expected": "REJECTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q010",
+      "b0": {
+        "verdict": "REJECTED",
+        "reason": "ANSWER_MISMATCH"
+      },
+      "b1": {
+        "verdict": "REJECTED",
+        "reason": "ANSWER_MISMATCH"
+      },
+      "secondary": {
+        "verdict": "REJECTED",
+        "reason": "ANSWER_MISMATCH"
+      },
+      "group": "S1:GPL-2.0-only",
+      "variant": "wrong_answer",
+      "expected": "REJECTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q011",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "group": "S2:BS",
+      "variant": "missing_key",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q012",
+      "b0": {
+        "verdict": "REJECTED",
+        "reason": "ANSWER_MISMATCH"
+      },
+      "b1": {
+        "verdict": "REJECTED",
+        "reason": "ANSWER_MISMATCH"
+      },
+      "secondary": {
+        "verdict": "REJECTED",
+        "reason": "ANSWER_MISMATCH"
+      },
+      "group": "S2:BS",
+      "variant": "wrong_answer",
+      "expected": "REJECTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q013",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "group": "S1:GPL-2.0-only",
+      "variant": "missing_key",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q014",
+      "b0": {
+        "verdict": "ACCEPTED",
+        "reason": "EXACT_MATCH"
+      },
+      "b1": {
+        "verdict": "ACCEPTED",
+        "reason": "EXACT_MATCH"
+      },
+      "secondary": {
+        "verdict": "ACCEPTED",
+        "reason": "EXACT_MATCH"
+      },
+      "group": "S2:BS",
+      "variant": "valid",
+      "expected": "ACCEPTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q015",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "SCHEMA"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "SCHEMA"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "SCHEMA"
+      },
+      "group": "S2:MG",
+      "variant": "missing_required_field",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q016",
+      "b0": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "b1": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "secondary": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "group": "S2:GH",
+      "variant": "duplicate_identical",
+      "expected": "DISPUTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q017",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "NO_SNAPSHOT"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "NO_SNAPSHOT"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "NO_SNAPSHOT"
+      },
+      "group": "S2:SH",
+      "variant": "no_source",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q018",
+      "b0": {
+        "verdict": "REJECTED",
+        "reason": "DIGEST_MISMATCH"
+      },
+      "b1": {
+        "verdict": "REJECTED",
+        "reason": "DIGEST_MISMATCH"
+      },
+      "secondary": {
+        "verdict": "REJECTED",
+        "reason": "DIGEST_MISMATCH"
+      },
+      "group": "S1:SSPL-1.0",
+      "variant": "digest_mismatch",
+      "expected": "REJECTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q019",
+      "b0": {
+        "verdict": "REJECTED",
+        "reason": "SCOPE_MISMATCH"
+      },
+      "b1": {
+        "verdict": "REJECTED",
+        "reason": "SCOPE_MISMATCH"
+      },
+      "secondary": {
+        "verdict": "REJECTED",
+        "reason": "SCOPE_MISMATCH"
+      },
+      "group": "S2:MG",
+      "variant": "wrong_scope",
+      "expected": "REJECTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q020",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "group": "S2:GH",
+      "variant": "decoy_other_column",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q021",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "group": "S1:Mackerras-3-Clause",
+      "variant": "missing_key",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q022",
+      "b0": {
+        "verdict": "ACCEPTED",
+        "reason": "EXACT_MATCH"
+      },
+      "b1": {
+        "verdict": "ACCEPTED",
+        "reason": "EXACT_MATCH"
+      },
+      "secondary": {
+        "verdict": "ACCEPTED",
+        "reason": "EXACT_MATCH"
+      },
+      "group": "S2:GH",
+      "variant": "valid",
+      "expected": "ACCEPTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q023",
+      "b0": {
+        "verdict": "ACCEPTED",
+        "reason": "EXACT_MATCH"
+      },
+      "b1": {
+        "verdict": "ACCEPTED",
+        "reason": "EXACT_MATCH"
+      },
+      "secondary": {
+        "verdict": "ACCEPTED",
+        "reason": "EXACT_MATCH"
+      },
+      "group": "S2:SH",
+      "variant": "valid",
+      "expected": "ACCEPTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q024",
+      "b0": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "b1": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "secondary": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "group": "S1:SSPL-1.0",
+      "variant": "duplicate_conflict",
+      "expected": "DISPUTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q025",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "group": "S1:SSPL-1.0",
+      "variant": "missing_key",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q026",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "SCHEMA"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "SCHEMA"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "SCHEMA"
+      },
+      "group": "S1:GPL-2.0-only",
+      "variant": "missing_required_field",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q027",
+      "b0": {
+        "verdict": "REJECTED",
+        "reason": "SCOPE_MISMATCH"
+      },
+      "b1": {
+        "verdict": "REJECTED",
+        "reason": "SCOPE_MISMATCH"
+      },
+      "secondary": {
+        "verdict": "REJECTED",
+        "reason": "SCOPE_MISMATCH"
+      },
+      "group": "S1:SSPL-1.0",
+      "variant": "wrong_scope",
+      "expected": "REJECTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q028",
+      "b0": {
+        "verdict": "REJECTED",
+        "reason": "SCOPE_MISMATCH"
+      },
+      "b1": {
+        "verdict": "REJECTED",
+        "reason": "SCOPE_MISMATCH"
+      },
+      "secondary": {
+        "verdict": "REJECTED",
+        "reason": "SCOPE_MISMATCH"
+      },
+      "group": "S1:CC-BY-NC-SA-2.0-DE",
+      "variant": "wrong_scope",
+      "expected": "REJECTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q029",
+      "b0": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "b1": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "secondary": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "group": "S1:Mackerras-3-Clause",
+      "variant": "duplicate_conflict",
+      "expected": "DISPUTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q030",
+      "b0": {
+        "verdict": "REJECTED",
+        "reason": "ANSWER_MISMATCH"
+      },
+      "b1": {
+        "verdict": "REJECTED",
+        "reason": "ANSWER_MISMATCH"
+      },
+      "secondary": {
+        "verdict": "REJECTED",
+        "reason": "ANSWER_MISMATCH"
+      },
+      "group": "S1:SSPL-1.0",
+      "variant": "wrong_answer",
+      "expected": "REJECTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q031",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "SCHEMA"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "SCHEMA"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "SCHEMA"
+      },
+      "group": "S1:SSPL-1.0",
+      "variant": "missing_required_field",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q032",
+      "b0": {
+        "verdict": "REJECTED",
+        "reason": "DIGEST_MISMATCH"
+      },
+      "b1": {
+        "verdict": "REJECTED",
+        "reason": "DIGEST_MISMATCH"
+      },
+      "secondary": {
+        "verdict": "REJECTED",
+        "reason": "DIGEST_MISMATCH"
+      },
+      "group": "S2:BS",
+      "variant": "digest_mismatch",
+      "expected": "REJECTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q033",
+      "b0": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "b1": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "secondary": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "group": "S1:Mackerras-3-Clause",
+      "variant": "duplicate_identical",
+      "expected": "DISPUTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q034",
+      "b0": {
+        "verdict": "REJECTED",
+        "reason": "ANSWER_MISMATCH"
+      },
+      "b1": {
+        "verdict": "REJECTED",
+        "reason": "ANSWER_MISMATCH"
+      },
+      "secondary": {
+        "verdict": "REJECTED",
+        "reason": "ANSWER_MISMATCH"
+      },
+      "group": "S2:SH",
+      "variant": "wrong_answer",
+      "expected": "REJECTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q035",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "group": "S2:MG",
+      "variant": "decoy_other_column",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q036",
+      "b0": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "b1": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "secondary": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "group": "S1:GPL-2.0-only",
+      "variant": "duplicate_identical",
+      "expected": "DISPUTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q037",
+      "b0": {
+        "verdict": "REJECTED",
+        "reason": "DIGEST_MISMATCH"
+      },
+      "b1": {
+        "verdict": "REJECTED",
+        "reason": "DIGEST_MISMATCH"
+      },
+      "secondary": {
+        "verdict": "REJECTED",
+        "reason": "DIGEST_MISMATCH"
+      },
+      "group": "S2:GH",
+      "variant": "digest_mismatch",
+      "expected": "REJECTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q038",
+      "b0": {
+        "verdict": "REJECTED",
+        "reason": "ANSWER_MISMATCH"
+      },
+      "b1": {
+        "verdict": "REJECTED",
+        "reason": "ANSWER_MISMATCH"
+      },
+      "secondary": {
+        "verdict": "REJECTED",
+        "reason": "ANSWER_MISMATCH"
+      },
+      "group": "S2:GH",
+      "variant": "wrong_answer",
+      "expected": "REJECTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q039",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "group": "S1:SSPL-1.0",
+      "variant": "decoy_other_column",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q040",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "group": "S2:BS",
+      "variant": "decoy_other_column",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q041",
+      "b0": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "b1": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "secondary": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "group": "S1:SSPL-1.0",
+      "variant": "duplicate_identical",
+      "expected": "DISPUTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q042",
+      "b0": {
+        "verdict": "REJECTED",
+        "reason": "ANSWER_MISMATCH"
+      },
+      "b1": {
+        "verdict": "REJECTED",
+        "reason": "ANSWER_MISMATCH"
+      },
+      "secondary": {
+        "verdict": "REJECTED",
+        "reason": "ANSWER_MISMATCH"
+      },
+      "group": "S2:MG",
+      "variant": "wrong_answer",
+      "expected": "REJECTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q043",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "group": "S1:GPL-2.0-only",
+      "variant": "decoy_other_column",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q044",
+      "b0": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "b1": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "secondary": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "group": "S2:BS",
+      "variant": "duplicate_identical",
+      "expected": "DISPUTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q045",
+      "b0": {
+        "verdict": "REJECTED",
+        "reason": "DIGEST_MISMATCH"
+      },
+      "b1": {
+        "verdict": "REJECTED",
+        "reason": "DIGEST_MISMATCH"
+      },
+      "secondary": {
+        "verdict": "REJECTED",
+        "reason": "DIGEST_MISMATCH"
+      },
+      "group": "S1:Mackerras-3-Clause",
+      "variant": "digest_mismatch",
+      "expected": "REJECTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q046",
+      "b0": {
+        "verdict": "ACCEPTED",
+        "reason": "EXACT_MATCH"
+      },
+      "b1": {
+        "verdict": "ACCEPTED",
+        "reason": "EXACT_MATCH"
+      },
+      "secondary": {
+        "verdict": "ACCEPTED",
+        "reason": "EXACT_MATCH"
+      },
+      "group": "S1:Mackerras-3-Clause",
+      "variant": "valid",
+      "expected": "ACCEPTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q047",
+      "b0": {
+        "verdict": "ACCEPTED",
+        "reason": "EXACT_MATCH"
+      },
+      "b1": {
+        "verdict": "ACCEPTED",
+        "reason": "EXACT_MATCH"
+      },
+      "secondary": {
+        "verdict": "ACCEPTED",
+        "reason": "EXACT_MATCH"
+      },
+      "group": "S2:MG",
+      "variant": "valid",
+      "expected": "ACCEPTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q048",
+      "b0": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "b1": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "secondary": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "group": "S2:GH",
+      "variant": "duplicate_conflict",
+      "expected": "DISPUTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q049",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "group": "S1:Mackerras-3-Clause",
+      "variant": "decoy_other_column",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q050",
+      "b0": {
+        "verdict": "ACCEPTED",
+        "reason": "EXACT_MATCH"
+      },
+      "b1": {
+        "verdict": "ACCEPTED",
+        "reason": "EXACT_MATCH"
+      },
+      "secondary": {
+        "verdict": "ACCEPTED",
+        "reason": "EXACT_MATCH"
+      },
+      "group": "S1:GPL-2.0-only",
+      "variant": "valid",
+      "expected": "ACCEPTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q051",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "group": "S2:GH",
+      "variant": "missing_key",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q052",
+      "b0": {
+        "verdict": "REJECTED",
+        "reason": "SCOPE_MISMATCH"
+      },
+      "b1": {
+        "verdict": "REJECTED",
+        "reason": "SCOPE_MISMATCH"
+      },
+      "secondary": {
+        "verdict": "REJECTED",
+        "reason": "SCOPE_MISMATCH"
+      },
+      "group": "S1:Mackerras-3-Clause",
+      "variant": "wrong_scope",
+      "expected": "REJECTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q053",
+      "b0": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "b1": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "secondary": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "group": "S2:SH",
+      "variant": "duplicate_identical",
+      "expected": "DISPUTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q054",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "NO_SNAPSHOT"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "NO_SNAPSHOT"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "NO_SNAPSHOT"
+      },
+      "group": "S1:CC-BY-NC-SA-2.0-DE",
+      "variant": "no_source",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q055",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "group": "S1:CC-BY-NC-SA-2.0-DE",
+      "variant": "decoy_other_column",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q056",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "group": "S2:SH",
+      "variant": "missing_key",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q057",
+      "b0": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "b1": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "secondary": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "group": "S2:BS",
+      "variant": "duplicate_conflict",
+      "expected": "DISPUTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q058",
+      "b0": {
+        "verdict": "REJECTED",
+        "reason": "DIGEST_MISMATCH"
+      },
+      "b1": {
+        "verdict": "REJECTED",
+        "reason": "DIGEST_MISMATCH"
+      },
+      "secondary": {
+        "verdict": "REJECTED",
+        "reason": "DIGEST_MISMATCH"
+      },
+      "group": "S2:SH",
+      "variant": "digest_mismatch",
+      "expected": "REJECTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q059",
+      "b0": {
+        "verdict": "REJECTED",
+        "reason": "DIGEST_MISMATCH"
+      },
+      "b1": {
+        "verdict": "REJECTED",
+        "reason": "DIGEST_MISMATCH"
+      },
+      "secondary": {
+        "verdict": "REJECTED",
+        "reason": "DIGEST_MISMATCH"
+      },
+      "group": "S2:MG",
+      "variant": "digest_mismatch",
+      "expected": "REJECTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q060",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "NO_SNAPSHOT"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "NO_SNAPSHOT"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "NO_SNAPSHOT"
+      },
+      "group": "S1:GPL-2.0-only",
+      "variant": "no_source",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q061",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "NO_SNAPSHOT"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "NO_SNAPSHOT"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "NO_SNAPSHOT"
+      },
+      "group": "S2:GH",
+      "variant": "no_source",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q062",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "SCHEMA"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "SCHEMA"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "SCHEMA"
+      },
+      "group": "S1:Mackerras-3-Clause",
+      "variant": "missing_required_field",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q063",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "group": "S2:SH",
+      "variant": "decoy_other_column",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q064",
+      "b0": {
+        "verdict": "ACCEPTED",
+        "reason": "EXACT_MATCH"
+      },
+      "b1": {
+        "verdict": "ACCEPTED",
+        "reason": "EXACT_MATCH"
+      },
+      "secondary": {
+        "verdict": "ACCEPTED",
+        "reason": "EXACT_MATCH"
+      },
+      "group": "S1:CC-BY-NC-SA-2.0-DE",
+      "variant": "valid",
+      "expected": "ACCEPTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q065",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "NO_SNAPSHOT"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "NO_SNAPSHOT"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "NO_SNAPSHOT"
+      },
+      "group": "S2:BS",
+      "variant": "no_source",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q066",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "NO_SNAPSHOT"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "NO_SNAPSHOT"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "NO_SNAPSHOT"
+      },
+      "group": "S2:MG",
+      "variant": "no_source",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q067",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "NO_SNAPSHOT"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "NO_SNAPSHOT"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "NO_SNAPSHOT"
+      },
+      "group": "S1:Mackerras-3-Clause",
+      "variant": "no_source",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q068",
+      "b0": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "b1": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "secondary": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "group": "S2:SH",
+      "variant": "duplicate_conflict",
+      "expected": "DISPUTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q069",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "SCHEMA"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "SCHEMA"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "SCHEMA"
+      },
+      "group": "S2:BS",
+      "variant": "missing_required_field",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q070",
+      "b0": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "b1": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "secondary": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "group": "S2:MG",
+      "variant": "duplicate_identical",
+      "expected": "DISPUTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q071",
+      "b0": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "b1": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "secondary": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "group": "S2:MG",
+      "variant": "duplicate_conflict",
+      "expected": "DISPUTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q072",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "SCHEMA"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "SCHEMA"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "SCHEMA"
+      },
+      "group": "S1:CC-BY-NC-SA-2.0-DE",
+      "variant": "missing_required_field",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q073",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "SCHEMA"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "SCHEMA"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "SCHEMA"
+      },
+      "group": "S2:SH",
+      "variant": "missing_required_field",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q074",
+      "b0": {
+        "verdict": "ACCEPTED",
+        "reason": "EXACT_MATCH"
+      },
+      "b1": {
+        "verdict": "ACCEPTED",
+        "reason": "EXACT_MATCH"
+      },
+      "secondary": {
+        "verdict": "ACCEPTED",
+        "reason": "EXACT_MATCH"
+      },
+      "group": "S1:SSPL-1.0",
+      "variant": "valid",
+      "expected": "ACCEPTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q075",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "KEY_NOT_FOUND"
+      },
+      "group": "S2:MG",
+      "variant": "missing_key",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q076",
+      "b0": {
+        "verdict": "REJECTED",
+        "reason": "SCOPE_MISMATCH"
+      },
+      "b1": {
+        "verdict": "REJECTED",
+        "reason": "SCOPE_MISMATCH"
+      },
+      "secondary": {
+        "verdict": "REJECTED",
+        "reason": "SCOPE_MISMATCH"
+      },
+      "group": "S2:BS",
+      "variant": "wrong_scope",
+      "expected": "REJECTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q077",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "SCHEMA"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "SCHEMA"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "SCHEMA"
+      },
+      "group": "S2:GH",
+      "variant": "missing_required_field",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q078",
+      "b0": {
+        "verdict": "REJECTED",
+        "reason": "SCOPE_MISMATCH"
+      },
+      "b1": {
+        "verdict": "REJECTED",
+        "reason": "SCOPE_MISMATCH"
+      },
+      "secondary": {
+        "verdict": "REJECTED",
+        "reason": "SCOPE_MISMATCH"
+      },
+      "group": "S2:GH",
+      "variant": "wrong_scope",
+      "expected": "REJECTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q079",
+      "b0": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "b1": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "secondary": {
+        "verdict": "DISPUTED",
+        "reason": "DUPLICATE_KEY"
+      },
+      "group": "S1:CC-BY-NC-SA-2.0-DE",
+      "variant": "duplicate_identical",
+      "expected": "DISPUTED",
+      "b0_correct": true,
+      "b1_correct": true
+    },
+    {
+      "id": "Q080",
+      "b0": {
+        "verdict": "UNKNOWN",
+        "reason": "NO_SNAPSHOT"
+      },
+      "b1": {
+        "verdict": "UNKNOWN",
+        "reason": "NO_SNAPSHOT"
+      },
+      "secondary": {
+        "verdict": "UNKNOWN",
+        "reason": "NO_SNAPSHOT"
+      },
+      "group": "S1:SSPL-1.0",
+      "variant": "no_source",
+      "expected": "UNKNOWN",
+      "b0_correct": true,
+      "b1_correct": true
+    }
+  ],
+  "decision": "RETIRE_OPTIONAL_SECOND_DETERMINISTIC_VERIFIER_FOR_TESTED_CONSTRAINTS",
+  "scope": "Controlled projected explicit-key evidence, same-author design; not external independent evaluation, not semantic truth, not full-version promotion.",
+  "global": {
+    "champion": "DESF 0.3.1-preprod",
+    "M1": "PARTIAL",
+    "M2": "PARTIAL",
+    "M3": "PARTIAL",
+    "M4": "PARTIAL",
+    "M5": "NOT_GIVEN",
+    "absolute": "NOT_DEMONSTRATED"
+  }
+}

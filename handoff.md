@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R29-A0 executed; STOP_A0
+[Recorded results](experiments/r29-meta-verification/recorded-results.json). {"n":80,"b0_correct":80,"b1_correct":80,"wins":0,"losses":0,"ties":80,"critical_false_accept_b0":0,"critical_false_accept_b1":0,"invocations":{"b0":80,"b1":160,"total":240}}. RETIRE_OPTIONAL_SECOND_DETERMINISTIC_VERIFIER_FOR_TESTED_CONSTRAINTS. The optional second deterministic implementation adds no measured benefit if both are perfect on these controlled explicit-key cases; do not generalize this to semantic or independent verification. Strong simple baseline remains a comparison reference, not an activated default. Reference raw digest UNKNOWN, native Node replay NOT_RUN, external acceptance absent. Next: genuinely different evidence modality with independent truth and positive/negative cases (e.g. authorized own-code runtime behavior or semantic claim verification against externally defined task outcomes), under a fresh bounded contract; do not repeat A0 by resampling. R17 scope unsigned. All global axes unchanged.
+
 ## Current continuation — R29-A0 (implementation and fixtures frozen; NOT RUN)
 [Verifier](experiments/r29-meta-verification/verifier.cjs) · [runner](experiments/r29-meta-verification/run.cjs) · [selector inputs](experiments/r29-meta-verification/inputs.json) · [evaluator labels](experiments/r29-meta-verification/labels.json). 80 opaque-ID cases generated under the frozen contract; selector functions receive inputs only, no labels. Same-author controlled design and shared hash/JSON parser are explicit limits. No arm executed before this commit. Next execute fixed inputs, record all outcomes and decision, no changes to contract or gate.
 
@@ -226,4 +229,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R29-A0 (implementation and fixtures frozen; NOT RUN)
 [Verifier](experiments/r29-meta-verification/verifier.cjs) · [runner](experiments/r29-meta-verification/run.cjs) · [selector inputs](experiments/r29-meta-verification/inputs.json) · [evaluator labels](experiments/r29-meta-verification/labels.json). 80 opaque-ID cases generated under the frozen contract; selector functions receive inputs only, no labels. Same-author controlled design and shared hash/JSON parser are explicit limits. No arm executed before this commit. Next execute fixed inputs, record all outcomes and decision, no changes to contract or gate.
+
+
+## Current continuation — R29-A0 executed; STOP_A0
+[Recorded results](experiments/r29-meta-verification/recorded-results.json). {"n":80,"b0_correct":80,"b1_correct":80,"wins":0,"losses":0,"ties":80,"critical_false_accept_b0":0,"critical_false_accept_b1":0,"invocations":{"b0":80,"b1":160,"total":240}}. RETIRE_OPTIONAL_SECOND_DETERMINISTIC_VERIFIER_FOR_TESTED_CONSTRAINTS. The optional second deterministic implementation adds no measured benefit if both are perfect on these controlled explicit-key cases; do not generalize this to semantic or independent verification. Strong simple baseline remains a comparison reference, not an activated default. Reference raw digest UNKNOWN, native Node replay NOT_RUN, external acceptance absent. Next: genuinely different evidence modality with independent truth and positive/negative cases (e.g. authorized own-code runtime behavior or semantic claim verification against externally defined task outcomes), under a fresh bounded contract; do not repeat A0 by resampling. R17 scope unsigned. All global axes unchanged.
 
