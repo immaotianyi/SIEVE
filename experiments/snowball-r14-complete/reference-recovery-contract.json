@@ -1,0 +1,24 @@
+{
+  "id": "R14-A1-REFERENCE-RECOVERY-01",
+  "parent": "e87dee639fad7596ff2e730de6ec0cf9a6da2cda",
+  "scope": [
+    "C01",
+    "U01"
+  ],
+  "decision": "FROZEN_BEFORE_ACQUISITION",
+  "hypotheses": [
+    "CSV repository may have canonical repository identity or alternate branch metadata; inspect raw GitHub metadata, follow at most one repository redirect if observed, resolve explicit default branch and immutable tree; accept only paired CSV/JSON fixtures.",
+    "Unicode 17 normalization data may be independently available at official unicode-org/unicodetools repo path; inspect official repository default commit, tree and exact Unicode 17.0.0 NormalizationTest.txt path; accept only exact version header and byte hash."
+  ],
+  "caps": {
+    "external_attempts": 10,
+    "retry": 0,
+    "max_csv_pairs": 20,
+    "max_file_bytes": 2000000
+  },
+  "criteria": {
+    "csv": "All basename-matched pairs in pinned corpus <=20; no cherry-picking or unexplained missing files; judge input UTF-8 and JSON arrays of objects; actual parse failures preserved.",
+    "unicode": "Version header 17.0.0 and runtime version match; all five fields and 20 normalization equalities per record, no omitting mismatches."
+  },
+  "preserve": "A0 original failure states remain immutable; new reference recovery only, no promotion, no independent behavior credit."
+}

@@ -69,3 +69,6 @@ Read the R12 final records and [goal](experiments/goal-m1-m4-001.json). Freeze a
 
 ### R14 A0 reference feasibility — partial
 - Frozen contract `cfba879`; 11/14 external discovery requests. T01/T02 8 valid + 8 invalid TOML 1.0 fixtures pinned in authoritative tree; S01/S02/S03 7+7+69=83 schema labels with byte hashes independently matched; S03 includes prefixItems/items, no omitted groups. CSV C01 commit response lacked expected tree structure (raw response not retained), Unicode U01 frozen release ref returned 422. Both UNKNOWN, not omitted. No behavior or competition yet. See `experiments/snowball-r14-complete/reference-feasibility.json`. Next: freeze corrective acquisition or preserve blockers; independently execute feasible behavior references before a new complete selector competition. No axis promoted.
+
+### R14 A1 reference recovery frozen
+- Scope C01/U01 only; preserve A0 failure records, cap 10 external attempts, inspect canonical CSV repository and official Unicode 17 data source. No selection score or status change.
