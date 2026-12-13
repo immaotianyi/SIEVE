@@ -1,0 +1,427 @@
+{
+  "id": "R13-F0-REFERENCE-FEASIBILITY-01",
+  "contract_commit": "d4dad70832abc89a1cc334a738a6df27acb316a1",
+  "rows": [
+    {
+      "id": "F01",
+      "repo": "unicode-org/icu",
+      "commit": "8eca245c7484ac6cc179e3e5f7c1ea7680810f39",
+      "path": "icu4c/source/data/unidata/NormalizationTest.txt",
+      "attempts": [
+        {
+          "operation": "resolve release-76-1",
+          "status": "FETCHED"
+        },
+        {
+          "operation": "contents endpoint",
+          "status": "FETCHED_PARSE_ERROR",
+          "detail": "connector returned raw text; JSON.parse failed"
+        },
+        {
+          "operation": "fetch_file base64",
+          "status": "FETCHED",
+          "detail": "metadata inspection only"
+        },
+        {
+          "operation": "fetch_file base64",
+          "status": "FETCHED_HASHED"
+        }
+      ],
+      "reported_blob": "12104284d5d34aadd83ee3b466eda2a3e13b1381",
+      "computed_blob": "12104284d5d34aadd83ee3b466eda2a3e13b1381",
+      "bytes": 1046666,
+      "records": 19965,
+      "malformed": 0,
+      "version": "16.0.0",
+      "source_differs_from_nfc": 3776,
+      "nfc_differs_from_nfkc": 3867,
+      "sections": [
+        "Part0",
+        "Part1",
+        "Part2",
+        "Part3",
+        "Part4",
+        "Part5"
+      ],
+      "reference_disposition": "FEASIBLE_FOR_UNICODE_16_DATA",
+      "capability": "UNKNOWN",
+      "limitations": "Parsed row format and equivalence columns only; full standard conformance procedure and excluded code points not executed. Local Node reports Unicode 16.0, ICU 77.1; Python reports Unicode 15.1.0, not a version-matched control."
+    },
+    {
+      "id": "F02",
+      "repo": "json-schema-org/JSON-Schema-Test-Suite",
+      "commit": "c03f61e290a7f2d36f31ec16d2570c391c594797",
+      "path": "tests/draft2020-12/required.json",
+      "attempts": [
+        {
+          "operation": "resolve main",
+          "status": "FETCHED"
+        },
+        {
+          "operation": "contents endpoint",
+          "status": "HTTP_404"
+        },
+        {
+          "operation": "fetch_file base64",
+          "status": "HTTP_404"
+        },
+        {
+          "operation": "recursive tree diagnostic",
+          "status": "FETCHED",
+          "detail": "126 entries; not truncated; no tests/draft2020-12 entries; only required.json is validation/tests/required.json, blob 41a390767dbe796cef63324b106223c596db2981, 6620 bytes"
+        }
+      ],
+      "reference_disposition": "UNKNOWN_FROZEN_REFERENCE_ABSENT",
+      "capability": "UNKNOWN",
+      "limitations": "No substitute acquired; alternative path is not proven draft-2020-12 or authoritative. Frozen task remains in denominator."
+    },
+    {
+      "id": "F03",
+      "repo": "C2SP/wycheproof",
+      "commit": "c0cfeee0654850a5f407628a00381e6e685227cd",
+      "path": "testvectors_v1/aes_gcm_test.json",
+      "attempts": [
+        {
+          "operation": "contents endpoint",
+          "status": "FETCHED_PARSED",
+          "detail": "connector returned raw JSON, not metadata envelope"
+        },
+        {
+          "operation": "fetch_file base64",
+          "status": "FETCHED",
+          "detail": "metadata inspection only"
+        },
+        {
+          "operation": "fetch_file base64",
+          "status": "FETCHED_HASHED"
+        }
+      ],
+      "reported_blob": "223f53cad33d78013ed635d94889836c036e1d58",
+      "computed_blob": "223f53cad33d78013ed635d94889836c036e1d58",
+      "bytes": 213177,
+      "records": 316,
+      "declared_records": 316,
+      "groups": 45,
+      "valid": 229,
+      "invalid": 87,
+      "algorithm": "AES-GCM",
+      "schema": "aead_test_schema_v1.json",
+      "parameter_groups": [
+        [
+          128,
+          96,
+          128,
+          67
+        ],
+        [
+          128,
+          64,
+          128,
+          3
+        ],
+        [
+          128,
+          128,
+          128,
+          20
+        ],
+        [
+          256,
+          96,
+          128,
+          66
+        ],
+        [
+          192,
+          128,
+          128,
+          19
+        ],
+        [
+          192,
+          96,
+          128,
+          64
+        ],
+        [
+          256,
+          128,
+          128,
+          19
+        ],
+        [
+          128,
+          120,
+          128,
+          1
+        ],
+        [
+          128,
+          160,
+          128,
+          1
+        ],
+        [
+          192,
+          120,
+          128,
+          1
+        ],
+        [
+          192,
+          160,
+          128,
+          1
+        ],
+        [
+          256,
+          120,
+          128,
+          1
+        ],
+        [
+          256,
+          160,
+          128,
+          1
+        ],
+        [
+          128,
+          256,
+          128,
+          1
+        ],
+        [
+          128,
+          512,
+          128,
+          1
+        ],
+        [
+          128,
+          1024,
+          128,
+          1
+        ],
+        [
+          128,
+          2056,
+          128,
+          1
+        ],
+        [
+          192,
+          256,
+          128,
+          1
+        ],
+        [
+          192,
+          512,
+          128,
+          1
+        ],
+        [
+          192,
+          1024,
+          128,
+          1
+        ],
+        [
+          192,
+          2056,
+          128,
+          1
+        ],
+        [
+          256,
+          256,
+          128,
+          1
+        ],
+        [
+          256,
+          512,
+          128,
+          1
+        ],
+        [
+          256,
+          1024,
+          128,
+          1
+        ],
+        [
+          256,
+          2056,
+          128,
+          1
+        ],
+        [
+          128,
+          8,
+          128,
+          2
+        ],
+        [
+          128,
+          16,
+          128,
+          2
+        ],
+        [
+          128,
+          32,
+          128,
+          2
+        ],
+        [
+          128,
+          48,
+          128,
+          2
+        ],
+        [
+          128,
+          80,
+          128,
+          2
+        ],
+        [
+          192,
+          8,
+          128,
+          2
+        ],
+        [
+          192,
+          16,
+          128,
+          2
+        ],
+        [
+          192,
+          32,
+          128,
+          2
+        ],
+        [
+          192,
+          48,
+          128,
+          2
+        ],
+        [
+          192,
+          64,
+          128,
+          2
+        ],
+        [
+          192,
+          80,
+          128,
+          2
+        ],
+        [
+          256,
+          8,
+          128,
+          2
+        ],
+        [
+          256,
+          16,
+          128,
+          2
+        ],
+        [
+          256,
+          32,
+          128,
+          2
+        ],
+        [
+          256,
+          48,
+          128,
+          2
+        ],
+        [
+          256,
+          64,
+          128,
+          2
+        ],
+        [
+          256,
+          80,
+          128,
+          2
+        ],
+        [
+          128,
+          0,
+          128,
+          2
+        ],
+        [
+          192,
+          0,
+          128,
+          2
+        ],
+        [
+          256,
+          0,
+          128,
+          2
+        ]
+      ],
+      "reference_disposition": "DATA_FEASIBLE_APPLICABILITY_UNKNOWN",
+      "capability": "UNKNOWN",
+      "limitations": "All records counted; runtime support per group and schema/semantic validity not independently established. No cryptographic behavior executed."
+    }
+  ],
+  "actual_reference_attempts": 11,
+  "limit": 12,
+  "per_task_attempts": [
+    4,
+    4,
+    3
+  ],
+  "independent_hash_method": "Self-authored standard ECMAScript SHA-1 over decoded base64 bytes prefixed with Git blob byte length and NUL; known abc SHA-1 self-check passed. No third-party code executed. Connector-reported blob matches computed byte-level blob for F01 and F03.",
+  "cost": {
+    "unit": "connector external reference calls including failed/duplicate calls",
+    "provider_internal_attempts": "UNKNOWN",
+    "local_network_preflight_attempts": 1,
+    "repo_administration": "separate, not included",
+    "time": "UNKNOWN",
+    "tokens": "UNKNOWN",
+    "money": "UNKNOWN"
+  },
+  "environment": {
+    "local_node": "v22.16.0",
+    "unicode": "16.0",
+    "icu": "77.1",
+    "openssl": "3.0.16",
+    "python": "3.13.5",
+    "python_unicode": "15.1.0",
+    "github_network": "curl -I --connect-timeout 5 --max-time 8 https://api.github.com -> curl (6) Could not resolve host",
+    "connector": "available; raw contents normalization caused F01 parse failure; no native acquisition run"
+  },
+  "decision": "BLOCKED_FULL_REFERENCE_FEASIBILITY",
+  "reason": "F02 frozen location absent; F03 runtime group applicability still unknown; no independent evaluator run or complete matched baseline. Preserve all rows and champion. No selector calibration, no competition, no promotion.",
+  "next": "Start separately frozen development correction for reference provenance and runtime applicability; independently identify authoritative draft-specific corpus, record relationship to original missing reference, never overwrite F0 or count it as fresh holdout. Establish selector isolation, actual strong baseline and independent reference/acceptance before any competition.",
+  "axes": {
+    "M0": "historical only; no new native regression",
+    "M1": "unchanged",
+    "M2": "unchanged; reference data only",
+    "M3": "not run",
+    "M4": "not run",
+    "M5": "NOT_GIVEN"
+  },
+  "setup_defects": [
+    "First contract creation script aborted before any write due to undefined property; corrected script committed before reference acquisition. No frozen contract changed after acquisition."
+  ]
+}
