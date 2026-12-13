@@ -131,5 +131,23 @@ See [R03/R04 recorded outcomes](experiments/R03-R04-CHECKPOINT.md) and [absolute
 ## User goal clarification: M1–M4 together
 The user clarified that the current target is **all of M1, M2, M3 and M4 VERIFIED**, not a narrow M4 transport repair. See [GOAL-M1-M4-001](experiments/goal-m1-m4-001.json). Require substantive evidence on the same accepted complete version; no combining isolated pilot scores to declare these axes verified. R07 is scoped provenance/identity evidence only. Original Champion, promotion gates, M0 regression and separate M5/absolute preproduction status remain unchanged.
 
+## R17–R28: retrieval and evidence binding (local experiments)
+
+These rounds stopped adding features and instead measured what the earlier rounds had assumed. None of them promoted a Champion, activated a default, executed upstream code or changed a capability axis; M1–M4 remain PARTIAL and M5 `NOT_GIVEN`.
+
+**What was measured.** On the official IANA registry index (2,857 links) a deterministic lexical router finds the correct registry 20/20 when the request reuses its title and **5/20 when paraphrased**. Model-produced vocabulary raises that to 14/20, and a pre-retrieval subset gate keeps verbatim accuracy while doing so (34/40 overall). The binding constraint on "general research" was vocabulary, not verification — which is why earlier rounds quietly substituted curated catalogs for it.
+
+**What was built.** A chain from question to bound evidence: route, isolate the registry section by `<div>` depth, select the table with cross-table uniqueness, extract the row, and emit a record carrying the page SHA-256, anchor, row and a falsifiable claim ledger, with `DISPUTED`/`REJECTED` outcomes and reasons. On the 25 accepted records, three readers agree 25/25: the chain's parser, a second implementation, and a model shown the table but not the answer.
+
+| Start here | Purpose |
+|---|---|
+| [R18](experiments/r18-equalcap/README.md) | Evidence-binding granularity: URL-level identity admits half of the same-page cross-registry faults |
+| [R19](experiments/r19-retrieval/README.md) · [R20](experiments/r20-retrieval-bridge/README.md) · [R21](experiments/r21-model-retrieval/README.md) | Discovery under paraphrase: lexical 5/20, stemming 7/20, model vocabulary 14/20, gated 34/40 overall |
+| [R22](experiments/r22-endtoend/README.md) · [R23](experiments/r23-paraphrase-chain/README.md) | End-to-end chain and the claim ledger under paraphrase |
+| [R24](experiments/r24-graded-gate/README.md) · [R25](experiments/r25-anchorless/README.md) · [R25b](experiments/r25b-heading-router/results.json) | Fresh holdouts: graded gate did not help, page-level fallback did, routing needed title-coverage ranking |
+| [R26](experiments/r26-evidence-records/README.md) · [R27](experiments/r27-record-contract/README.md) · [R28](experiments/r28-model-verifier/README.md) | Evidence records, the independent check that broke them (22/28), the v2 contract (25/25), and the model verifier |
+
+**Remaining blocker is external.** An independent party must accept the scope and re-derive a sample from the raw pages, and a human must sign M5. No local experiment can close it.
+
 ## Live handoff
 [handoff.md](handoff.md) is the current resumable entry point. It must stay synchronized with material checkpoints.
