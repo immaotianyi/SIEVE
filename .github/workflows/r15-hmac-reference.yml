@@ -1,0 +1,23 @@
+name: R15 exact HMAC excerpt recovery
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'experiments/snowball-r15-complete/hmac-excerpt-contract.json'
+permissions:
+  contents: read
+jobs:
+  reference:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fetch exact own code and bounded public RFC snapshots
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init pilot
+          cd pilot
+          git fetch --depth=1 https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded.git "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python3 -B experiments/snowball-r15-complete/recover-hmac.py

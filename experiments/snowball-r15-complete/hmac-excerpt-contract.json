@@ -1,0 +1,10 @@
+{
+  "id": "R15-REFERENCE-HMAC-EXCERPT-CORRECTION",
+  "parent": "9d14ac4761693d4406df5ec80fd293fce08a1578",
+  "url": "https://www.rfc-editor.org/rfc/rfc4231.txt",
+  "sha256": "72178527ce93500e730bc8eb182b857e583096d652b64ece0879c52ba1df973b",
+  "bytes": 17725,
+  "attempts": 1,
+  "limit": 500000,
+  "scope": "same bytes; output line-numbered exact section 4 subsections with test cases, no new source or retries; if digest differs HOLD_UNKNOWN"
+}

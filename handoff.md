@@ -99,3 +99,6 @@ Read the R12 final records and [goal](experiments/goal-m1-m4-001.json). Freeze a
 
 ### R15 A0 reference/task split frozen
 Four calibration and seven evaluation tasks (binary encoding, structured/tabular data, URI resolution, keyed integrity); correlated cases within RFC families explicitly not independent domains. `tasks.json` exposes request, requirements, I/O shape only. `reference-acquisition.json` freezes five official RFC URLs and budget before acquisition. Native reference workflow executes bounded GETs, logs exact sections, hashes and failures. Next independently bind and transcribe explicit vectors, then freeze shared catalog and complete comparator/challenger. No promotion.
+
+### R15 A0 native reference result
+5/5 RFC Editor requests returned bounded bytes; SHA256 and exact section excerpts archived in `reference-results.json` (run 49049827129). HMAC excerpt heading missing; source hash preserved and separate one-call exact-byte correction frozen (`hmac-excerpt-contract.json`). No tasks or references substituted. CPython v3.14.4 source tag resolved to 23116f998f6789d8c2fbe5ed5b8146854c8c2a4f; tree/docs inspected as common catalog feasibility, not proof of installed binary. Next finish independent expected data and build complete executable workflow before selector acquisition.
