@@ -1,0 +1,41 @@
+name: SIEVE native real-use locator transfer
+on:
+  push:
+    paths:
+      - 'operational/transfer-contract.json'
+permissions:
+  contents: read
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout frozen own-code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init pilot
+          cd pilot
+          git fetch --depth=1 https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded.git "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - name: Native feedback and transfer controls
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd pilot
+          node --version
+          node --test operational/feedback.test.mjs operational/locator-challenger.test.mjs operational/transfer.test.mjs
+      - name: Single authorized public source acquisition and local feedback
+        if: github.run_attempt == 1
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd pilot
+          ledger="$(mktemp -d)"
+          node operational/transfer.mjs --task operational/transfer-task.json --ledger "$ledger" --run-id OPS-TRANSFER-LIVE-01
+          test -s "$ledger/OPS-TRANSFER-LIVE-01.intent.json"
+          test -s "$ledger/OPS-TRANSFER-LIVE-01.feedback.json"
+          test -s "$ledger/OPS-TRANSFER-LIVE-01.trial.json"
+          echo "SIEVE_TRANSFER_LOCAL_LEDGER_COMPLETE"
+          cat "$ledger/OPS-TRANSFER-LIVE-01.intent.json"

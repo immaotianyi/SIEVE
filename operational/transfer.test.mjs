@@ -1,0 +1,13 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {readFile} from "node:fs/promises";
+import {loadExperience,newTask,declaration,runTransfer,ENGINE} from "./transfer.mjs";
+const f=await readFile(new URL("./pilot-results.json",import.meta.url)),r=await readFile(new URL("./locator-challenger-results.json",import.meta.url));
+const t=JSON.parse(await readFile(new URL("./transfer-task.json",import.meta.url),"utf8"));
+const m={run_id:"T1",revision:"a".repeat(40),engine:ENGINE};
+test("actual historical artifacts bind experience only",()=>{const p=loadExperience(f,r);assert.equal(p.status,"CHALLENGER_ONLY");assert.equal(p.anchor.symbol,"AbortSignal.timeout");assert.equal(newTask(t,p),true);assert.equal(newTask({...t,allowed_apis:[p.anchor.symbol]},p),false);assert.equal(newTask({...t,doc_hint:"doc/api/url.md"},p),false);});
+test("changed bytes or swapped artifacts rejected",()=>{const x=Buffer.from(r);x[3]^=1;assert.throws(()=>loadExperience(f,x));assert.throws(()=>loadExperience(r,f));});
+test("exact declaration does not accept mention or prefix",()=>{assert.equal(declaration("#### Static method: `AbortSignal.any(signals)`","AbortSignal.any"),true);assert.equal(declaration("#### See `AbortSignal.any(signals)`","AbortSignal.any"),false);assert.equal(declaration("#### Static method: `AbortSignal.anything(signals)`","AbortSignal.any"),false);});
+test("wrong target or runtime calls nothing",async()=>{let n=0;const transport=async()=>{n++;throw Error("unexpected");};await assert.rejects(runTransfer(f,r,{...t,doc_hint:"doc/api/url.md"},[],m,transport));await assert.rejects(runTransfer(f,r,t,[],{...m,engine:"wrong"},transport));assert.equal(n,0);});
+test("failed source produces feedback and next-use hold",async()=>{let n=0;const transport=async()=>{n++;throw Error("control failure");};const out=await runTransfer(f,r,t,[],m,transport);assert.equal(n,1);assert.equal(out.actual_external_calls,1);assert.equal(out.verdict,"HOLD_UNKNOWN");assert.equal(out.effective.selected,null);const again=await runTransfer(f,r,t,[out.feedback],{...m,run_id:"T2"},transport);assert.equal(n,1);assert.equal(again.actual_external_calls,0);assert.equal(again.preflight.decision,"HOLD_REPEAT_REQUIRES_REVIEW");});
+test("wrong source bytes fail closed",async()=>{const out=await runTransfer(f,r,t,[],m,async()=>({sha:"0".repeat(40),content:"YQ=="}));assert.equal(out.verdict,"HOLD_UNKNOWN");assert.equal(out.raw.integrity_failure,true);assert.equal(out.feedback.diagnosis.code,"SOURCE_INTEGRITY_FAILURE");assert.equal(out.promotion,"NONE");});

@@ -1,0 +1,9 @@
+{
+  "id": "OPS-TRANSFER-ABORT-ANY-01",
+  "split": "evaluation",
+  "context": "known-official-runtime-document",
+  "doc_hint": "doc/api/globals.md",
+  "allowed_apis": [
+    "AbortSignal.any"
+  ]
+}

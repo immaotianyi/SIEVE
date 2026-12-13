@@ -23,3 +23,14 @@ node operational/locator-challenger.mjs --record operational/pilot-results.json 
 ```
 
 This command is an explicit bounded trial; do not loop it. No human approval, runtime behavior or new default inferred. Record actual output and keep the prior failure.
+
+## Opt-in cross-task locator experience (not an active learned policy)
+
+The first actual recovery yields a version-bound *acquisition hint*, not an answer or default. `transfer.mjs` validates both immutable historical artifact blobs, permits one new single-symbol task in the exact same document/revision, rehashes actual fetched bytes, requires an exact declaration heading and feeds a new observation back into a separate local ledger. It rejects unrelated paths, original symbol and different runtime. One external read, no fallback search. A failed trial remains UNKNOWN; use a new task only with actual need. The opt-in path does not modify or replace the default, and is disabled by not invoking it. A local incomplete intent blocks further runs pending review. Single-writer local pilot only; do not store private logs in public repository.
+
+```sh
+node --test operational/feedback.test.mjs operational/locator-challenger.test.mjs operational/transfer.test.mjs
+node operational/transfer.mjs --task operational/transfer-task.json --ledger /tmp/sieve-transfer-local --run-id operator-transfer-001
+```
+
+The frozen public CI trial permits one native read on its first run attempt; do not rerun the live case after a failure or change the contract to reset budget. No full-version or runtime behavior verdict. Future operational acceptance/resolution and rollback of any admitted policy require a separate implementation and independent evidence.

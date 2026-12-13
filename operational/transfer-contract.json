@@ -1,0 +1,47 @@
+{
+  "id": "OPS-INFLECTION-002-LOCATOR-TRANSFER",
+  "based_on": "640c333d99741eb57e911648f60cb9598e973682",
+  "status": "FROZEN_NOT_RUN",
+  "goal": "Real-use Inflection transfer only; GOAL-M1-M4-001 unchanged.",
+  "need": "The R12 HTTP path already uses AbortSignal.timeout. Before designing an optional operator cancellation mechanism, verify whether Node v22.11.0 declares AbortSignal.any (composition of cancellation signals). No claim of implementation or runtime behavior.",
+  "task": {
+    "id": "OPS-TRANSFER-ABORT-ANY-01",
+    "split": "evaluation",
+    "context": "known-official-runtime-document",
+    "doc_hint": "doc/api/globals.md",
+    "allowed_apis": [
+      "AbortSignal.any"
+    ]
+  },
+  "prior": {
+    "feedback_blob": "211a7c50d71a72091487bc5ea1191f31ec8886b9",
+    "recovery_blob": "06798ea4c1a095380c3c5fa88a470bfae31cc83a",
+    "proposal_id": "LOCATOR-65cdfa78fb49",
+    "old_symbol": "AbortSignal.timeout"
+  },
+  "scope": {
+    "repo": "nodejs/node",
+    "repo_id": 27193779,
+    "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+    "path": "doc/api/globals.md",
+    "blob": "65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad",
+    "size": 28370
+  },
+  "hypothesis": "An observed and recovered locator can be reused as an acquisition hint for another symbol in the exact same source revision, without transferring truth or broadening adoption permissions.",
+  "budget": {
+    "new_external_pinned_reads": 1,
+    "other_external_acquisitions": 0,
+    "retries": 0,
+    "paid_calls": 0,
+    "third_party_execution": 0
+  },
+  "criteria": [
+    "Verify the two archived record bytes against their fixed Git blob IDs and re-derive their cross-bound proposal and successful recurrence.",
+    "One explicit new task with one different symbol and the same fixed path; no fallback search or cross-source transfer.",
+    "Run actual native Node entrypoint using one bounded public pinned-source fetch, recompute bytes and require an exact declaration heading for the new symbol, not a heading mentioning it.",
+    "Write local intent before the live call, then feedback and trial record. Record next-use preflight without performing additional external requests.",
+    "Preserve UNKNOWN for capability, license, security and integration; no adoption, scope change, independent holdout or full-version improvement claim."
+  ],
+  "stop": "Native fetch failure or unsupported heading is a real failure; preserve it and do not rerun via another transport. Successful transfer qualifies only this opt-in locator reuse pilot. No default activation.",
+  "limitations": "Same document was previously read; new operator task, not a blind holdout. Self-authored task, no independent semantic acceptance. Native GitHub Actions is a separate execution environment, not user production."
+}
