@@ -1,0 +1,33 @@
+{
+  "id": "OPS-INFRA-006-CUMULATIVE-BUDGET-REVIEW-STORAGE",
+  "based_on": "22108b2ed6253149ea19664db678669dd2b12c5f",
+  "status": "FROZEN_NOT_RUN",
+  "scope": "Local private Linux/POSIX guarded R12 pilot. No business tasks or new external research.",
+  "observed_risks": [
+    "Per-task cap alone permits cumulative expenditure across renamed/new tasks.",
+    "Reversible disable is not permanent revocation and unsigned local trial has no reviewer authentication.",
+    "Ordinary exception and SIGKILL tests did not demonstrate actual OS write failure."
+  ],
+  "hypothesis": "New versioned immutable ledger genesis can impose an aggregate reservation cap and optional pinned Ed25519 review key. Signed local policy transitions bind exact ledger/head/evidence/engine; terminal revocation persists. Actual OS write-size failure must leave the task unfinalized, preserve reservations and deny subsequent dispatch.",
+  "criteria": [
+    "All 36 inherited controls and 6 added native controls PASS at exact commit.",
+    "New ledger cumulative cap 4, four charged injected invocations across distinct tasks/modes, exhausted or insufficient full task cap gives zero additional calls; no reinit/refund; legacy V1 read-only.",
+    "Real cryptographic keypair fixtures: reject absent or wrong signatures, cross-ledger use, mode substitution, stale head/replay; terminal revocation prevents re-enable even with correctly signed action; baseline can still run.",
+    "Actual CLI external public-key import, signed policy file and replay rejection. No private keys persisted or used by runtime.",
+    "Linux prlimit RLIMIT_FSIZE actual EFBIG before dispatch and after reservation; assert 0 and 1 dispatch respectively, no finish, partial file retained, no additional dispatch. Not ENOSPC or power-loss proof.",
+    "No promotion, release approval, business integration or global M-axis change; unsigned mode still explicitly unauthenticated local trial."
+  ],
+  "budget": {
+    "external_task_acquisitions": 0,
+    "third_party_execution": 0,
+    "paid_calls": 0,
+    "native_ci_attempts": 1
+  },
+  "limits": [
+    "Default 128 and allowed 1..128 per new ledger is an engineering pilot choice, not user monetary approval. No global account quota or cross-ledger prevention; do not create new ledger to evade cap.",
+    "Pinned public key is locally provisioned trust root, not proof of reviewer identity, independent semantic acceptance, M5 or general authorization. No actual user key provided; ephemeral test keys only.",
+    "RLIMIT_FSIZE is real EFBIG in Linux, not actual ENOSPC/hardware/power-loss. No automatic repair of partial records. V1 audit only.",
+    "No generalized adapter, production workload, distributed concurrency or absolute defect-free proof."
+  ],
+  "stop": "One native CI attempt at frozen version. Preserve any failure, only correct genuinely identified defect under new frozen contract. No business gate opening."
+}

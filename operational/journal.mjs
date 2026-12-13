@@ -3,7 +3,7 @@ import { mkdir, lstat, open, readdir, realpath, link, unlink, readFile } from "n
 import { constants } from "node:fs";
 import { resolve, join } from "node:path";
 import { hostname } from "node:os";
-import { createHash, randomUUID } from "node:crypto";
+import { createHash, randomUUID, createPublicKey } from "node:crypto";
 
 const MAX_EVENTS=2000, MAX_RECORD=524288, MAX_TOTAL=33554432;
 const ZERO="0".repeat(64);
@@ -94,11 +94,22 @@ async function withLock(path,fn){
  try{lock=await acquire(dir);}catch(e){if(e.code==="EEXIST")throw Error("ledger busy or interrupted; no acquisition");throw e;}
  try{return await fn(dir);}finally{await release(dir,lock);}
 }
-async function init(path){
+const MAX_SESSION_CALLS=128;
+function reviewerKey(value){
+ if(value===null)return null;
+ if(typeof value!=="string"||value.length>128||!/^[A-Za-z0-9+/]+={0,2}$/.test(value))throw Error("invalid reviewer public key");
+ const raw=Buffer.from(value,"base64");
+ const key=createPublicKey({key:raw,format:"der",type:"spki"});
+ if(key.asymmetricKeyType!=="ed25519"||key.export({format:"der",type:"spki"}).toString("base64")!==value)throw Error("reviewer must be canonical Ed25519 SPKI");
+ return key;
+}
+async function init(path,sessionLimit=MAX_SESSION_CALLS,reviewer=null){
+ if(!Number.isSafeInteger(sessionLimit)||sessionLimit<1||sessionLimit>MAX_SESSION_CALLS)throw Error("invalid session request limit");
+ reviewerKey(reviewer);
  const dir=resolve(path);await mkdir(dir,{mode:0o700});const actual=await root(dir);
  return withLock(actual,async()=>{
   const s={dir:actual,events:[],head:ZERO,total:0};
-  await append(s,"GENESIS",{schema:"SIEVE-OPS-JOURNAL-1",scope:"R12_INFRA_PILOT",policy:"BASELINE_ONLY",promotion:"NONE",human_approval:"NOT_GIVEN"});
+  await append(s,"GENESIS",{schema:"SIEVE-OPS-JOURNAL-2",scope:"R12_INFRA_PILOT",policy:"BASELINE_ONLY",promotion:"NONE",human_approval:"NOT_GIVEN",ledger_id:randomUUID(),session_external_cap:sessionLimit,reviewer_public_key:reviewer});
   return s.head;
  });
 }
@@ -114,4 +125,4 @@ async function staleSeal(path,expectedHead,sealFn){
  if(after.head!==expectedHead)throw Error("head changed during recovery; quarantine retained");
  return sealFn(after,lock);
 }
-export {init,readJournal,append,withLock,staleSeal,canon,same,digest,hex,keys,privateStat};
+export {init,readJournal,append,withLock,staleSeal,canon,same,digest,hex,keys,privateStat,reviewerKey,MAX_SESSION_CALLS};
