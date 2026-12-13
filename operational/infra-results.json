@@ -1,0 +1,129 @@
+{
+  "schema": "SIEVE-OPS-INFRA-RESULT-1",
+  "contract": "OPS-INFRA-004-DURABLE-GUARDED-PILOT",
+  "contract_revision": "5d04aeb445490839cfb7b0a87727c4c9cf7fe15d",
+  "contract_blob": "f6b77007dce94697a3972a3f2c2b47eba8ac6ff3",
+  "source_blobs": {
+    "operational/journal.mjs": "ad1aaa5418765d90155ea3a6262a21cbf435cf03",
+    "operational/guarded.mjs": "7dd69a0fd703a6a1bf27dc6016eb4a51542bb6ea",
+    "operational/infra-cli.mjs": "42129d6ce98c24c5375d7cd2a7e5e8a0af5294bc",
+    "operational/infra-worker.mjs": "854fea2e13cbeab1ffe6bb0b799cd5e0d2013fbb",
+    "operational/infra.test.mjs": "ad78a8cba651f32e4d200c47f746e191c7d13d72",
+    ".github/workflows/sieve-ops-infra.yml": "1e63338fa8e095389f2892f63376d0ecce28081c"
+  },
+  "unchanged_default_blob": "eb9dfb7e6e2eb85fbcab544a2cd1ed1d2562d88c",
+  "run": {
+    "id": 49131111340,
+    "head_sha": "5d04aeb445490839cfb7b0a87727c4c9cf7fe15d",
+    "job_id": 151134191154,
+    "attempt": 1,
+    "conclusion": "success",
+    "url": "https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49131111340",
+    "node_version": "v24.22.3",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1
+      },
+      {
+        "name": "Checkout exact own-code and run native infrastructure controls",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 2
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3
+      }
+    ],
+    "log_evidence": [
+      "2026-12-13T15:59:20.1004126Z v24.22.3",
+      "2026-12-13T15:59:20.5048265Z ✔ unknown produces bounded hypothesis; no promotion (3.530636ms)",
+      "2026-12-13T15:59:20.5049444Z ✔ same exact runtime and target not retried (0.938454ms)",
+      "2026-12-13T15:59:20.5049928Z ✔ new task remains eligible (0.14085ms)",
+      "2026-12-13T15:59:20.5050473Z ✔ integrity and budget take priority (0.14707ms)",
+      "2026-12-13T15:59:20.5051068Z ✔ authorization cannot be inferred (0.128501ms)",
+      "2026-12-13T15:59:20.5051897Z ✔ success is observation not an accepted lesson (0.17615ms)",
+      "2026-12-13T15:59:20.5052478Z ✔ tampered and duplicate queue entries rejected (0.281104ms)",
+      "2026-12-13T15:59:20.5052993Z ✔ real execution wrapper emits feedback (0.174223ms)",
+      "2026-12-13T15:59:20.5053768Z SIEVE_LEGACY_COUNTEREXAMPLES {\"unbound_observed_id_accepted\":true,\"critical_other_target_allowed\":true}",
+      "2026-12-13T15:59:20.5123550Z ✔ baseline falsification: legacy queue accepts changed observed task identity, and critical gap is target-local (2.595021ms)",
+      "2026-12-13T15:59:20.6006936Z ✔ actual loopback socket sees persisted reservation before dispatch; audit replays request and feedback (99.174124ms)",
+      "2026-12-13T15:59:20.6188322Z ✔ expected head prevents stale writer, duplicate ID and rollback (18.246904ms)",
+      "2026-12-13T15:59:20.6270909Z ✔ bad scope and multi-symbol ambiguity stop before transport (8.03725ms)",
+      "2026-12-13T15:59:20.6581112Z ✔ explicit opt-in then rollback; old policy head cannot re-enable or execute (31.102692ms)",
+      "2026-12-13T15:59:20.6686640Z ✔ integrity mismatch stops subsequent unrelated tasks globally (10.439334ms)",
+      "2026-12-13T15:59:20.7052560Z ✔ mutated event, symlink, missing event and unsafe permissions fail closed (36.585364ms)",
+      "2026-12-13T15:59:20.7168647Z ✔ rehashed forged finish still fails replay cross-binding (not authentication) (11.430628ms)",
+      "2026-12-13T15:59:20.7637721Z SIEVE_CRASH_EVIDENCE {\"signal\":\"SIGKILL\",\"charged\":1,\"uncertain\":1,\"blocked_competitor_calls\":0,\"sealed\":true}",
+      "2026-12-13T15:59:20.7654002Z ✔ two processes contend, real SIGKILL leaves reservation charged; stale quarantine forbids resumption (48.435494ms)",
+      "2026-12-13T15:59:20.7685153Z ✔ unexpected partial journal is never ignored (3.199538ms)",
+      "2026-12-13T15:59:20.7751719Z ✔ actual feedback yields only a scoped proposal (1.326921ms)",
+      "2026-12-13T15:59:20.7752510Z ✔ mismatched independent source identity is rejected (1.076889ms)",
+      "2026-12-13T15:59:20.7783085Z ✔ unrelated task never acquires (0.518967ms)",
+      "2026-12-13T15:59:20.7783796Z ✔ mismatched bytes fail closed and do not retry (0.902342ms)",
+      "2026-12-13T15:59:20.7784658Z ✔ transport failure cannot trigger external fallback (0.357154ms)",
+      "2026-12-13T15:59:20.7787767Z ✔ preserve actual mismatch and correct both first and post-success advisory caps (2.419515ms)",
+      "2026-12-13T15:59:20.7788675Z ✔ separate allowed external calls from underlying logical attempts and denial (22.672634ms)",
+      "2026-12-13T15:59:20.7789537Z ✔ actual historical artifacts bind experience only (11.818878ms)",
+      "2026-12-13T15:59:20.7790182Z ✔ changed bytes or swapped artifacts rejected (6.107516ms)",
+      "2026-12-13T15:59:20.7790929Z ✔ exact declaration does not accept mention or prefix (0.278847ms)",
+      "2026-12-13T15:59:20.7791840Z ✔ wrong target or runtime calls nothing (7.96593ms)",
+      "2026-12-13T15:59:20.7792480Z ✔ failed source produces feedback and next-use hold (10.176481ms)",
+      "2026-12-13T15:59:20.7793101Z ✔ wrong source bytes fail closed (3.937967ms)",
+      "2026-12-13T15:59:20.7793642Z ℹ tests 31",
+      "2026-12-13T15:59:20.7794726Z ℹ pass 31",
+      "2026-12-13T15:59:20.7795048Z ℹ fail 0",
+      "2026-12-13T15:59:20.7795424Z ℹ cancelled 0",
+      "2026-12-13T15:59:20.7795891Z ℹ skipped 0",
+      "2026-12-13T15:59:20.7796333Z ℹ todo 0",
+      "2026-12-13T15:59:20.7796662Z ℹ duration_ms 376.54214"
+    ]
+  },
+  "actual_counterexamples": {
+    "unbound_observed_id_accepted": true,
+    "critical_other_target_allowed": true
+  },
+  "actual_crash": {
+    "signal": "SIGKILL",
+    "charged": 1,
+    "uncertain": 1,
+    "blocked_competitor_calls": 0,
+    "sealed": true
+  },
+  "checks": {
+    "contract": true,
+    "run_identity": true,
+    "native_31": true,
+    "legacy_counterexamples": true,
+    "crash": true,
+    "loopback": true,
+    "rollback": true,
+    "tamper": true,
+    "default_unchanged": true,
+    "goal_unchanged": true,
+    "prior_artifacts_unchanged": true
+  },
+  "verdict": "SCOPED_INFRA_CONTROLS_PASSED_BUSINESS_GATE_CLOSED",
+  "limits": [
+    "Real local socket and actual OS process kill; no real external research or live production traffic.",
+    "Only one local private POSIX ledger and existing fixed R12 document scope; CLI only syntax-checked in this run, integration uses exported guarded library. No authenticated trust root or independent artifact anchor by default.",
+    "Quarantine is permanent safe stop, not resumption; no power loss, disk-full, hardware corruption, multi-host locking, load or longitudinal validation.",
+    "Native inherited controls and 10 new controls; no proof of complete defect absence. No automatic experience admission, active default promotion, M1–M4 acceptance, or business integration."
+  ],
+  "cost": {
+    "external_task_acquisitions": 0,
+    "loopback_http_requests": 1,
+    "third_party_execution": 0,
+    "paid_calls": 0,
+    "ci_test_duration_ms": 376.54214,
+    "token_cost": "UNKNOWN",
+    "dollar_cost": "UNKNOWN"
+  },
+  "promotion": "NONE",
+  "human_approval": "NOT_GIVEN"
+}
