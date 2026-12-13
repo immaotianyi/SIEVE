@@ -28,9 +28,16 @@ async function root(path){
  return await realpath(a);
 }
 async function readPrivate(path,cap=MAX_RECORD){
- const f=await open(path,constants.O_RDONLY|constants.O_NOFOLLOW);
- try{const s=await f.stat();privateStat(s,false);if(s.size>cap)throw Error("record cap");const b=await f.readFile();if(b.length!==s.size||b.length>cap)throw Error("record size changed");return b;}
- finally{await f.close();}
+ const before=await lstat(path);privateStat(before,false);
+ const f=await open(path,constants.O_RDONLY|constants.O_NOFOLLOW|constants.O_NONBLOCK);
+ try{
+  const s=await f.stat();privateStat(s,false);
+  if(s.dev!==before.dev||s.ino!==before.ino||s.size>cap)throw Error("record identity or size cap");
+  const b=Buffer.alloc(s.size+1);let n=0;
+  while(n<b.length){const x=await f.read(b,n,b.length-n,n);if(x.bytesRead===0)break;n+=x.bytesRead;}
+  if(n!==s.size||(await f.stat()).size!==s.size)throw Error("record size changed");
+  return b.subarray(0,n);
+ }finally{await f.close();}
 }
 async function syncDir(dir){const d=await open(dir,constants.O_RDONLY|constants.O_DIRECTORY);try{await d.sync();}finally{await d.close();}}
 async function writeNew(path,bytes){
@@ -64,8 +71,9 @@ async function append(snapshot,type,payload){
  await syncDir(snapshot.dir);
  await unlink(temp);
  await syncDir(snapshot.dir);
- snapshot.events.push(e);snapshot.head=e.hash;snapshot.total+=bytes.length;
- return e;
+ const committed=JSON.parse(bytes.toString("utf8"));
+ snapshot.events.push(committed);snapshot.head=committed.hash;snapshot.total+=bytes.length;
+ return committed;
 }
 async function acquire(dir,name=".lock"){
  const token={pid:process.pid,host:hostname(),nonce:randomUUID()};

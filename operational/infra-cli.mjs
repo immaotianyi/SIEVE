@@ -13,7 +13,10 @@ if(engine!==ENGINE)throw Error("unqualified runtime identity");
 const a=process.argv.slice(2),[cmd,path,expected,mode,taskPath,runId]=a;
 if(!path)throw Error("usage: infra-cli.mjs init|verify|configure|run|quarantine LEDGER [EXPECTED_HEAD] [MODE] [TASK_JSON] [RUN_ID]");
 let actual;
-try{actual=await realpath(path);}catch(e){if(e.code!=="ENOENT"||cmd!=="init")throw e;actual=resolve(await realpath(resolve(path,"..")),resolve(path).split("/").pop());}
+try{
+ const leaf=await lstat(path);if(!leaf.isDirectory())throw Error("ledger path must be a real directory, not a symlink or special file");
+ actual=await realpath(path);
+}catch(e){if(e.code!=="ENOENT"||cmd!=="init")throw e;actual=resolve(await realpath(resolve(path,"..")),resolve(path).split("/").pop());}
 const rel=relative(root,actual);
 if(rel===""||(!rel.startsWith(".."+"/")&&rel!==".."&&!isAbsolute(rel)))throw Error("ledger must be outside repository");
 let result;

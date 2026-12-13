@@ -89,7 +89,7 @@ function replay(events){
 async function audit(path,expected){
  const j=await readJournal(path);if(expected!==undefined&&(!hex(expected)||j.head!==expected))throw Error("expected head mismatch");
  const s=replay(j.events);
- return {head:j.head,event_count:j.events.length,locked:j.locked,recovery_locked:j.recovery_locked,policy:s.enabled?"TRANSFER_OPT_IN":"BASELINE_ONLY",sealed:s.sealed,halted:s.halted,pending:s.pending?{run_id:s.pending.meta.run_id,reservations:s.pending.requests}:null,charged_reservations:s.spent,uncertain_reservations:s.uncertain,feedback_count:s.history.length,promotion:"NONE",human_approval:"NOT_GIVEN"};
+ return {head:j.head,event_count:j.events.length,locked:j.locked,recovery_locked:j.recovery_locked,policy:s.enabled?"TRANSFER_OPT_IN":"BASELINE_ONLY",sealed:s.sealed,halted:s.halted,pending:s.pending?{run_id:s.pending.meta.run_id,reservations:s.pending.requests}:null,charged_reservations:s.spent,uncertain_reservations:s.uncertain,unresolved_dispatch_reservations:s.pending?.requests.filter(x=>x.status===null).length??0,feedback_count:s.history.length,promotion:"NONE",human_approval:"NOT_GIVEN"};
 }
 async function checked(path,expected){
  if(!hex(expected))throw Error("external expected head required");
@@ -98,8 +98,9 @@ async function checked(path,expected){
 }
 async function push(j,type,payload){
  // Validate next state before publication; no silently discarded malformed event.
- replay([...j.events,{type,payload,prev:j.head}]);
- await append(j,type,payload);
+ const frozen=structuredClone(payload);
+ replay([...j.events,{type,payload:frozen,prev:j.head}]);
+ await append(j,type,frozen);
 }
 async function experience(){
  const f=await readFile(new URL("./pilot-results.json",import.meta.url)),r=await readFile(new URL("./locator-challenger-results.json",import.meta.url));
@@ -125,6 +126,8 @@ async function nativeTransfer(kind,a){
  const raw=Buffer.concat(parts);return {sha:gitBlob(new Uint8Array(raw)),content:raw.toString("base64")};
 }
 async function runJournaled(path,expected,t,m,mode,transport){
+ if(!taskOK(t)||!metaOK(m))throw Error("invalid frozen task/engine");
+ t=structuredClone(t);Object.freeze(t.allowed_apis);Object.freeze(t);m=Object.freeze(structuredClone(m));
  return withLock(path,async dir=>{
   const {j,s}=await checked(dir,expected),p=preflight(s,t,m,mode);
   if(p.decision!=="RUN_BOUNDED")return {head:j.head,preflight:p,feedback:null,actual_external_calls:0,promotion:"NONE"};
@@ -135,11 +138,12 @@ async function runJournaled(path,expected,t,m,mode,transport){
   const live=transport??(mode==="transfer"?nativeTransfer:nativeTransport);
   const bound=async(kind,args)=>{
    if(fatal||requests.length>=cap(mode)||requests.some(q=>q.status===null||q.kind===kind&&same(q.args,args))||!requestOK(t,mode,kind,args)){fatal=true;throw Error("reservation denied");}
-   const q={run_id:m.run_id,ordinal:requests.length+1,kind,args,status:null};
-   try{await push(j,"REQUEST_RESERVED",{run_id:q.run_id,ordinal:q.ordinal,kind,args});}catch(e){fatal=true;throw Error("reservation persistence failed");}
+   const frozenArgs=Object.freeze(structuredClone(args));
+   const q={run_id:m.run_id,ordinal:requests.length+1,kind,args:frozenArgs,status:null};
+   try{await push(j,"REQUEST_RESERVED",{run_id:q.run_id,ordinal:q.ordinal,kind,args:frozenArgs});}catch(e){fatal=true;throw Error("reservation persistence failed");}
    requests.push(q);
    let value,error;
-   try{value=await live(kind,args);q.status="FETCHED";}catch(e){error=true;q.status="UNKNOWN";}
+   try{value=await live(kind,frozenArgs);q.status="FETCHED";}catch(e){error=true;q.status="UNKNOWN";}
    try{await push(j,"REQUEST_RESULT",{run_id:q.run_id,ordinal:q.ordinal,status:q.status});}catch(e){fatal=true;throw Error("result persistence failed");}
    if(error)throw Error("TRANSPORT_UNKNOWN");
    return value;
@@ -153,10 +157,19 @@ async function runJournaled(path,expected,t,m,mode,transport){
  });
 }
 async function quarantine(path,expected){
- return staleSeal(path,expected,async j=>{
+ const seal=async j=>{
   const s=replay(j.events);
   await push(j,"SEALED",{expected_head:j.head,reason:"INTERRUPTED_NO_RESUME",uncertain_reservations:s.pending?.requests.length??0});
-  return {head:j.head,sealed:true,uncertain_reservations:s.pending?.requests.length??0};
+  return {head:j.head,sealed:true,uncertain_reservations:s.pending?.requests.length??0,unresolved_dispatch_reservations:s.pending?.requests.filter(x=>x.status===null).length??0};
+ };
+ const peek=await readJournal(path);
+ if(peek.locked)return staleSeal(path,expected,seal);
+ // An ordinary exception releases the writer lock but leaves a pending run.
+ // Reacquire exclusively and verify the exact head; never resume or refund it.
+ return withLock(path,async dir=>{
+  const {j,s}=await checked(dir,expected);
+  if(!s.pending||s.sealed)throw Error("no unsealed interrupted run");
+  return seal(j);
  });
 }
 export {init,audit,configure,runJournaled,quarantine,taskOK,replay,effectiveReport,ENGINE};

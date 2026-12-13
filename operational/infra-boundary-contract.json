@@ -1,0 +1,34 @@
+{
+  "id": "OPS-INFRA-005-CLI-RECOVERY-BOUNDARIES",
+  "based_on": "2da28220cbad20c7117435b4b6e45de2bc0e8b4a",
+  "status": "FROZEN_NOT_RUN",
+  "hypotheses": [
+    "The previous guard only covered stale locked crashes, not an ordinary exception that releases the lock while leaving a pending run. A separate exclusive expected-head seal should contain it without resumption.",
+    "Opening a private named pipe before type check can hang; reject special files before open and use nonblocking bounded read.",
+    "Mutable caller task or adapter request references should not change the persisted reservation and feedback. Snapshot immutable inputs and committed event bytes.",
+    "Actual CLI command lifecycle must be tested in a native process, not just syntax."
+  ],
+  "frozen_criteria": [
+    "31 inherited native controls and five new controls pass; preserve all failures.",
+    "Actual CLI subprocess init/verify/run with explicit offline fetch interceptor/configure/rollback; stale head, disabled transfer, retired direct CLI rejected. No external task fetch.",
+    "Actual CLI rejects symlink and POSIX FIFO within subprocess timeout; no hang.",
+    "Inject ordinary exception after durable reservation and result but before finish; no false feedback, blocked next run, seal without unlocking/retrying, charged count remains one, distinguish unresolved dispatch from unfinalized run.",
+    "Caller and adapter mutation cannot alter committed task or request; transport failure retained.",
+    "32 distinct injected offline tasks yield 129 events, 32 charged reservations/feedback records, replay and no repeat dispatch; record elapsed time without throughput extrapolation."
+  ],
+  "budget": {
+    "native_ci_attempts": 1,
+    "external_task_acquisitions": 0,
+    "third_party_execution": 0,
+    "paid_calls": 0,
+    "new_offline_cli_fetches": 1,
+    "history_mock_calls": 32
+  },
+  "stop": "One exact native CI attempt. Do not retry unchanged failures, do not invoke business research. Passing this batch still does not certify absolute safety, cross-host durability, general-scope workflow or release acceptance.",
+  "limits": [
+    "Test-only node --import intercepts fetch in real CLI process; no production transport/network claim.",
+    "Injected exception tests ordinary process error boundary, not hardware power-loss or disk-full.",
+    "32 task history only, no sustained concurrency or scale claim.",
+    "No authenticated evidence admission, operator identity, external head storage, or business-ready decision."
+  ]
+}
