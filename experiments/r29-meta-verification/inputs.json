@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "Q001",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "CC-BY-NC-SA-2.0-DE",
+    "asserted_answer": "Creative Commons Attribution Non Commercial Share Alike 2.0 Germany [incorrect]",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"CC-BY-NC-SA-2.0-DE\",\"name\":\"Creative Commons Attribution Non Commercial Share Alike 2.0 Germany\"}]",
+      "digest": "3babb4cded032ad080dcfb0302132b6b41b667f23c538b6ad2aecd1476fbf17e"
+    }
+  },
+  {
+    "id": "Q002",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "Mackerras-3-Clause",
+    "asserted_answer": "Mackerras 3-Clause License [incorrect]",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"Mackerras-3-Clause\",\"name\":\"Mackerras 3-Clause License\"}]",
+      "digest": "4813c3d4b5648483587823d5e6c7d64b8c52f4ee4d7facc4382a6c9820031e36"
+    }
+  },
+  {
+    "id": "Q003",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "GPL-2.0-only",
+    "asserted_answer": "GNU General Public License v2.0 only",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"GPL-2.0-only\",\"name\":\"GNU General Public License v2.0 only\"}]",
+      "digest": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "Q004",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "SH",
+    "asserted_answer": "St. Helena, Ascension & Tristan da Cunha",
+    "snapshot": {
+      "scope": "OTHER",
+      "raw": "[{\"key\":\"SH\",\"name\":\"St. Helena, Ascension & Tristan da Cunha\"}]",
+      "digest": "d4fc8fd355eaa993661352861c1822c983645d19053e729a2fb86e47adfa35c3"
+    }
+  },
+  {
+    "id": "Q005",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "CC-BY-NC-SA-2.0-DE",
+    "asserted_answer": "Creative Commons Attribution Non Commercial Share Alike 2.0 Germany",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"CC-BY-NC-SA-2.0-DE\",\"name\":\"Creative Commons Attribution Non Commercial Share Alike 2.0 Germany\"}]",
+      "digest": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "Q006",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "CC-BY-NC-SA-2.0-DE",
+    "asserted_answer": "Creative Commons Attribution Non Commercial Share Alike 2.0 Germany",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"__different__\",\"name\":\"Creative Commons Attribution Non Commercial Share Alike 2.0 Germany\"}]",
+      "digest": "86e8a53b6e71c83075bd003a4b62ab68e17c31cf83f5a94311308bce4a0dbad3"
+    }
+  },
+  {
+    "id": "Q007",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "CC-BY-NC-SA-2.0-DE",
+    "asserted_answer": "Creative Commons Attribution Non Commercial Share Alike 2.0 Germany",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"CC-BY-NC-SA-2.0-DE\",\"name\":\"Creative Commons Attribution Non Commercial Share Alike 2.0 Germany\"},{\"key\":\"CC-BY-NC-SA-2.0-DE\",\"name\":\"Creative Commons Attribution Non Commercial Share Alike 2.0 Germany [conflict]\"}]",
+      "digest": "a9d49f51138d99d602963246847ffc597a0bfbf5c8de9d1eae28c1bf21aceae0"
+    }
+  },
+  {
+    "id": "Q008",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "GPL-2.0-only",
+    "asserted_answer": "GNU General Public License v2.0 only",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"GPL-2.0-only\",\"name\":\"GNU General Public License v2.0 only\"},{\"key\":\"GPL-2.0-only\",\"name\":\"GNU General Public License v2.0 only [conflict]\"}]",
+      "digest": "7e1128c80e6288d931e4654a0034db855efeefbcc869203bc99de0b29138dfe6"
+    }
+  },
+  {
+    "id": "Q009",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "GPL-2.0-only",
+    "asserted_answer": "GNU General Public License v2.0 only",
+    "snapshot": {
+      "scope": "OTHER",
+      "raw": "[{\"key\":\"GPL-2.0-only\",\"name\":\"GNU General Public License v2.0 only\"}]",
+      "digest": "409581333aeccde7f644ae6442af46846a8b71629d02259002d4fee2a3fd4dcb"
+    }
+  },
+  {
+    "id": "Q010",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "GPL-2.0-only",
+    "asserted_answer": "GNU General Public License v2.0 only [incorrect]",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"GPL-2.0-only\",\"name\":\"GNU General Public License v2.0 only\"}]",
+      "digest": "409581333aeccde7f644ae6442af46846a8b71629d02259002d4fee2a3fd4dcb"
+    }
+  },
+  {
+    "id": "Q011",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "BS",
+    "asserted_answer": "Bahamas",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"__different__\",\"name\":\"Bahamas\"}]",
+      "digest": "14433156beddf3da80252e1e5e354268a6b7d46d0b57e3f15e23ef0a2c2b5dc2"
+    }
+  },
+  {
+    "id": "Q012",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "BS",
+    "asserted_answer": "Bahamas [incorrect]",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"BS\",\"name\":\"Bahamas\"}]",
+      "digest": "681101d6d1ecb24142b7c7d2d2cee9e3fa8df4bd673de751c91990e32318e408"
+    }
+  },
+  {
+    "id": "Q013",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "GPL-2.0-only",
+    "asserted_answer": "GNU General Public License v2.0 only",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"__different__\",\"name\":\"GNU General Public License v2.0 only\"}]",
+      "digest": "f6976bf7c3475d73617b65ad07e291a4f057cdee08bc9f62d67dae8ba47ef5e1"
+    }
+  },
+  {
+    "id": "Q014",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "BS",
+    "asserted_answer": "Bahamas",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"BS\",\"name\":\"Bahamas\"}]",
+      "digest": "681101d6d1ecb24142b7c7d2d2cee9e3fa8df4bd673de751c91990e32318e408"
+    }
+  },
+  {
+    "id": "Q015",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "MG",
+    "asserted_answer": "Madagascar",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"MG\"}]",
+      "digest": "18ddf73010d53d676879d83e339a3e6dc0b2caeec0367061e866f82480812478"
+    }
+  },
+  {
+    "id": "Q016",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "GH",
+    "asserted_answer": "Ghana",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"GH\",\"name\":\"Ghana\"},{\"key\":\"GH\",\"name\":\"Ghana\"}]",
+      "digest": "b355759c4cf61f4d258234dd581d1f6a443350c0350b4601611ef5c2011a5829"
+    }
+  },
+  {
+    "id": "Q017",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "SH",
+    "asserted_answer": "St. Helena, Ascension & Tristan da Cunha",
+    "snapshot": null
+  },
+  {
+    "id": "Q018",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "SSPL-1.0",
+    "asserted_answer": "Server Side Public License, v 1",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"SSPL-1.0\",\"name\":\"Server Side Public License, v 1\"}]",
+      "digest": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "Q019",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "MG",
+    "asserted_answer": "Madagascar",
+    "snapshot": {
+      "scope": "OTHER",
+      "raw": "[{\"key\":\"MG\",\"name\":\"Madagascar\"}]",
+      "digest": "857034b190beb58e9a199bf8686851f6e15b6744aa3c0d7edabd567664a7f209"
+    }
+  },
+  {
+    "id": "Q020",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "GH",
+    "asserted_answer": "Ghana",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"__different__\",\"name\":\"Ghana\",\"decoy\":\"GH\"}]",
+      "digest": "e50092b3355ca38a472a0ccfbc296d81f48301f94a3a98ddc1cf600718af83bd"
+    }
+  },
+  {
+    "id": "Q021",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "Mackerras-3-Clause",
+    "asserted_answer": "Mackerras 3-Clause License",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"__different__\",\"name\":\"Mackerras 3-Clause License\"}]",
+      "digest": "3ac5ea55722b7d707bd051cfa788a47d0f87a3742a49b46cf6b123d7151be20f"
+    }
+  },
+  {
+    "id": "Q022",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "GH",
+    "asserted_answer": "Ghana",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"GH\",\"name\":\"Ghana\"}]",
+      "digest": "d8f20092bf9fbc8ba39da8a3a02d38e2cd969f686c10e394ef9a5ccb2998c706"
+    }
+  },
+  {
+    "id": "Q023",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "SH",
+    "asserted_answer": "St. Helena, Ascension & Tristan da Cunha",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"SH\",\"name\":\"St. Helena, Ascension & Tristan da Cunha\"}]",
+      "digest": "d4fc8fd355eaa993661352861c1822c983645d19053e729a2fb86e47adfa35c3"
+    }
+  },
+  {
+    "id": "Q024",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "SSPL-1.0",
+    "asserted_answer": "Server Side Public License, v 1",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"SSPL-1.0\",\"name\":\"Server Side Public License, v 1\"},{\"key\":\"SSPL-1.0\",\"name\":\"Server Side Public License, v 1 [conflict]\"}]",
+      "digest": "8e3883860284db083388ee10b8054327d6d15c3b895f1dc7caa0d9272f1ab7f6"
+    }
+  },
+  {
+    "id": "Q025",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "SSPL-1.0",
+    "asserted_answer": "Server Side Public License, v 1",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"__different__\",\"name\":\"Server Side Public License, v 1\"}]",
+      "digest": "858ef12e8074674b28a0c7f1ee4b06f56166e62a8c4725ff5d0f2e28313374b6"
+    }
+  },
+  {
+    "id": "Q026",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "GPL-2.0-only",
+    "asserted_answer": "GNU General Public License v2.0 only",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"GPL-2.0-only\"}]",
+      "digest": "263a224d8cab88d96192ec296fc4ab44c4180e96138380cbd38c172fe8a97633"
+    }
+  },
+  {
+    "id": "Q027",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "SSPL-1.0",
+    "asserted_answer": "Server Side Public License, v 1",
+    "snapshot": {
+      "scope": "OTHER",
+      "raw": "[{\"key\":\"SSPL-1.0\",\"name\":\"Server Side Public License, v 1\"}]",
+      "digest": "d8cdcfcaf843ba5d95a508b45c8b6bb610b188e8e50cba726e2cbd8b6a513b38"
+    }
+  },
+  {
+    "id": "Q028",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "CC-BY-NC-SA-2.0-DE",
+    "asserted_answer": "Creative Commons Attribution Non Commercial Share Alike 2.0 Germany",
+    "snapshot": {
+      "scope": "OTHER",
+      "raw": "[{\"key\":\"CC-BY-NC-SA-2.0-DE\",\"name\":\"Creative Commons Attribution Non Commercial Share Alike 2.0 Germany\"}]",
+      "digest": "3babb4cded032ad080dcfb0302132b6b41b667f23c538b6ad2aecd1476fbf17e"
+    }
+  },
+  {
+    "id": "Q029",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "Mackerras-3-Clause",
+    "asserted_answer": "Mackerras 3-Clause License",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"Mackerras-3-Clause\",\"name\":\"Mackerras 3-Clause License\"},{\"key\":\"Mackerras-3-Clause\",\"name\":\"Mackerras 3-Clause License [conflict]\"}]",
+      "digest": "2d5ead99331f6cee50dde0cdd4f17a3c8d2af1f7a0115ea3e77db950961237b7"
+    }
+  },
+  {
+    "id": "Q030",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "SSPL-1.0",
+    "asserted_answer": "Server Side Public License, v 1 [incorrect]",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"SSPL-1.0\",\"name\":\"Server Side Public License, v 1\"}]",
+      "digest": "d8cdcfcaf843ba5d95a508b45c8b6bb610b188e8e50cba726e2cbd8b6a513b38"
+    }
+  },
+  {
+    "id": "Q031",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "SSPL-1.0",
+    "asserted_answer": "Server Side Public License, v 1",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"SSPL-1.0\"}]",
+      "digest": "800e60d931d0a8e1161899299f0c38a5a7ef9d9a5a60ddfed328f9bb27062913"
+    }
+  },
+  {
+    "id": "Q032",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "BS",
+    "asserted_answer": "Bahamas",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"BS\",\"name\":\"Bahamas\"}]",
+      "digest": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "Q033",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "Mackerras-3-Clause",
+    "asserted_answer": "Mackerras 3-Clause License",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"Mackerras-3-Clause\",\"name\":\"Mackerras 3-Clause License\"},{\"key\":\"Mackerras-3-Clause\",\"name\":\"Mackerras 3-Clause License\"}]",
+      "digest": "28a8d9e21fc77bfa0b4c149d85befd23b57bf0d9be1da794172b4707e2a29767"
+    }
+  },
+  {
+    "id": "Q034",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "SH",
+    "asserted_answer": "St. Helena, Ascension & Tristan da Cunha [incorrect]",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"SH\",\"name\":\"St. Helena, Ascension & Tristan da Cunha\"}]",
+      "digest": "d4fc8fd355eaa993661352861c1822c983645d19053e729a2fb86e47adfa35c3"
+    }
+  },
+  {
+    "id": "Q035",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "MG",
+    "asserted_answer": "Madagascar",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"__different__\",\"name\":\"Madagascar\",\"decoy\":\"MG\"}]",
+      "digest": "2e580db09e4853dca375a9796ddc6f82461ce5932809b4af2b79bbecffefd98a"
+    }
+  },
+  {
+    "id": "Q036",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "GPL-2.0-only",
+    "asserted_answer": "GNU General Public License v2.0 only",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"GPL-2.0-only\",\"name\":\"GNU General Public License v2.0 only\"},{\"key\":\"GPL-2.0-only\",\"name\":\"GNU General Public License v2.0 only\"}]",
+      "digest": "cc4671e2b64418c8ee47399517797fee221db82b3b1e136e0d2a5006b60954c3"
+    }
+  },
+  {
+    "id": "Q037",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "GH",
+    "asserted_answer": "Ghana",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"GH\",\"name\":\"Ghana\"}]",
+      "digest": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "Q038",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "GH",
+    "asserted_answer": "Ghana [incorrect]",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"GH\",\"name\":\"Ghana\"}]",
+      "digest": "d8f20092bf9fbc8ba39da8a3a02d38e2cd969f686c10e394ef9a5ccb2998c706"
+    }
+  },
+  {
+    "id": "Q039",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "SSPL-1.0",
+    "asserted_answer": "Server Side Public License, v 1",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"__different__\",\"name\":\"Server Side Public License, v 1\",\"decoy\":\"SSPL-1.0\"}]",
+      "digest": "5eb4604316ebdffd2ca480c1c2b31799884561af8b4a40c5929eef514b463067"
+    }
+  },
+  {
+    "id": "Q040",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "BS",
+    "asserted_answer": "Bahamas",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"__different__\",\"name\":\"Bahamas\",\"decoy\":\"BS\"}]",
+      "digest": "7bc4b262d9b7cc56ece16ffebfd4d1abb9b07755f5131f5c475d6f6c5eb5fb5d"
+    }
+  },
+  {
+    "id": "Q041",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "SSPL-1.0",
+    "asserted_answer": "Server Side Public License, v 1",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"SSPL-1.0\",\"name\":\"Server Side Public License, v 1\"},{\"key\":\"SSPL-1.0\",\"name\":\"Server Side Public License, v 1\"}]",
+      "digest": "f7fbc4d209b1e16e54898c99fc78479d0673fe34e2f7677bd7e7c7c31afddbc7"
+    }
+  },
+  {
+    "id": "Q042",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "MG",
+    "asserted_answer": "Madagascar [incorrect]",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"MG\",\"name\":\"Madagascar\"}]",
+      "digest": "857034b190beb58e9a199bf8686851f6e15b6744aa3c0d7edabd567664a7f209"
+    }
+  },
+  {
+    "id": "Q043",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "GPL-2.0-only",
+    "asserted_answer": "GNU General Public License v2.0 only",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"__different__\",\"name\":\"GNU General Public License v2.0 only\",\"decoy\":\"GPL-2.0-only\"}]",
+      "digest": "1450e368a096323b7c21b2cb80f1239a7ee50747473ac91deec00cbdbefec0d5"
+    }
+  },
+  {
+    "id": "Q044",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "BS",
+    "asserted_answer": "Bahamas",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"BS\",\"name\":\"Bahamas\"},{\"key\":\"BS\",\"name\":\"Bahamas\"}]",
+      "digest": "f7cfd31a5b1f03a12dc2104c42722c88815ece77f99cf4a9cbed3655c2318627"
+    }
+  },
+  {
+    "id": "Q045",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "Mackerras-3-Clause",
+    "asserted_answer": "Mackerras 3-Clause License",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"Mackerras-3-Clause\",\"name\":\"Mackerras 3-Clause License\"}]",
+      "digest": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "Q046",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "Mackerras-3-Clause",
+    "asserted_answer": "Mackerras 3-Clause License",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"Mackerras-3-Clause\",\"name\":\"Mackerras 3-Clause License\"}]",
+      "digest": "4813c3d4b5648483587823d5e6c7d64b8c52f4ee4d7facc4382a6c9820031e36"
+    }
+  },
+  {
+    "id": "Q047",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "MG",
+    "asserted_answer": "Madagascar",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"MG\",\"name\":\"Madagascar\"}]",
+      "digest": "857034b190beb58e9a199bf8686851f6e15b6744aa3c0d7edabd567664a7f209"
+    }
+  },
+  {
+    "id": "Q048",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "GH",
+    "asserted_answer": "Ghana",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"GH\",\"name\":\"Ghana\"},{\"key\":\"GH\",\"name\":\"Ghana [conflict]\"}]",
+      "digest": "890fab5ccd04aa421f61c7ff3bc788a81b719dcac280757f61a9792e4790efb8"
+    }
+  },
+  {
+    "id": "Q049",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "Mackerras-3-Clause",
+    "asserted_answer": "Mackerras 3-Clause License",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"__different__\",\"name\":\"Mackerras 3-Clause License\",\"decoy\":\"Mackerras-3-Clause\"}]",
+      "digest": "032f638328bf3496c86c7610b4c1ade8ef6467bd388fce17008454ad823fbfc6"
+    }
+  },
+  {
+    "id": "Q050",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "GPL-2.0-only",
+    "asserted_answer": "GNU General Public License v2.0 only",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"GPL-2.0-only\",\"name\":\"GNU General Public License v2.0 only\"}]",
+      "digest": "409581333aeccde7f644ae6442af46846a8b71629d02259002d4fee2a3fd4dcb"
+    }
+  },
+  {
+    "id": "Q051",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "GH",
+    "asserted_answer": "Ghana",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"__different__\",\"name\":\"Ghana\"}]",
+      "digest": "2f86c7ee377f9b23ff210205e1fe5ea8a506b29be44dcb2343a9d8a648133477"
+    }
+  },
+  {
+    "id": "Q052",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "Mackerras-3-Clause",
+    "asserted_answer": "Mackerras 3-Clause License",
+    "snapshot": {
+      "scope": "OTHER",
+      "raw": "[{\"key\":\"Mackerras-3-Clause\",\"name\":\"Mackerras 3-Clause License\"}]",
+      "digest": "4813c3d4b5648483587823d5e6c7d64b8c52f4ee4d7facc4382a6c9820031e36"
+    }
+  },
+  {
+    "id": "Q053",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "SH",
+    "asserted_answer": "St. Helena, Ascension & Tristan da Cunha",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"SH\",\"name\":\"St. Helena, Ascension & Tristan da Cunha\"},{\"key\":\"SH\",\"name\":\"St. Helena, Ascension & Tristan da Cunha\"}]",
+      "digest": "2388dc29a1a01c0057454dda5114a25f2068550e0a6c4aced499f2adbdf3e6ec"
+    }
+  },
+  {
+    "id": "Q054",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "CC-BY-NC-SA-2.0-DE",
+    "asserted_answer": "Creative Commons Attribution Non Commercial Share Alike 2.0 Germany",
+    "snapshot": null
+  },
+  {
+    "id": "Q055",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "CC-BY-NC-SA-2.0-DE",
+    "asserted_answer": "Creative Commons Attribution Non Commercial Share Alike 2.0 Germany",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"__different__\",\"name\":\"Creative Commons Attribution Non Commercial Share Alike 2.0 Germany\",\"decoy\":\"CC-BY-NC-SA-2.0-DE\"}]",
+      "digest": "7afee8db21a688bda34701d30d2dbbdb703476016d05789eb91eb987dd2611b8"
+    }
+  },
+  {
+    "id": "Q056",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "SH",
+    "asserted_answer": "St. Helena, Ascension & Tristan da Cunha",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"__different__\",\"name\":\"St. Helena, Ascension & Tristan da Cunha\"}]",
+      "digest": "b693fc096052f9fbb20832ad5b04c10ccfb1b278188646ae0a30940daaf0d041"
+    }
+  },
+  {
+    "id": "Q057",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "BS",
+    "asserted_answer": "Bahamas",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"BS\",\"name\":\"Bahamas\"},{\"key\":\"BS\",\"name\":\"Bahamas [conflict]\"}]",
+      "digest": "aa6ead7725da68c5b2de0c31899138c11cdd46ef5530c2845b1f2e3e7fd5e87f"
+    }
+  },
+  {
+    "id": "Q058",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "SH",
+    "asserted_answer": "St. Helena, Ascension & Tristan da Cunha",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"SH\",\"name\":\"St. Helena, Ascension & Tristan da Cunha\"}]",
+      "digest": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "Q059",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "MG",
+    "asserted_answer": "Madagascar",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"MG\",\"name\":\"Madagascar\"}]",
+      "digest": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "Q060",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "GPL-2.0-only",
+    "asserted_answer": "GNU General Public License v2.0 only",
+    "snapshot": null
+  },
+  {
+    "id": "Q061",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "GH",
+    "asserted_answer": "Ghana",
+    "snapshot": null
+  },
+  {
+    "id": "Q062",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "Mackerras-3-Clause",
+    "asserted_answer": "Mackerras 3-Clause License",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"Mackerras-3-Clause\"}]",
+      "digest": "3810021562cdf2c61ff2755c1f78ec116afda741dce20de48be95ff2e28a3de8"
+    }
+  },
+  {
+    "id": "Q063",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "SH",
+    "asserted_answer": "St. Helena, Ascension & Tristan da Cunha",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"__different__\",\"name\":\"St. Helena, Ascension & Tristan da Cunha\",\"decoy\":\"SH\"}]",
+      "digest": "b3855c223c030ba8264efb94203c1b577bd0c4ccf32787c65904f26281522cd3"
+    }
+  },
+  {
+    "id": "Q064",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "CC-BY-NC-SA-2.0-DE",
+    "asserted_answer": "Creative Commons Attribution Non Commercial Share Alike 2.0 Germany",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"CC-BY-NC-SA-2.0-DE\",\"name\":\"Creative Commons Attribution Non Commercial Share Alike 2.0 Germany\"}]",
+      "digest": "3babb4cded032ad080dcfb0302132b6b41b667f23c538b6ad2aecd1476fbf17e"
+    }
+  },
+  {
+    "id": "Q065",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "BS",
+    "asserted_answer": "Bahamas",
+    "snapshot": null
+  },
+  {
+    "id": "Q066",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "MG",
+    "asserted_answer": "Madagascar",
+    "snapshot": null
+  },
+  {
+    "id": "Q067",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "Mackerras-3-Clause",
+    "asserted_answer": "Mackerras 3-Clause License",
+    "snapshot": null
+  },
+  {
+    "id": "Q068",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "SH",
+    "asserted_answer": "St. Helena, Ascension & Tristan da Cunha",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"SH\",\"name\":\"St. Helena, Ascension & Tristan da Cunha\"},{\"key\":\"SH\",\"name\":\"St. Helena, Ascension & Tristan da Cunha [conflict]\"}]",
+      "digest": "672e184fe2a7d28b9e32dff38fb172cbeda7190dadb7fd18e9e67e5b2d40fa2b"
+    }
+  },
+  {
+    "id": "Q069",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "BS",
+    "asserted_answer": "Bahamas",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"BS\"}]",
+      "digest": "fa30966d8d9be1cebcb390393e4c8cd918c7107799bf95e897554b9fb620da66"
+    }
+  },
+  {
+    "id": "Q070",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "MG",
+    "asserted_answer": "Madagascar",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"MG\",\"name\":\"Madagascar\"},{\"key\":\"MG\",\"name\":\"Madagascar\"}]",
+      "digest": "be08192a7ac7a9582ea6ada396764bc2986b7d66a0a2b0f6f50b69d850897946"
+    }
+  },
+  {
+    "id": "Q071",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "MG",
+    "asserted_answer": "Madagascar",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"MG\",\"name\":\"Madagascar\"},{\"key\":\"MG\",\"name\":\"Madagascar [conflict]\"}]",
+      "digest": "942ba336b9e05398064192b2212e139f2c685b887268f7e5c27c5634545f220b"
+    }
+  },
+  {
+    "id": "Q072",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "CC-BY-NC-SA-2.0-DE",
+    "asserted_answer": "Creative Commons Attribution Non Commercial Share Alike 2.0 Germany",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"CC-BY-NC-SA-2.0-DE\"}]",
+      "digest": "aec0e7302b2d7dee0a806f14b387e773d1016ffd9690cd5c934a992cb1cf3e8b"
+    }
+  },
+  {
+    "id": "Q073",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "SH",
+    "asserted_answer": "St. Helena, Ascension & Tristan da Cunha",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"SH\"}]",
+      "digest": "edfa0829ad806de04fdad6b029546f041e2c8f959e19cc76bd4165b63982e487"
+    }
+  },
+  {
+    "id": "Q074",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "SSPL-1.0",
+    "asserted_answer": "Server Side Public License, v 1",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"SSPL-1.0\",\"name\":\"Server Side Public License, v 1\"}]",
+      "digest": "d8cdcfcaf843ba5d95a508b45c8b6bb610b188e8e50cba726e2cbd8b6a513b38"
+    }
+  },
+  {
+    "id": "Q075",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "MG",
+    "asserted_answer": "Madagascar",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"__different__\",\"name\":\"Madagascar\"}]",
+      "digest": "38607c8f7c6f1d27bce003495af2e14f394529429206bc1e08b1efdba16315d7"
+    }
+  },
+  {
+    "id": "Q076",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "BS",
+    "asserted_answer": "Bahamas",
+    "snapshot": {
+      "scope": "OTHER",
+      "raw": "[{\"key\":\"BS\",\"name\":\"Bahamas\"}]",
+      "digest": "681101d6d1ecb24142b7c7d2d2cee9e3fa8df4bd673de751c91990e32318e408"
+    }
+  },
+  {
+    "id": "Q077",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "GH",
+    "asserted_answer": "Ghana",
+    "snapshot": {
+      "scope": "S2",
+      "raw": "[{\"key\":\"GH\"}]",
+      "digest": "a150a674b64d23487d46e6d87467927f8e2bd9a7a3c43e31d8289842f2835199"
+    }
+  },
+  {
+    "id": "Q078",
+    "scope": "S2",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "GH",
+    "asserted_answer": "Ghana",
+    "snapshot": {
+      "scope": "OTHER",
+      "raw": "[{\"key\":\"GH\",\"name\":\"Ghana\"}]",
+      "digest": "d8f20092bf9fbc8ba39da8a3a02d38e2cd969f686c10e394ef9a5ccb2998c706"
+    }
+  },
+  {
+    "id": "Q079",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "CC-BY-NC-SA-2.0-DE",
+    "asserted_answer": "Creative Commons Attribution Non Commercial Share Alike 2.0 Germany",
+    "snapshot": {
+      "scope": "S1",
+      "raw": "[{\"key\":\"CC-BY-NC-SA-2.0-DE\",\"name\":\"Creative Commons Attribution Non Commercial Share Alike 2.0 Germany\"},{\"key\":\"CC-BY-NC-SA-2.0-DE\",\"name\":\"Creative Commons Attribution Non Commercial Share Alike 2.0 Germany\"}]",
+      "digest": "bb07e1dddef45f122debd3c5a3725ca0729caf16a70b9a7dcd9e806d89fe023d"
+    }
+  },
+  {
+    "id": "Q080",
+    "scope": "S1",
+    "key_field": "key",
+    "answer_field": "name",
+    "query_key": "SSPL-1.0",
+    "asserted_answer": "Server Side Public License, v 1",
+    "snapshot": null
+  }
+]

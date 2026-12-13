@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R29-A0 (implementation and fixtures frozen; NOT RUN)
+[Verifier](experiments/r29-meta-verification/verifier.cjs) · [runner](experiments/r29-meta-verification/run.cjs) · [selector inputs](experiments/r29-meta-verification/inputs.json) · [evaluator labels](experiments/r29-meta-verification/labels.json). 80 opaque-ID cases generated under the frozen contract; selector functions receive inputs only, no labels. Same-author controlled design and shared hash/JSON parser are explicit limits. No arm executed before this commit. Next execute fixed inputs, record all outcomes and decision, no changes to contract or gate.
+
 ## Current continuation — R29-A0 (references acquired; NOT RUN)
 [Reference record](experiments/r29-meta-verification/references.json): 6/6 frozen source requests succeeded; 745 SPDX keys and 320 CLDR territory keys, four deterministic positions per source. Exact source commits and provider-reported blobs retained. Independent raw byte digest UNKNOWN; no extra acquisition beyond cap. Eight selected facts seed controlled projected snapshots only; external independent verification not claimed. Next freeze fixture generator and two verifier implementations, then execute frozen 80-case comparison. No promotion or goal/scope change.
 
@@ -219,4 +222,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R29-A0 (references acquired; NOT RUN)
 [Reference record](experiments/r29-meta-verification/references.json): 6/6 frozen source requests succeeded; 745 SPDX keys and 320 CLDR territory keys, four deterministic positions per source. Exact source commits and provider-reported blobs retained. Independent raw byte digest UNKNOWN; no extra acquisition beyond cap. Eight selected facts seed controlled projected snapshots only; external independent verification not claimed. Next freeze fixture generator and two verifier implementations, then execute frozen 80-case comparison. No promotion or goal/scope change.
+
+
+## Current continuation — R29-A0 (implementation and fixtures frozen; NOT RUN)
+[Verifier](experiments/r29-meta-verification/verifier.cjs) · [runner](experiments/r29-meta-verification/run.cjs) · [selector inputs](experiments/r29-meta-verification/inputs.json) · [evaluator labels](experiments/r29-meta-verification/labels.json). 80 opaque-ID cases generated under the frozen contract; selector functions receive inputs only, no labels. Same-author controlled design and shared hash/JSON parser are explicit limits. No arm executed before this commit. Next execute fixed inputs, record all outcomes and decision, no changes to contract or gate.
 

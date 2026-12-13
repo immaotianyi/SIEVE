@@ -1,0 +1,10 @@
+const fs=require('node:fs');
+const assert=require('node:assert/strict');
+const crypto=require('node:crypto');
+const path=require('node:path');
+const {sha256,generate,run}=require('./verifier.cjs');
+const read=n=>JSON.parse(fs.readFileSync(path.join(__dirname,n),'utf8'));
+const ref=read('references.json'), inputs=read('inputs.json'), labels=read('labels.json');
+assert.deepEqual(generate(ref),{inputs,labels});
+for(const x of ['', 'abc', 'Unicode: Côte d’Ivoire',...inputs.filter(q=>q.snapshot).map(q=>q.snapshot.raw)])assert.equal(sha256(x),crypto.createHash('sha256').update(x,'utf8').digest('hex'));
+console.log(JSON.stringify(run(inputs,labels),null,2));
