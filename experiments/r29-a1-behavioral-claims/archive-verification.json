@@ -1,0 +1,23 @@
+{
+  "id": "R29-A1-ARCHIVE-VERIFY-01",
+  "status": "VERIFIED_BYTE_IDENTICAL",
+  "result_commit": "661702f33924c5b66c999f4db9b7ca2d0fae890e",
+  "method": "GitHub readback of both encoded blobs, local native Python SHA1 Git object computation matched readback blob IDs, zlib/base64 decompression compared byte-for-byte to original native output files, SHA256 recomputed. No additional target-function probes.",
+  "artifacts": [
+    {
+      "path": "arm-results.json.zlib.b64",
+      "blob": "72875e00fc4deb389c8e4fe96e0f79bb9039d601",
+      "decoded_size": 2873,
+      "decoded_sha256": "2fffe175b972d6e459c8a8889af142ca742cd78d53e17bcd38a29ade47d844e6",
+      "matches_original": true
+    },
+    {
+      "path": "recorded-results.json.zlib.b64",
+      "blob": "625ac0f538b7e285b01ca96ee568da514cfbc4af",
+      "decoded_size": 13179,
+      "decoded_sha256": "03a407b4d2d1dc5a30341842b959adae703d2ef4a1fb30e745efd3ffa76b9e2d",
+      "matches_original": true
+    }
+  ],
+  "decision": "STOP_A1_REJECT_HEURISTIC; no global promotion or revised scope."
+}
