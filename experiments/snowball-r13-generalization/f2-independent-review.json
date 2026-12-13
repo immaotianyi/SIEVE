@@ -1,0 +1,121 @@
+{
+  "id": "R13-F2-INDEPENDENT-SOURCE-REVIEW-01",
+  "parent": "081cf1645990ff8177c5b27a62a6305e238db478",
+  "method": "Separate Github connector re-read 3 manifest+README pairs at exact native release commits, compare returned blob identifiers and exact recorded line substrings. Native F2 already independently hashed actual bytes. Connector read is additional source/anchor review, not separate runtime rerun. Also read 4 failed root manifests and official npm v12/v9 repository docs.",
+  "selected": [
+    {
+      "repo": "Redocly/ajv",
+      "commit": "8338bdafdc3f3f77f66120927343cdc4395988c7",
+      "manifest": "02b88210ec2933c14d2dc94de4c62b0f085e8c61",
+      "readme": "d8ee276cefbea36c9816c7b8dc35b556eed262d3",
+      "anchors": 5,
+      "all_anchors_match": true,
+      "name": "@redocly/ajv",
+      "version": "8.18.3",
+      "declared_license": "MIT",
+      "scope": "README lines 9 and 108 explicitly declare draft 2020-12; fork-specific API, build and test behavior not independently established.",
+      "decision": "SOURCE_DECLARATION_ONLY"
+    },
+    {
+      "repo": "mirkokiefer/canonical-json",
+      "commit": "fa8ca68df9c8a7e0470a0096963bef5eb4a510a7",
+      "manifest": "aa83f85c32da6a639b8ed8e3583a320663aee160",
+      "readme": "4b6b2b25ec13eeebd084812fdad86152bef870a6",
+      "anchors": 6,
+      "all_anchors_match": true,
+      "name": "canonical-json",
+      "version": "0.4.0",
+      "declared_license": "MIT",
+      "scope": "README lines 6,106,108 explicitly condition JCS compliance on no replacer, space, or keyCompare; no runtime proof.",
+      "decision": "CONDITIONAL_SOURCE_DECLARATION_ONLY"
+    },
+    {
+      "repo": "snowyu/json-canonicalize.ts",
+      "commit": "2683f21fab4bd56fc30e040e3962d0b0a4ce192a",
+      "manifest": "2de07b4f42f0f2743ecc3d37c72a9bad0955b3d4",
+      "readme": "aba0efe5b34a9959dd6c38ed2bb6def74e98a13a",
+      "anchors": 6,
+      "all_anchors_match": true,
+      "name": "json-canonicalize",
+      "version": "3.0.1",
+      "declared_license": "MIT",
+      "scope": "README lines 38-69 declares JCS compatibility on JSON data, distinguishes default JS undefined behavior and strictUndefined option, non-finite numeric rejection; no runtime proof.",
+      "decision": "CONDITIONAL_SOURCE_DECLARATION_ONLY"
+    }
+  ],
+  "failed_manifest_diagnostics": [
+    {
+      "repo": "ajv-validator/ajv",
+      "commit": "0fba0b8e649909613cfce0999b149cd08f4a4987",
+      "blob": "50fa6a639c704492f0a6c0c28a3c86d20321a395",
+      "actual_repository": "ajv-validator/ajv",
+      "name": "ajv",
+      "version": "8.20.0",
+      "license": "MIT",
+      "cause": "F2 repoFrom rejects documented GitHub owner/repo shorthand; false unknown, not identity mismatch"
+    },
+    {
+      "repo": "mafintosh/csv-parser",
+      "commit": "3629a97cc456d009686656b4df4aee860ef781fe",
+      "blob": "75977927296375426e0e921d6d574a23af94cbf2",
+      "actual_repository": "mafintosh/csv-parser",
+      "name": "csv-parser",
+      "version": "3.2.1",
+      "license": "MIT",
+      "cause": "Same documented shorthand rejection"
+    },
+    {
+      "repo": "theupdateframework/tuf-js",
+      "commit": "95fca28717d763c570ce243c4b1efdac577d0962",
+      "blob": "e7ffa46120c4f704483f91a4c29d0b6220f21737",
+      "actual_root": "tuf-js-monorepo@0.0.0 private",
+      "workspaces": [
+        "./packages/*"
+      ],
+      "cause": "Root manifest is not published package. Exact package subdirectory not proven by F2; do not relax matching."
+    },
+    {
+      "repo": "adaltas/node-csv",
+      "commit": "594c6469c4a7376c1048d13c47859c2f91674206",
+      "blob": "d119f178e82642cd13d9c780a4345c4ec0d4ca05",
+      "actual_root": "private workspace root",
+      "workspaces": [
+        "packages/*",
+        "demo/*"
+      ],
+      "cause": "F2 rejects any registry repository.directory; actual explicit path must be checked, root alone insufficient"
+    }
+  ],
+  "official_source": {
+    "url": "https://docs.npmjs.com/configuring-npm/package-json#repository",
+    "publisher": "npm Docs",
+    "version": "v12 current search result 12.2.3; v9.9.4 historical also documents same shorthand/directory",
+    "finding": "GitHub owner/repo and github:owner/repo shortcut syntax supported; publication normalizes repository to full URL object; repository.directory locates nonroot package in monorepo.",
+    "search_id": "search_2121d4522178f68c6907d3f090738a32",
+    "secondary_url": "https://docs.npmjs.com/cli/v9/configuring-npm/package-json#repository",
+    "limitations": "Current live doc excerpt not pinned implementation; actual two immutable source manifests directly confirm input representation."
+  },
+  "counts": {
+    "selected_manifest_reads": 3,
+    "selected_readme_reads": 3,
+    "failed_root_manifest_reads": 4,
+    "official_docs_search_calls": 1,
+    "anchors_matched": 17,
+    "anchors_total": 17
+  },
+  "inflection": {
+    "expectation": "Published exact-version gitHead plus repository identity should bind to source manifests without excluding legitimate documented forms.",
+    "observation": "Two shorthand manifests incorrectly held; repeated ajv across 2 arms; two workspace structures cannot be correctly treated as root-only; GitHub irrelevant language ranks consumed review cap.",
+    "hypotheses": [
+      "Conservative parser rejects npm-documented representations, not evidence of actual mismatch.",
+      "Root-only locator fails valid monorepos; only explicit safe registry directory or independently resolved unique workspace identity may permit subpath.",
+      "Lexical ranking can miss relevant candidates and cannot establish behavior."
+    ],
+    "alternative_corrections": [
+      "Support safe shorthand and explicitly declared safe directory while retaining exact repository/commit/blob/package/registry equality and negative controls.",
+      "Do not relax provenance by accepting arbitrary subpath or missing identity; unresolved monorepo remains UNKNOWN.",
+      "Align discovery query with requested ecosystem before matched competition; preserve meaningful independent semantic/behavior acceptance."
+    ],
+    "decision": "Correction qualified for development only; no promotion or channel credit."
+  }
+}
