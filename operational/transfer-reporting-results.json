@@ -1,0 +1,103 @@
+{
+  "schema": "SIEVE-OPS-REPORTING-RESULT-1",
+  "contract": "OPS-INFLECTION-003-BUDGET-REPORT",
+  "contract_revision": "9e2b5534349bb1d9e095b043fa3b5b3dce6b1716",
+  "contract_blob": "2c7c4c84622d593dee20db6422cc3f4a3feab1f3",
+  "runner_blob": "63eb4fb5843a240cf3335c6614bad635adf20f12",
+  "test_blob": "c563fbaa07c5847270c2e895f7cfebe589b5dcb1",
+  "prior_real_result_blob": "b3fbb35b62d5ba7d1f4fd4f7e96e4ee02e9e1559",
+  "run": {
+    "id": 49130280981,
+    "job_id": 151131510088,
+    "attempt": 1,
+    "head_sha": "9e2b5534349bb1d9e095b043fa3b5b3dce6b1716",
+    "conclusion": "success",
+    "url": "https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49130280981",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1
+      },
+      {
+        "name": "Checkout exact own-code and run offline tests",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 2
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3
+      }
+    ],
+    "log_evidence": [
+      "2026-12-13T15:51:15.8611291Z ✔ unknown produces bounded hypothesis; no promotion (2.472484ms)",
+      "2026-12-13T15:51:15.8613624Z ✔ same exact runtime and target not retried (0.937361ms)",
+      "2026-12-13T15:51:15.8615108Z ✔ new task remains eligible (0.166443ms)",
+      "2026-12-13T15:51:15.8616453Z ✔ integrity and budget take priority (0.162106ms)",
+      "2026-12-13T15:51:15.8618199Z ✔ authorization cannot be inferred (0.107435ms)",
+      "2026-12-13T15:51:15.8619889Z ✔ success is observation not an accepted lesson (0.14823ms)",
+      "2026-12-13T15:51:15.8621933Z ✔ tampered and duplicate queue entries rejected (0.463558ms)",
+      "2026-12-13T15:51:15.8623579Z ✔ real execution wrapper emits feedback (0.159707ms)",
+      "2026-12-13T15:51:15.8672943Z ✔ actual feedback yields only a scoped proposal (1.303946ms)",
+      "2026-12-13T15:51:15.8677074Z ✔ mismatched independent source identity is rejected (0.924392ms)",
+      "2026-12-13T15:51:15.8682415Z ✔ unrelated task never acquires (0.505905ms)",
+      "2026-12-13T15:51:15.8684484Z ✔ mismatched bytes fail closed and do not retry (1.06618ms)",
+      "2026-12-13T15:51:15.8686500Z ✔ transport failure cannot trigger external fallback (0.505969ms)",
+      "2026-12-13T15:51:15.8692272Z SIEVE_OFFLINE_NEXT_PREFLIGHT {\"target\":\"[\\\"known-official-runtime-document\\\",\\\"doc/api/globals.md\\\",[\\\"AbortSignal.any\\\"]]\",\"advisories\":[],\"decision\":\"RUN_BOUNDED\",\"reason\":\"No unresolved same-engine feedback for this exact target.\",\"external_calls_allowed\":1}",
+      "2026-12-13T15:51:15.8697331Z ✔ preserve actual mismatch and correct both first and post-success advisory caps (1.753309ms)",
+      "2026-12-13T15:51:15.8702111Z ✔ separate allowed external calls from underlying logical attempts and denial (15.516024ms)",
+      "2026-12-13T15:51:15.9132217Z ✔ actual historical artifacts bind experience only (4.213345ms)",
+      "2026-12-13T15:51:15.9134957Z ✔ changed bytes or swapped artifacts rejected (2.881947ms)",
+      "2026-12-13T15:51:15.9137468Z ✔ exact declaration does not accept mention or prefix (0.224784ms)",
+      "2026-12-13T15:51:15.9141931Z ✔ wrong target or runtime calls nothing (1.210978ms)",
+      "2026-12-13T15:51:15.9144101Z ✔ failed source produces feedback and next-use hold (2.076896ms)",
+      "2026-12-13T15:51:15.9146191Z ✔ wrong source bytes fail closed (1.025079ms)",
+      "2026-12-13T15:51:15.9204800Z ℹ tests 21",
+      "2026-12-13T15:51:15.9207304Z ℹ pass 21",
+      "2026-12-13T15:51:15.9208802Z ℹ fail 0",
+      "2026-12-13T15:51:15.9210031Z ℹ cancelled 0",
+      "2026-12-13T15:51:15.9211339Z ℹ skipped 0",
+      "2026-12-13T15:51:15.9212513Z ℹ todo 0",
+      "2026-12-13T15:51:15.9213683Z ℹ duration_ms 143.981545"
+    ]
+  },
+  "actual_offline_next_preflight": {
+    "target": "[\"known-official-runtime-document\",\"doc/api/globals.md\",[\"AbortSignal.any\"]]",
+    "advisories": [],
+    "decision": "RUN_BOUNDED",
+    "reason": "No unresolved same-engine feedback for this exact target.",
+    "external_calls_allowed": 1
+  },
+  "checks": {
+    "contract_frozen": true,
+    "archived_unchanged": true,
+    "tests": true,
+    "actual_offline_preflight": true,
+    "negative_budget_control": true,
+    "old_recovery_unchanged": true,
+    "goal_unchanged": true,
+    "default_unchanged": true
+  },
+  "verdict": "OPERATIONAL_REPORTING_CORRECTED_NATIVE_OFFLINE",
+  "scope": "Opt-in transfer adapter only. Recorded native offline tests, no new external document acquisition. Post-success eligibility is not a recommendation to rerun a completed task.",
+  "cost": {
+    "new_external_task_acquisitions": 0,
+    "third_party_execution": 0,
+    "retries": 0,
+    "paid_calls": 0,
+    "ci_test_duration_ms": 143.981545,
+    "token_cost": "UNKNOWN",
+    "dollar_cost": "UNKNOWN"
+  },
+  "promotion": "NONE",
+  "human_approval": "NOT_GIVEN",
+  "remaining": [
+    "No general cross-document transfer or fresh independent comparison.",
+    "No authenticated experience admission/resolution, default activation or production user telemetry.",
+    "Ledger currently single-writer and local. A use-oriented future task should be driven by an actual requirement rather than further repeat of this closed same-document case."
+  ]
+}
