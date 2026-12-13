@@ -1,0 +1,962 @@
+{
+  "id": "R31-U0-S1",
+  "contract_commit": "c76d429292ca307542889df8c0f1f532f96192c8",
+  "runner_blob": "095ab54a72313006924517600fdb094f6d1378a7",
+  "control_commit": "e7fcda7c83539b349322b6301773d9d7bd73c8f0",
+  "execution": "Exact frozen runner source read and Git hash checked, Code Mode live connector transport",
+  "sampling": {
+    "slot": "S1",
+    "query": "repo:pallets/click is:issue is:closed reason:completed linked:pr closed:2024-01-01..2024-12-31",
+    "url": "https://api.github.com/search/issues?q=repo%3Apallets%2Fclick%20is%3Aissue%20is%3Aclosed%20reason%3Acompleted%20linked%3Apr%20closed%3A2024-01-01..2024-12-31&sort=created&order=asc&per_page=1",
+    "status": "FETCHED",
+    "shape": {
+      "type": "object",
+      "keys": [
+        "incomplete_results",
+        "items",
+        "search_type",
+        "total_count"
+      ],
+      "item_count": 1,
+      "items": [
+        {
+          "type": "object",
+          "keys": [
+            "active_lock_reason",
+            "assignee",
+            "assignees",
+            "author_association",
+            "body",
+            "closed_at",
+            "comments",
+            "comments_url",
+            "created_at",
+            "events_url",
+            "html_url",
+            "id",
+            "issue_dependencies_summary",
+            "issue_field_values",
+            "labels",
+            "labels_url",
+            "locked",
+            "milestone",
+            "node_id",
+            "number",
+            "performed_via_github_app",
+            "pinned_comment",
+            "reactions",
+            "repository_url",
+            "score",
+            "state",
+            "state_reason",
+            "status",
+            "sub_issues_summary",
+            "timeline_url",
+            "title",
+            "type",
+            "updated_at",
+            "url",
+            "user"
+          ],
+          "number": 1394,
+          "id": 493314016,
+          "state": "closed",
+          "closed_at": "2024-11-03T19:56:43Z",
+          "created_at": "2019-09-13T13:03:13Z",
+          "status": null,
+          "html_url": "https://github.com/pallets/click/issues/1394",
+          "url": "https://api.github.com/repos/pallets/click/issues/1394",
+          "repository_url": "https://api.github.com/repos/pallets/click"
+        }
+      ]
+    }
+  },
+  "slot": {
+    "id": "S1",
+    "repo": "pallets/click",
+    "status": "EXECUTED",
+    "task": {
+      "id": "S1",
+      "kind": "issue-closure-provenance",
+      "repo": "pallets/click",
+      "issue": 1394,
+      "budget": 9
+    },
+    "dossier": {
+      "schema": "R31-U0",
+      "task": {
+        "id": "S1",
+        "kind": "issue-closure-provenance",
+        "repo": "pallets/click",
+        "issue": 1394,
+        "budget": 9
+      },
+      "decision": "REVIEW_SOURCE_ONLY",
+      "reason": "COMPLETE_NARROW_DOSSIER",
+      "claims": {
+        "issue_identity": {
+          "status": "VERIFIED",
+          "evidence": {
+            "url": "https://github.com/pallets/click/issues/1394",
+            "number": 1394,
+            "closed_at": "2024-11-03T19:56:43Z"
+          }
+        },
+        "documented_closure_relationship": {
+          "status": "VERIFIED",
+          "evidence": {
+            "route": "search_explicit_keyword",
+            "pr": 1489,
+            "explicit_closer": false,
+            "closed_commit_matches_merge": false,
+            "closing_keyword": true,
+            "merge_close_delta_seconds": 1,
+            "qualification": "Documented relationship/corroboration, not runtime causal proof"
+          }
+        },
+        "merged_change": {
+          "status": "VERIFIED",
+          "evidence": {
+            "url": "https://github.com/pallets/click/pull/1489",
+            "commit": "d8763b93021c416549b5f8b4b5497234619410db",
+            "merged_at": "2024-11-03T19:56:42Z"
+          }
+        },
+        "pinned_changed_file": {
+          "status": "VERIFIED",
+          "evidence": {
+            "url": "https://github.com/pallets/click/blob/d8763b93021c416549b5f8b4b5497234619410db/CHANGES.rst",
+            "commit": "d8763b93021c416549b5f8b4b5497234619410db",
+            "path": "CHANGES.rst",
+            "blob": "540bbe2de98bce9c25488cee5226428aeea700cf",
+            "size": 50406,
+            "limitation": "One changed file, not proof that this file fixes the issue"
+          }
+        },
+        "capability": {
+          "status": "UNKNOWN",
+          "reason": "NOT_ESTABLISHED"
+        },
+        "licence": {
+          "status": "UNKNOWN",
+          "reason": "NOT_ESTABLISHED"
+        },
+        "security": {
+          "status": "UNKNOWN",
+          "reason": "NOT_ESTABLISHED"
+        },
+        "integration": {
+          "status": "UNKNOWN",
+          "reason": "NOT_ESTABLISHED"
+        }
+      },
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN",
+      "cost": {
+        "logical_calls": 6,
+        "budget": 9
+      },
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "issue",
+          "location": "https://api.github.com/repos/pallets/click/issues/1394",
+          "status": "FETCHED",
+          "shape": {
+            "type": "object",
+            "keys": [
+              "active_lock_reason",
+              "assignee",
+              "assignees",
+              "author_association",
+              "body",
+              "closed_at",
+              "closed_by",
+              "comments",
+              "comments_url",
+              "created_at",
+              "events_url",
+              "html_url",
+              "id",
+              "issue_dependencies_summary",
+              "issue_field_values",
+              "labels",
+              "labels_url",
+              "locked",
+              "milestone",
+              "node_id",
+              "number",
+              "performed_via_github_app",
+              "pinned_comment",
+              "reactions",
+              "repository_url",
+              "state",
+              "state_reason",
+              "status",
+              "sub_issues_summary",
+              "timeline_url",
+              "title",
+              "type",
+              "updated_at",
+              "url",
+              "user"
+            ],
+            "number": 1394,
+            "id": 493314016,
+            "state": "closed",
+            "closed_at": "2024-11-03T19:56:43Z",
+            "created_at": "2019-09-13T13:03:13Z",
+            "status": null,
+            "html_url": "https://github.com/pallets/click/issues/1394",
+            "url": "https://api.github.com/repos/pallets/click/issues/1394",
+            "repository_url": "https://api.github.com/repos/pallets/click"
+          }
+        },
+        {
+          "ordinal": 2,
+          "kind": "timeline",
+          "location": "https://api.github.com/repos/pallets/click/issues/1394/timeline?per_page=100",
+          "status": "FETCHED",
+          "shape": {
+            "type": "array",
+            "count": 22,
+            "items": [
+              {
+                "type": "object",
+                "keys": [
+                  "actor",
+                  "author_association",
+                  "body",
+                  "created_at",
+                  "event",
+                  "html_url",
+                  "id",
+                  "issue_url",
+                  "minimized",
+                  "node_id",
+                  "performed_via_github_app",
+                  "pin",
+                  "reactions",
+                  "updated_at",
+                  "url",
+                  "user"
+                ],
+                "id": 531331965,
+                "event": "commented",
+                "created_at": "2019-09-13T17:53:02Z",
+                "url": "https://api.github.com/repos/pallets/click/issues/comments/531331965"
+              },
+              {
+                "type": "object",
+                "keys": [
+                  "actor",
+                  "author_association",
+                  "body",
+                  "created_at",
+                  "event",
+                  "html_url",
+                  "id",
+                  "issue_url",
+                  "minimized",
+                  "node_id",
+                  "performed_via_github_app",
+                  "pin",
+                  "reactions",
+                  "updated_at",
+                  "url",
+                  "user"
+                ],
+                "id": 531350970,
+                "event": "commented",
+                "created_at": "2019-09-13T18:51:13Z",
+                "url": "https://api.github.com/repos/pallets/click/issues/comments/531350970"
+              },
+              {
+                "type": "object",
+                "keys": [
+                  "actor",
+                  "author_association",
+                  "body",
+                  "created_at",
+                  "event",
+                  "html_url",
+                  "id",
+                  "issue_url",
+                  "minimized",
+                  "node_id",
+                  "performed_via_github_app",
+                  "pin",
+                  "reactions",
+                  "updated_at",
+                  "url",
+                  "user"
+                ],
+                "id": 531521677,
+                "event": "commented",
+                "created_at": "2019-09-14T23:35:10Z",
+                "url": "https://api.github.com/repos/pallets/click/issues/comments/531521677"
+              },
+              {
+                "type": "object",
+                "keys": [
+                  "actor",
+                  "author_association",
+                  "body",
+                  "created_at",
+                  "event",
+                  "html_url",
+                  "id",
+                  "issue_url",
+                  "minimized",
+                  "node_id",
+                  "performed_via_github_app",
+                  "pin",
+                  "reactions",
+                  "updated_at",
+                  "url",
+                  "user"
+                ],
+                "id": 531817383,
+                "event": "commented",
+                "created_at": "2019-09-16T15:01:32Z",
+                "url": "https://api.github.com/repos/pallets/click/issues/comments/531817383"
+              },
+              {
+                "type": "object",
+                "keys": [
+                  "actor",
+                  "author_association",
+                  "body",
+                  "created_at",
+                  "event",
+                  "html_url",
+                  "id",
+                  "issue_url",
+                  "minimized",
+                  "node_id",
+                  "performed_via_github_app",
+                  "pin",
+                  "reactions",
+                  "updated_at",
+                  "url",
+                  "user"
+                ],
+                "id": 531843693,
+                "event": "commented",
+                "created_at": "2019-09-16T16:02:44Z",
+                "url": "https://api.github.com/repos/pallets/click/issues/comments/531843693"
+              },
+              {
+                "type": "object",
+                "keys": [
+                  "actor",
+                  "author_association",
+                  "body",
+                  "created_at",
+                  "event",
+                  "html_url",
+                  "id",
+                  "issue_url",
+                  "minimized",
+                  "node_id",
+                  "performed_via_github_app",
+                  "pin",
+                  "reactions",
+                  "updated_at",
+                  "url",
+                  "user"
+                ],
+                "id": 531923934,
+                "event": "commented",
+                "created_at": "2019-09-16T19:31:41Z",
+                "url": "https://api.github.com/repos/pallets/click/issues/comments/531923934"
+              },
+              {
+                "type": "object",
+                "keys": [
+                  "actor",
+                  "commit_id",
+                  "commit_url",
+                  "created_at",
+                  "event",
+                  "id",
+                  "node_id",
+                  "performed_via_github_app",
+                  "url"
+                ],
+                "id": 2637555423,
+                "event": "mentioned",
+                "commit_id": null,
+                "created_at": "2019-09-16T19:31:41Z",
+                "url": "https://api.github.com/repos/pallets/click/issues/events/2637555423"
+              },
+              {
+                "type": "object",
+                "keys": [
+                  "actor",
+                  "commit_id",
+                  "commit_url",
+                  "created_at",
+                  "event",
+                  "id",
+                  "node_id",
+                  "performed_via_github_app",
+                  "url"
+                ],
+                "id": 2637555424,
+                "event": "subscribed",
+                "commit_id": null,
+                "created_at": "2019-09-16T19:31:41Z",
+                "url": "https://api.github.com/repos/pallets/click/issues/events/2637555424"
+              },
+              {
+                "type": "object",
+                "keys": [
+                  "actor",
+                  "author_association",
+                  "body",
+                  "created_at",
+                  "event",
+                  "html_url",
+                  "id",
+                  "issue_url",
+                  "minimized",
+                  "node_id",
+                  "performed_via_github_app",
+                  "pin",
+                  "reactions",
+                  "updated_at",
+                  "url",
+                  "user"
+                ],
+                "id": 531924930,
+                "event": "commented",
+                "created_at": "2019-09-16T19:34:22Z",
+                "url": "https://api.github.com/repos/pallets/click/issues/comments/531924930"
+              },
+              {
+                "type": "object",
+                "keys": [
+                  "actor",
+                  "author_association",
+                  "body",
+                  "created_at",
+                  "event",
+                  "html_url",
+                  "id",
+                  "issue_url",
+                  "minimized",
+                  "node_id",
+                  "performed_via_github_app",
+                  "pin",
+                  "reactions",
+                  "updated_at",
+                  "url",
+                  "user"
+                ],
+                "id": 539019179,
+                "event": "commented",
+                "created_at": "2019-10-07T13:46:34Z",
+                "url": "https://api.github.com/repos/pallets/click/issues/comments/539019179"
+              },
+              {
+                "type": "object",
+                "keys": [
+                  "actor",
+                  "author_association",
+                  "body",
+                  "created_at",
+                  "event",
+                  "html_url",
+                  "id",
+                  "issue_url",
+                  "minimized",
+                  "node_id",
+                  "performed_via_github_app",
+                  "pin",
+                  "reactions",
+                  "updated_at",
+                  "url",
+                  "user"
+                ],
+                "id": 657240696,
+                "event": "commented",
+                "created_at": "2020-07-12T15:53:32Z",
+                "url": "https://api.github.com/repos/pallets/click/issues/comments/657240696"
+              },
+              {
+                "type": "object",
+                "keys": [
+                  "actor",
+                  "commit_id",
+                  "commit_url",
+                  "created_at",
+                  "event",
+                  "id",
+                  "node_id",
+                  "performed_via_github_app",
+                  "url"
+                ],
+                "id": 3537216288,
+                "event": "mentioned",
+                "commit_id": null,
+                "created_at": "2020-07-12T15:53:33Z",
+                "url": "https://api.github.com/repos/pallets/click/issues/events/3537216288"
+              },
+              {
+                "type": "object",
+                "keys": [
+                  "actor",
+                  "commit_id",
+                  "commit_url",
+                  "created_at",
+                  "event",
+                  "id",
+                  "node_id",
+                  "performed_via_github_app",
+                  "url"
+                ],
+                "id": 3537216290,
+                "event": "subscribed",
+                "commit_id": null,
+                "created_at": "2020-07-12T15:53:33Z",
+                "url": "https://api.github.com/repos/pallets/click/issues/events/3537216290"
+              },
+              {
+                "type": "object",
+                "keys": [
+                  "actor",
+                  "author_association",
+                  "body",
+                  "created_at",
+                  "event",
+                  "html_url",
+                  "id",
+                  "issue_url",
+                  "minimized",
+                  "node_id",
+                  "performed_via_github_app",
+                  "pin",
+                  "reactions",
+                  "updated_at",
+                  "url",
+                  "user"
+                ],
+                "id": 662380550,
+                "event": "commented",
+                "created_at": "2020-07-22T10:39:37Z",
+                "url": "https://api.github.com/repos/pallets/click/issues/comments/662380550"
+              },
+              {
+                "type": "object",
+                "keys": [
+                  "actor",
+                  "commit_id",
+                  "commit_url",
+                  "created_at",
+                  "event",
+                  "id",
+                  "node_id",
+                  "performed_via_github_app",
+                  "url"
+                ],
+                "id": 3575174170,
+                "event": "mentioned",
+                "commit_id": null,
+                "created_at": "2020-07-22T10:39:37Z",
+                "url": "https://api.github.com/repos/pallets/click/issues/events/3575174170"
+              },
+              {
+                "type": "object",
+                "keys": [
+                  "actor",
+                  "commit_id",
+                  "commit_url",
+                  "created_at",
+                  "event",
+                  "id",
+                  "node_id",
+                  "performed_via_github_app",
+                  "url"
+                ],
+                "id": 3575174173,
+                "event": "subscribed",
+                "commit_id": null,
+                "created_at": "2020-07-22T10:39:37Z",
+                "url": "https://api.github.com/repos/pallets/click/issues/events/3575174173"
+              },
+              {
+                "type": "object",
+                "keys": [
+                  "actor",
+                  "commit_id",
+                  "commit_url",
+                  "created_at",
+                  "event",
+                  "id",
+                  "milestone",
+                  "node_id",
+                  "performed_via_github_app",
+                  "url"
+                ],
+                "id": 3653731358,
+                "event": "milestoned",
+                "commit_id": null,
+                "created_at": "2020-08-13T20:25:25Z",
+                "url": "https://api.github.com/repos/pallets/click/issues/events/3653731358"
+              },
+              {
+                "type": "object",
+                "keys": [
+                  "actor",
+                  "commit_id",
+                  "commit_url",
+                  "created_at",
+                  "event",
+                  "id",
+                  "milestone",
+                  "node_id",
+                  "performed_via_github_app",
+                  "url"
+                ],
+                "id": 6121112782,
+                "event": "demilestoned",
+                "commit_id": null,
+                "created_at": "2022-02-22T21:38:14Z",
+                "url": "https://api.github.com/repos/pallets/click/issues/events/6121112782"
+              },
+              {
+                "type": "object",
+                "keys": [
+                  "actor",
+                  "commit_id",
+                  "commit_url",
+                  "created_at",
+                  "event",
+                  "id",
+                  "intent",
+                  "node_id",
+                  "performed_via_github_app",
+                  "state_reason",
+                  "url"
+                ],
+                "id": 15096253686,
+                "event": "closed",
+                "commit_id": null,
+                "created_at": "2024-11-03T19:56:43Z",
+                "url": "https://api.github.com/repos/pallets/click/issues/events/15096253686"
+              },
+              {
+                "type": "object",
+                "keys": [
+                  "actor",
+                  "commit_id",
+                  "commit_url",
+                  "created_at",
+                  "event",
+                  "id",
+                  "lock_reason",
+                  "node_id",
+                  "performed_via_github_app",
+                  "url"
+                ],
+                "id": 15357075109,
+                "event": "locked",
+                "commit_id": null,
+                "created_at": "2024-11-20T00:18:45Z",
+                "url": "https://api.github.com/repos/pallets/click/issues/events/15357075109"
+              },
+              {
+                "type": "object",
+                "keys": [
+                  "actor",
+                  "commit_id",
+                  "commit_url",
+                  "created_at",
+                  "event",
+                  "id",
+                  "milestone",
+                  "node_id",
+                  "performed_via_github_app",
+                  "url"
+                ],
+                "id": 19110712715,
+                "event": "milestoned",
+                "commit_id": null,
+                "created_at": "2025-08-12T11:57:47Z",
+                "url": "https://api.github.com/repos/pallets/click/issues/events/19110712715"
+              },
+              {
+                "type": "object",
+                "keys": [
+                  "actor",
+                  "commit_id",
+                  "commit_url",
+                  "created_at",
+                  "event",
+                  "id",
+                  "intent",
+                  "label",
+                  "node_id",
+                  "performed_via_github_app",
+                  "url"
+                ],
+                "id": 29157471366,
+                "event": "labeled",
+                "commit_id": null,
+                "created_at": "2026-08-08T11:38:17Z",
+                "url": "https://api.github.com/repos/pallets/click/issues/events/29157471366"
+              }
+            ]
+          }
+        },
+        {
+          "ordinal": 3,
+          "kind": "pr_search",
+          "location": "https://api.github.com/search/issues?q=repo%3Apallets%2Fclick%20is%3Apr%20is%3Amerged%20%22%231394%22&per_page=10",
+          "status": "FETCHED",
+          "shape": {
+            "type": "object",
+            "keys": [
+              "incomplete_results",
+              "items",
+              "search_type",
+              "total_count"
+            ],
+            "item_count": 2,
+            "items": [
+              {
+                "type": "object",
+                "keys": [
+                  "active_lock_reason",
+                  "assignee",
+                  "assignees",
+                  "author_association",
+                  "body",
+                  "closed_at",
+                  "comments",
+                  "comments_url",
+                  "created_at",
+                  "draft",
+                  "events_url",
+                  "html_url",
+                  "id",
+                  "issue_field_values",
+                  "labels",
+                  "labels_url",
+                  "locked",
+                  "milestone",
+                  "node_id",
+                  "number",
+                  "performed_via_github_app",
+                  "pull_request",
+                  "reactions",
+                  "repository_url",
+                  "score",
+                  "state",
+                  "state_reason",
+                  "timeline_url",
+                  "title",
+                  "type",
+                  "updated_at",
+                  "url",
+                  "user"
+                ],
+                "number": 1489,
+                "id": 577211300,
+                "state": "closed",
+                "closed_at": "2024-11-03T19:56:42Z",
+                "created_at": "2020-03-06T22:34:03Z",
+                "html_url": "https://github.com/pallets/click/pull/1489",
+                "url": "https://api.github.com/repos/pallets/click/issues/1489",
+                "repository_url": "https://api.github.com/repos/pallets/click"
+              },
+              {
+                "type": "object",
+                "keys": [
+                  "active_lock_reason",
+                  "assignee",
+                  "assignees",
+                  "author_association",
+                  "body",
+                  "closed_at",
+                  "comments",
+                  "comments_url",
+                  "created_at",
+                  "draft",
+                  "events_url",
+                  "html_url",
+                  "id",
+                  "issue_field_values",
+                  "labels",
+                  "labels_url",
+                  "locked",
+                  "milestone",
+                  "node_id",
+                  "number",
+                  "performed_via_github_app",
+                  "pull_request",
+                  "reactions",
+                  "repository_url",
+                  "score",
+                  "state",
+                  "state_reason",
+                  "timeline_url",
+                  "title",
+                  "type",
+                  "updated_at",
+                  "url",
+                  "user"
+                ],
+                "number": 1981,
+                "id": 934537063,
+                "state": "closed",
+                "closed_at": "2021-07-01T12:57:35Z",
+                "created_at": "2021-07-01T08:02:26Z",
+                "html_url": "https://github.com/pallets/click/pull/1981",
+                "url": "https://api.github.com/repos/pallets/click/issues/1981",
+                "repository_url": "https://api.github.com/repos/pallets/click"
+              }
+            ]
+          }
+        },
+        {
+          "ordinal": 4,
+          "kind": "pr",
+          "location": "https://api.github.com/repos/pallets/click/pulls/1489",
+          "status": "FETCHED",
+          "shape": {
+            "type": "object",
+            "keys": [
+              "_links",
+              "active_lock_reason",
+              "additions",
+              "assignee",
+              "assignees",
+              "author_association",
+              "auto_merge",
+              "base",
+              "body",
+              "changed_files",
+              "closed_at",
+              "comments",
+              "comments_url",
+              "commits",
+              "commits_url",
+              "created_at",
+              "deletions",
+              "diff_url",
+              "draft",
+              "head",
+              "html_url",
+              "id",
+              "issue_url",
+              "labels",
+              "locked",
+              "maintainer_can_modify",
+              "merge_commit_sha",
+              "mergeable",
+              "mergeable_state",
+              "merged",
+              "merged_at",
+              "merged_by",
+              "milestone",
+              "node_id",
+              "number",
+              "patch_url",
+              "rebaseable",
+              "requested_reviewers",
+              "requested_teams",
+              "review_comment_url",
+              "review_comments",
+              "review_comments_url",
+              "state",
+              "statuses_url",
+              "title",
+              "updated_at",
+              "url",
+              "user"
+            ],
+            "number": 1489,
+            "id": 385050877,
+            "state": "closed",
+            "merge_commit_sha": "d8763b93021c416549b5f8b4b5497234619410db",
+            "merged": true,
+            "closed_at": "2024-11-03T19:56:42Z",
+            "merged_at": "2024-11-03T19:56:42Z",
+            "created_at": "2020-03-06T22:34:03Z",
+            "html_url": "https://github.com/pallets/click/pull/1489",
+            "url": "https://api.github.com/repos/pallets/click/pulls/1489",
+            "base_repo": {
+              "full_name": "pallets/click"
+            }
+          }
+        },
+        {
+          "ordinal": 5,
+          "kind": "commit",
+          "location": "https://api.github.com/repos/pallets/click/commits/d8763b93021c416549b5f8b4b5497234619410db",
+          "status": "FETCHED",
+          "shape": {
+            "type": "object",
+            "keys": [
+              "author",
+              "comments_url",
+              "commit",
+              "committer",
+              "files",
+              "html_url",
+              "node_id",
+              "parents",
+              "sha",
+              "stats",
+              "url"
+            ],
+            "sha": "d8763b93021c416549b5f8b4b5497234619410db",
+            "html_url": "https://github.com/pallets/click/commit/d8763b93021c416549b5f8b4b5497234619410db",
+            "url": "https://api.github.com/repos/pallets/click/commits/d8763b93021c416549b5f8b4b5497234619410db",
+            "file_count": 4
+          }
+        },
+        {
+          "ordinal": 6,
+          "kind": "pinned_file",
+          "location": "https://raw.githubusercontent.com/pallets/click/d8763b93021c416549b5f8b4b5497234619410db/CHANGES.rst",
+          "status": "FETCHED",
+          "shape": {
+            "type": "object",
+            "keys": [
+              "content",
+              "sha"
+            ],
+            "sha": "540bbe2de98bce9c25488cee5226428aeea700cf"
+          },
+          "binding": {
+            "expected_blob": "540bbe2de98bce9c25488cee5226428aeea700cf",
+            "recomputed_blob": "540bbe2de98bce9c25488cee5226428aeea700cf",
+            "size": 50406
+          }
+        }
+      ],
+      "review": {
+        "scope": "Documented maintainer action and pinned changed-file identity only; no claim of runtime behavior, correctness, safety, licence compatibility, or integration.",
+        "findings": [
+          {
+            "type": "SOURCE_REVIEW",
+            "issue": 1394,
+            "pr": 1489,
+            "route": "search_explicit_keyword",
+            "merge_commit": "d8763b93021c416549b5f8b4b5497234619410db",
+            "file": "CHANGES.rst"
+          }
+        ]
+      },
+      "audit": {
+        "status": "NARROW_SOURCE_BOUND",
+        "stop": "COMPLETE_NARROW_DOSSIER",
+        "failed_calls": 0,
+        "inflection": null
+      }
+    }
+  }
+}

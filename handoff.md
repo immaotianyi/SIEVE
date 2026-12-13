@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R31-U0 S1 recorded; S2 PENDING
+[First smoke slot](experiments/r31-unified-workflow/live-slot-s1.json): EXECUTED COMPLETE_NARROW_DOSSIER. Sampling call 1/2; workflow calls 6/9. No replacement or retry. Next exactly S2 encode/httpx under original contract; preserve S1, then decide U0. All global axes unchanged.
+
 ## Current continuation — R31-U0 controls PASS
 [Control results](experiments/r31-unified-workflow/controls.json): 14/14 actual frozen JS controls; source bytes and Git blob verified. Native Node replay not performed. Proceed with exactly the two frozen live smoke slots. No global upgrade.
 
@@ -338,4 +341,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R31-U0 controls PASS
 [Control results](experiments/r31-unified-workflow/controls.json): 14/14 actual frozen JS controls; source bytes and Git blob verified. Native Node replay not performed. Proceed with exactly the two frozen live smoke slots. No global upgrade.
+
+
+## Current continuation — R31-U0 S1 recorded; S2 PENDING
+[First smoke slot](experiments/r31-unified-workflow/live-slot-s1.json): EXECUTED COMPLETE_NARROW_DOSSIER. Sampling call 1/2; workflow calls 6/9. No replacement or retry. Next exactly S2 encode/httpx under original contract; preserve S1, then decide U0. All global axes unchanged.
 
