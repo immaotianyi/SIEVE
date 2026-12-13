@@ -1,0 +1,132 @@
+{
+  "id": "R13-F3-LOCATOR-CORRECTION-01",
+  "parent": "9240356cbb8ea0da189a634a98d1ef5f5bf767f5",
+  "scope": "Paired complete open-package source-acquisition workflows for development; not complete general-research release comparison. Two original regression tasks and three prospectively specified development tasks. No package/repo answer/locator given. Fresh-development rows are not independent untouched final holdout, since task authors know ecosystem.",
+  "inflection": "F2 actual selected failures and npm docs in f2-independent-review.json",
+  "hypothesis": "Conservative support of officially documented GitHub shorthand and explicit repository.directory can recover legitimate published source bindings without accepting ambiguous/unsafe paths or weakening provenance.",
+  "alternatives": [
+    "Keep F2 root-only parser",
+    "Normalize only documented safe shorthand and explicit safe directory; exact release identity and tree binding retained; no workspace guessing",
+    "Do not weaken gate to trust raw registry links or root workspace manifest"
+  ],
+  "tasks": [
+    {
+      "id": "D01",
+      "domain": "schema validation",
+      "request": "Research reusable JavaScript JSON Schema validation software supporting draft 2020-12; locate a source-bound published candidate and explicit draft support evidence, preserving behavior, license and integration unknowns.",
+      "keywords": "json schema draft 2020-12 validator javascript",
+      "evidence_groups": [
+        [
+          "json schema",
+          "json-schema"
+        ],
+        [
+          "2020-12",
+          "2020 12"
+        ]
+      ],
+      "split": "regression"
+    },
+    {
+      "id": "D03",
+      "domain": "tabular evidence ingestion",
+      "request": "Research reusable JavaScript CSV parsing software supporting quoted fields and embedded newlines; locate a source-bound published candidate and relevant source declaration evidence, preserving behavior, license and integration unknowns.",
+      "keywords": "csv parser quoted fields newlines javascript",
+      "evidence_groups": [
+        [
+          "csv"
+        ],
+        [
+          "quote",
+          "quoted",
+          "quoting"
+        ],
+        [
+          "newline",
+          "newlines",
+          "line break",
+          "line breaks",
+          "multiline"
+        ]
+      ],
+      "split": "regression"
+    },
+    {
+      "id": "N01",
+      "split": "fresh-development",
+      "domain": "structured evidence addressing",
+      "request": "Research JavaScript software for RFC 6901 JSON Pointer, with escaped tokens and document traversal. Locate a published source-bound candidate, explicit standard declaration and implementation path; do not infer runtime conformance.",
+      "keywords": "JSON Pointer RFC 6901 javascript",
+      "evidence_groups": [
+        [
+          "json pointer",
+          "json-pointer"
+        ],
+        [
+          "6901"
+        ]
+      ]
+    },
+    {
+      "id": "N02",
+      "split": "fresh-development",
+      "domain": "document evidence parsing",
+      "request": "Research JavaScript Markdown parsing software with CommonMark support and an exposed parsing interface. Locate published source-bound candidate and explicit standard/interface evidence; do not infer runtime conformance.",
+      "keywords": "CommonMark markdown parser javascript",
+      "evidence_groups": [
+        [
+          "commonmark"
+        ],
+        [
+          "parse",
+          "parser"
+        ]
+      ]
+    },
+    {
+      "id": "N03",
+      "split": "fresh-development",
+      "domain": "structured configuration",
+      "request": "Research JavaScript YAML parsing software supporting YAML 1.2 and selectable schema, with published source and documented declaration. Do not infer safety of untrusted input.",
+      "keywords": "YAML 1.2 parser schema javascript",
+      "evidence_groups": [
+        [
+          "yaml 1.2",
+          "yaml v1.2",
+          "1.2"
+        ],
+        [
+          "schema"
+        ]
+      ]
+    }
+  ],
+  "versions": {
+    "incumbent": "sieve_live/general_research_r13.mjs (F2 complete open path)",
+    "challenger": "sieve_live/general_research_r13_v2.mjs (same workflow plus documented locator normalization and explicit nested package binding)",
+    "common": "Both get the same language-aligned keywords, same two independently executed live providers, same per-route cap and no shared result cache between arms. No candidate-specific path hints or task-id branches."
+  },
+  "limits": {
+    "task_count": 5,
+    "versions": 2,
+    "routes_per_version": 2,
+    "attempts_per_route": 15,
+    "max_attempts": 300,
+    "per_candidate_max": 2,
+    "per_task_job_timeout_minutes": 10,
+    "per_task_deadline_ms": 480000,
+    "request_timeout_ms": 20000,
+    "retries": 0,
+    "public_only": true,
+    "upstream_execution": false,
+    "dependency_install": false,
+    "source_bytes_cap": 3500000
+  },
+  "gate": {
+    "source_binding": "same exact published npm name/version/gitHead, same stable public repo, manifest license exact, exact file size/hash from pinned immutable tree; directory specified by registry must be safe and actual file must exist there, manifest's explicit directory cannot conflict; missing directory does not authorize recursive guessing",
+    "controlled_negative": "reject unsafe relative paths, path traversal, encoded/dot segments, offhost or credential URLs, and conflicting directory/repo. Controls qualify parser mechanics only.",
+    "comparison": "Report all arms, pair at complete task level. Source-only acceptance means at least one independently reviewed candidate with published release binding and task-specific explicit declaration, not lexical-only semantic capability. No quality winner from lexical hits alone; independent source re-read required. Report outcome differences and actual cost, but no global promotion or channel credit from this scoped diagnostic. All ties/unknowns retained. Do not retroactively claim 70% pass.",
+    "runtime": "Capability, security, integration, license compatibility and adoption stay UNKNOWN/BLOCKED; no third-party behavior execution. Existing R12 scope remains unchanged."
+  },
+  "stop": "At task/job cap or all 20 route arms terminal. Persist partial/failure immediately. Independent review of selected sources and exact failure cases; next complete real capability/semantic competition must be separately frozen. User's goal remains all M1-M4 VERIFIED on same complete accepted executable version, no arbitrary scope reduction."
+}
