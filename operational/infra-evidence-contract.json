@@ -1,0 +1,35 @@
+{
+  "id": "OPS-INFRA-009-PORTABLE-EVIDENCE-AND-RESTRICTIVE-REVIEW",
+  "based_on": "1fff66452fc98254c9e60a72b1c9b4b18304fcbd",
+  "status": "FROZEN_NOT_RUN",
+  "scope": "Portable private capsules and signed restrictive advice for existing R13 synthetic fixture/loopback only. No historical npm body recovery, real research, public probe or business task.",
+  "hypotheses": [
+    "Preserve response bytes and complete event chain in a non-resumable portable package, bind runtime file digests and exact Node version, require external capsule digest and ledger head. Replay in fresh process without source ledger or server.",
+    "Derive an exact-target/route hold only from replayed no-discovery GAP evidence; external pinned Ed25519 key signs admission/revocation, binding proposal and review head; active hold must re-verify evidence on use and block renamed repeat before dispatch. No semantic admission.",
+    "Public or unclassified exports fail closed; only a deliberately synthetic own-code capsule may be published as development evidence."
+  ],
+  "criteria": [
+    "56 inherited native operational controls plus 5 new tests, original DESF verify/28 tests.",
+    "Real loopback seven-response R13 run exported by CLI, copied to private new directory; original ledger and source capsule removed, server closed; new CLI process verifies exact bytes/runtime/replay without extra request. No resumption, no export overwrite, wrong hash/head, symlink, loose permissions, public scope rejected.",
+    "Reject rehashed forged receipt/report under semantic replay or fixture manifest; runtime version mismatch fails. No proof against fully coherent same-UID forgery without external anchor.",
+    "Ephemeral reviewer keys: absent/wrong/cross-ledger/replayed signatures and signed forged proposal rejected; active exact target hold applies to renamed task in separate fixture ledger with 0 charges and unchanged ledger, unrelated fixture works; permanent revoke cannot re-admit. Lexical success/critical findings not eligible.",
+    "After tests, one own-code synthetic loopback archival run (7 local requests), delete original and emit exact private capsule bytes for reviewed synthetic-only GitHub archiving. Archive hash/ledger head and raw capsule in subsequent commit; later independent fresh native verifier is separate stage, no new acquisitions.",
+    "No public endpoint calls, no new release or M-axis promotion, business gate remains closed."
+  ],
+  "budget": {
+    "external_task_acquisitions": 0,
+    "public_probe_retries": 0,
+    "third_party_execution": 0,
+    "paid_calls": 0,
+    "native_ci_attempts": 1,
+    "archive_loopback_requests": 7,
+    "max_capsule_bytes": 8388608
+  },
+  "limits": [
+    "Local private path, same UID trust, no encrypted storage, external hash and head retained independently required; Node/runtime file identities checked, not trusted system attestation. No export of current public/nonempty data; previous npm bytes remain unavailable.",
+    "Capsules preserve canonical event objects and exact raw response bytes, not original on-disk serialization. No live resumable restore or automatic public upload.",
+    "Reviewed hold wrapper only fixture mode, old direct library calls not a security sandbox. Review key test-generated; no actual human acceptance, no independent semantic approval, no general auto-admission or positive experience, no cross-ledger global budget.",
+    "This is conservative negative experience gating, not demonstrated M4 improvement or real selection quality."
+  ],
+  "stop": "One exact native run; retain failures; no new public request, no business tasks. If archive verification cannot be completed, preserve blocker and do not claim durable recovery."
+}

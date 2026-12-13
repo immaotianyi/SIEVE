@@ -263,4 +263,4 @@ async function quarantineResearch(path,expected){
  if(peek.locked)return staleSeal(path,expected,seal);
  return withLock(path,async dir=>seal(await readJournal(dir)));
 }
-export {ENGINE,CAP,taskOK,urlOK,sourceReceipt,initResearch,initLoopbackResearch,initPublicProbe,auditResearch,runResearchFixture,runResearchLoopback,runResearchPublicProbe,quarantineResearch};
+export {ENGINE,CAP,taskOK,urlOK,sourceReceipt,initResearch,initLoopbackResearch,initPublicProbe,auditResearch,runResearchFixture,runResearchLoopback,runResearchPublicProbe,quarantineResearch,replay as replayResearchEvents,target as researchTarget};
