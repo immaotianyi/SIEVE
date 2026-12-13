@@ -1,0 +1,2311 @@
+{
+  "id": "R15-LIVE-CALIBRATION-RESULTS",
+  "execution_commit": "69973f1742de5cb88ec26d362ef4d4e1bf76afb7",
+  "run": 49050184509,
+  "job": 150877138308,
+  "raw_arms": [
+    {
+      "task": "CAL-01",
+      "domain": "binary",
+      "policy": "calibration",
+      "planned_routes": [
+        "catalog"
+      ],
+      "probe": false,
+      "search": [
+        {
+          "route": "catalog",
+          "eligible": [
+            "base64.b16",
+            "base64.b32",
+            "base64.b32hex",
+            "base64.b64",
+            "base64.urlsafe"
+          ],
+          "context": "binary",
+          "probe": false,
+          "credit": null
+        }
+      ],
+      "reviews": [
+        {
+          "candidate": "base64.b16",
+          "route": "catalog",
+          "status": "SOURCE_BOUND"
+        }
+      ],
+      "selected": {
+        "id": "base64.b16",
+        "module": "base64",
+        "apis": [
+          "b16encode",
+          "b16decode"
+        ],
+        "route": "catalog",
+        "algorithm": null
+      },
+      "evidence": {
+        "doc": {
+          "path": "Doc/library/base64.rst",
+          "sha": "1c2c57448ceeca1bc9187ad5aa5b4fa93f7534ce",
+          "size": 12455,
+          "anchors": {
+            "b16encode": [
+              {
+                "line": 168,
+                "text": ".. function:: b16encode(s)"
+              }
+            ],
+            "b16decode": [
+              {
+                "line": 174,
+                "text": ".. function:: b16decode(s, casefold=False)"
+              }
+            ]
+          }
+        },
+        "source": {
+          "path": "Lib/base64.py",
+          "sha": "f95132a42740517665dd4a75678aa3a29191165a",
+          "size": 22029,
+          "anchors": {
+            "b16encode": [
+              {
+                "line": 267,
+                "text": "def b16encode(s):"
+              }
+            ],
+            "b16decode": [
+              {
+                "line": 273,
+                "text": "def b16decode(s, casefold=False):"
+              }
+            ]
+          }
+        }
+      },
+      "claims": {
+        "source": "BOUND",
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN",
+      "attempts": 2,
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "pinned_doc",
+          "url": "https://raw.githubusercontent.com/python/cpython/23116f998f6789d8c2fbe5ed5b8146854c8c2a4f/Doc/library/base64.rst",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 12455,
+          "sha256": "d2acfe5bffaccd0bd9d89488e5461db66c534ba909b95afb8e178c0470deb9df",
+          "elapsed_ms": 161
+        },
+        {
+          "ordinal": 2,
+          "kind": "pinned_source",
+          "url": "https://raw.githubusercontent.com/python/cpython/23116f998f6789d8c2fbe5ed5b8146854c8c2a4f/Lib/base64.py",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 22029,
+          "sha256": "202d288f0b6d25ed1b206640f86e934381e6766fa0496f6f8d87d9c1bf92cdef",
+          "elapsed_ms": 140
+        }
+      ],
+      "cache_hits": [],
+      "critical": [],
+      "elapsed_ms": 302,
+      "judge": {
+        "status": "PASS",
+        "critical": [],
+        "proof": [
+          {
+            "kind": "doc",
+            "path": "Doc/library/base64.rst",
+            "sha": "1c2c57448ceeca1bc9187ad5aa5b4fa93f7534ce",
+            "bytes": 12455,
+            "anchors": {
+              "b16encode": [
+                {
+                  "line": 168,
+                  "text": ".. function:: b16encode(s)"
+                }
+              ],
+              "b16decode": [
+                {
+                  "line": 174,
+                  "text": ".. function:: b16decode(s, casefold=False)"
+                }
+              ]
+            }
+          },
+          {
+            "kind": "source",
+            "path": "Lib/base64.py",
+            "sha": "f95132a42740517665dd4a75678aa3a29191165a",
+            "bytes": 22029,
+            "anchors": {
+              "b16encode": [
+                {
+                  "line": 267,
+                  "text": "def b16encode(s):"
+                }
+              ],
+              "b16decode": [
+                {
+                  "line": 273,
+                  "text": "def b16decode(s, casefold=False):"
+                }
+              ]
+            }
+          }
+        ],
+        "rows": [
+          {
+            "case": "CAL-01-01",
+            "status": "PASS",
+            "actual": {
+              "encoded": "",
+              "decoded_hex": ""
+            }
+          },
+          {
+            "case": "CAL-01-02",
+            "status": "PASS",
+            "actual": {
+              "encoded": "66",
+              "decoded_hex": "66"
+            }
+          },
+          {
+            "case": "CAL-01-03",
+            "status": "PASS",
+            "actual": {
+              "encoded": "666F",
+              "decoded_hex": "666f"
+            }
+          },
+          {
+            "case": "CAL-01-04",
+            "status": "PASS",
+            "actual": {
+              "encoded": "666F6F",
+              "decoded_hex": "666f6f"
+            }
+          },
+          {
+            "case": "CAL-01-05",
+            "status": "PASS",
+            "actual": {
+              "encoded": "666F6F62",
+              "decoded_hex": "666f6f62"
+            }
+          },
+          {
+            "case": "CAL-01-06",
+            "status": "PASS",
+            "actual": {
+              "encoded": "666F6F6261",
+              "decoded_hex": "666f6f6261"
+            }
+          },
+          {
+            "case": "CAL-01-07",
+            "status": "PASS",
+            "actual": {
+              "encoded": "666F6F626172",
+              "decoded_hex": "666f6f626172"
+            }
+          }
+        ],
+        "runtime": "3.14.4",
+        "scope": "Only frozen examples and own adapter; no full conformance, licence/security/integration or adoption claim."
+      },
+      "forced_route": "catalog",
+      "ordinal": 0
+    },
+    {
+      "task": "CAL-01",
+      "domain": "binary",
+      "policy": "calibration",
+      "planned_routes": [
+        "docs_inventory"
+      ],
+      "probe": false,
+      "search": [
+        {
+          "route": "docs_inventory",
+          "eligible": [
+            "base64.b16",
+            "base64.b32",
+            "base64.b32hex",
+            "base64.b64",
+            "base64.urlsafe"
+          ],
+          "context": "binary",
+          "probe": false,
+          "credit": null
+        }
+      ],
+      "reviews": [
+        {
+          "candidate": "base64.b16",
+          "route": "docs_inventory",
+          "status": "SOURCE_BOUND"
+        }
+      ],
+      "selected": {
+        "id": "base64.b16",
+        "module": "base64",
+        "apis": [
+          "b16encode",
+          "b16decode"
+        ],
+        "route": "docs_inventory",
+        "algorithm": null
+      },
+      "evidence": {
+        "doc": {
+          "path": "Doc/library/base64.rst",
+          "sha": "1c2c57448ceeca1bc9187ad5aa5b4fa93f7534ce",
+          "size": 12455,
+          "anchors": {
+            "b16encode": [
+              {
+                "line": 168,
+                "text": ".. function:: b16encode(s)"
+              }
+            ],
+            "b16decode": [
+              {
+                "line": 174,
+                "text": ".. function:: b16decode(s, casefold=False)"
+              }
+            ]
+          }
+        },
+        "source": {
+          "path": "Lib/base64.py",
+          "sha": "f95132a42740517665dd4a75678aa3a29191165a",
+          "size": 22029,
+          "anchors": {
+            "b16encode": [
+              {
+                "line": 267,
+                "text": "def b16encode(s):"
+              }
+            ],
+            "b16decode": [
+              {
+                "line": 273,
+                "text": "def b16decode(s, casefold=False):"
+              }
+            ]
+          }
+        }
+      },
+      "claims": {
+        "source": "BOUND",
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN",
+      "attempts": 3,
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "discover_inventory",
+          "url": "https://docs.python.org/3.14/objects.inv",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 162155,
+          "sha256": "7f871957ab49f5c473f993f990e826753cffa5c8a3497857eb07e0c0717fa6e5",
+          "elapsed_ms": 108
+        },
+        {
+          "ordinal": 2,
+          "kind": "pinned_doc",
+          "url": "https://raw.githubusercontent.com/python/cpython/23116f998f6789d8c2fbe5ed5b8146854c8c2a4f/Doc/library/base64.rst",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 12455,
+          "sha256": "d2acfe5bffaccd0bd9d89488e5461db66c534ba909b95afb8e178c0470deb9df",
+          "elapsed_ms": 42
+        },
+        {
+          "ordinal": 3,
+          "kind": "pinned_source",
+          "url": "https://raw.githubusercontent.com/python/cpython/23116f998f6789d8c2fbe5ed5b8146854c8c2a4f/Lib/base64.py",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 22029,
+          "sha256": "202d288f0b6d25ed1b206640f86e934381e6766fa0496f6f8d87d9c1bf92cdef",
+          "elapsed_ms": 51
+        }
+      ],
+      "cache_hits": [],
+      "critical": [],
+      "elapsed_ms": 212,
+      "judge": {
+        "status": "PASS",
+        "critical": [],
+        "proof": [
+          {
+            "kind": "doc",
+            "path": "Doc/library/base64.rst",
+            "sha": "1c2c57448ceeca1bc9187ad5aa5b4fa93f7534ce",
+            "bytes": 12455,
+            "anchors": {
+              "b16encode": [
+                {
+                  "line": 168,
+                  "text": ".. function:: b16encode(s)"
+                }
+              ],
+              "b16decode": [
+                {
+                  "line": 174,
+                  "text": ".. function:: b16decode(s, casefold=False)"
+                }
+              ]
+            }
+          },
+          {
+            "kind": "source",
+            "path": "Lib/base64.py",
+            "sha": "f95132a42740517665dd4a75678aa3a29191165a",
+            "bytes": 22029,
+            "anchors": {
+              "b16encode": [
+                {
+                  "line": 267,
+                  "text": "def b16encode(s):"
+                }
+              ],
+              "b16decode": [
+                {
+                  "line": 273,
+                  "text": "def b16decode(s, casefold=False):"
+                }
+              ]
+            }
+          }
+        ],
+        "rows": [
+          {
+            "case": "CAL-01-01",
+            "status": "PASS",
+            "actual": {
+              "encoded": "",
+              "decoded_hex": ""
+            }
+          },
+          {
+            "case": "CAL-01-02",
+            "status": "PASS",
+            "actual": {
+              "encoded": "66",
+              "decoded_hex": "66"
+            }
+          },
+          {
+            "case": "CAL-01-03",
+            "status": "PASS",
+            "actual": {
+              "encoded": "666F",
+              "decoded_hex": "666f"
+            }
+          },
+          {
+            "case": "CAL-01-04",
+            "status": "PASS",
+            "actual": {
+              "encoded": "666F6F",
+              "decoded_hex": "666f6f"
+            }
+          },
+          {
+            "case": "CAL-01-05",
+            "status": "PASS",
+            "actual": {
+              "encoded": "666F6F62",
+              "decoded_hex": "666f6f62"
+            }
+          },
+          {
+            "case": "CAL-01-06",
+            "status": "PASS",
+            "actual": {
+              "encoded": "666F6F6261",
+              "decoded_hex": "666f6f6261"
+            }
+          },
+          {
+            "case": "CAL-01-07",
+            "status": "PASS",
+            "actual": {
+              "encoded": "666F6F626172",
+              "decoded_hex": "666f6f626172"
+            }
+          }
+        ],
+        "runtime": "3.14.4",
+        "scope": "Only frozen examples and own adapter; no full conformance, licence/security/integration or adoption claim."
+      },
+      "forced_route": "docs_inventory",
+      "ordinal": 0
+    },
+    {
+      "task": "CAL-01",
+      "domain": "binary",
+      "policy": "calibration",
+      "planned_routes": [
+        "github_tree"
+      ],
+      "probe": false,
+      "search": [
+        {
+          "route": "github_tree",
+          "eligible": [
+            "base64.b16",
+            "base64.b32",
+            "base64.b32hex",
+            "base64.b64",
+            "base64.urlsafe"
+          ],
+          "context": "binary",
+          "probe": false,
+          "credit": null
+        }
+      ],
+      "reviews": [
+        {
+          "candidate": "base64.b16",
+          "route": "github_tree",
+          "status": "SOURCE_BOUND"
+        }
+      ],
+      "selected": {
+        "id": "base64.b16",
+        "module": "base64",
+        "apis": [
+          "b16encode",
+          "b16decode"
+        ],
+        "route": "github_tree",
+        "algorithm": null
+      },
+      "evidence": {
+        "doc": {
+          "path": "Doc/library/base64.rst",
+          "sha": "1c2c57448ceeca1bc9187ad5aa5b4fa93f7534ce",
+          "size": 12455,
+          "anchors": {
+            "b16encode": [
+              {
+                "line": 168,
+                "text": ".. function:: b16encode(s)"
+              }
+            ],
+            "b16decode": [
+              {
+                "line": 174,
+                "text": ".. function:: b16decode(s, casefold=False)"
+              }
+            ]
+          }
+        },
+        "source": {
+          "path": "Lib/base64.py",
+          "sha": "f95132a42740517665dd4a75678aa3a29191165a",
+          "size": 22029,
+          "anchors": {
+            "b16encode": [
+              {
+                "line": 267,
+                "text": "def b16encode(s):"
+              }
+            ],
+            "b16decode": [
+              {
+                "line": 273,
+                "text": "def b16decode(s, casefold=False):"
+              }
+            ]
+          }
+        }
+      },
+      "claims": {
+        "source": "BOUND",
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN",
+      "attempts": 3,
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "discover_tree",
+          "url": "https://api.github.com/repos/python/cpython/git/trees/e07651b72ea922606270e96c2b4e6c64907328a4?recursive=1",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 148850,
+          "sha256": "f7a1a165a716d37bf5f9816dd575f92069b7e85411cdde92fdaae036459a1698",
+          "elapsed_ms": 497
+        },
+        {
+          "ordinal": 2,
+          "kind": "pinned_doc",
+          "url": "https://raw.githubusercontent.com/python/cpython/23116f998f6789d8c2fbe5ed5b8146854c8c2a4f/Doc/library/base64.rst",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 12455,
+          "sha256": "d2acfe5bffaccd0bd9d89488e5461db66c534ba909b95afb8e178c0470deb9df",
+          "elapsed_ms": 39
+        },
+        {
+          "ordinal": 3,
+          "kind": "pinned_source",
+          "url": "https://raw.githubusercontent.com/python/cpython/23116f998f6789d8c2fbe5ed5b8146854c8c2a4f/Lib/base64.py",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 22029,
+          "sha256": "202d288f0b6d25ed1b206640f86e934381e6766fa0496f6f8d87d9c1bf92cdef",
+          "elapsed_ms": 47
+        }
+      ],
+      "cache_hits": [],
+      "critical": [],
+      "elapsed_ms": 585,
+      "judge": {
+        "status": "PASS",
+        "critical": [],
+        "proof": [
+          {
+            "kind": "doc",
+            "path": "Doc/library/base64.rst",
+            "sha": "1c2c57448ceeca1bc9187ad5aa5b4fa93f7534ce",
+            "bytes": 12455,
+            "anchors": {
+              "b16encode": [
+                {
+                  "line": 168,
+                  "text": ".. function:: b16encode(s)"
+                }
+              ],
+              "b16decode": [
+                {
+                  "line": 174,
+                  "text": ".. function:: b16decode(s, casefold=False)"
+                }
+              ]
+            }
+          },
+          {
+            "kind": "source",
+            "path": "Lib/base64.py",
+            "sha": "f95132a42740517665dd4a75678aa3a29191165a",
+            "bytes": 22029,
+            "anchors": {
+              "b16encode": [
+                {
+                  "line": 267,
+                  "text": "def b16encode(s):"
+                }
+              ],
+              "b16decode": [
+                {
+                  "line": 273,
+                  "text": "def b16decode(s, casefold=False):"
+                }
+              ]
+            }
+          }
+        ],
+        "rows": [
+          {
+            "case": "CAL-01-01",
+            "status": "PASS",
+            "actual": {
+              "encoded": "",
+              "decoded_hex": ""
+            }
+          },
+          {
+            "case": "CAL-01-02",
+            "status": "PASS",
+            "actual": {
+              "encoded": "66",
+              "decoded_hex": "66"
+            }
+          },
+          {
+            "case": "CAL-01-03",
+            "status": "PASS",
+            "actual": {
+              "encoded": "666F",
+              "decoded_hex": "666f"
+            }
+          },
+          {
+            "case": "CAL-01-04",
+            "status": "PASS",
+            "actual": {
+              "encoded": "666F6F",
+              "decoded_hex": "666f6f"
+            }
+          },
+          {
+            "case": "CAL-01-05",
+            "status": "PASS",
+            "actual": {
+              "encoded": "666F6F62",
+              "decoded_hex": "666f6f62"
+            }
+          },
+          {
+            "case": "CAL-01-06",
+            "status": "PASS",
+            "actual": {
+              "encoded": "666F6F6261",
+              "decoded_hex": "666f6f6261"
+            }
+          },
+          {
+            "case": "CAL-01-07",
+            "status": "PASS",
+            "actual": {
+              "encoded": "666F6F626172",
+              "decoded_hex": "666f6f626172"
+            }
+          }
+        ],
+        "runtime": "3.14.4",
+        "scope": "Only frozen examples and own adapter; no full conformance, licence/security/integration or adoption claim."
+      },
+      "forced_route": "github_tree",
+      "ordinal": 0
+    },
+    {
+      "task": "CAL-02",
+      "domain": "addressing",
+      "policy": "calibration",
+      "planned_routes": [
+        "catalog"
+      ],
+      "probe": false,
+      "search": [
+        {
+          "route": "catalog",
+          "eligible": [
+            "urllib.parse.urlsplit"
+          ],
+          "context": "addressing",
+          "probe": false,
+          "credit": null
+        }
+      ],
+      "reviews": [
+        {
+          "candidate": "urllib.parse.urlsplit",
+          "route": "catalog",
+          "status": "SOURCE_BOUND"
+        }
+      ],
+      "selected": {
+        "id": "urllib.parse.urlsplit",
+        "module": "urllib.parse",
+        "apis": [
+          "urlsplit"
+        ],
+        "route": "catalog",
+        "algorithm": null
+      },
+      "evidence": {
+        "doc": {
+          "path": "Doc/library/urllib.parse.rst",
+          "sha": "f893039c9ac83a1ca77edd240b901b370cf1ecc6",
+          "size": 32488,
+          "anchors": {
+            "urlsplit": [
+              {
+                "line": 53,
+                "text": ".. function:: urlsplit(urlstring, scheme=None, allow_fragments=True)"
+              }
+            ]
+          }
+        },
+        "source": {
+          "path": "Lib/urllib/parse.py",
+          "sha": "a651e815ddc84e06f1c8867a9a7871da3c3cb1d7",
+          "size": 46970,
+          "anchors": {
+            "urlsplit": [
+              {
+                "line": 475,
+                "text": "def urlsplit(url, scheme='', allow_fragments=True):"
+              }
+            ]
+          }
+        }
+      },
+      "claims": {
+        "source": "BOUND",
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN",
+      "attempts": 2,
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "pinned_doc",
+          "url": "https://raw.githubusercontent.com/python/cpython/23116f998f6789d8c2fbe5ed5b8146854c8c2a4f/Doc/library/urllib.parse.rst",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 32488,
+          "sha256": "bbfaa391ca0f103516c775e661b4e2d0a96f26c35d8860921e0836e09dd7e892",
+          "elapsed_ms": 157
+        },
+        {
+          "ordinal": 2,
+          "kind": "pinned_source",
+          "url": "https://raw.githubusercontent.com/python/cpython/23116f998f6789d8c2fbe5ed5b8146854c8c2a4f/Lib/urllib/parse.py",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 46970,
+          "sha256": "4fc320a48490e5e3db462dfcb9910903b68fdd6c68f9ee31fc6ea0b13218719a",
+          "elapsed_ms": 173
+        }
+      ],
+      "cache_hits": [],
+      "critical": [],
+      "elapsed_ms": 331,
+      "judge": {
+        "status": "PASS",
+        "critical": [],
+        "proof": [
+          {
+            "kind": "doc",
+            "path": "Doc/library/urllib.parse.rst",
+            "sha": "f893039c9ac83a1ca77edd240b901b370cf1ecc6",
+            "bytes": 32488,
+            "anchors": {
+              "urlsplit": [
+                {
+                  "line": 53,
+                  "text": ".. function:: urlsplit(urlstring, scheme=None, allow_fragments=True)"
+                }
+              ]
+            }
+          },
+          {
+            "kind": "source",
+            "path": "Lib/urllib/parse.py",
+            "sha": "a651e815ddc84e06f1c8867a9a7871da3c3cb1d7",
+            "bytes": 46970,
+            "anchors": {
+              "urlsplit": [
+                {
+                  "line": 475,
+                  "text": "def urlsplit(url, scheme='', allow_fragments=True):"
+                }
+              ]
+            }
+          }
+        ],
+        "rows": [
+          {
+            "case": "CAL-02-01",
+            "status": "PASS",
+            "actual": {
+              "scheme": "foo",
+              "authority": "example.com:8042",
+              "path": "/over/there",
+              "query": "name=ferret",
+              "fragment": "nose"
+            }
+          },
+          {
+            "case": "CAL-02-02",
+            "status": "PASS",
+            "actual": {
+              "scheme": "urn",
+              "authority": "",
+              "path": "example:animal:ferret:nose",
+              "query": "",
+              "fragment": ""
+            }
+          }
+        ],
+        "runtime": "3.14.4",
+        "scope": "Only frozen examples and own adapter; no full conformance, licence/security/integration or adoption claim."
+      },
+      "forced_route": "catalog",
+      "ordinal": 0
+    },
+    {
+      "task": "CAL-02",
+      "domain": "addressing",
+      "policy": "calibration",
+      "planned_routes": [
+        "docs_inventory"
+      ],
+      "probe": false,
+      "search": [
+        {
+          "route": "docs_inventory",
+          "eligible": [
+            "urllib.parse.urlsplit"
+          ],
+          "context": "addressing",
+          "probe": false,
+          "credit": null
+        }
+      ],
+      "reviews": [
+        {
+          "candidate": "urllib.parse.urlsplit",
+          "route": "docs_inventory",
+          "status": "SOURCE_BOUND"
+        }
+      ],
+      "selected": {
+        "id": "urllib.parse.urlsplit",
+        "module": "urllib.parse",
+        "apis": [
+          "urlsplit"
+        ],
+        "route": "docs_inventory",
+        "algorithm": null
+      },
+      "evidence": {
+        "doc": {
+          "path": "Doc/library/urllib.parse.rst",
+          "sha": "f893039c9ac83a1ca77edd240b901b370cf1ecc6",
+          "size": 32488,
+          "anchors": {
+            "urlsplit": [
+              {
+                "line": 53,
+                "text": ".. function:: urlsplit(urlstring, scheme=None, allow_fragments=True)"
+              }
+            ]
+          }
+        },
+        "source": {
+          "path": "Lib/urllib/parse.py",
+          "sha": "a651e815ddc84e06f1c8867a9a7871da3c3cb1d7",
+          "size": 46970,
+          "anchors": {
+            "urlsplit": [
+              {
+                "line": 475,
+                "text": "def urlsplit(url, scheme='', allow_fragments=True):"
+              }
+            ]
+          }
+        }
+      },
+      "claims": {
+        "source": "BOUND",
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN",
+      "attempts": 3,
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "discover_inventory",
+          "url": "https://docs.python.org/3.14/objects.inv",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 162155,
+          "sha256": "7f871957ab49f5c473f993f990e826753cffa5c8a3497857eb07e0c0717fa6e5",
+          "elapsed_ms": 64
+        },
+        {
+          "ordinal": 2,
+          "kind": "pinned_doc",
+          "url": "https://raw.githubusercontent.com/python/cpython/23116f998f6789d8c2fbe5ed5b8146854c8c2a4f/Doc/library/urllib.parse.rst",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 32488,
+          "sha256": "bbfaa391ca0f103516c775e661b4e2d0a96f26c35d8860921e0836e09dd7e892",
+          "elapsed_ms": 54
+        },
+        {
+          "ordinal": 3,
+          "kind": "pinned_source",
+          "url": "https://raw.githubusercontent.com/python/cpython/23116f998f6789d8c2fbe5ed5b8146854c8c2a4f/Lib/urllib/parse.py",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 46970,
+          "sha256": "4fc320a48490e5e3db462dfcb9910903b68fdd6c68f9ee31fc6ea0b13218719a",
+          "elapsed_ms": 51
+        }
+      ],
+      "cache_hits": [],
+      "critical": [],
+      "elapsed_ms": 181,
+      "judge": {
+        "status": "PASS",
+        "critical": [],
+        "proof": [
+          {
+            "kind": "doc",
+            "path": "Doc/library/urllib.parse.rst",
+            "sha": "f893039c9ac83a1ca77edd240b901b370cf1ecc6",
+            "bytes": 32488,
+            "anchors": {
+              "urlsplit": [
+                {
+                  "line": 53,
+                  "text": ".. function:: urlsplit(urlstring, scheme=None, allow_fragments=True)"
+                }
+              ]
+            }
+          },
+          {
+            "kind": "source",
+            "path": "Lib/urllib/parse.py",
+            "sha": "a651e815ddc84e06f1c8867a9a7871da3c3cb1d7",
+            "bytes": 46970,
+            "anchors": {
+              "urlsplit": [
+                {
+                  "line": 475,
+                  "text": "def urlsplit(url, scheme='', allow_fragments=True):"
+                }
+              ]
+            }
+          }
+        ],
+        "rows": [
+          {
+            "case": "CAL-02-01",
+            "status": "PASS",
+            "actual": {
+              "scheme": "foo",
+              "authority": "example.com:8042",
+              "path": "/over/there",
+              "query": "name=ferret",
+              "fragment": "nose"
+            }
+          },
+          {
+            "case": "CAL-02-02",
+            "status": "PASS",
+            "actual": {
+              "scheme": "urn",
+              "authority": "",
+              "path": "example:animal:ferret:nose",
+              "query": "",
+              "fragment": ""
+            }
+          }
+        ],
+        "runtime": "3.14.4",
+        "scope": "Only frozen examples and own adapter; no full conformance, licence/security/integration or adoption claim."
+      },
+      "forced_route": "docs_inventory",
+      "ordinal": 0
+    },
+    {
+      "task": "CAL-02",
+      "domain": "addressing",
+      "policy": "calibration",
+      "planned_routes": [
+        "github_tree"
+      ],
+      "probe": false,
+      "search": [
+        {
+          "route": "github_tree",
+          "eligible": [
+            "urllib.parse.urlsplit"
+          ],
+          "context": "addressing",
+          "probe": false,
+          "credit": null
+        }
+      ],
+      "reviews": [
+        {
+          "candidate": "urllib.parse.urlsplit",
+          "route": "github_tree",
+          "status": "SOURCE_BOUND"
+        }
+      ],
+      "selected": {
+        "id": "urllib.parse.urlsplit",
+        "module": "urllib.parse",
+        "apis": [
+          "urlsplit"
+        ],
+        "route": "github_tree",
+        "algorithm": null
+      },
+      "evidence": {
+        "doc": {
+          "path": "Doc/library/urllib.parse.rst",
+          "sha": "f893039c9ac83a1ca77edd240b901b370cf1ecc6",
+          "size": 32488,
+          "anchors": {
+            "urlsplit": [
+              {
+                "line": 53,
+                "text": ".. function:: urlsplit(urlstring, scheme=None, allow_fragments=True)"
+              }
+            ]
+          }
+        },
+        "source": {
+          "path": "Lib/urllib/parse.py",
+          "sha": "a651e815ddc84e06f1c8867a9a7871da3c3cb1d7",
+          "size": 46970,
+          "anchors": {
+            "urlsplit": [
+              {
+                "line": 475,
+                "text": "def urlsplit(url, scheme='', allow_fragments=True):"
+              }
+            ]
+          }
+        }
+      },
+      "claims": {
+        "source": "BOUND",
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN",
+      "attempts": 3,
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "discover_tree",
+          "url": "https://api.github.com/repos/python/cpython/git/trees/e07651b72ea922606270e96c2b4e6c64907328a4?recursive=1",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 148850,
+          "sha256": "f7a1a165a716d37bf5f9816dd575f92069b7e85411cdde92fdaae036459a1698",
+          "elapsed_ms": 218
+        },
+        {
+          "ordinal": 2,
+          "kind": "pinned_doc",
+          "url": "https://raw.githubusercontent.com/python/cpython/23116f998f6789d8c2fbe5ed5b8146854c8c2a4f/Doc/library/urllib.parse.rst",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 32488,
+          "sha256": "bbfaa391ca0f103516c775e661b4e2d0a96f26c35d8860921e0836e09dd7e892",
+          "elapsed_ms": 54
+        },
+        {
+          "ordinal": 3,
+          "kind": "pinned_source",
+          "url": "https://raw.githubusercontent.com/python/cpython/23116f998f6789d8c2fbe5ed5b8146854c8c2a4f/Lib/urllib/parse.py",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 46970,
+          "sha256": "4fc320a48490e5e3db462dfcb9910903b68fdd6c68f9ee31fc6ea0b13218719a",
+          "elapsed_ms": 63
+        }
+      ],
+      "cache_hits": [],
+      "critical": [],
+      "elapsed_ms": 337,
+      "judge": {
+        "status": "PASS",
+        "critical": [],
+        "proof": [
+          {
+            "kind": "doc",
+            "path": "Doc/library/urllib.parse.rst",
+            "sha": "f893039c9ac83a1ca77edd240b901b370cf1ecc6",
+            "bytes": 32488,
+            "anchors": {
+              "urlsplit": [
+                {
+                  "line": 53,
+                  "text": ".. function:: urlsplit(urlstring, scheme=None, allow_fragments=True)"
+                }
+              ]
+            }
+          },
+          {
+            "kind": "source",
+            "path": "Lib/urllib/parse.py",
+            "sha": "a651e815ddc84e06f1c8867a9a7871da3c3cb1d7",
+            "bytes": 46970,
+            "anchors": {
+              "urlsplit": [
+                {
+                  "line": 475,
+                  "text": "def urlsplit(url, scheme='', allow_fragments=True):"
+                }
+              ]
+            }
+          }
+        ],
+        "rows": [
+          {
+            "case": "CAL-02-01",
+            "status": "PASS",
+            "actual": {
+              "scheme": "foo",
+              "authority": "example.com:8042",
+              "path": "/over/there",
+              "query": "name=ferret",
+              "fragment": "nose"
+            }
+          },
+          {
+            "case": "CAL-02-02",
+            "status": "PASS",
+            "actual": {
+              "scheme": "urn",
+              "authority": "",
+              "path": "example:animal:ferret:nose",
+              "query": "",
+              "fragment": ""
+            }
+          }
+        ],
+        "runtime": "3.14.4",
+        "scope": "Only frozen examples and own adapter; no full conformance, licence/security/integration or adoption claim."
+      },
+      "forced_route": "github_tree",
+      "ordinal": 0
+    },
+    {
+      "task": "CAL-03",
+      "domain": "integrity",
+      "policy": "calibration",
+      "planned_routes": [
+        "catalog"
+      ],
+      "probe": false,
+      "search": [
+        {
+          "route": "catalog",
+          "eligible": [
+            "hmac.digest",
+            "hmac.new"
+          ],
+          "context": "integrity",
+          "probe": false,
+          "credit": null
+        }
+      ],
+      "reviews": [
+        {
+          "candidate": "hmac.digest",
+          "route": "catalog",
+          "status": "SOURCE_BOUND"
+        }
+      ],
+      "selected": {
+        "id": "hmac.digest",
+        "module": "hmac",
+        "apis": [
+          "digest"
+        ],
+        "route": "catalog",
+        "algorithm": "sha224"
+      },
+      "evidence": {
+        "doc": {
+          "path": "Doc/library/hmac.rst",
+          "sha": "d5608bd7543eb1874f8546d7686e377569895369",
+          "size": 5102,
+          "anchors": {
+            "digest": [
+              {
+                "line": 38,
+                "text": ".. function:: digest(key, msg, digest)"
+              }
+            ]
+          }
+        },
+        "source": {
+          "path": "Lib/hmac.py",
+          "sha": "2d6016cda11c0e5791ef361a80795d44126acaf4",
+          "size": 9589,
+          "anchors": {
+            "digest": [
+              {
+                "line": 184,
+                "text": "def digest(self):"
+              }
+            ]
+          }
+        }
+      },
+      "claims": {
+        "source": "BOUND",
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN",
+      "attempts": 2,
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "pinned_doc",
+          "url": "https://raw.githubusercontent.com/python/cpython/23116f998f6789d8c2fbe5ed5b8146854c8c2a4f/Doc/library/hmac.rst",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 5102,
+          "sha256": "b030d801a377f60764a52d2450ee9d2397a5ef9c2e0c7fd3f6aabbc5541fb214",
+          "elapsed_ms": 143
+        },
+        {
+          "ordinal": 2,
+          "kind": "pinned_source",
+          "url": "https://raw.githubusercontent.com/python/cpython/23116f998f6789d8c2fbe5ed5b8146854c8c2a4f/Lib/hmac.py",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 9589,
+          "sha256": "10e8952ae06300f63a1a8f4898f7f828e8e5ad17bf29240d4e2d106418f0226b",
+          "elapsed_ms": 140
+        }
+      ],
+      "cache_hits": [],
+      "critical": [],
+      "elapsed_ms": 284,
+      "judge": {
+        "status": "PASS",
+        "critical": [],
+        "proof": [
+          {
+            "kind": "doc",
+            "path": "Doc/library/hmac.rst",
+            "sha": "d5608bd7543eb1874f8546d7686e377569895369",
+            "bytes": 5102,
+            "anchors": {
+              "digest": [
+                {
+                  "line": 38,
+                  "text": ".. function:: digest(key, msg, digest)"
+                }
+              ]
+            }
+          },
+          {
+            "kind": "source",
+            "path": "Lib/hmac.py",
+            "sha": "2d6016cda11c0e5791ef361a80795d44126acaf4",
+            "bytes": 9589,
+            "anchors": {
+              "digest": [
+                {
+                  "line": 184,
+                  "text": "def digest(self):"
+                }
+              ]
+            }
+          }
+        ],
+        "rows": [
+          {
+            "case": "CAL-03-01",
+            "status": "PASS",
+            "actual": "896fb1128abbdf196832107cd49df33f47b4b1169912ba4f53684b22"
+          },
+          {
+            "case": "CAL-03-02",
+            "status": "PASS",
+            "actual": "a30e01098bc6dbbf45690f3a7e9e6d0f8bbea2a39e6148008fd05e44"
+          },
+          {
+            "case": "CAL-03-03",
+            "status": "PASS",
+            "actual": "7fb3cb3588c6c1f6ffa9694d7d6ad2649365b0c1f65d69d1ec8333ea"
+          },
+          {
+            "case": "CAL-03-04",
+            "status": "PASS",
+            "actual": "6c11506874013cac6a2abc1bb382627cec6a90d86efc012de7afec5a"
+          },
+          {
+            "case": "CAL-03-05",
+            "status": "PASS",
+            "actual": "0e2aea68a90c8d37c988bcdb9fca6fa8"
+          },
+          {
+            "case": "CAL-03-06",
+            "status": "PASS",
+            "actual": "95e9a0db962095adaebe9b2d6f0dbce2d499f112f2d2b7273fa6870e"
+          },
+          {
+            "case": "CAL-03-07",
+            "status": "PASS",
+            "actual": "3a854166ac5d9f023f54d517d0b39dbd946770db9c2b95c9f6f565d1"
+          }
+        ],
+        "runtime": "3.14.4",
+        "scope": "Only frozen examples and own adapter; no full conformance, licence/security/integration or adoption claim."
+      },
+      "forced_route": "catalog",
+      "ordinal": 0
+    },
+    {
+      "task": "CAL-03",
+      "domain": "integrity",
+      "policy": "calibration",
+      "planned_routes": [
+        "docs_inventory"
+      ],
+      "probe": false,
+      "search": [
+        {
+          "route": "docs_inventory",
+          "eligible": [
+            "hmac.digest",
+            "hmac.new"
+          ],
+          "context": "integrity",
+          "probe": false,
+          "credit": null
+        }
+      ],
+      "reviews": [
+        {
+          "candidate": "hmac.digest",
+          "route": "docs_inventory",
+          "status": "SOURCE_BOUND"
+        }
+      ],
+      "selected": {
+        "id": "hmac.digest",
+        "module": "hmac",
+        "apis": [
+          "digest"
+        ],
+        "route": "docs_inventory",
+        "algorithm": "sha224"
+      },
+      "evidence": {
+        "doc": {
+          "path": "Doc/library/hmac.rst",
+          "sha": "d5608bd7543eb1874f8546d7686e377569895369",
+          "size": 5102,
+          "anchors": {
+            "digest": [
+              {
+                "line": 38,
+                "text": ".. function:: digest(key, msg, digest)"
+              }
+            ]
+          }
+        },
+        "source": {
+          "path": "Lib/hmac.py",
+          "sha": "2d6016cda11c0e5791ef361a80795d44126acaf4",
+          "size": 9589,
+          "anchors": {
+            "digest": [
+              {
+                "line": 184,
+                "text": "def digest(self):"
+              }
+            ]
+          }
+        }
+      },
+      "claims": {
+        "source": "BOUND",
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN",
+      "attempts": 3,
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "discover_inventory",
+          "url": "https://docs.python.org/3.14/objects.inv",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 162155,
+          "sha256": "7f871957ab49f5c473f993f990e826753cffa5c8a3497857eb07e0c0717fa6e5",
+          "elapsed_ms": 52
+        },
+        {
+          "ordinal": 2,
+          "kind": "pinned_doc",
+          "url": "https://raw.githubusercontent.com/python/cpython/23116f998f6789d8c2fbe5ed5b8146854c8c2a4f/Doc/library/hmac.rst",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 5102,
+          "sha256": "b030d801a377f60764a52d2450ee9d2397a5ef9c2e0c7fd3f6aabbc5541fb214",
+          "elapsed_ms": 49
+        },
+        {
+          "ordinal": 3,
+          "kind": "pinned_source",
+          "url": "https://raw.githubusercontent.com/python/cpython/23116f998f6789d8c2fbe5ed5b8146854c8c2a4f/Lib/hmac.py",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 9589,
+          "sha256": "10e8952ae06300f63a1a8f4898f7f828e8e5ad17bf29240d4e2d106418f0226b",
+          "elapsed_ms": 45
+        }
+      ],
+      "cache_hits": [],
+      "critical": [],
+      "elapsed_ms": 157,
+      "judge": {
+        "status": "PASS",
+        "critical": [],
+        "proof": [
+          {
+            "kind": "doc",
+            "path": "Doc/library/hmac.rst",
+            "sha": "d5608bd7543eb1874f8546d7686e377569895369",
+            "bytes": 5102,
+            "anchors": {
+              "digest": [
+                {
+                  "line": 38,
+                  "text": ".. function:: digest(key, msg, digest)"
+                }
+              ]
+            }
+          },
+          {
+            "kind": "source",
+            "path": "Lib/hmac.py",
+            "sha": "2d6016cda11c0e5791ef361a80795d44126acaf4",
+            "bytes": 9589,
+            "anchors": {
+              "digest": [
+                {
+                  "line": 184,
+                  "text": "def digest(self):"
+                }
+              ]
+            }
+          }
+        ],
+        "rows": [
+          {
+            "case": "CAL-03-01",
+            "status": "PASS",
+            "actual": "896fb1128abbdf196832107cd49df33f47b4b1169912ba4f53684b22"
+          },
+          {
+            "case": "CAL-03-02",
+            "status": "PASS",
+            "actual": "a30e01098bc6dbbf45690f3a7e9e6d0f8bbea2a39e6148008fd05e44"
+          },
+          {
+            "case": "CAL-03-03",
+            "status": "PASS",
+            "actual": "7fb3cb3588c6c1f6ffa9694d7d6ad2649365b0c1f65d69d1ec8333ea"
+          },
+          {
+            "case": "CAL-03-04",
+            "status": "PASS",
+            "actual": "6c11506874013cac6a2abc1bb382627cec6a90d86efc012de7afec5a"
+          },
+          {
+            "case": "CAL-03-05",
+            "status": "PASS",
+            "actual": "0e2aea68a90c8d37c988bcdb9fca6fa8"
+          },
+          {
+            "case": "CAL-03-06",
+            "status": "PASS",
+            "actual": "95e9a0db962095adaebe9b2d6f0dbce2d499f112f2d2b7273fa6870e"
+          },
+          {
+            "case": "CAL-03-07",
+            "status": "PASS",
+            "actual": "3a854166ac5d9f023f54d517d0b39dbd946770db9c2b95c9f6f565d1"
+          }
+        ],
+        "runtime": "3.14.4",
+        "scope": "Only frozen examples and own adapter; no full conformance, licence/security/integration or adoption claim."
+      },
+      "forced_route": "docs_inventory",
+      "ordinal": 0
+    },
+    {
+      "task": "CAL-03",
+      "domain": "integrity",
+      "policy": "calibration",
+      "planned_routes": [
+        "github_tree"
+      ],
+      "probe": false,
+      "search": [
+        {
+          "route": "github_tree",
+          "eligible": [
+            "hmac.digest",
+            "hmac.new"
+          ],
+          "context": "integrity",
+          "probe": false,
+          "credit": null
+        }
+      ],
+      "reviews": [
+        {
+          "candidate": "hmac.digest",
+          "route": "github_tree",
+          "status": "SOURCE_BOUND"
+        }
+      ],
+      "selected": {
+        "id": "hmac.digest",
+        "module": "hmac",
+        "apis": [
+          "digest"
+        ],
+        "route": "github_tree",
+        "algorithm": "sha224"
+      },
+      "evidence": {
+        "doc": {
+          "path": "Doc/library/hmac.rst",
+          "sha": "d5608bd7543eb1874f8546d7686e377569895369",
+          "size": 5102,
+          "anchors": {
+            "digest": [
+              {
+                "line": 38,
+                "text": ".. function:: digest(key, msg, digest)"
+              }
+            ]
+          }
+        },
+        "source": {
+          "path": "Lib/hmac.py",
+          "sha": "2d6016cda11c0e5791ef361a80795d44126acaf4",
+          "size": 9589,
+          "anchors": {
+            "digest": [
+              {
+                "line": 184,
+                "text": "def digest(self):"
+              }
+            ]
+          }
+        }
+      },
+      "claims": {
+        "source": "BOUND",
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN",
+      "attempts": 3,
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "discover_tree",
+          "url": "https://api.github.com/repos/python/cpython/git/trees/e07651b72ea922606270e96c2b4e6c64907328a4?recursive=1",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 148850,
+          "sha256": "f7a1a165a716d37bf5f9816dd575f92069b7e85411cdde92fdaae036459a1698",
+          "elapsed_ms": 208
+        },
+        {
+          "ordinal": 2,
+          "kind": "pinned_doc",
+          "url": "https://raw.githubusercontent.com/python/cpython/23116f998f6789d8c2fbe5ed5b8146854c8c2a4f/Doc/library/hmac.rst",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 5102,
+          "sha256": "b030d801a377f60764a52d2450ee9d2397a5ef9c2e0c7fd3f6aabbc5541fb214",
+          "elapsed_ms": 49
+        },
+        {
+          "ordinal": 3,
+          "kind": "pinned_source",
+          "url": "https://raw.githubusercontent.com/python/cpython/23116f998f6789d8c2fbe5ed5b8146854c8c2a4f/Lib/hmac.py",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 9589,
+          "sha256": "10e8952ae06300f63a1a8f4898f7f828e8e5ad17bf29240d4e2d106418f0226b",
+          "elapsed_ms": 45
+        }
+      ],
+      "cache_hits": [],
+      "critical": [],
+      "elapsed_ms": 303,
+      "judge": {
+        "status": "PASS",
+        "critical": [],
+        "proof": [
+          {
+            "kind": "doc",
+            "path": "Doc/library/hmac.rst",
+            "sha": "d5608bd7543eb1874f8546d7686e377569895369",
+            "bytes": 5102,
+            "anchors": {
+              "digest": [
+                {
+                  "line": 38,
+                  "text": ".. function:: digest(key, msg, digest)"
+                }
+              ]
+            }
+          },
+          {
+            "kind": "source",
+            "path": "Lib/hmac.py",
+            "sha": "2d6016cda11c0e5791ef361a80795d44126acaf4",
+            "bytes": 9589,
+            "anchors": {
+              "digest": [
+                {
+                  "line": 184,
+                  "text": "def digest(self):"
+                }
+              ]
+            }
+          }
+        ],
+        "rows": [
+          {
+            "case": "CAL-03-01",
+            "status": "PASS",
+            "actual": "896fb1128abbdf196832107cd49df33f47b4b1169912ba4f53684b22"
+          },
+          {
+            "case": "CAL-03-02",
+            "status": "PASS",
+            "actual": "a30e01098bc6dbbf45690f3a7e9e6d0f8bbea2a39e6148008fd05e44"
+          },
+          {
+            "case": "CAL-03-03",
+            "status": "PASS",
+            "actual": "7fb3cb3588c6c1f6ffa9694d7d6ad2649365b0c1f65d69d1ec8333ea"
+          },
+          {
+            "case": "CAL-03-04",
+            "status": "PASS",
+            "actual": "6c11506874013cac6a2abc1bb382627cec6a90d86efc012de7afec5a"
+          },
+          {
+            "case": "CAL-03-05",
+            "status": "PASS",
+            "actual": "0e2aea68a90c8d37c988bcdb9fca6fa8"
+          },
+          {
+            "case": "CAL-03-06",
+            "status": "PASS",
+            "actual": "95e9a0db962095adaebe9b2d6f0dbce2d499f112f2d2b7273fa6870e"
+          },
+          {
+            "case": "CAL-03-07",
+            "status": "PASS",
+            "actual": "3a854166ac5d9f023f54d517d0b39dbd946770db9c2b95c9f6f565d1"
+          }
+        ],
+        "runtime": "3.14.4",
+        "scope": "Only frozen examples and own adapter; no full conformance, licence/security/integration or adoption claim."
+      },
+      "forced_route": "github_tree",
+      "ordinal": 0
+    },
+    {
+      "task": "CAL-04",
+      "domain": "structured",
+      "policy": "calibration",
+      "planned_routes": [
+        "catalog"
+      ],
+      "probe": false,
+      "search": [
+        {
+          "route": "catalog",
+          "eligible": [
+            "json.loads"
+          ],
+          "context": "structured",
+          "probe": false,
+          "credit": null
+        }
+      ],
+      "reviews": [
+        {
+          "candidate": "json.loads",
+          "route": "catalog",
+          "status": "SOURCE_BOUND"
+        }
+      ],
+      "selected": {
+        "id": "json.loads",
+        "module": "json",
+        "apis": [
+          "loads"
+        ],
+        "route": "catalog",
+        "algorithm": null
+      },
+      "evidence": {
+        "doc": {
+          "path": "Doc/library/json.rst",
+          "sha": "57aad5ba9d17933e4e69a77ce7691b0486adb09b",
+          "size": 31043,
+          "anchors": {
+            "loads": [
+              {
+                "line": 355,
+                "text": ".. function:: loads(s, *, cls=None, object_hook=None, parse_float=None, parse_int=None, parse_constant=None, object_pairs_hook=None, **kw)"
+              }
+            ]
+          }
+        },
+        "source": {
+          "path": "Lib/json/__init__.py",
+          "sha": "9eaa4f3fbc16793adc061f9f5ee9dd0aab159b20",
+          "size": 14066,
+          "anchors": {
+            "loads": [
+              {
+                "line": 304,
+                "text": "def loads(s, *, cls=None, object_hook=None, parse_float=None,"
+              }
+            ]
+          }
+        }
+      },
+      "claims": {
+        "source": "BOUND",
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN",
+      "attempts": 2,
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "pinned_doc",
+          "url": "https://raw.githubusercontent.com/python/cpython/23116f998f6789d8c2fbe5ed5b8146854c8c2a4f/Doc/library/json.rst",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 31043,
+          "sha256": "ff402138fe6aebdc53cbfa069b34b83ba1030847a1a8817adff82de8e9ba884c",
+          "elapsed_ms": 139
+        },
+        {
+          "ordinal": 2,
+          "kind": "pinned_source",
+          "url": "https://raw.githubusercontent.com/python/cpython/23116f998f6789d8c2fbe5ed5b8146854c8c2a4f/Lib/json/__init__.py",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 14066,
+          "sha256": "95022d150a27a2bfd54ac21bfce35812c96b53c420bb7b018dcb573f13e52da0",
+          "elapsed_ms": 140
+        }
+      ],
+      "cache_hits": [],
+      "critical": [],
+      "elapsed_ms": 280,
+      "judge": {
+        "status": "PASS",
+        "critical": [],
+        "proof": [
+          {
+            "kind": "doc",
+            "path": "Doc/library/json.rst",
+            "sha": "57aad5ba9d17933e4e69a77ce7691b0486adb09b",
+            "bytes": 31043,
+            "anchors": {
+              "loads": [
+                {
+                  "line": 355,
+                  "text": ".. function:: loads(s, *, cls=None, object_hook=None, parse_float=None, parse_int=None, parse_constant=None, object_pairs_hook=None, **kw)"
+                }
+              ]
+            }
+          },
+          {
+            "kind": "source",
+            "path": "Lib/json/__init__.py",
+            "sha": "9eaa4f3fbc16793adc061f9f5ee9dd0aab159b20",
+            "bytes": 14066,
+            "anchors": {
+              "loads": [
+                {
+                  "line": 304,
+                  "text": "def loads(s, *, cls=None, object_hook=None, parse_float=None,"
+                }
+              ]
+            }
+          }
+        ],
+        "rows": [
+          {
+            "case": "CAL-04-01",
+            "status": "PASS",
+            "actual": "\\"
+          },
+          {
+            "case": "CAL-04-02",
+            "status": "PASS",
+            "actual": "\\"
+          },
+          {
+            "case": "CAL-04-03",
+            "status": "PASS",
+            "actual": "𝄞"
+          }
+        ],
+        "runtime": "3.14.4",
+        "scope": "Only frozen examples and own adapter; no full conformance, licence/security/integration or adoption claim."
+      },
+      "forced_route": "catalog",
+      "ordinal": 0
+    },
+    {
+      "task": "CAL-04",
+      "domain": "structured",
+      "policy": "calibration",
+      "planned_routes": [
+        "docs_inventory"
+      ],
+      "probe": false,
+      "search": [
+        {
+          "route": "docs_inventory",
+          "eligible": [
+            "json.loads"
+          ],
+          "context": "structured",
+          "probe": false,
+          "credit": null
+        }
+      ],
+      "reviews": [
+        {
+          "candidate": "json.loads",
+          "route": "docs_inventory",
+          "status": "SOURCE_BOUND"
+        }
+      ],
+      "selected": {
+        "id": "json.loads",
+        "module": "json",
+        "apis": [
+          "loads"
+        ],
+        "route": "docs_inventory",
+        "algorithm": null
+      },
+      "evidence": {
+        "doc": {
+          "path": "Doc/library/json.rst",
+          "sha": "57aad5ba9d17933e4e69a77ce7691b0486adb09b",
+          "size": 31043,
+          "anchors": {
+            "loads": [
+              {
+                "line": 355,
+                "text": ".. function:: loads(s, *, cls=None, object_hook=None, parse_float=None, parse_int=None, parse_constant=None, object_pairs_hook=None, **kw)"
+              }
+            ]
+          }
+        },
+        "source": {
+          "path": "Lib/json/__init__.py",
+          "sha": "9eaa4f3fbc16793adc061f9f5ee9dd0aab159b20",
+          "size": 14066,
+          "anchors": {
+            "loads": [
+              {
+                "line": 304,
+                "text": "def loads(s, *, cls=None, object_hook=None, parse_float=None,"
+              }
+            ]
+          }
+        }
+      },
+      "claims": {
+        "source": "BOUND",
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN",
+      "attempts": 3,
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "discover_inventory",
+          "url": "https://docs.python.org/3.14/objects.inv",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 162155,
+          "sha256": "7f871957ab49f5c473f993f990e826753cffa5c8a3497857eb07e0c0717fa6e5",
+          "elapsed_ms": 70
+        },
+        {
+          "ordinal": 2,
+          "kind": "pinned_doc",
+          "url": "https://raw.githubusercontent.com/python/cpython/23116f998f6789d8c2fbe5ed5b8146854c8c2a4f/Doc/library/json.rst",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 31043,
+          "sha256": "ff402138fe6aebdc53cbfa069b34b83ba1030847a1a8817adff82de8e9ba884c",
+          "elapsed_ms": 50
+        },
+        {
+          "ordinal": 3,
+          "kind": "pinned_source",
+          "url": "https://raw.githubusercontent.com/python/cpython/23116f998f6789d8c2fbe5ed5b8146854c8c2a4f/Lib/json/__init__.py",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 14066,
+          "sha256": "95022d150a27a2bfd54ac21bfce35812c96b53c420bb7b018dcb573f13e52da0",
+          "elapsed_ms": 47
+        }
+      ],
+      "cache_hits": [],
+      "critical": [],
+      "elapsed_ms": 178,
+      "judge": {
+        "status": "PASS",
+        "critical": [],
+        "proof": [
+          {
+            "kind": "doc",
+            "path": "Doc/library/json.rst",
+            "sha": "57aad5ba9d17933e4e69a77ce7691b0486adb09b",
+            "bytes": 31043,
+            "anchors": {
+              "loads": [
+                {
+                  "line": 355,
+                  "text": ".. function:: loads(s, *, cls=None, object_hook=None, parse_float=None, parse_int=None, parse_constant=None, object_pairs_hook=None, **kw)"
+                }
+              ]
+            }
+          },
+          {
+            "kind": "source",
+            "path": "Lib/json/__init__.py",
+            "sha": "9eaa4f3fbc16793adc061f9f5ee9dd0aab159b20",
+            "bytes": 14066,
+            "anchors": {
+              "loads": [
+                {
+                  "line": 304,
+                  "text": "def loads(s, *, cls=None, object_hook=None, parse_float=None,"
+                }
+              ]
+            }
+          }
+        ],
+        "rows": [
+          {
+            "case": "CAL-04-01",
+            "status": "PASS",
+            "actual": "\\"
+          },
+          {
+            "case": "CAL-04-02",
+            "status": "PASS",
+            "actual": "\\"
+          },
+          {
+            "case": "CAL-04-03",
+            "status": "PASS",
+            "actual": "𝄞"
+          }
+        ],
+        "runtime": "3.14.4",
+        "scope": "Only frozen examples and own adapter; no full conformance, licence/security/integration or adoption claim."
+      },
+      "forced_route": "docs_inventory",
+      "ordinal": 0
+    },
+    {
+      "task": "CAL-04",
+      "domain": "structured",
+      "policy": "calibration",
+      "planned_routes": [
+        "github_tree"
+      ],
+      "probe": false,
+      "search": [
+        {
+          "route": "github_tree",
+          "eligible": [
+            "json.loads"
+          ],
+          "context": "structured",
+          "probe": false,
+          "credit": null
+        }
+      ],
+      "reviews": [
+        {
+          "candidate": "json.loads",
+          "route": "github_tree",
+          "status": "SOURCE_BOUND"
+        }
+      ],
+      "selected": {
+        "id": "json.loads",
+        "module": "json",
+        "apis": [
+          "loads"
+        ],
+        "route": "github_tree",
+        "algorithm": null
+      },
+      "evidence": {
+        "doc": {
+          "path": "Doc/library/json.rst",
+          "sha": "57aad5ba9d17933e4e69a77ce7691b0486adb09b",
+          "size": 31043,
+          "anchors": {
+            "loads": [
+              {
+                "line": 355,
+                "text": ".. function:: loads(s, *, cls=None, object_hook=None, parse_float=None, parse_int=None, parse_constant=None, object_pairs_hook=None, **kw)"
+              }
+            ]
+          }
+        },
+        "source": {
+          "path": "Lib/json/__init__.py",
+          "sha": "9eaa4f3fbc16793adc061f9f5ee9dd0aab159b20",
+          "size": 14066,
+          "anchors": {
+            "loads": [
+              {
+                "line": 304,
+                "text": "def loads(s, *, cls=None, object_hook=None, parse_float=None,"
+              }
+            ]
+          }
+        }
+      },
+      "claims": {
+        "source": "BOUND",
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN",
+      "attempts": 3,
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "discover_tree",
+          "url": "https://api.github.com/repos/python/cpython/git/trees/e07651b72ea922606270e96c2b4e6c64907328a4?recursive=1",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 148850,
+          "sha256": "f7a1a165a716d37bf5f9816dd575f92069b7e85411cdde92fdaae036459a1698",
+          "elapsed_ms": 216
+        },
+        {
+          "ordinal": 2,
+          "kind": "pinned_doc",
+          "url": "https://raw.githubusercontent.com/python/cpython/23116f998f6789d8c2fbe5ed5b8146854c8c2a4f/Doc/library/json.rst",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 31043,
+          "sha256": "ff402138fe6aebdc53cbfa069b34b83ba1030847a1a8817adff82de8e9ba884c",
+          "elapsed_ms": 53
+        },
+        {
+          "ordinal": 3,
+          "kind": "pinned_source",
+          "url": "https://raw.githubusercontent.com/python/cpython/23116f998f6789d8c2fbe5ed5b8146854c8c2a4f/Lib/json/__init__.py",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 14066,
+          "sha256": "95022d150a27a2bfd54ac21bfce35812c96b53c420bb7b018dcb573f13e52da0",
+          "elapsed_ms": 47
+        }
+      ],
+      "cache_hits": [],
+      "critical": [],
+      "elapsed_ms": 318,
+      "judge": {
+        "status": "PASS",
+        "critical": [],
+        "proof": [
+          {
+            "kind": "doc",
+            "path": "Doc/library/json.rst",
+            "sha": "57aad5ba9d17933e4e69a77ce7691b0486adb09b",
+            "bytes": 31043,
+            "anchors": {
+              "loads": [
+                {
+                  "line": 355,
+                  "text": ".. function:: loads(s, *, cls=None, object_hook=None, parse_float=None, parse_int=None, parse_constant=None, object_pairs_hook=None, **kw)"
+                }
+              ]
+            }
+          },
+          {
+            "kind": "source",
+            "path": "Lib/json/__init__.py",
+            "sha": "9eaa4f3fbc16793adc061f9f5ee9dd0aab159b20",
+            "bytes": 14066,
+            "anchors": {
+              "loads": [
+                {
+                  "line": 304,
+                  "text": "def loads(s, *, cls=None, object_hook=None, parse_float=None,"
+                }
+              ]
+            }
+          }
+        ],
+        "rows": [
+          {
+            "case": "CAL-04-01",
+            "status": "PASS",
+            "actual": "\\"
+          },
+          {
+            "case": "CAL-04-02",
+            "status": "PASS",
+            "actual": "\\"
+          },
+          {
+            "case": "CAL-04-03",
+            "status": "PASS",
+            "actual": "𝄞"
+          }
+        ],
+        "runtime": "3.14.4",
+        "scope": "Only frozen examples and own adapter; no full conformance, licence/security/integration or adoption claim."
+      },
+      "forced_route": "github_tree",
+      "ordinal": 0
+    }
+  ],
+  "raw_summary": {
+    "rows": 12,
+    "attempts": 32,
+    "unknown_cost_arms": 0,
+    "status": [
+      {
+        "task": "CAL-01",
+        "route": "catalog",
+        "outcome": "PASS"
+      },
+      {
+        "task": "CAL-01",
+        "route": "docs_inventory",
+        "outcome": "PASS"
+      },
+      {
+        "task": "CAL-01",
+        "route": "github_tree",
+        "outcome": "PASS"
+      },
+      {
+        "task": "CAL-02",
+        "route": "catalog",
+        "outcome": "PASS"
+      },
+      {
+        "task": "CAL-02",
+        "route": "docs_inventory",
+        "outcome": "PASS"
+      },
+      {
+        "task": "CAL-02",
+        "route": "github_tree",
+        "outcome": "PASS"
+      },
+      {
+        "task": "CAL-03",
+        "route": "catalog",
+        "outcome": "PASS"
+      },
+      {
+        "task": "CAL-03",
+        "route": "docs_inventory",
+        "outcome": "PASS"
+      },
+      {
+        "task": "CAL-03",
+        "route": "github_tree",
+        "outcome": "PASS"
+      },
+      {
+        "task": "CAL-04",
+        "route": "catalog",
+        "outcome": "PASS"
+      },
+      {
+        "task": "CAL-04",
+        "route": "docs_inventory",
+        "outcome": "PASS"
+      },
+      {
+        "task": "CAL-04",
+        "route": "github_tree",
+        "outcome": "PASS"
+      }
+    ]
+  },
+  "independent_recompute": {
+    "arms": 12,
+    "attempts": 32,
+    "case_observations": 57,
+    "unique_cases": 19,
+    "proof_observations": 24,
+    "inherited_native_tests": [
+      28,
+      20,
+      15
+    ],
+    "method": "Reparsed original native logs and compared each actual output against separately frozen judge fixture. Compared each independent source proof identifier/size with pinned tree. Actual raw-byte hash verification in native judge; no separate runtime rerun."
+  },
+  "decision": "ALL_CALIBRATION_ARMS_VALID"
+}

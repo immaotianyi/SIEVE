@@ -1,0 +1,140 @@
+{
+  "id": "R15-CALIBRATION-LEDGER-01",
+  "status": "FROZEN_INDEPENDENT_CALIBRATION",
+  "contract": "R15-COMPLETE-WORKFLOW-EXECUTION-01",
+  "execution_commit": "69973f1742de5cb88ec26d362ef4d4e1bf76afb7",
+  "source_result": "calibration-results.json",
+  "run": 49050184509,
+  "contexts": {
+    "binary": {
+      "catalog": {
+        "good": 1,
+        "bad": 0,
+        "unknown": 0,
+        "attempts": 2,
+        "task": "CAL-01",
+        "candidate": "base64.b16",
+        "source_route": "catalog",
+        "credit": 0.5
+      },
+      "docs_inventory": {
+        "good": 1,
+        "bad": 0,
+        "unknown": 0,
+        "attempts": 3,
+        "task": "CAL-01",
+        "candidate": "base64.b16",
+        "source_route": "docs_inventory",
+        "credit": 0.3333333333333333
+      },
+      "github_tree": {
+        "good": 1,
+        "bad": 0,
+        "unknown": 0,
+        "attempts": 3,
+        "task": "CAL-01",
+        "candidate": "base64.b16",
+        "source_route": "github_tree",
+        "credit": 0.3333333333333333
+      }
+    },
+    "addressing": {
+      "catalog": {
+        "good": 1,
+        "bad": 0,
+        "unknown": 0,
+        "attempts": 2,
+        "task": "CAL-02",
+        "candidate": "urllib.parse.urlsplit",
+        "source_route": "catalog",
+        "credit": 0.5
+      },
+      "docs_inventory": {
+        "good": 1,
+        "bad": 0,
+        "unknown": 0,
+        "attempts": 3,
+        "task": "CAL-02",
+        "candidate": "urllib.parse.urlsplit",
+        "source_route": "docs_inventory",
+        "credit": 0.3333333333333333
+      },
+      "github_tree": {
+        "good": 1,
+        "bad": 0,
+        "unknown": 0,
+        "attempts": 3,
+        "task": "CAL-02",
+        "candidate": "urllib.parse.urlsplit",
+        "source_route": "github_tree",
+        "credit": 0.3333333333333333
+      }
+    },
+    "integrity": {
+      "catalog": {
+        "good": 1,
+        "bad": 0,
+        "unknown": 0,
+        "attempts": 2,
+        "task": "CAL-03",
+        "candidate": "hmac.digest",
+        "source_route": "catalog",
+        "credit": 0.5
+      },
+      "docs_inventory": {
+        "good": 1,
+        "bad": 0,
+        "unknown": 0,
+        "attempts": 3,
+        "task": "CAL-03",
+        "candidate": "hmac.digest",
+        "source_route": "docs_inventory",
+        "credit": 0.3333333333333333
+      },
+      "github_tree": {
+        "good": 1,
+        "bad": 0,
+        "unknown": 0,
+        "attempts": 3,
+        "task": "CAL-03",
+        "candidate": "hmac.digest",
+        "source_route": "github_tree",
+        "credit": 0.3333333333333333
+      }
+    },
+    "structured": {
+      "catalog": {
+        "good": 1,
+        "bad": 0,
+        "unknown": 0,
+        "attempts": 2,
+        "task": "CAL-04",
+        "candidate": "json.loads",
+        "source_route": "catalog",
+        "credit": 0.5
+      },
+      "docs_inventory": {
+        "good": 1,
+        "bad": 0,
+        "unknown": 0,
+        "attempts": 3,
+        "task": "CAL-04",
+        "candidate": "json.loads",
+        "source_route": "docs_inventory",
+        "credit": 0.3333333333333333
+      },
+      "github_tree": {
+        "good": 1,
+        "bad": 0,
+        "unknown": 0,
+        "attempts": 3,
+        "task": "CAL-04",
+        "candidate": "json.loads",
+        "source_route": "github_tree",
+        "credit": 0.3333333333333333
+      }
+    }
+  },
+  "scope": "One distinct independently adjudicated calibration task per context/route. Same candidate identity across three routes, not three distinct discoveries. Sparse evidence advisory; no provider blacklist or general quality claim.",
+  "predicted": "Both policies will prefer direct catalog (1/2) except predeclared fourth-task alternate probe; docs and tree tied (1/3), docs tie-break. Thus same planned route sequence; no genuine expected superiority. Execute frozen seven pairs to test actual full pipeline, not retune after seeing this calibration."
+}
