@@ -1,0 +1,179 @@
+[
+  {
+    "id": "CAL-01",
+    "split": "calibration",
+    "domain": "binary",
+    "request": "Encode bytes using the standard RFC 4648 base-16 alphabet and decode back to the exact input. Return uppercase hexadecimal ASCII and bytes.",
+    "requirements": [
+      "base16",
+      "uppercase",
+      "encode",
+      "decode",
+      "bytes"
+    ],
+    "input_shape": "bytes",
+    "output_shape": "encoded-and-decoded"
+  },
+  {
+    "id": "CAL-02",
+    "split": "calibration",
+    "domain": "addressing",
+    "request": "Split a generic hierarchical URI into scheme, authority, path, query and fragment, preserving its component text. Do not treat a filesystem path as a URI.",
+    "requirements": [
+      "uri",
+      "split",
+      "scheme",
+      "authority",
+      "path",
+      "query",
+      "fragment"
+    ],
+    "input_shape": "uri",
+    "output_shape": "components"
+  },
+  {
+    "id": "CAL-03",
+    "split": "calibration",
+    "domain": "integrity",
+    "request": "Generate a keyed SHA-224 message authentication code for binary key and message; support explicit truncation of the tag when specified.",
+    "requirements": [
+      "hmac",
+      "sha224",
+      "keyed",
+      "message authentication",
+      "truncation"
+    ],
+    "input_shape": "key-message-tag-length",
+    "output_shape": "tag"
+  },
+  {
+    "id": "CAL-04",
+    "split": "calibration",
+    "domain": "structured",
+    "request": "Parse a JSON string containing JSON escapes, including a supplementary Unicode scalar represented as a surrogate pair, into the exact Unicode text.",
+    "requirements": [
+      "json",
+      "parse",
+      "string",
+      "unicode",
+      "escape",
+      "surrogate pair"
+    ],
+    "input_shape": "json-text",
+    "output_shape": "json-value"
+  },
+  {
+    "id": "E01",
+    "split": "evaluation",
+    "domain": "structured",
+    "request": "Read comma-delimited CSV records as arrays of fields, preserving quoted commas, embedded CRLF, escaped quotes and header row. Do not convert the header into object keys.",
+    "requirements": [
+      "csv",
+      "read",
+      "records",
+      "quoted fields",
+      "embedded newline",
+      "escaped quote",
+      "arrays"
+    ],
+    "input_shape": "csv-text",
+    "output_shape": "rows"
+  },
+  {
+    "id": "E02",
+    "split": "evaluation",
+    "domain": "binary",
+    "request": "Encode bytes with the standard RFC 4648 Base64 alphabet, including required padding, then decode the result to the original bytes. No MIME line wrapping.",
+    "requirements": [
+      "base64",
+      "encode",
+      "decode",
+      "padding",
+      "standard alphabet",
+      "bytes"
+    ],
+    "input_shape": "bytes",
+    "output_shape": "encoded-and-decoded"
+  },
+  {
+    "id": "E03",
+    "split": "evaluation",
+    "domain": "binary",
+    "request": "Encode and decode the standard RFC 4648 Base32 alphabet, including required padding; do not substitute Base32hex.",
+    "requirements": [
+      "base32",
+      "encode",
+      "decode",
+      "padding",
+      "standard alphabet",
+      "bytes"
+    ],
+    "input_shape": "bytes",
+    "output_shape": "encoded-and-decoded"
+  },
+  {
+    "id": "E04",
+    "split": "evaluation",
+    "domain": "addressing",
+    "request": "Resolve relative URI references against an absolute hierarchical base URI according to RFC 3986, including dot-segments and query/fragment cases. Return the exact resulting URI.",
+    "requirements": [
+      "uri",
+      "resolve",
+      "relative",
+      "reference",
+      "base",
+      "dot segments",
+      "query",
+      "fragment"
+    ],
+    "input_shape": "base-relative",
+    "output_shape": "uri"
+  },
+  {
+    "id": "E05",
+    "split": "evaluation",
+    "domain": "integrity",
+    "request": "Generate a keyed HMAC-SHA256 authentication tag for binary key/message, including explicitly requested tag truncation. Do not substitute an unkeyed digest.",
+    "requirements": [
+      "hmac",
+      "sha256",
+      "keyed",
+      "message authentication",
+      "truncation"
+    ],
+    "input_shape": "key-message-tag-length",
+    "output_shape": "tag"
+  },
+  {
+    "id": "E06",
+    "split": "evaluation",
+    "domain": "integrity",
+    "request": "Generate a keyed HMAC-SHA512 authentication tag for binary key/message, including explicitly requested tag truncation. Do not substitute an unkeyed digest.",
+    "requirements": [
+      "hmac",
+      "sha512",
+      "keyed",
+      "message authentication",
+      "truncation"
+    ],
+    "input_shape": "key-message-tag-length",
+    "output_shape": "tag"
+  },
+  {
+    "id": "E07",
+    "split": "evaluation",
+    "domain": "structured",
+    "request": "Parse JSON text into structured arrays, objects, strings, numbers, booleans and null; preserve the semantic values of the explicit example documents. Do not evaluate executable expressions.",
+    "requirements": [
+      "json",
+      "parse",
+      "object",
+      "array",
+      "number",
+      "boolean",
+      "null"
+    ],
+    "input_shape": "json-text",
+    "output_shape": "json-value"
+  }
+]

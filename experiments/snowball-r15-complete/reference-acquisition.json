@@ -1,0 +1,103 @@
+{
+  "id": "R15-REFERENCE-ACQUISITION",
+  "parent": "9ff191279c6549707f9d54b757cfdb16377c80f1",
+  "sources": [
+    {
+      "id": "REF-CSV",
+      "url": "https://www.rfc-editor.org/rfc/rfc4180.txt",
+      "rfc": 4180
+    },
+    {
+      "id": "REF-BINARY",
+      "url": "https://www.rfc-editor.org/rfc/rfc4648.txt",
+      "rfc": 4648
+    },
+    {
+      "id": "REF-URI",
+      "url": "https://www.rfc-editor.org/rfc/rfc3986.txt",
+      "rfc": 3986
+    },
+    {
+      "id": "REF-HMAC",
+      "url": "https://www.rfc-editor.org/rfc/rfc4231.txt",
+      "rfc": 4231
+    },
+    {
+      "id": "REF-JSON",
+      "url": "https://www.rfc-editor.org/rfc/rfc8259.txt",
+      "rfc": 8259
+    }
+  ],
+  "max_bytes": 500000,
+  "attempts": 5,
+  "retries": 0,
+  "task_split": [
+    {
+      "id": "CAL-01",
+      "split": "calibration",
+      "domain": "binary",
+      "reference": "REF-BINARY section 10 base16"
+    },
+    {
+      "id": "CAL-02",
+      "split": "calibration",
+      "domain": "addressing",
+      "reference": "REF-URI section 3 syntax example"
+    },
+    {
+      "id": "CAL-03",
+      "split": "calibration",
+      "domain": "integrity",
+      "reference": "REF-HMAC SHA224 full and truncated"
+    },
+    {
+      "id": "CAL-04",
+      "split": "calibration",
+      "domain": "structured",
+      "reference": "REF-JSON section 7 explicitly encoded characters"
+    },
+    {
+      "id": "E01",
+      "split": "evaluation",
+      "domain": "structured",
+      "reference": "REF-CSV section 2 explicit examples"
+    },
+    {
+      "id": "E02",
+      "split": "evaluation",
+      "domain": "binary",
+      "reference": "REF-BINARY section 10 base64"
+    },
+    {
+      "id": "E03",
+      "split": "evaluation",
+      "domain": "binary",
+      "reference": "REF-BINARY section 10 base32"
+    },
+    {
+      "id": "E04",
+      "split": "evaluation",
+      "domain": "addressing",
+      "reference": "REF-URI sections 5.4.1 and 5.4.2 all explicit URI result mappings"
+    },
+    {
+      "id": "E05",
+      "split": "evaluation",
+      "domain": "integrity",
+      "reference": "REF-HMAC all SHA256 cases"
+    },
+    {
+      "id": "E06",
+      "split": "evaluation",
+      "domain": "integrity",
+      "reference": "REF-HMAC all SHA512 cases"
+    },
+    {
+      "id": "E07",
+      "split": "evaluation",
+      "domain": "structured",
+      "reference": "REF-JSON section 13 complete example documents"
+    }
+  ],
+  "notes": "Four calibration and seven evaluation task units fixed before source or selector acquisition; shared RFC families are correlated, not eleven independent domains. Judge only receives refs and actual expected data. Do not replace tasks if reference fails."
+}

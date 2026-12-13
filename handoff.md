@@ -96,3 +96,6 @@ Read the R12 final records and [goal](experiments/goal-m1-m4-001.json). Freeze a
 
 ## R15 — complete runtime research workflow (prospective)
 [Contract](experiments/snowball-r15-complete/contract.json), frozen before acquisition. Independent RFC example references for tabular, binary, addressing and integrity tasks; strongest direct/cached comparator; same catalog and authorized own adapters; independent calibration then actual matched complete comparison with frozen 70% gate. No new source-only or known-candidate result qualifies promotion. R14 failed references preserved; Champion and global axes unchanged. Next acquire exact public reference bytes and freeze judge/task separation.
+
+### R15 A0 reference/task split frozen
+Four calibration and seven evaluation tasks (binary encoding, structured/tabular data, URI resolution, keyed integrity); correlated cases within RFC families explicitly not independent domains. `tasks.json` exposes request, requirements, I/O shape only. `reference-acquisition.json` freezes five official RFC URLs and budget before acquisition. Native reference workflow executes bounded GETs, logs exact sections, hashes and failures. Next independently bind and transcribe explicit vectors, then freeze shared catalog and complete comparator/challenger. No promotion.
