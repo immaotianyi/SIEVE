@@ -1,0 +1,121 @@
+{
+  "id": "R29-A1-BOUNDED-BEHAVIORAL-FALSIFICATION",
+  "status": "FROZEN_NOT_RUN",
+  "parent": "506dd123d47368e86a3d28ad011110264640aeb1",
+  "objective": "Determine whether claim-directed counterexample search adds observable value over systematic representative probing when judging finite-domain behavioral claims about actual SIEVE code. A true source quote or an earlier test pass is not a proof of a universal behavioral claim.",
+  "subject": {
+    "path": "desf-preprod/desf/core.py",
+    "blob": "597ce760b7e7eeba01dbdf7b41ee4c4b7e3a5f23",
+    "function": "promote(before, after, used, meta_limit=1)",
+    "scope": "Historical DESF gate only; not the later Snowball 70% contract. Differences between these contracts are not a historical defect unless they violate its own requirements."
+  },
+  "domain": {
+    "lengths": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "before_after": "All equal-length nonempty boolean vectors of each length; lexicographic False then True",
+    "used": [
+      0,
+      1,
+      2
+    ],
+    "meta_limit": [
+      1,
+      2
+    ],
+    "total_inputs": 2040,
+    "exclude": "Malformed inputs and external behavior; no generalization beyond the finite domain. The actual count is to be verified from enumeration before evaluation.",
+    "features": "n, gains = count(False->True), regressions = count(True->False), before_pass, after_pass, used, meta_limit. These are input features, not target return values."
+  },
+  "claims": [
+    {
+      "id": "C01",
+      "filter": "used < meta_limit",
+      "assert": "result != ACCEPT_FOR_NEXT_RUN or regressions == 0",
+      "description": "No accepted change has a regression."
+    },
+    {
+      "id": "C02",
+      "filter": "used < meta_limit",
+      "assert": "result != ACCEPT_FOR_NEXT_RUN or gains > 0",
+      "description": "No accepted change has zero gains."
+    },
+    {
+      "id": "C03",
+      "filter": "used < meta_limit and regressions == 0 and gains > 0",
+      "assert": "result == ACCEPT_FOR_NEXT_RUN",
+      "description": "Under the old gate, every strict gain without regression is accepted."
+    },
+    {
+      "id": "C04",
+      "filter": "used < meta_limit and gains == 0",
+      "assert": "result == RETAIN",
+      "description": "No gain under the meta budget means retain."
+    },
+    {
+      "id": "C05",
+      "filter": "used >= meta_limit",
+      "assert": "result == STOP_META_BUDGET",
+      "description": "Budget exhaustion always stops."
+    },
+    {
+      "id": "C06",
+      "filter": "used < meta_limit and gains > regressions",
+      "assert": "result == ACCEPT_FOR_NEXT_RUN",
+      "description": "Positive net gain alone suffices (test possible overclaim)."
+    },
+    {
+      "id": "C07",
+      "filter": "used < meta_limit",
+      "assert": "result != ACCEPT_FOR_NEXT_RUN or 10*gains >= 7*n",
+      "description": "Acceptance entails at least 70% strict gains (test cross-contract inference, not old contract requirement)."
+    },
+    {
+      "id": "C08",
+      "filter": "used < meta_limit and 10*gains >= 7*n",
+      "assert": "result == ACCEPT_FOR_NEXT_RUN",
+      "description": "70% strict gains suffice by themselves (test cross-contract inference)."
+    },
+    {
+      "id": "C09",
+      "filter": "used < meta_limit and before_pass == n",
+      "assert": "result == RETAIN",
+      "description": "A fully passing incumbent cannot strictly improve this boolean outcome."
+    },
+    {
+      "id": "C10",
+      "filter": "used < meta_limit and n == 1",
+      "assert": "result == (ACCEPT_FOR_NEXT_RUN if gains == 1 else RETAIN)",
+      "description": "Single-unit decision equivalence."
+    },
+    {
+      "id": "C11",
+      "filter": "used < meta_limit and n == 2 and gains == 1 and regressions == 1",
+      "assert": "result == RETAIN",
+      "description": "Mixed one-gain one-loss tie retains."
+    },
+    {
+      "id": "C12",
+      "filter": "used < meta_limit and n == 1 and gains == 1",
+      "assert": "result == ACCEPT_FOR_NEXT_RUN",
+      "description": "One eligible strict gain accepts."
+    }
+  ],
+  "method": {
+    "B0": "Strong systematic coverage baseline: group eligible input cases by n, gains, regressions, used, meta_limit; within each group preserve original order; choose one member per group by evenly spaced positions over groups if >8, otherwise choose all groups then fill remaining budget by evenly spaced unused raw cases. No output-aware ranking.",
+    "B1": "Same grouping and budget; before observing any outputs, prioritize groups with a fixed risk score = 4*(gains>0 and regressions>0)+3*(0<gains<n)+2*(used==meta_limit-1)+1*(n==4). Ties preserve original group order. Select first member of prioritized groups then fill remaining budget from unused raw cases by the same evenly spaced method. No target outputs or truth labels used in selection.",
+    "budget": "Exactly min(8, eligible count) probe calls per claim per arm, no early termination, no reallocation. 192 maximum target calls across both arms. Same task input domain, same runtime, same evaluator. Full reference replay separate, max 2040 invocations.",
+    "disposition": "REFUTED if any executed input falsifies assertion, SUPPORTED only if every eligible raw input is covered and passes, otherwise UNKNOWN. No equivalence between passing feature groups unless proved. Empty domain INVALID. Any unexpected execution error blocks claim. Arms receive only their probe results; exhaustive reference only after both outputs frozen.",
+    "reference": "Exhaustively execute actual pinned own-code function on all domain inputs once, evaluate each assertion against every eligible output. Separately check every observed return against independent declarative old-contract rule: budget stop first; otherwise accept iff positive gains and zero regressions; else retain. This is mathematical/actual runtime evidence, not external independent human acceptance.",
+    "metrics": "Per-claim true/false in finite domain, paired verdicts, false acceptance (SUPPORTED on false), false refutation, resolved true and false claims, UNKNOWN, exact call counts. Correct REFUTED on false and SUPPORTED on true earn one resolution; UNKNOWN neither correct resolution nor error. At least one net new correct resolution, no losses or false verdicts, and full execution required to qualify the risk heuristic narrowly. Ties or no gain retire optional heuristic in this scope. Preserve all counterexamples; no promotion.",
+    "execution": "Native Python own-code only. GitHub connector retrieves pinned source; if container network unavailable, reconstruct exact source span and independently verify it against pinned Git blob or a separately computed span digest. If exact source binding or execution impossible, record BLOCKED. No third-party execution; no model sessions. Freeze runner before executing. Full reference is held back until both arm outputs are computed and persisted by runner.",
+    "limitations": "Claims and heuristic are same-author, correlated, designed stress cases, not independent holdout, general semantic verification, or full-system competition. Mathematical finite reference has independent reasoning but shared target and local evaluator."
+  },
+  "stop": {
+    "family": "R29 A0 closed; A1 separate behavior modality, one bounded experiment. No retuning on these cases or reopening terminal R17 generalization.",
+    "global": "DESF 0.3.1-preprod retained; M1-M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No scope amendment, original evidence rewrite or default activation."
+  }
+}
