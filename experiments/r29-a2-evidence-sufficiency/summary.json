@@ -1,0 +1,252 @@
+{
+  "id": "R29-A2-RESULT-01",
+  "status": "EXECUTED",
+  "contract_commit": "bb286fcf43118b7c7ea240215dde28db613b89b0",
+  "execution_commit": "20c3da6e28bde40bd21dc70e4e7785e23333f739",
+  "runner_blob": "a7980bc144e950760bb2c052790996f3e5762398",
+  "environment": "Code Mode JavaScript isolate; runner source readback exact and independently Git SHA-1 matched. No native Node replay; no model execution; no third-party code execution.",
+  "reference_trace": [
+    {
+      "role": "gold",
+      "path": "data/processed_data/angles/task_2/dev.jsonl",
+      "expected_sha": "5e6f4d497c9c439d6037bbe8a957faafaa396a6e",
+      "provider_sha": "5e6f4d497c9c439d6037bbe8a957faafaa396a6e",
+      "expected_size": 395780,
+      "actual": {
+        "sha": "5e6f4d497c9c439d6037bbe8a957faafaa396a6e",
+        "size": 395780
+      },
+      "bound": true
+    },
+    {
+      "role": "large",
+      "path": "data/processed_data/predictions/emnlp_2021/task2/T5_large/dev.32K_steps.predictions.tsv",
+      "expected_sha": "dc663d72fc6528b1644e6522d3a1546642eeb284",
+      "provider_sha": "dc663d72fc6528b1644e6522d3a1546642eeb284",
+      "expected_size": 33029,
+      "actual": {
+        "sha": "dc663d72fc6528b1644e6522d3a1546642eeb284",
+        "size": 33029
+      },
+      "bound": true
+    },
+    {
+      "role": "11B",
+      "path": "data/processed_data/predictions/emnlp_2021/task2/T5_11B/dev.32K_steps.predictions.tsv",
+      "expected_sha": "faff46e6f7fa66ad6b6fec746608b23def5f55d7",
+      "provider_sha": "faff46e6f7fa66ad6b6fec746608b23def5f55d7",
+      "expected_size": 35685,
+      "actual": {
+        "sha": "faff46e6f7fa66ad6b6fec746608b23def5f55d7",
+        "size": 35685
+      },
+      "bound": true
+    },
+    {
+      "role": "alignment",
+      "path": "data/processed_data/tsvs/task_2/meta-dev.tsv",
+      "expected_sha": "f5d89227224e43e65b822313509890c743942069",
+      "provider_sha": "f5d89227224e43e65b822313509890c743942069",
+      "expected_size": 4657,
+      "actual": {
+        "sha": "f5d89227224e43e65b822313509890c743942069",
+        "size": 4657
+      },
+      "bound": true
+    }
+  ],
+  "error": null,
+  "reference_attempts": 4,
+  "arms": 1110,
+  "arms_note": "555 candidate/control audits, each yields B0 and B1 verdicts. B1 shares B0 computation; not separate full independent executions.",
+  "total": {
+    "n": 370,
+    "covered": 215,
+    "missing": 154,
+    "reference_unknown": 1,
+    "root_covered": 214,
+    "root_unknown": 1,
+    "B0": {
+      "pass": 369,
+      "hold": 0,
+      "unknown": 1,
+      "false_pass": 154,
+      "false_hold": 0,
+      "correct": 215
+    },
+    "B1": {
+      "pass": 363,
+      "hold": 6,
+      "unknown": 1,
+      "false_pass": 149,
+      "false_hold": 1,
+      "correct": 219
+    },
+    "wins": 5,
+    "losses": 1,
+    "ties": 364
+  },
+  "byModel": {
+    "large": {
+      "n": 185,
+      "covered": 96,
+      "missing": 88,
+      "reference_unknown": 1,
+      "root_covered": 96,
+      "root_unknown": 1,
+      "B0": {
+        "pass": 184,
+        "hold": 0,
+        "unknown": 1,
+        "false_pass": 88,
+        "false_hold": 0,
+        "correct": 96
+      },
+      "B1": {
+        "pass": 180,
+        "hold": 4,
+        "unknown": 1,
+        "false_pass": 84,
+        "false_hold": 0,
+        "correct": 100
+      },
+      "wins": 4,
+      "losses": 0,
+      "ties": 181
+    },
+    "11B": {
+      "n": 185,
+      "covered": 119,
+      "missing": 66,
+      "reference_unknown": 0,
+      "root_covered": 118,
+      "root_unknown": 0,
+      "B0": {
+        "pass": 185,
+        "hold": 0,
+        "unknown": 0,
+        "false_pass": 66,
+        "false_hold": 0,
+        "correct": 119
+      },
+      "B1": {
+        "pass": 183,
+        "hold": 2,
+        "unknown": 0,
+        "false_pass": 65,
+        "false_hold": 1,
+        "correct": 119
+      },
+      "wins": 1,
+      "losses": 1,
+      "ties": 183
+    }
+  },
+  "goldControls": {
+    "n": 185,
+    "covered": 185,
+    "missing": 0,
+    "reference_unknown": 0,
+    "root_covered": 185,
+    "root_unknown": 0,
+    "B0": {
+      "pass": 185,
+      "hold": 0,
+      "unknown": 0,
+      "false_pass": 0,
+      "false_hold": 0,
+      "correct": 185
+    },
+    "B1": {
+      "pass": 185,
+      "hold": 0,
+      "unknown": 0,
+      "false_pass": 0,
+      "false_hold": 0,
+      "correct": 185
+    },
+    "wins": 0,
+    "losses": 0,
+    "ties": 185
+  },
+  "changed": [
+    {
+      "case_id": "Q017",
+      "external_id": "Mercury_7215810",
+      "model": "large",
+      "reference": "MISSING_ANNOTATED_PREMISE",
+      "B0": "PASS_STRUCTURE",
+      "B1": "HOLD",
+      "reason": "DISCONNECTED"
+    },
+    {
+      "case_id": "Q017",
+      "external_id": "Mercury_7215810",
+      "model": "11B",
+      "reference": "MISSING_ANNOTATED_PREMISE",
+      "B0": "PASS_STRUCTURE",
+      "B1": "HOLD",
+      "reason": "DISCONNECTED"
+    },
+    {
+      "case_id": "Q030",
+      "external_id": "Mercury_7086730",
+      "model": "large",
+      "reference": "MISSING_ANNOTATED_PREMISE",
+      "B0": "PASS_STRUCTURE",
+      "B1": "HOLD",
+      "reason": "DISCONNECTED"
+    },
+    {
+      "case_id": "Q083",
+      "external_id": "MCAS_2002_8_9",
+      "model": "large",
+      "reference": "MISSING_ANNOTATED_PREMISE",
+      "B0": "PASS_STRUCTURE",
+      "B1": "HOLD",
+      "reason": "DISCONNECTED"
+    },
+    {
+      "case_id": "Q091",
+      "external_id": "Mercury_7186970",
+      "model": "large",
+      "reference": "MISSING_ANNOTATED_PREMISE",
+      "B0": "PASS_STRUCTURE",
+      "B1": "HOLD",
+      "reason": "DISCONNECTED"
+    },
+    {
+      "case_id": "Q125",
+      "external_id": "MCAS_1999_8_24",
+      "model": "11B",
+      "reference": "ANNOTATED_SET_COVERED",
+      "B0": "PASS_STRUCTURE",
+      "B1": "HOLD",
+      "reason": "DISCONNECTED"
+    }
+  ],
+  "clusters": {
+    "claims": 185,
+    "missing_annotated_premise_at_least_one_model": 97,
+    "false_pass_B0": 97,
+    "false_pass_B1": 96,
+    "changed": 5
+  },
+  "qualifies": false,
+  "decision": "REJECT_AS_STANDALONE_EVIDENCE_SUFFICIENCY_PROXY",
+  "limits": [
+    "Historical annotated science proof leaves, not complete semantic ground truth; alternative valid proof may miss annotated leaves.",
+    "Same-author structural gate, shared parser, not external independent acceptance of SIEVE.",
+    "No live research/LLM calls; only published historical predictions.",
+    "Code Mode run, native replay not yet performed; no wall clock or token cost inferred."
+  ],
+  "global": {
+    "champion": "DESF 0.3.1-preprod",
+    "M1": "PARTIAL",
+    "M2": "PARTIAL",
+    "M3": "PARTIAL",
+    "M4": "PARTIAL",
+    "M5": "NOT_GIVEN",
+    "absolute": "NOT_DEMONSTRATED"
+  }
+}
