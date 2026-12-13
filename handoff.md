@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R31-U1 candidate frozen, NOT RUN
+[Candidate](experiments/r31-u1-temporal/run.cjs) derived directly from the exact U0 blob. Final lifecycle state checks, 28 frozen candidate controls (adapted old fixtures with explicit state timestamps; missing timeline now HOLD). [Native replay workflow](.github/workflows/sieve-r31-u1-native.yml) is read-only, own-code only, push-path limited, 7-minute job cap; native status pending actual check. Container GitHub DNS failed, so this workflow provides an alternate native test path, not an assumed PASS. Next execute both frozen control suites in JS and check actual CI; run original-task recurrence and independent PR-first reference slots only after local controls pass.
+
 ## Current continuation — R31-U1 temporal applicability frozen, NOT RUN
 [Contract](experiments/r31-u1-temporal/contract.json). S2 actual close/reopen/close sequence retained; final timestamp differs by one second. Candidate inherits complete U0, changes final lifecycle selection only; preserve evidence gates, controlled adversarial cases, S1/S2 recurrence and six fixed PR-first independent reference slots. No assumption S2 has a closing PR. Full scoped paired comparison only if all six reference slots bind, then baseline-first headroom guard at unchanged 70% outcome-only threshold. No R17 amendment, default or global promotion. Next freeze candidate and tests, execute controls, recurrence and independent reference feasibility.
 
@@ -359,4 +362,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R31-U1 temporal applicability frozen, NOT RUN
 [Contract](experiments/r31-u1-temporal/contract.json). S2 actual close/reopen/close sequence retained; final timestamp differs by one second. Candidate inherits complete U0, changes final lifecycle selection only; preserve evidence gates, controlled adversarial cases, S1/S2 recurrence and six fixed PR-first independent reference slots. No assumption S2 has a closing PR. Full scoped paired comparison only if all six reference slots bind, then baseline-first headroom guard at unchanged 70% outcome-only threshold. No R17 amendment, default or global promotion. Next freeze candidate and tests, execute controls, recurrence and independent reference feasibility.
+
+
+## Current continuation — R31-U1 candidate frozen, NOT RUN
+[Candidate](experiments/r31-u1-temporal/run.cjs) derived directly from the exact U0 blob. Final lifecycle state checks, 28 frozen candidate controls (adapted old fixtures with explicit state timestamps; missing timeline now HOLD). [Native replay workflow](.github/workflows/sieve-r31-u1-native.yml) is read-only, own-code only, push-path limited, 7-minute job cap; native status pending actual check. Container GitHub DNS failed, so this workflow provides an alternate native test path, not an assumed PASS. Next execute both frozen control suites in JS and check actual CI; run original-task recurrence and independent PR-first reference slots only after local controls pass.
 

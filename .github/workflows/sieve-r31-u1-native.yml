@@ -1,0 +1,38 @@
+name: SIEVE R31 U1 native controls and inherited replay
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/sieve-r31-u1-native.yml'
+permissions:
+  contents: read
+jobs:
+  controls:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - name: Replay pinned own-code controls and historical gates
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init replay
+          cd replay
+          git fetch --depth=1 https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded.git "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          node --version
+          python3 --version
+          test "$(git hash-object experiments/r31-unified-workflow/run.cjs)" = "095ab54a72313006924517600fdb094f6d1378a7"
+          node experiments/r31-unified-workflow/run.cjs --selftest
+          node experiments/r31-u1-temporal/run.cjs --selftest
+          cd desf-preprod
+          python3 -B -m desf verify --run results/run1
+          python3 -B -m unittest discover -s tests -v
+          python3 -B -m desf run --out "$RUNNER_TEMP/desf-r31-replay"
+          python3 -B -m desf verify --run "$RUNNER_TEMP/desf-r31-replay"
+          cd ../experiments/snowball-r01
+          python3 -B generate.py
+          sha256sum -c frozen.sha256
+          PYTHONPATH=../../desf-preprod python3 -B -m unittest -v test_protocol
+          cd ../..
+          PYTHONPATH=desf-preprod:. python3 -B -m unittest discover -s sieve_live/tests -v
