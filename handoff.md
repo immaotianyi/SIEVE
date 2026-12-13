@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## R34 objective-evaluator preflight frozen, NOT RUN
+[Contract](experiments/r34-independent-acceptance-preflight/objective-evaluator-contract.json): prospectively audit three exact pinned external Inspect Evals AssistantBench files for a deterministic outcome acceptance route. No new task sampling, no third-party execution or semantic judge, no promotion. Prior R34 F0 remains blocked; all global axes and Champion unchanged. Next read exactly three frozen blobs and record actual findings.
+
 ## Current continuation — R34 independent acceptance preflight BLOCKED
 [Actual source and runtime preflight](experiments/r34-independent-acceptance-preflight/preflight.json): pinned RepoProbe scorer/evaluator/prompt/client inspected. External model rubric review is not pinned-source proof; result-schema defaults, skipped failures, cache/independence, possible credential command logging and unproven total budgets require explicit SIEVE gates. Local Python/Node available, Docker absent; no credentials inspected, no upstream execution or live judge. R33-F1 CLOSED; no further same-row tuning. Next qualify a complete common task workflow with independent objective acceptance or authorized independent judge and two separately observable acquisition channels; do not repeat dataset sampling without a feasible evaluator. Global Champion and M1–M4 PARTIAL unchanged, M5 NOT_GIVEN, R17 unsigned.
 

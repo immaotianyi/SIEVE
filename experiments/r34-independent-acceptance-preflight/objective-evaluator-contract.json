@@ -1,0 +1,51 @@
+{
+  "id": "R34-OBJECTIVE-EVALUATOR-PREFLIGHT",
+  "based_on": "44eb4d3096974af5b3f366391a4b088d8e57d8fc",
+  "goal": "GOAL-M1-M4-001",
+  "status": "FROZEN_NOT_RUN",
+  "hypothesis": "An externally authored deterministic outcome scorer may remove the requirement for a live semantic judge for closed-form real web questions; it cannot alone prove evidence provenance, general research scope, or complete-version superiority.",
+  "new_evidence": "AssistantBench authors describe 214 real-world tasks and hidden test answers; independent Inspect Evals documentation describes a deterministic scorer with a 33-item public validation split. Discovery only, no task rows inspected.",
+  "discovery_sources": [
+    "https://assistantbench.github.io/",
+    "https://ukgovernmentbeis.github.io/inspect_evals/evals/assistant_bench/index.html",
+    "https://github.com/oriyor/assistantbench"
+  ],
+  "source_repo": "UKGovernmentBEIS/inspect_evals",
+  "source_commit": "463b5bd38e1b2c537a9ba771770912e248cc5882",
+  "fixed_files": [
+    {
+      "path": "src/inspect_evals/assistant_bench/scoring.py",
+      "blob": "9a8902c324e28e771b95f373c6ac1c5724ebbbce"
+    },
+    {
+      "path": "src/inspect_evals/assistant_bench/dataset.py",
+      "blob": "506386ad4bad22dbfda9072b9af60affc1c48192"
+    },
+    {
+      "path": "src/inspect_evals/assistant_bench/assistant_bench.py",
+      "blob": "7e29391352648c11fad9edbf0565effe152458ae"
+    }
+  ],
+  "budget": {
+    "pinned_file_reads": 3,
+    "discovery_logical_calls": {
+      "web_search_queries": 2,
+      "web_open": 1,
+      "web_click": 1,
+      "github_commit": 1,
+      "github_directory": 1
+    },
+    "dataset_row_reads": 0,
+    "live_model_calls": 0,
+    "third_party_execution": 0,
+    "purchases": 0,
+    "retries": 0
+  },
+  "gates": [
+    "Read each exact fixed blob once; mismatch or missing file stops preflight, no substitution.",
+    "Trace actual scorer and data mapping, whether a separate model is required, whether malformed, missing and partial answers can score, whether snapshot/time and source evidence are validated, whether all frozen denominators are represented.",
+    "Qualification is limited to prospective closed-form outcome score feasibility if code establishes deterministic evaluation; no task correctness, model comparison, general scope, channel credit, or promotion from static review.",
+    "No sampling, external execution, judge calls or competitor run until a separate contract establishes label isolation, frozen references, evidence validation, two runnable separately observable channels, shared complete workflow and matched finite total costs.",
+    "Preserve R34 F0 and all previous failures; no R17 amendment, M5, gate change, or repeated dataset sampling."
+  ]
+}
