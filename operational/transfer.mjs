@@ -85,5 +85,5 @@ async function cli(){
  await write(".trial.json",out);
  console.log("SIEVE_TRANSFER_RESULT "+JSON.stringify(out));
 }
-if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)await cli();
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)throw Error("Legacy direct CLI retired on main. Use operational/infra-cli.mjs with an initialized guarded ledger.");
 export {loadExperience,newTask,declaration,prepareTransfer,runTransfer,ENGINE};

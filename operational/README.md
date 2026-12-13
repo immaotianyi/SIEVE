@@ -1,3 +1,22 @@
+# Operational infrastructure — guarded local pilot (not business-ready)
+
+The supported operator command on current main is `operational/infra-cli.mjs`. The historical commands below are preserved for fixed-commit reproduction only; direct operational CLI paths are disabled on main. The original R12 standalone library/CLI remains its historical scoped baseline and is not covered by this journal. Do not use it to bypass the guarded pilot.
+
+Use Node 20+ on a trusted local POSIX filesystem, from a clean repository root. Use a private ledger outside the repo. `init` creates a new directory only; it does not repair an existing one. Retain each returned head independently before any mutation; `verify` without a head reports a snapshot, not authenticity or rollback protection. Example (substitute returned head, never blindly retry):
+
+```sh
+node operational/infra-cli.mjs init /tmp/sieve-guarded-local
+node operational/infra-cli.mjs verify /tmp/sieve-guarded-local
+# Later, explicitly authorized scoped pilot only:
+# node operational/infra-cli.mjs run /tmp/sieve-guarded-local EXPECTED_HEAD default TASK_JSON UNIQUE_RUN_ID
+# node operational/infra-cli.mjs configure /tmp/sieve-guarded-local EXPECTED_HEAD TRANSFER_OPT_IN
+# node operational/infra-cli.mjs configure /tmp/sieve-guarded-local EXPECTED_HEAD BASELINE_ONLY
+```
+
+Each event has an exclusive published filename, SHA-256 link and fsync; request reservation is persisted before dispatch. Actual transport results and feedback are bound to the run. Critical failure blocks all subsequent acquisitions in the ledger. A stale same-host dead writer can be quarantined via `quarantine LEDGER EXPECTED_HEAD` (no lock removal or resume; charged reservations retained). Incomplete temp files, malformed locks, permission problems, or unverifiable process identity require manual forensic review; never delete the lock and retry. This is local crash containment, not proven hardware/power-loss durability or distributed locking. Same-UID malicious writers can rewrite state; head pinning external to the ledger is required to detect full rollback. No authenticated experience approval or global adoption; enabling transfer only permits a version-bound acquisition hint. Rollback disables future transfer, not prior actions. Keep records private. Business selection remains blocked pending explicit readiness decision.
+
+## Historical operational pilot documentation
+
 # SIEVE operational feedback pilot (not a release)
 
 The real-use loop is separate from the full-version Snowball promotion gate. Keep the current Champion and all M1–M4 gates. This first adapter wraps the active scoped R12 default, not arbitrary research. No upstream code execution or new dependencies.

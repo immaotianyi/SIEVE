@@ -1,0 +1,46 @@
+{
+  "id": "OPS-INFRA-004-DURABLE-GUARDED-PILOT",
+  "based_on": "7b7b1666956f54940b8b4c83ffe9dfcd8fdfc18f",
+  "status": "FROZEN_NOT_RUN",
+  "user_goal": "Harden infrastructure before any real business selection task. No claims of defect-free software or global release readiness.",
+  "observed_code_risks": [
+    {
+      "risk": "Feedback identity not fully re-derived on reading",
+      "source": "operational/feedback.mjs: queue",
+      "falsification": "Mutate observed.id, retain diagnosis; legacy queue may accept."
+    },
+    {
+      "risk": "Critical event may not halt unrelated target",
+      "source": "operational/feedback.mjs: prepare",
+      "falsification": "Pass critical feedback on one task; next unrelated task may be allowed."
+    },
+    {
+      "risk": "Single writer convention, intent file presence only; interruption and no durable per-call reservation",
+      "source": "operational/cli.mjs and operational/transfer.mjs",
+      "falsification": "Native competing processes and SIGKILL with durable reservation; verify safe block and permanent quarantine."
+    }
+  ],
+  "hypothesis": "One explicit local journaled operator path can detect corruption, durably reserve each bounded acquisition before dispatch, bind feedback to task and exact trace, stop on integrity faults and roll back a trial locator without changing active R12.",
+  "scope": "Single local private POSIX directory, trusted same-UID process, existing R12 fixed official runtime scope and one exact symbol, no arbitrary research; optional transfer trial only.",
+  "criteria": [
+    "Native inherited 21 controls and all new infrastructure controls run on exact commit; retain any failures.",
+    "Reproduce two old code counterexamples; native local loopback request proves reservation exists before HTTP handler receives request.",
+    "Real child process contention and SIGKILL: no competitor dispatch; reserved but interrupted attempt remains charged, no feedback fabricated; explicit expected-head quarantine only, no automatic resume.",
+    "Stale head, duplicate run, bad scope, modified/rehashed feedback, missing file, symlink, weak permissions and partial event fail closed.",
+    "Transfer is off by default, explicitly enabled only with pinned prior artifacts, rollback disables it; no global approval, no promotion or default changes.",
+    "Critical source integrity failure blocks unrelated targets in same ledger. New entry requires exact current head, one symbol, immutable actual engine; separate logical denials from real reservations."
+  ],
+  "budget": {
+    "external_task_acquisitions": 0,
+    "third_party_execution": 0,
+    "paid_calls": 0,
+    "ci_attempts": 1,
+    "loopback_fixture": "one local HTTP request; other transports injected offline"
+  },
+  "stop": "If native tests fail, archive failure and diagnose distinct defects; do not rerun identical workflow. Passing controls qualify only defined infrastructure boundaries. Do not connect business tasks until a later explicit scoped readiness decision.",
+  "known_limits": [
+    "No absolute proof of no defects. No authenticated approval, independent evaluation, malicious same-user or OS compromise resistance, external anchor unless operator retains expected head, distributed locking, power-loss proof, disk full or hardware fault coverage, or cross-host recovery.",
+    "No live external research in this batch. Loopback and injected transport are infrastructure controls only.",
+    "Single local ledger mandatory; old direct runtime/library APIs are historical and not covered. Quarantine is safe stop not automatic recovery. No auto-admitted memory."
+  ]
+}

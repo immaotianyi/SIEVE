@@ -34,5 +34,5 @@ async function nativePinnedLocatorTransport(kind,args){
  while(true){const x=await reader.read();if(x.done)break;size+=x.value.length;if(size>400000){await reader.cancel();throw Error("response size limit")}parts.push(Buffer.from(x.value))}
  const bytes=Buffer.concat(parts);return {sha:gitBlob(new Uint8Array(bytes)),content:bytes.toString("base64")};
 }
-if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){if(process.argv.length!==6||process.argv[2]!=="--record"||process.argv[4]!=="--task")throw Error("usage: node operational/locator-challenger.mjs --record result.json --task task.json");const r=JSON.parse(await readFile(process.argv[3],"utf8")),t=JSON.parse(await readFile(process.argv[5],"utf8"));console.log(JSON.stringify(await runLocatorChallenge(r,t),null,2));}
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)throw Error("Historical original-case CLI retired on main; do not repeat closed trial.");
 export {makeProposal,runLocatorChallenge};
