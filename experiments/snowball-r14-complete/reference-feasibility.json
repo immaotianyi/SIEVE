@@ -1,0 +1,223 @@
+{
+  "id": "R14-A0-REFERENCE-FEASIBILITY-01",
+  "contract_commit": "cfba879374f47b411689dae12887c2871fadd50a",
+  "decision": "PARTIAL_FEASIBILITY_NOT_COMPETITION",
+  "reference_calls": {
+    "limit": 14,
+    "actual": 11,
+    "csv": 2,
+    "toml": 5,
+    "schema": 3,
+    "unicode": 1
+  },
+  "C01": {
+    "status": "UNKNOWN",
+    "repo": "maxogden/csv-spectrum",
+    "reason": "metadata/commit lookup completed but local processing could not find c.commit.tree; response not retained; no tree lookup and no confirmed redirect or HTTP status"
+  },
+  "TOML": {
+    "status": "PINNED_TREE_NOT_BYTES_VERIFIED",
+    "repo": "toml-lang/toml-test",
+    "commit": "96fd088448ec0f4d9f061c730ed7854399c46faf",
+    "tree": "7e965e9e8c1e80b64b821e8d3e7aaac4cf0d99c2",
+    "manifest": {
+      "path": "tests/files-toml-1.0.0",
+      "sha": "b12adf41ed902c31dea790819bf7e54d352bc034",
+      "size": 30797,
+      "valid_toml": 208,
+      "invalid_toml": 509,
+      "noncomment_lines": 925
+    },
+    "selection": "first 8 sorted paths per valid/invalid manifest class",
+    "valid": [
+      {
+        "input": {
+          "path": "tests/valid/array/array-subtables.toml",
+          "sha": "7075307841176177e69db71f34ffd3d1e5a5659d",
+          "size": 55
+        },
+        "expected": {
+          "path": "tests/valid/array/array-subtables.json",
+          "sha": "3e034d0a71be7012e649ff69bc6f984ddb5a2eee",
+          "size": 254
+        }
+      },
+      {
+        "input": {
+          "path": "tests/valid/array/array.toml",
+          "sha": "6ba440275528c46ff7cda508fd3c6d104646ed5f",
+          "size": 202
+        },
+        "expected": {
+          "path": "tests/valid/array/array.json",
+          "sha": "382c03fb30d1d3179c2c616269bc07d8137affba",
+          "size": 822
+        }
+      },
+      {
+        "input": {
+          "path": "tests/valid/array/bool.toml",
+          "sha": "d2010c5870335b867fd042e43e36c37cc58003eb",
+          "size": 18
+        },
+        "expected": {
+          "path": "tests/valid/array/bool.json",
+          "sha": "3d156c9de3e2ce07fbf9a0f5c462d0bcacc24cb0",
+          "size": 107
+        }
+      },
+      {
+        "input": {
+          "path": "tests/valid/array/empty.toml",
+          "sha": "fa58dc63d48803656e188ede9452726f79e6f5c2",
+          "size": 21
+        },
+        "expected": {
+          "path": "tests/valid/array/empty.json",
+          "sha": "1d03d0be133e0460d24cbde920a3f6b8cdd52bbd",
+          "size": 30
+        }
+      },
+      {
+        "input": {
+          "path": "tests/valid/array/hetergeneous.toml",
+          "sha": "a246fcf1deb371f8f4452eea08503b23a987fb25",
+          "size": 41
+        },
+        "expected": {
+          "path": "tests/valid/array/hetergeneous.json",
+          "sha": "b7327822fb2abf4c6c020a819689f2c85c9f0f6f",
+          "size": 364
+        }
+      },
+      {
+        "input": {
+          "path": "tests/valid/array/mixed-int-array.toml",
+          "sha": "051ec73136b2b6c2f933a5a380253aa42bb0b848",
+          "size": 53
+        },
+        "expected": {
+          "path": "tests/valid/array/mixed-int-array.json",
+          "sha": "f8d36c33a1ac34e19c835f67b367755212fd0d9c",
+          "size": 144
+        }
+      },
+      {
+        "input": {
+          "path": "tests/valid/array/mixed-int-float.toml",
+          "sha": "a5aa9b7a03375a0d7971260daa1aee51b518951f",
+          "size": 27
+        },
+        "expected": {
+          "path": "tests/valid/array/mixed-int-float.json",
+          "sha": "98f355542529bf37580c0625484e1928b75bb08e",
+          "size": 120
+        }
+      },
+      {
+        "input": {
+          "path": "tests/valid/array/mixed-int-string.toml",
+          "sha": "f3483080532f395b58b60fb58a3c80ef564d1a91",
+          "size": 30
+        },
+        "expected": {
+          "path": "tests/valid/array/mixed-int-string.json",
+          "sha": "2b35093ef5573086319251b92c614c1df938c265",
+          "size": 122
+        }
+      }
+    ],
+    "invalid": [
+      {
+        "path": "tests/invalid/array/double-comma-01.toml",
+        "sha": "581710a512be15ed8f7eb77dae2f49b9f94a82d6",
+        "size": 25
+      },
+      {
+        "path": "tests/invalid/array/double-comma-02.toml",
+        "sha": "2fccf269cd88cd7422108034ab024fd252128532",
+        "size": 26
+      },
+      {
+        "path": "tests/invalid/array/extend-defined-aot.toml",
+        "sha": "1c3c34b8571fa58ca31d741440b9921b7c7c8eb6",
+        "size": 29
+      },
+      {
+        "path": "tests/invalid/array/extending-table.toml",
+        "sha": "a6b7ce4b05b77609e7c4fb1ceca8b9d176a4284c",
+        "size": 122
+      },
+      {
+        "path": "tests/invalid/array/missing-separator-01.toml",
+        "sha": "9431d907995706cecb64f74e5a94bea8156d5a41",
+        "size": 20
+      },
+      {
+        "path": "tests/invalid/array/missing-separator-02.toml",
+        "sha": "ab3791afa638ab52feedbfaeb7f621b014b6cf35",
+        "size": 18
+      },
+      {
+        "path": "tests/invalid/array/no-close-01.toml",
+        "sha": "151607371298457f1d6c06758b9259da9e4f7c43",
+        "size": 24
+      },
+      {
+        "path": "tests/invalid/array/no-close-02.toml",
+        "sha": "d971094ceacc923f72b16bece69ffc89c6e1f81a",
+        "size": 18
+      }
+    ]
+  },
+  "schema": {
+    "status": "BYTES_HASH_MATCHED",
+    "repo": "json-schema-org/JSON-Schema-Test-Suite",
+    "commit": "0650027c1a2ecf16f52676564ceaa290fdb25b26",
+    "files": [
+      {
+        "id": "S01",
+        "path": "tests/draft2020-12/minLength.json",
+        "sha": "5076c5a928f71ac0bab733130c1edc49a39561ac",
+        "size": 1473,
+        "groups": 2,
+        "cases": 7,
+        "valid": 4,
+        "invalid": 3,
+        "computed_sha": "5076c5a928f71ac0bab733130c1edc49a39561ac"
+      },
+      {
+        "id": "S02",
+        "path": "tests/draft2020-12/maxLength.json",
+        "sha": "7462726d7608de83cd3d9b3533a17cd756d0be65",
+        "size": 1483,
+        "groups": 2,
+        "cases": 7,
+        "valid": 5,
+        "invalid": 2,
+        "computed_sha": "7462726d7608de83cd3d9b3533a17cd756d0be65"
+      },
+      {
+        "id": "S03",
+        "path": "tests/draft2020-12/uniqueItems.json",
+        "sha": "4ea3bf985153a90a287e88e0239f328b5879418b",
+        "size": 14490,
+        "groups": 6,
+        "cases": 69,
+        "valid": 50,
+        "invalid": 19,
+        "computed_sha": "4ea3bf985153a90a287e88e0239f328b5879418b"
+      }
+    ],
+    "scope": "S03 has six groups, including prefixItems boolean and items:false; all 69 cases must be retained."
+  },
+  "U01": {
+    "status": "UNKNOWN",
+    "repo": "unicode-org/icu",
+    "ref": "release-78-1",
+    "http": 422,
+    "error": "No commit found for SHA: release-78-1",
+    "reason": "frozen ref unresolved, no file fetched"
+  },
+  "limitations": "No selector run, behavior not yet tested, no promotion, no channel credit; unresolved C01/U01 remain in denominator. TOML sample covers sorted array fixtures, not whole specification."
+}
