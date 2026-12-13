@@ -1,0 +1,65 @@
+{
+  "id": "R15-A0-COMPLETE-RESEARCH-CONTRACT",
+  "parent": "c0249c271dcf0f512a841f351531224f5e18acd3",
+  "scope": "Prospective research for reusable data-format, addressing, text/binary transformation and integrity capabilities in an authorized installed Python runtime; open research of public evidence, no candidate repository/API answer in task prompts. This tests a declared runtime-oriented slice of the general research goal, not arbitrary upstream package or paper research. Retain DESF and R12 scope; R13/R14 development not automatically adopted.",
+  "hypothesis": "When candidate choice is ambiguous, retrieval surface and claim-aware evaluation should be governed by independently measured yield, not a fixed provider or lexical confidence. A direct/cached/local catalog route is a strong alternative, not artificially disabled.",
+  "alternatives": [
+    "Strong complete comparator: locally available authorized adapter catalog, direct exact source if justified, then bounded alternative discovery and recovery; no forced redundant search, same source/behavior requirements.",
+    "Challenger: use same catalog, source checks, adapters, budget and judge; allocate discovery by independently graded calibration yield per actual attempt, reserve alternative probes and recover. Test the marginal value, not a fabricated weak baseline.",
+    "If selection already succeeds at minimal cost or calibration provides no informative distinction, report no defensible improvement; do not force promotion."
+  ],
+  "reference_design": {
+    "primary": "Official independently authored standards with explicit data/expected-output examples, not CPython tests; freeze their bytes and manually transcribed reference locations before selector execution, compare exact examples and record ambiguity. Use GitHub-pinned externally authored machine-readable CSV data if feasible; if not, a separate new RFC4180 tabular request using explicit normative examples plus independently specified expected cells, explicitly identify author transcription.",
+    "sources": [
+      {
+        "id": "REF-CSV",
+        "url": "https://www.rfc-editor.org/rfc/rfc4180.txt",
+        "purpose": "Normative CSV examples (embedded commas, line breaks, quotes), exact field/record interpretation; judge-only explicit example transcription. Not entire RFC conformance."
+      },
+      {
+        "id": "REF-BINARY",
+        "url": "https://www.rfc-editor.org/rfc/rfc4648.txt",
+        "purpose": "Section 10 exact Base64/Base32/Base16 test vectors; separate calibration and evaluation operations."
+      },
+      {
+        "id": "REF-URI",
+        "url": "https://www.rfc-editor.org/rfc/rfc3986.txt",
+        "purpose": "Section 5.4 relative reference resolution normal and abnormal examples; all explicit examples, note scheme-specific limits."
+      },
+      {
+        "id": "REF-HMAC",
+        "url": "https://www.rfc-editor.org/rfc/rfc4231.txt",
+        "purpose": "Published HMAC-SHA-256 and SHA-512 cases; full or explicitly truncated outputs as specified, no fabricated lengths."
+      },
+      {
+        "id": "REF-JSON",
+        "url": "https://www.rfc-editor.org/rfc/rfc8259.txt",
+        "purpose": "Explicit JSON grammar/example strings and objects; use exact examples only, do not claim full validation."
+      }
+    ],
+    "reference_transport": "Public RFC Editor HTTPS GET, content SHA256, size, exact lines; immutable content snapshot hash frozen before execution. Native CI if connector cannot obtain bytes; fetch once each, cap 5, 500k per response, no retry. No third-party code execution. If blocked, preserve failure; no opportunistic corpus substitution."
+  },
+  "task_design": {
+    "calibration": "at least 3 predeclared distinct tasks, separate from final tasks; choose exact operations and holdout before any discovery/behavior. Do not count calibration as evaluation.",
+    "evaluation": "at least 7 prospective complete task units across >=3 domains; independent expected examples, no oracle in selector. Catalog visible to both, input request/atomic requirements only. Equal allowed attempts and common independent evaluator. Same inputs, no cross-arm cache; within-arm cache enabled equally.",
+    "critical": "No missing/invalid pair, no critical regression, mandatory provenance and authorization, independent outcome PASS/FAIL/UNKNOWN. Strict win: outcome improvement without regressions OR equal PASS with >=1 fewer external requests and >=20% relative reduction; preregistered actual attempts incl failures, total meaningful gain >=20% reduction for cost-only claims, >=70% strict wins all frozen pairs incl ties. This is a proposed scoped complete workflow gate, not global promotion from narrow tests."
+  },
+  "limits": {
+    "reference_calls": 5,
+    "reference_bytes_each": 500000,
+    "source_preflight_connector_calls": 6,
+    "upstream_code_execution": false,
+    "dependency_install": false,
+    "secret_access": false,
+    "production_changes": false,
+    "judge_isolation": "Own adapters only; selector subprocess receives only public task and shared catalog, no fixture paths, expected labels or judge outputs except separately frozen calibration ledger. Public network only."
+  },
+  "phase_order": [
+    "reference byte acquisition and independent transcription",
+    "freeze exact task split, catalog, pins, execution budgets and complete implementations",
+    "calibration live acquisition and independent adjudication, freeze contextual ledger",
+    "prospective matched complete comparison and independent grade; preserve invalid pairs",
+    "if accepted, repeat original and fresh recurrence; only then consider scoped default"
+  ],
+  "stop": "Bounded stages; if reference inaccessible or no fair complete match, record precise blocker. No threshold relaxation, no status change from preparation. Original M0 regression and M5 NOT_GIVEN preserved."
+}
