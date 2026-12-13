@@ -1,0 +1,19 @@
+{
+  "id": "R16-REFERENCE-EXECUTION-01",
+  "parent": "5196ff58e228034f3fcd573b045982a1f9f3ba38",
+  "contract": "R16-A0-OPEN-ARTIFACT-RESEARCH",
+  "attempts": 8,
+  "redirects": "no redirects; record unresolved HTTP",
+  "retries": 0,
+  "max_bytes": 3500000,
+  "request_timeout_seconds": 25,
+  "source_parser": "reference_acquire.py",
+  "details": [
+    "CSV exact named headers, numeric singleton registered entries only, ranges/reserved/unassigned excluded and counted.",
+    "SPDX parity on sorted full valid IDs before nondeprecated/OSI filtering; exceptions current only.",
+    "UN parity on alpha2-sorted unique exact country tuples before selecting task field; conflict invalidates task.",
+    "LOC bibliographic column 0 and alpha2 column 2.",
+    "All samples lexicographic normalized key, integer floor i*(n-1)//11, includes endpoints; three synthetic absent membership controls checked against full parsed official keys.",
+    "Source hash/length, eligible counts, extraction fields and raw source sample records logged; full mutable upstream page bytes not copied into repository; cannot promise same bytes if upstream changes. No candidate discovery before labels frozen."
+  ]
+}

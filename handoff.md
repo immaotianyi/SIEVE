@@ -117,3 +117,6 @@ Exact RFC4231 bytes recovered (run 49049891158); 7 HMAC cases per algorithm, all
 
 ## R16 — genuinely open published data artifact research
 [Contract](experiments/snowball-r16-open-artifacts/contract.json) frozen: three calibration and seven final tasks across network/license/code registries, eight independent official source snapshots, deterministic sampling, no preselected npm/repo names. Actual bounded publication bytes and inert data lookup, not source lexical ranking or upstream execution. Strong direct npm/cache comparator and contextual credit challenger; same hard gates. Next acquire official references, freeze exact labels and implement common selector/judge. R15 negative result and global partial axes retained.
+
+### R16 official reference acquisition frozen
+`reference-execution.json` and `reference_acquire.py` fix exact field extraction, parity separation, deterministic 12-row sample, negative membership controls, no redirects/retries, explicit ambiguity rejection. Eight actual official public GET attempts in CI; source bytes hashed and exact source rows logged, not full mutable upstream HTML copied. No candidate discovery yet. Next archive all raw source/task rows; preserve unknowns. Global axes remain partial.

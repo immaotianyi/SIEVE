@@ -1,0 +1,23 @@
+name: R16 independent official reference acquisition
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'experiments/snowball-r16-open-artifacts/reference-execution.json'
+permissions:
+  contents: read
+jobs:
+  reference:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Fetch exact own code and eight bounded official data sources
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init pilot
+          cd pilot
+          git fetch --depth=1 https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded.git "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python3 -B experiments/snowball-r16-open-artifacts/reference_acquire.py
