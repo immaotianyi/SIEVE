@@ -1,0 +1,33 @@
+{
+  "id": "R14-A3-NATIVE-CORRECTIVE-FEASIBILITY-01",
+  "parent": "4515b98ca040fa6b2f98f110af64c5a66deed475",
+  "mode": "separate corrective known-candidate behavior feasibility; preserve A2; not competition",
+  "cases": {
+    "C01": 3,
+    "T01": 8,
+    "T02": 8,
+    "U01": 20034
+  },
+  "budget": {
+    "raw_external_attempts": 35,
+    "per_file_bytes": 3000000,
+    "retry": 0
+  },
+  "attributes": {
+    "path": ".gitattributes",
+    "sha": "4772f3d10d241f09e3134d5d7738619aa3d44644",
+    "size": 24
+  },
+  "csvReadme": {
+    "path": "readme.md",
+    "sha": "98af14edbbdd56a7863ade6342788faf6064572d",
+    "size": 1824
+  },
+  "tomlReadme": {
+    "path": "README.md",
+    "sha": "52b06b6565cff2c310cd08ba0553273d3f72ea0f"
+  },
+  "controls": "five temporal comparisons including wrong value and wrong type/timezone",
+  "csv": "raw input bound before documented CRLF derivation; location discrepancy retained, no value repair",
+  "rules": "all rows retained; original A2 statuses unchanged; no promotion"
+}

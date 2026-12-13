@@ -87,3 +87,6 @@ Read the R12 final records and [goal](experiments/goal-m1-m4-001.json). Freeze a
 
 ### R14 A3 source diagnosis
 - 8/8 connector calls. TOML expected `Z` vs Python `+00:00`; upstream README RFC3339/semantic equivalence supports typed temporal comparison, no type coercion. CSV pinned `.gitattributes` declares `csvs/*_crlf.csv eol=crlf`, supporting explicit checkout derivation; location_coordinates expected object and differing field value remain unresolved. README case-sensitive lookup recovered through pinned tree. Native corrective run separately frozen, preserve all A2 failures.
+
+### R14 A3 corrective native execution frozen
+- 35 raw GET cap, 3MB new file cap; 3 CSV rows, all 16 TOML and all 20,034 Unicode records. Document-bound CRLF materialization with derived digest, timezone-aware typed comparison plus five controls, retain original A2 and unresolved location case. Workflow `r14-a3-native.yml` triggered, no promotion. Next reconcile native traces.
