@@ -1,0 +1,40 @@
+{
+  "id": "R14-A2-NATIVE-BEHAVIOR-FEASIBILITY-01",
+  "parent": "068368a049c158f5a3080a4f86c97d2b516d8e92",
+  "reference_files": [
+    "reference-feasibility.json",
+    "reference-recovery.json"
+  ],
+  "mode": "known-candidate independent behavior feasibility, NOT open selector competition or channel credit",
+  "adapters": {
+    "C01": "Python stdlib csv.DictReader, newline='', strict=True, exact Unicode string comparison",
+    "T01": "Python stdlib tomllib.loads; recursively compare typed JSON values; no coercion of string/bool/int/float except documented reference typed leaf decoding",
+    "T02": "Python stdlib tomllib.loads; require TOMLDecodeError",
+    "S01_S02_S03": "Node self-authored narrow evaluator of minLength/maxLength/uniqueItems/prefixItems boolean/items:false; reject unknown schema keys and retain UNKNOWN",
+    "U01": "Node String.normalize, 20 equalities per record; require Unicode17.0"
+  },
+  "cases": {
+    "C01": 12,
+    "T01": 8,
+    "T02": 8,
+    "S01": 7,
+    "S02": 7,
+    "S03": 69,
+    "U01": 20034
+  },
+  "budget": {
+    "raw_external_attempts": 53,
+    "retry": 0,
+    "per_file_bytes": 2000000,
+    "timeout_seconds": 15,
+    "workflow_timeout_minutes": 15
+  },
+  "rules": [
+    "Git blob SHA1 and size where specified checked on every file before use; manifest verifies sorted sampling.",
+    "Never execute third-party code or install dependency; only inert fixture data and own adapters.",
+    "CSV identical inputs with conflicting expectations must be reported as reference conflict, no rewriting; retain every case.",
+    "Task pass only if complete denominator verified and zero fail/unknown; no averaging across task axes.",
+    "No promotion or M1-M4 status change. Actual results inform a future frozen complete comparison."
+  ],
+  "workflow_trigger": "a2-native-contract.json"
+}

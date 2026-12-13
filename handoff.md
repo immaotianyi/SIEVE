@@ -75,3 +75,6 @@ Read the R12 final records and [goal](experiments/goal-m1-m4-001.json). Freeze a
 
 ### R14 A1 reference recovery completed
 - Original A0 records preserved. CSV redirect ID 13183748 matched canonical `max-mapper/csv-spectrum`; 12 paired fixtures pinned at d30e80f. Unicode official 17.0.0 reference text 20,034 records at dab2709. Native byte verification remains pending. CSV same-input/different-expected blob counterexample preserved. 10 connector requests incl. denied redirect endpoint, one separate local encoding validation failure. No behavior/selection promotion. Next frozen native reference execution.
+
+### R14 A2 native reference execution frozen
+- All 20,145 records retained (12 CSV, 16 TOML, 83 schema, 20,034 Unicode), 53 raw GET cap; only own adapters and installed Python/Node standard library. Pinned-byte verification before each result, exact case counts and incompatible CSV expectation check. Known-candidate behavior feasibility only, not open selector competition or promotion. Workflow `r14-a2-native.yml` triggers on this contract. Await native result and independently reconcile raw trace.
