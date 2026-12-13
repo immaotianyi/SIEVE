@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R31-U1 reference P1 recorded; P2/P3 pending
+[Reference P1](experiments/r31-u1-temporal/reference-p1.json): pytest-dev/pytest, 5/7 calls, Q01 UNKNOWN NO_UNIQUE_STANDALONE_CLOSING_LINE; Q02 BOUND EXTERNAL_MAINTAINER_RECORD_MATCH. No replacements. Continue frozen P2/P3 then all-six gate. No global promotion.
+
 ## Current continuation — R31-U1 independent reference acquisition runner frozen
 [Reference acquisition](experiments/r31-u1-temporal/acquire-reference.cjs): PR-first fixed six-slot selection; strict standalone closing line, exact external repo/PR identity and final state/time/commit checks. Independent of U0/U1 selector decisions; same external publisher, no external human acceptance. At most seven logical requests per project. Next execute each project once and archive before reducing; no replacements. All six BOUND required before paired competition.
 
@@ -401,4 +404,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R31-U1 independent reference acquisition runner frozen
 [Reference acquisition](experiments/r31-u1-temporal/acquire-reference.cjs): PR-first fixed six-slot selection; strict standalone closing line, exact external repo/PR identity and final state/time/commit checks. Independent of U0/U1 selector decisions; same external publisher, no external human acceptance. At most seven logical requests per project. Next execute each project once and archive before reducing; no replacements. All six BOUND required before paired competition.
+
+
+## Current continuation — R31-U1 reference P1 recorded; P2/P3 pending
+[Reference P1](experiments/r31-u1-temporal/reference-p1.json): pytest-dev/pytest, 5/7 calls, Q01 UNKNOWN NO_UNIQUE_STANDALONE_CLOSING_LINE; Q02 BOUND EXTERNAL_MAINTAINER_RECORD_MATCH. No replacements. Continue frozen P2/P3 then all-six gate. No global promotion.
 
