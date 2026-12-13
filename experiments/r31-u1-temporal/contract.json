@@ -1,0 +1,91 @@
+{
+  "id": "R31-U1-TEMPORAL-APPLICABILITY",
+  "status": "FROZEN_NOT_RUN",
+  "parent": "497c6de2eb8d9127844c57cdeff05081c1f19d2b",
+  "goal": "GOAL-M1-M4-001",
+  "family": "R31 unified workflow, second bounded round (U0 smoke first). No reset by renaming; no R17 or R29 reopening.",
+  "observed": {
+    "S1": "Bound source dossier, fallback PR search, one close event",
+    "S2": "HTTPX #1171 closed 2021-12-16, reopened 2023-11-10, final close 2024-02-12; last event 1 second after issue.closed_at. U0 stopped at multiple close events. This does not show that a closing PR exists."
+  },
+  "hypothesis": "A conservative state-machine interpretation of the final lifecycle may recover valid closing-change evidence without reusing an earlier closure, while retaining all existing claim and budget gates. If final lifecycle cannot be established or a final-closing PR is not found, HOLD_UNKNOWN is the correct evidence policy, not a defect by itself.",
+  "arms": {
+    "baseline": {
+      "label": "U0 experimental complete scoped workflow, not historical global Champion",
+      "path": "experiments/r31-unified-workflow/run.cjs",
+      "blob": "095ab54a72313006924517600fdb094f6d1378a7"
+    },
+    "candidate": "Complete U0-derived version; same task/dossier interface, 9-call cap, no third-party execution. Replace all-history closure selection by final-lifecycle validation; no unrelated ranking/LLM change. No default activation."
+  },
+  "state_policy": {
+    "timeline": "Require returned array, <100 entries (potential pagination boundary otherwise HOLD), parse finite timestamps for all closed/reopened events, preserve original events and deterministic chronology. Require alternating closed/reopened from open, strictly increasing timestamps, final closed, absolute difference final close time vs issue.closed_at <=2 seconds (observed S2 is 1 sec). No equal-time ordering guess. Require at least one close. Consider cross-reference events in final lifecycle only (on or after last reopen if any; on or before final close). Invalid time in relevant cross-reference after a reopen => HOLD. Use only final closed event for explicit closer/commit match. Earlier lifecycle links not reused.",
+    "pr": "For a reopened issue, require PR merged time >= last reopening time and no more than 2 seconds after final issue close, in addition to U0 explicit relationship/commit/keyword rule. If keyword-only, keep <=300 seconds and label corroborated. No claims of causality/runtime correctness. For single-close preserve U0 rule except explicit timeline completeness/time and state checks.",
+    "evidence": "Archive final event ID, timestamps, close/reopen counts, lifecycle start, chosen route and full safe response shape. Missing primary evidence remains UNKNOWN."
+  },
+  "controls": {
+    "retain_U0_tests": "Re-run all U0 14 controls against frozen baseline. Candidate must pass all applicable original contracts; fixtures with missing timeline timestamps/close event should now HOLD (explicitly documented behavioral difference, not retroactive regrade).",
+    "new": [
+      "valid single close",
+      "closed-reopened-closed with final explicit PR",
+      "earlier closer cannot be reused after reopen",
+      "final merge before reopening refused",
+      "chronological sorting preserves semantics",
+      "same-time close/reopen ambiguous",
+      "closed_at mismatch",
+      "truncated timeline",
+      "reopen without final closure",
+      "missing timestamp",
+      "old explicit PR and final commit distinct",
+      "no closing reference -> HOLD"
+    ],
+    "max_calls_per_task": 9,
+    "gate": "All new frozen controls pass; no wrong VERIFIED or adoption. Controls not independent evidence."
+  },
+  "recurrence": {
+    "tasks": [
+      {
+        "id": "REG1",
+        "kind": "issue-closure-provenance",
+        "repo": "pallets/click",
+        "issue": 1394,
+        "budget": 9
+      },
+      {
+        "id": "REG2",
+        "kind": "issue-closure-provenance",
+        "repo": "encode/httpx",
+        "issue": 1171,
+        "budget": 9
+      }
+    ],
+    "method": "Run candidate live once per original task using GitHub connector; U0 historical dossier comparison is recurrence only, not a matched fresh competition. Check REG1 retained valid exact PR/file evidence; REG2 no old lifecycle claim, may HOLD if no final evidence. Independently verify any candidate closure with separate reference when available. 18 logical call cap; no replacement/retry."
+  },
+  "fresh_reference": {
+    "purpose": "Before any full paired competition, qualify independently authored task acceptance from a reference-selected sample of real merged maintainer PR records. Not independent human evaluation of SIEVE or broad scope.",
+    "projects": [
+      "pytest-dev/pytest",
+      "pydantic/pydantic",
+      "astral-sh/ruff"
+    ],
+    "queries": [
+      "repo:pytest-dev/pytest is:pr is:merged merged:2024-06-01..2024-06-30 fixes",
+      "repo:pydantic/pydantic is:pr is:merged merged:2024-06-01..2024-06-30 fixes",
+      "repo:astral-sh/ruff is:pr is:merged merged:2024-06-01..2024-06-30 fixes"
+    ],
+    "selection": "Raw REST search sort=created&order=asc&per_page=2; six fixed slots, no replacements. Read each returned PR exact metadata; require exactly one unique standalone closing line (case-insensitive close/closes/closed/fix/fixes/fixed/resolve/resolves/resolved followed by #N or same-repo owner/repo#N, optionally terminal punctuation; no prose/quotes/multiple). Read linked issue and timeline, verify issue identity closed, final close event and PR merge within 2 seconds (or final closed event commit_id equals merge SHA); if incomplete or unbound mark reference UNKNOWN, no replacement. PR selection is reference-driven; no gold PR/merge/keywords in arm task packets, just opaque ID/repo/issue. No full issue/PR text stored. Reference is external maintainer action, not semantic/runtime success. Distinct reference route (PR-first vs issue-first).",
+    "cap": "3 sampling calls + at most 6 x (PR metadata + issue + timeline) =21 reference logical calls. No upstream execution. Preserve safe fields and status before reduction. Stop fresh competition if fewer than 6 valid references; all slots denominator. If all six valid, freeze exact tasks and evaluator before both arm runs. Strong independent acceptance is exact documented final closing PR and merge sha + file identity checked from pinned source. All six valid references needed to run full paired scoped competition.",
+    "competition": "Only if reference passes: run U0 baseline first on same fresh tasks with 9 calls/task, judge all outcomes, then use preregistered ordinal outcome-only headroom (>=ceil(.7*n), ties denominator; cost not wins). If impossible, do not spend challenger budget; if feasible, run candidate identical tasks and budget, compare outcome against same frozen reference, any wrong VERIFIED/critical regression veto. Unknown is not PASS; invalid/missing pairs block. No full global promotion even if scoped gate passes. M0 inherited full native replay, independent channel credit, broad task scope, M5 remain separate."
+  },
+  "stop": "If controls fail stop before live; if recurrence or reference fails preserve exact records, no adaptive re-sampling or threshold changes. One bounded U1 round; follow actual evidence to next distinct work only. Do not claim M1-M4 VERIFIED from this scope.",
+  "global": {
+    "champion": "DESF 0.3.1-preprod",
+    "M0": "VERIFIED_HISTORICAL_NATIVE",
+    "M1": "PARTIAL",
+    "M2": "PARTIAL",
+    "M3": "PARTIAL",
+    "M4": "PARTIAL",
+    "M5": "NOT_GIVEN",
+    "absolute": "NOT_DEMONSTRATED",
+    "scope_amendment": "DRAFT_AWAITING_COUNTERSIGN"
+  }
+}

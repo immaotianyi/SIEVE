@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R31-U1 temporal applicability frozen, NOT RUN
+[Contract](experiments/r31-u1-temporal/contract.json). S2 actual close/reopen/close sequence retained; final timestamp differs by one second. Candidate inherits complete U0, changes final lifecycle selection only; preserve evidence gates, controlled adversarial cases, S1/S2 recurrence and six fixed PR-first independent reference slots. No assumption S2 has a closing PR. Full scoped paired comparison only if all six reference slots bind, then baseline-first headroom guard at unchanged 70% outcome-only threshold. No R17 amendment, default or global promotion. Next freeze candidate and tests, execute controls, recurrence and independent reference feasibility.
+
 ## Current continuation — R31-U0 QUALIFIED_NARROW_WORKFLOW_SMOKE; STOP_U0
 [Live results](experiments/r31-unified-workflow/live-results.json) · [S1](experiments/r31-unified-workflow/live-slot-s1.json) · [S2](experiments/r31-unified-workflow/live-slot-s2.json) · [runner](experiments/r31-unified-workflow/run.cjs) · [controls](experiments/r31-unified-workflow/controls.json). {"sampling_calls":2,"workflow_calls":8,"slots":2,"executed":2,"bound":1}. S1 EXECUTED COMPLETE_NARROW_DOSSIER; S2 EXECUTED MULTIPLE_CLOSE_EVENTS_UNRESOLVED. Narrow end-to-end source workflow smoke qualified; retain as experimental runnable slice, no global activation. Need independent task acceptance and fair matched complete comparator on fresh tasks. No external independent task acceptance, no full-version competition or promotion; R17 unsigned and all global axes unchanged. Native CLI replay not run.
 
@@ -352,4 +355,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R31-U0 QUALIFIED_NARROW_WORKFLOW_SMOKE; STOP_U0
 [Live results](experiments/r31-unified-workflow/live-results.json) · [S1](experiments/r31-unified-workflow/live-slot-s1.json) · [S2](experiments/r31-unified-workflow/live-slot-s2.json) · [runner](experiments/r31-unified-workflow/run.cjs) · [controls](experiments/r31-unified-workflow/controls.json). {"sampling_calls":2,"workflow_calls":8,"slots":2,"executed":2,"bound":1}. S1 EXECUTED COMPLETE_NARROW_DOSSIER; S2 EXECUTED MULTIPLE_CLOSE_EVENTS_UNRESOLVED. Narrow end-to-end source workflow smoke qualified; retain as experimental runnable slice, no global activation. Need independent task acceptance and fair matched complete comparator on fresh tasks. No external independent task acceptance, no full-version competition or promotion; R17 unsigned and all global axes unchanged. Native CLI replay not run.
+
+
+## Current continuation — R31-U1 temporal applicability frozen, NOT RUN
+[Contract](experiments/r31-u1-temporal/contract.json). S2 actual close/reopen/close sequence retained; final timestamp differs by one second. Candidate inherits complete U0, changes final lifecycle selection only; preserve evidence gates, controlled adversarial cases, S1/S2 recurrence and six fixed PR-first independent reference slots. No assumption S2 has a closing PR. Full scoped paired comparison only if all six reference slots bind, then baseline-first headroom guard at unchanged 70% outcome-only threshold. No R17 amendment, default or global promotion. Next freeze candidate and tests, execute controls, recurrence and independent reference feasibility.
 
