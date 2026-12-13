@@ -1,0 +1,91 @@
+{
+  "id": "R13-F2-OPEN-RESEARCH-DEVELOPMENT-01",
+  "parent": "e8ed19bc4d2a31e1d23b5076699242ddbc2b0296",
+  "scope": "Open-source JavaScript package research for SIEVE infrastructure. Development tasks, not final holdout; selector gets request/keywords/claim terms, not repository name, package name, path hint or judge answer. Root package.json and README are generic format conventions, not task-specific answers. No upstream execution, installation or adoption. The three task domains are chosen for real infrastructure relevance; not a substitute for broad independent complete-version acceptance.",
+  "tasks": [
+    {
+      "id": "D01",
+      "domain": "schema validation",
+      "request": "Research reusable JavaScript JSON Schema validation software supporting draft 2020-12; locate a source-bound published candidate and explicit draft support evidence, preserving behavior, license and integration unknowns.",
+      "keywords": "json schema draft 2020-12 validator",
+      "evidence_groups": [
+        [
+          "json schema",
+          "json-schema"
+        ],
+        [
+          "2020-12",
+          "2020 12"
+        ]
+      ]
+    },
+    {
+      "id": "D02",
+      "domain": "canonical evidence serialization",
+      "request": "Research reusable JavaScript canonical JSON serialization software for RFC 8785; locate a source-bound published candidate and explicit standard support evidence, preserving behavior, license and integration unknowns.",
+      "keywords": "json canonicalization RFC 8785",
+      "evidence_groups": [
+        [
+          "canonical",
+          "canonicalization",
+          "canonicalize"
+        ],
+        [
+          "rfc 8785",
+          "rfc8785",
+          "jcs"
+        ]
+      ]
+    },
+    {
+      "id": "D03",
+      "domain": "tabular evidence ingestion",
+      "request": "Research reusable JavaScript CSV parsing software supporting quoted fields and embedded newlines; locate a source-bound published candidate and relevant source declaration evidence, preserving behavior, license and integration unknowns.",
+      "keywords": "csv parser quoted fields newlines",
+      "evidence_groups": [
+        [
+          "csv"
+        ],
+        [
+          "quote",
+          "quoted",
+          "quoting"
+        ],
+        [
+          "newline",
+          "newlines",
+          "line break",
+          "line breaks",
+          "multiline"
+        ]
+      ]
+    }
+  ],
+  "providers": [
+    "github public repository search REST",
+    "npm public package registry text search"
+  ],
+  "task_policy": "Two separately executed discovery routes; inspect top two valid distinct repository candidates in provider rank order, same inspection and per-arm cap, cache within arm only. No channel credit for lexical relevance or raw hits. Strong baseline for later competition must be same information and total budget, both routes/cached/direct when justified; current F2 not promotion.",
+  "limits": {
+    "per_task_per_route_attempts": 15,
+    "max_candidates": 2,
+    "search_limit": 5,
+    "max_bytes_per_response": 3500000,
+    "total_external_attempts": 90,
+    "timeout_ms": 20000,
+    "retries": 0,
+    "network": "public GitHub and npm REST and raw GitHub only; no auth, credentials or upstream execution",
+    "cost": "every actual outbound attempt incl failure, no hidden retries; trace cache hits and unreviewed candidates; wall time observed, tokens/money/provider internal unknown"
+  },
+  "source_gate": "Public repository stable ID, exact immutable release commit from npm exact-version gitHead; root source manifest Git blob and bytes independently match pinned commit tree. Registry exact-version name/version and repository link match manifest and canonical repository, manifest version and declared license match registry (if absent hold unknown). Source README bytes bound to same tree; line-level excerpts limited to matching evidence groups, lexical relevance explicitly not semantic proof. No assertion of full license compatibility, security or behavior; those remain UNKNOWN; all adoption BLOCKED. If provider/source fails, preserve unknown, no post hoc alternate task.",
+  "independent_evaluation": "Native runner will execute exact frozen code. Independent review of provider publication metadata and source byte binding for each selected candidate. F2 outcomes SOURCE_REVIEW_ONLY or HOLD_UNKNOWN, not capability PASS. No score-based promotion; source-review count is acquisition feasibility only. Subsequent fresh task-specific independent acceptance with actual tests where needed and a fully matched baseline/challenger is required.",
+  "stop": "At 90 actual attempts, per-arm caps, or all 6 arms terminal. Persist full search candidates and acquisition trace, including failed/partial. Never set M1-M4 VERIFIED or grant credit from source-only lexical evidence.",
+  "axes": {
+    "M0": "must preserve original",
+    "M1": "development of genuinely distinct provider transport and open source acquisition",
+    "M2": "source provenance only; no capability pass",
+    "M3": "not a competition",
+    "M4": "candidate workflow internalization not authorized before independent proof",
+    "M5": "NOT_GIVEN"
+  }
+}
