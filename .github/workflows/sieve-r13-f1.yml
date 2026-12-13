@@ -1,0 +1,46 @@
+name: SIEVE R13 F1 native reference applicability
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'experiments/snowball-r13-generalization/f1-native-input.json'
+permissions:
+  contents: read
+jobs:
+  judge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Verify fixed source and run inherited regression
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init pilot
+          cd pilot
+          git fetch --depth=1 https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded.git "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          cd desf-preprod
+          python3 -B -m desf verify --run results/run1
+          python3 -B -m unittest discover -s tests -v
+          cd ../experiments/snowball-r01
+          python3 -B generate.py
+          sha256sum -c frozen.sha256
+          PYTHONPATH=../../desf-preprod python3 -B -m unittest -v test_protocol
+          cd ../..
+          PYTHONPATH=desf-preprod:. python3 -B -m unittest discover -s sieve_live/tests -v
+      - name: Execute frozen independent external data judge
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd pilot
+          runner="$(command -v node)"
+          if test "$("$runner" -p process.versions.unicode)" != "16.0"; then
+            for candidate in /opt/hostedtoolcache/node/*/x64/bin/node; do
+              if test -x "$candidate" && test "$("$candidate" -p process.versions.unicode)" = "16.0"; then
+                runner="$candidate"
+                break
+              fi
+            done
+          fi
+          "$runner" experiments/snowball-r13-generalization/f1-native.mjs

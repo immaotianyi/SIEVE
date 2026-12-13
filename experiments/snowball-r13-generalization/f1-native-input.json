@@ -1,0 +1,90 @@
+{
+  "id": "R13-F1-NATIVE-APPLICABILITY-01",
+  "parent": "ec3e966e66c832566c7829ac61b848a72de909c3",
+  "reference_discovery": {
+    "attempts": [
+      {
+        "operation": "repository metadata",
+        "status": "FETCHED",
+        "repo_id": 5952934,
+        "default_branch": "main",
+        "license_metadata": "MIT"
+      },
+      {
+        "operation": "resolve master",
+        "status": "HTTP_422"
+      },
+      {
+        "operation": "history for original path",
+        "status": "FETCHED",
+        "commits": [
+          "4948bcaaafcf19b01014ac98cafde4cdb7b6a303",
+          "0650027c1a2ecf16f52676564ceaa290fdb25b26",
+          "f6523449cdf3ba33a81b807bc127001c950ddac1",
+          "64793fe67e1139a975f0ee09f2c942927c889f8a",
+          "597b1fb0dd96c6bf59d96a4169e81d5281755aab"
+        ]
+      },
+      {
+        "operation": "tags list",
+        "status": "CONNECTOR_ENDPOINT_DENIED"
+      },
+      {
+        "operation": "fetch historical required.json base64",
+        "status": "FETCHED_HASHED",
+        "reported_blob": "17db8939e75837bc0c7b913300fbe9c8f357961c",
+        "computed_blob": "17db8939e75837bc0c7b913300fbe9c8f357961c",
+        "bytes": 4902
+      }
+    ],
+    "count": 5,
+    "cap": 8,
+    "reason": "Latest listed change references migrated validation/tests/required.json; choose prior immutable commit with actual explicit per-group draft-2020-12 marker. Path migration inferred from history+F0 tree, not full diff inspection. Not substitute for failed F0 or proof of current suite coverage."
+  },
+  "sources": [
+    {
+      "id": "F01",
+      "repo": "unicode-org/icu",
+      "commit": "8eca245c7484ac6cc179e3e5f7c1ea7680810f39",
+      "path": "icu4c/source/data/unidata/NormalizationTest.txt",
+      "sha": "12104284d5d34aadd83ee3b466eda2a3e13b1381",
+      "bytes": 1046666,
+      "count": 19965,
+      "unicode": "16.0"
+    },
+    {
+      "id": "F02",
+      "repo": "json-schema-org/JSON-Schema-Test-Suite",
+      "commit": "0650027c1a2ecf16f52676564ceaa290fdb25b26",
+      "path": "tests/draft2020-12/required.json",
+      "sha": "17db8939e75837bc0c7b913300fbe9c8f357961c",
+      "bytes": 4902,
+      "count": 18,
+      "groups": 5,
+      "draft": "https://json-schema.org/draft/2020-12/schema"
+    },
+    {
+      "id": "F03",
+      "repo": "C2SP/wycheproof",
+      "commit": "c0cfeee0654850a5f407628a00381e6e685227cd",
+      "path": "testvectors_v1/aes_gcm_test.json",
+      "sha": "223f53cad33d78013ed635d94889836c036e1d58",
+      "bytes": 213177,
+      "count": 316,
+      "groups": 45,
+      "valid": 229,
+      "invalid": 87
+    }
+  ],
+  "gate": "Every record counted and zero mismatches/unknown for a scoped pass; runtime Unicode exactly 16.0. GCM input validation/initialization rejection separated from tag rejection; zero IV is an explicit rejected input, not runtime auth proof. Other initialization errors UNKNOWN. For schema 4 local controls (present null,false,0; missing) separately counted. No full spec or adoption claim.",
+  "local_preflight": {
+    "node": "22.16.0",
+    "unicode": "16.0",
+    "icu": "77.1",
+    "openssl": "3.0.16",
+    "python_unicode": "15.1.0",
+    "network": "curl (6) Could not resolve host: api.github.com",
+    "network_attempts": 1
+  },
+  "scope": "development, known reference and selected adapters; not a blind selector or full competition"
+}

@@ -27,3 +27,6 @@ Read the R12 final records and [goal](experiments/goal-m1-m4-001.json). Freeze a
 
 ### R13 F1 — frozen correction
 [Contract](experiments/snowball-r13-generalization/f1-contract.json): bounded schema provenance correction (8 calls) and native reference applicability (3 data requests), preserve F0 failure. Native own-code behavior only, no third-party execution. No competition or promotion in F1. Next: inspect schema repo metadata/branch/tree; freeze exact native input before run, archive results and handoff atomically.
+
+### R13 F1 native input frozen — corrected historical reference
+[Input and discovery trace](experiments/snowball-r13-generalization/f1-native-input.json): 5/8 schema discovery requests, pinned historic 0650027 with five explicit draft-2020-12 groups and 18 external cases, 4902 bytes, independent blob hash matched; F0 remains failed. [Native judge](experiments/snowball-r13-generalization/f1-native.mjs) uses own-code adapters only; [CI](.github/workflows/sieve-r13-f1.yml) verifies inherited regression and all three fixed reference sets, records full denominator and unsupported groups. Native result NOT RUN at this checkpoint. Next read actual CI status and logs, archive independent result and stop/next action; no promotion.
