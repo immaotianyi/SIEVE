@@ -1,0 +1,29 @@
+{
+  "id": "GOAL-M1-M4-001-checkpoint-R15",
+  "parent": "60ee610b6e7230103b221ec0cfbbfbcf4815a568",
+  "goal": "experiments/goal-m1-m4-001.json",
+  "champion": "DESF 0.3.1-preprod",
+  "axes": {
+    "M1": {
+      "status": "PARTIAL_SCOPED_ROUTE_CREDIT_VERIFIED",
+      "reason": "R15 actual contextual ledger, 12 independent route arms and live evaluation, but curated catalog and no informative open route difference/recovery"
+    },
+    "M2": {
+      "status": "PARTIAL_WITH_SCOPED_E4_RUNTIME",
+      "reason": "R15 complete selected-method source and native behavior in same scoped workflow, 7/7 task outcomes for both; broader open research and safety/license/integration conclusions unresolved"
+    },
+    "M3": {
+      "status": "PARTIAL_SCOPED_COMPETITION_PASSED",
+      "reason": "R12 scoped result retained; R15 0/7 strict wins, all 7 ties; not promoted"
+    },
+    "M4": {
+      "status": "PARTIAL_SCOPED_DEFAULT_INTERNALIZED",
+      "reason": "R12 scoped default retained; R15 challenger not promoted; no general executable improvement recurrence"
+    }
+  },
+  "M0": "63 inherited native tests passed in R15 calibration",
+  "M5": "NOT_GIVEN",
+  "absolute_preproduction": "NOT_DEMONSTRATED",
+  "completion": "NOT_COMPLETE",
+  "next": "Close R15 comparator family, preserve actual complete scoped negative result. For R16 use open candidate discovery from public package/repo channels with independent acceptance of inert published data/structured artifacts and actual own-code interpretation, plus retained runtime tasks; no predetermined candidate catalog as answer key. Freeze real full task outcomes and costs; compare strong cache/direct baseline, preserve invalid pairs. No third-party code execution."
+}
