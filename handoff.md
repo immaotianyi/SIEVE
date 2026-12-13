@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## R30-F0B Inflection — precise adapter/diagnostic gap; STOP_R30_F0
+[Inflection](experiments/r30-task-acceptance/issue-reference-inflection.json). Two searches returned two records each; extraction of the assumed integer item.number field failed for all four. Connector response schema exposes optional display_url/display_title, not guaranteed number. Original response fields were not preserved, so exact alternate mapping remains UNKNOWN. Do not mistake this for no issues, missing actual source, or confirmed connector fault. No timeline/PR/file reads and no retry under F0B. Future separately frozen adapter contract should retain sanitized identity/schema evidence before reduction, validate same-repo locator and reference identity; common executable task interface/strong comparator and independent acceptance are still required. No promotion, no R17 scope amendment, no M5 approval.
+
 ## Current continuation — R30-F0B STOP_BLOCKED
 [Reference feasibility results](experiments/r30-task-acceptance/issue-reference-results.json). 0/4 fixed issue slots bound, both projects=false, 2/18 actual external reference calls. STOP_BLOCKED; last reference path of this round, retain every unresolved slot. No dataset swap or competition. Next review exact reference or interface blocker before separately authorized research plan. F0 TechQA transport blocker and incumbent interface review preserved. R29 closed; R17 unsigned; DESF Champion and all global axes unchanged. No policy competition or default activation.
 
@@ -310,4 +313,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R30-F0B STOP_BLOCKED
 [Reference feasibility results](experiments/r30-task-acceptance/issue-reference-results.json). 0/4 fixed issue slots bound, both projects=false, 2/18 actual external reference calls. STOP_BLOCKED; last reference path of this round, retain every unresolved slot. No dataset swap or competition. Next review exact reference or interface blocker before separately authorized research plan. F0 TechQA transport blocker and incumbent interface review preserved. R29 closed; R17 unsigned; DESF Champion and all global axes unchanged. No policy competition or default activation.
+
+
+## R30-F0B Inflection — precise adapter/diagnostic gap; STOP_R30_F0
+[Inflection](experiments/r30-task-acceptance/issue-reference-inflection.json). Two searches returned two records each; extraction of the assumed integer item.number field failed for all four. Connector response schema exposes optional display_url/display_title, not guaranteed number. Original response fields were not preserved, so exact alternate mapping remains UNKNOWN. Do not mistake this for no issues, missing actual source, or confirmed connector fault. No timeline/PR/file reads and no retry under F0B. Future separately frozen adapter contract should retain sanitized identity/schema evidence before reduction, validate same-repo locator and reference identity; common executable task interface/strong comparator and independent acceptance are still required. No promotion, no R17 scope amendment, no M5 approval.
 

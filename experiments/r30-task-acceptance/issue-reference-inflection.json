@@ -1,0 +1,48 @@
+{
+  "id": "R30-F0B-INFLECTION-01",
+  "status": "DIAGNOSTIC_ONLY_NO_RETRY",
+  "result_commit": "64ca512c8b628d10edb97e1599e19a2d2a5b78da",
+  "observed": {
+    "searches": [
+      {
+        "status": "FETCHED",
+        "returned": 2,
+        "issue_numbers": [
+          null,
+          null
+        ]
+      },
+      {
+        "status": "FETCHED",
+        "returned": 2,
+        "issue_numbers": [
+          null,
+          null
+        ]
+      }
+    ],
+    "timeline_reads": 0,
+    "reference_slots_bound": 0
+  },
+  "expectation": "A search returning issues yields stable identity and source locator, with enough raw response metadata to independently inspect any normalization failure.",
+  "discrepancy": "Four search results existed but direct item.number extraction gave null for all. Execution recorded derived numbers, not sanitized original field names/values or display URLs.",
+  "cause": {
+    "confirmed": "Adapter required Number.isInteger(item.number). Connector response contract guarantees optional display_url/display_title, but not an integer number field at this location. The direct field extraction failed.",
+    "unknown": "Actual returned field layout and whether display_url or another field could recover a correct number are UNKNOWN because the responses were not retained. Do not assert connector malfunction or absence of issues."
+  },
+  "alternatives": [
+    "Before any new acquisition, define the exact supported adapter response schema and fail explicitly on unsupported shapes.",
+    "Preserve sanitized response field names, stable IDs/URLs and parse-error trace before reduction; avoid storing unnecessary issue body or personal data.",
+    "If a separately frozen future reference path uses documented display_url, parse only exact same-repository issue URLs and cross-check resolved issue number/identity before timeline reads; no silent coercion. Alternatively use an approved raw GitHub REST search endpoint with explicitly verified schema."
+  ],
+  "decision": "Original F0B STOP_BLOCKED unchanged. No additional external reads, no retrospective normalization, no substitute issues, no claim of verified fix. Close R30 reference-feasibility round. Before next complete-system competition, qualify a common executable task interface and primary-reference transport, distinguish historical Champion from any experimental control, and preflight strict-win feasibility. An interface repair alone cannot establish M1-M4.",
+  "global": {
+    "champion": "DESF 0.3.1-preprod",
+    "M1": "PARTIAL",
+    "M2": "PARTIAL",
+    "M3": "PARTIAL",
+    "M4": "PARTIAL",
+    "M5": "NOT_GIVEN",
+    "absolute": "NOT_DEMONSTRATED"
+  }
+}
