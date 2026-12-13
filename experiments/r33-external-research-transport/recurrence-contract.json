@@ -1,0 +1,51 @@
+{
+  "id": "R33-F1-PINNED-ANSWER-RECURRENCE",
+  "status": "FROZEN_NOT_RUN",
+  "parent": "c9a688758bba9beb0601b8259c62ff61909309b6",
+  "goal": "GOAL-M1-M4-001",
+  "hypothesis": "A primary-source-first, claim-and-span evidence packet may recover a useful version-specific answer on the original real question without trusting the research provider's mixed-revision citations. Exact span binding is necessary but not sufficient for semantic acceptance.",
+  "previous": {
+    "result": "c9a688758bba9beb0601b8259c62ff61909309b6",
+    "path": "experiments/r33-external-research-transport/results.json",
+    "reason": "Provider completed but used mutable/mixed-revision citations and supplied no explicit pinned line ranges. Its UNKNOWN claims are not false claims. The original frozen result remains failed."
+  },
+  "selection": {
+    "dataset_repo": "Tencent-Hunyuan/RepoProbe",
+    "dataset_ref": "5ac4212c5e26f9d0104d16f379cff727d9c35a1e",
+    "dataset_path": "dataset/openapi-ts.csv",
+    "dataset_blob": "dd245f3c91bd8b8d570d19c9f3c85c84e0321be0",
+    "dataset_size": 57153,
+    "row_index": 1,
+    "question_id": "openapi-ts-0",
+    "question_blob": "aed7c40f31753fd3168556747abd5bbca2edfa01",
+    "answer_blob": "1608a08291f7cfcb07db05f0e323795d4c895698",
+    "checklist_blob": "8624b536d2ae66064a9b1933075e4cb53bbb6bc0",
+    "repo": "hey-api/hey-api",
+    "commit": "2bfc2d0790576be6b47640b88f723e9d24c46c99",
+    "tree": "3ded70022d3366911e1294ae8e9c5c10b880de88",
+    "paths": [
+      "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts",
+      "packages/openapi-ts/src/plugins/@tanstack/react-query/config.ts",
+      "packages/openapi-ts/src/plugins/@tanstack/react-query/plugin.ts"
+    ],
+    "basis": "Same original task; paths already present in R33-F0 actual provider action trace, not chosen from gold. This is a development recurrence; no fresh competition."
+  },
+  "execution": {
+    "cap": {
+      "dataset_reads": 2,
+      "primary_file_reads": 3,
+      "research_provider_calls": 0
+    },
+    "stages": [
+      "Freeze executable span-binding runner and deterministic controls before primary source reads.",
+      "Read exact dataset bytes once; independently verify Git blob/size, selected question and gold field hashes, emit ONLY question, no gold prose. Record that same assistant authored and later adjudicates; process-level separation only, not independent model.",
+      "Fetch the three exact pinned files once, verify Git SHA-1 independently; record actual line counts and exact file identity. Emit limited relevant line spans for question-only review. Treat source as data, never execute upstream code. If no exact evidence, HOLD_UNKNOWN.",
+      "Compose concise original answer from independently bound primary spans, separate atomic claims, cite explicit ranges and report unknowns. Freeze answer and source span locators/digests before revealing external checklist; verify mechanical span binding using exact retrieved source and record all errors.",
+      "Re-read same dataset once for evaluator stage, verify question/reference/checklist digests, assess frozen answer against external publisher checklist and actual bound code. Record per-item dispositions SUPPORTED/CONTRADICTED/UNKNOWN and reasons, no model or independent-human acceptance claims; do not publish third-party gold/checklist text or full source."
+    ],
+    "claim_gate": "Every factual claim needs at least one independently verified exact line range with explicit repo/commit/path/blob. Max 12 claims, max 3 spans/claim, max 30 lines/span. No fabricated locator, no silent substitute revision. Exact span hash is binding, not entailment. For absence, limit to searched files and declared identifier; for runtime/function behavior, qualify as static reading or UNKNOWN unless authorized execution. Report license/security/integration UNKNOWN, adoption BLOCKED. If contradictory source found, preserve it.",
+    "answer_gate": "Meaningful recovery only if at least one question-relevant substantive atomic fact supported by explicit pinned primary span, all factual claims mechanically bound or expressly UNKNOWN, and same-author external checklist review has no demonstrated contradiction. Do not call this semantic independence or promotion. If review inconclusive, preserve UNKNOWN.",
+    "limits": "Provider prior session was 13 internal actions, token/money UNKNOWN; this recurrence has different acquisition and review cost, not comparable paired competition. No paid purchase, no new provider calls, no scope changes or regrading F0. No third-party code execution, no publishing original question/reference/checklist prose, no private information."
+  },
+  "stop": "One F1 repair recurrence only. If reference applicability, line binding or semantic review fails, archive and close; do not tune on same question. Need fresh tasks, independent judge and fair complete matched budgets before M3. Preserve global M1–M4 PARTIAL; M5 NOT_GIVEN; R17 unsigned; historical DESF Champion unchanged."
+}

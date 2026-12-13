@@ -1,0 +1,25 @@
+{
+  "id": "R33-F0-INFLECTION",
+  "status": "OBSERVED",
+  "result_commit": "c9a688758bba9beb0601b8259c62ff61909309b6",
+  "observation": {
+    "provider_response_completed": true,
+    "provider_action_count": 13,
+    "source_blobs_bound": 2,
+    "line_ranges_bound": 0,
+    "mutable_or_other_version_citations": true
+  },
+  "hypotheses": [
+    {
+      "name": "Missing line numbers alone explains failure",
+      "status": "INSUFFICIENT",
+      "reason": "Archived citations include main and another date/alias; version applicability is a separate gate."
+    },
+    {
+      "name": "Primary-source-first answer construction can recover substantive task value",
+      "status": "FROZEN_FOR_RECURRENCE_ONLY",
+      "reason": "Prior provider identified relevant pinned files, but left exact signatures UNKNOWN; verify without another unconstrained call."
+    }
+  ],
+  "decision": "Keep original F0 failure immutable. Do not assume provider's reported sources imply support. Separate source identity, span, semantic applicability and task outcome."
+}

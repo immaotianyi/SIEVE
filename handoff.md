@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R33-F1 pinned-answer recurrence frozen, NOT RUN
+[Inflection](experiments/r33-external-research-transport/inflection-f0.json) · [F1 contract](experiments/r33-external-research-transport/recurrence-contract.json). Same real openapi-ts-0 task; previous provider mixed revisions and missing line spans. Primary-source-first recurrence with three previously observed exact pinned paths; question-only input; freeze concise claim/evidence packet before external checklist review. Two dataset reads/three file reads/zero new provider calls. Same-author semantic review explicitly not independent evaluation, no paired competition or promotion. Next freeze span runner/controls and execute. F0 immutable; M1–M4 PARTIAL, R17 unsigned/M5 NOT_GIVEN.
+
 ## Current continuation — R33-F0 STOP_BLOCKED
 [Actual result](experiments/r33-external-research-transport/results.json): PROVIDER_ANSWER_NOT_BOUND_TO_PINNED_PRIMARY_LINES Logical calls {"dataset_reads":1,"research_calls":1,"pinned_reads":2,"provider_internal_action_count":13,"token_cost":"UNKNOWN","dollar_cost":"UNKNOWN"}. Reference answer/checklist excluded from research input. No semantic judge, actual comparable budget, paired competition or promotion. Next qualify an independently adjudicated complete workflow on external tasks only with evidence-supported model/tool transport and bounded comparable costs; if blocked, preserve exact dependency, no retry without new evidence. R32 F1 remains structural repair only, original Discussion resolution UNKNOWN. All global axes unchanged.
 
@@ -485,4 +488,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R33-F0 STOP_BLOCKED
 [Actual result](experiments/r33-external-research-transport/results.json): PROVIDER_ANSWER_NOT_BOUND_TO_PINNED_PRIMARY_LINES Logical calls {"dataset_reads":1,"research_calls":1,"pinned_reads":2,"provider_internal_action_count":13,"token_cost":"UNKNOWN","dollar_cost":"UNKNOWN"}. Reference answer/checklist excluded from research input. No semantic judge, actual comparable budget, paired competition or promotion. Next qualify an independently adjudicated complete workflow on external tasks only with evidence-supported model/tool transport and bounded comparable costs; if blocked, preserve exact dependency, no retry without new evidence. R32 F1 remains structural repair only, original Discussion resolution UNKNOWN. All global axes unchanged.
+
+
+## Current continuation — R33-F1 pinned-answer recurrence frozen, NOT RUN
+[Inflection](experiments/r33-external-research-transport/inflection-f0.json) · [F1 contract](experiments/r33-external-research-transport/recurrence-contract.json). Same real openapi-ts-0 task; previous provider mixed revisions and missing line spans. Primary-source-first recurrence with three previously observed exact pinned paths; question-only input; freeze concise claim/evidence packet before external checklist review. Two dataset reads/three file reads/zero new provider calls. Same-author semantic review explicitly not independent evaluation, no paired competition or promotion. Next freeze span runner/controls and execute. F0 immutable; M1–M4 PARTIAL, R17 unsigned/M5 NOT_GIVEN.
 
