@@ -1,0 +1,1706 @@
+{
+  "id": "R16-REFERENCE-RESULTS",
+  "execution": "0f697e59c12f94e9b3bc4b92dda4c3eb1273e9bb",
+  "run": 49050594615,
+  "job": 150878485183,
+  "source_attempts": 8,
+  "sources": [
+    {
+      "id": "HTTP",
+      "url": "https://www.iana.org/assignments/http-status-codes/http-status-codes-1.csv",
+      "attempts": 1,
+      "status": "BOUND",
+      "time_utc": "2026-12-13T01:21:03.273940+00:00",
+      "http": 200,
+      "bytes": 3334,
+      "sha256": "7a5903999df297c90c8ea68c56ea36125c1409e41b21351f4ae6a3cbc004cb3e",
+      "fields": [
+        "Value",
+        "Description"
+      ],
+      "raw_rows": 75,
+      "eligible_records": 64,
+      "rejected_or_nondata_rows": 11
+    },
+    {
+      "id": "MIME",
+      "url": "https://www.iana.org/assignments/media-types/image.csv",
+      "attempts": 1,
+      "status": "BOUND",
+      "time_utc": "2026-12-13T01:21:03.531923+00:00",
+      "http": 200,
+      "bytes": 4332,
+      "sha256": "48c2a51460c805a3ff8debcdd01d7b3ac6dbcd031ada36cc55072d8858a107cb",
+      "fields": [
+        "Template"
+      ],
+      "raw_rows": 89,
+      "eligible_records": 89,
+      "rejected_or_nondata_rows": 0
+    },
+    {
+      "id": "DNS",
+      "url": "https://www.iana.org/assignments/dns-parameters/dns-parameters-4.csv",
+      "attempts": 1,
+      "status": "BOUND",
+      "time_utc": "2026-12-13T01:21:03.584097+00:00",
+      "http": 200,
+      "bytes": 7295,
+      "sha256": "099d0341dc695a0db7a416f517ddb5d92b61596a5aa52d7952a696a6c54f6f9f",
+      "fields": [
+        "Value",
+        "TYPE"
+      ],
+      "raw_rows": 112,
+      "eligible_records": 102,
+      "rejected_or_nondata_rows": 10
+    },
+    {
+      "id": "PROTOCOL",
+      "url": "https://www.iana.org/assignments/protocol-numbers/protocol-numbers-1.csv",
+      "attempts": 1,
+      "status": "BOUND",
+      "time_utc": "2026-12-13T01:21:03.651813+00:00",
+      "http": 200,
+      "bytes": 9347,
+      "sha256": "ba37fe0a4e01e45fe172f212ade37b908f4d56bbab0be9a97423bcfb9b8271a9",
+      "fields": [
+        "Decimal",
+        "Keyword"
+      ],
+      "raw_rows": 152,
+      "eligible_records": 143,
+      "rejected_or_nondata_rows": 9
+    },
+    {
+      "id": "SPDX",
+      "url": "https://spdx.org/licenses/licenses.json",
+      "attempts": 1,
+      "status": "BOUND",
+      "time_utc": "2026-12-13T01:21:03.697952+00:00",
+      "http": 200,
+      "bytes": 339359,
+      "sha256": "001f86240a9eee4fef6fb92911d8daafc3811b24a62859be325d83a8b06de99e",
+      "fields": [
+        "licenses[].licenseId",
+        "licenses[].isDeprecatedLicenseId",
+        "licenses[].isOsiApproved"
+      ],
+      "raw_rows": 740,
+      "eligible_records": 740,
+      "rejected_or_nondata_rows": 0
+    },
+    {
+      "id": "EXCEPTIONS",
+      "url": "https://spdx.org/licenses/exceptions.json",
+      "attempts": 1,
+      "status": "BOUND",
+      "time_utc": "2026-12-13T01:21:04.759386+00:00",
+      "http": 200,
+      "bytes": 41420,
+      "sha256": "9e9d77afcd3c29e047eee0ae2e857ba398fe98e80646606ccba749e06bc3203e",
+      "fields": [
+        "exceptions[].licenseExceptionId",
+        "exceptions[].isDeprecatedLicenseId"
+      ],
+      "raw_rows": 86,
+      "eligible_records": 86,
+      "rejected_or_nondata_rows": 0
+    },
+    {
+      "id": "UN",
+      "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+      "attempts": 1,
+      "status": "BOUND",
+      "time_utc": "2026-12-13T01:21:05.354750+00:00",
+      "http": 200,
+      "bytes": 1721575,
+      "sha256": "b9048114f6e7f2abda83bf03d4263c9d7cd1bd7230e3d0461025ee7839a7a1fb",
+      "fields": [
+        "ISO-alpha2 Code",
+        "ISO-alpha3 Code",
+        "M49 Code"
+      ],
+      "raw_rows": 1494,
+      "eligible_records": 1488,
+      "rejected_or_nondata_rows": 0
+    },
+    {
+      "id": "LANG",
+      "url": "https://www.loc.gov/standards/iso639-2/ISO-639-2_utf-8.txt",
+      "attempts": 1,
+      "status": "BOUND",
+      "time_utc": "2026-12-13T01:21:08.389895+00:00",
+      "http": 200,
+      "bytes": 16010,
+      "sha256": "42b71885e4dc885559fda5ad059fd81838cf4782cedb5fd08cc3431f7d067371",
+      "fields": [
+        "bibliographic code (column 0)",
+        "ISO 639-1 (column 2)"
+      ],
+      "raw_rows": 487,
+      "eligible_records": 183,
+      "rejected_or_nondata_rows": 304
+    }
+  ],
+  "tasks": [
+    {
+      "id": "C01",
+      "source": "HTTP",
+      "status": "FROZEN",
+      "eligible_unique": 64,
+      "full_source_unique": 64,
+      "sampling_indices": [
+        0,
+        5,
+        11,
+        17,
+        22,
+        28,
+        34,
+        40,
+        45,
+        51,
+        57,
+        63
+      ],
+      "cases": [
+        {
+          "key": "100",
+          "expected": "continue",
+          "source_record": {
+            "key": "100",
+            "value": "Continue",
+            "line": 2
+          },
+          "kind": "official"
+        },
+        {
+          "key": "200",
+          "expected": "ok",
+          "source_record": {
+            "key": "200",
+            "value": "OK",
+            "line": 8
+          },
+          "kind": "official"
+        },
+        {
+          "key": "206",
+          "expected": "partial content",
+          "source_record": {
+            "key": "206",
+            "value": "Partial Content",
+            "line": 14
+          },
+          "kind": "official"
+        },
+        {
+          "key": "302",
+          "expected": "found",
+          "source_record": {
+            "key": "302",
+            "value": "Found",
+            "line": 22
+          },
+          "kind": "official"
+        },
+        {
+          "key": "307",
+          "expected": "temporary redirect",
+          "source_record": {
+            "key": "307",
+            "value": "Temporary Redirect",
+            "line": 27
+          },
+          "kind": "official"
+        },
+        {
+          "key": "404",
+          "expected": "not found",
+          "source_record": {
+            "key": "404",
+            "value": "Not Found",
+            "line": 34
+          },
+          "kind": "official"
+        },
+        {
+          "key": "410",
+          "expected": "gone",
+          "source_record": {
+            "key": "410",
+            "value": "Gone",
+            "line": 40
+          },
+          "kind": "official"
+        },
+        {
+          "key": "416",
+          "expected": "range not satisfiable",
+          "source_record": {
+            "key": "416",
+            "value": "Range Not Satisfiable",
+            "line": 46
+          },
+          "kind": "official"
+        },
+        {
+          "key": "423",
+          "expected": "locked",
+          "source_record": {
+            "key": "423",
+            "value": "Locked",
+            "line": 52
+          },
+          "kind": "official"
+        },
+        {
+          "key": "431",
+          "expected": "request header fields too large",
+          "source_record": {
+            "key": "431",
+            "value": "Request Header Fields Too Large",
+            "line": 60
+          },
+          "kind": "official"
+        },
+        {
+          "key": "504",
+          "expected": "gateway timeout",
+          "source_record": {
+            "key": "504",
+            "value": "Gateway Timeout",
+            "line": 68
+          },
+          "kind": "official"
+        },
+        {
+          "key": "511",
+          "expected": "network authentication required",
+          "source_record": {
+            "key": "511",
+            "value": "Network Authentication Required",
+            "line": 75
+          },
+          "kind": "official"
+        }
+      ],
+      "case_count": 12,
+      "source_sha256": "7a5903999df297c90c8ea68c56ea36125c1409e41b21351f4ae6a3cbc004cb3e"
+    },
+    {
+      "id": "C02",
+      "source": "SPDX",
+      "status": "FROZEN",
+      "eligible_unique": 355,
+      "full_source_unique": 740,
+      "sampling_indices": [
+        0,
+        32,
+        64,
+        96,
+        128,
+        160,
+        193,
+        225,
+        257,
+        289,
+        321,
+        354
+      ],
+      "cases": [
+        {
+          "key": "0BSD",
+          "expected": true,
+          "source_record": {
+            "key": "0BSD",
+            "deprecated": false,
+            "osi": true,
+            "index": 547
+          },
+          "kind": "official"
+        },
+        {
+          "key": "BSD-3-Clause-No-Military-License",
+          "expected": true,
+          "source_record": {
+            "key": "BSD-3-Clause-No-Military-License",
+            "deprecated": false,
+            "osi": false,
+            "index": 276
+          },
+          "kind": "official"
+        },
+        {
+          "key": "CC-BY-NC-2.0",
+          "expected": true,
+          "source_record": {
+            "key": "CC-BY-NC-2.0",
+            "deprecated": false,
+            "osi": false,
+            "index": 131
+          },
+          "kind": "official"
+        },
+        {
+          "key": "CNRI-Python",
+          "expected": true,
+          "source_record": {
+            "key": "CNRI-Python",
+            "deprecated": false,
+            "osi": true,
+            "index": 654
+          },
+          "kind": "official"
+        },
+        {
+          "key": "Ferguson-Twofish",
+          "expected": true,
+          "source_record": {
+            "key": "Ferguson-Twofish",
+            "deprecated": false,
+            "osi": false,
+            "index": 576
+          },
+          "kind": "official"
+        },
+        {
+          "key": "HPND-sell-regexpr",
+          "expected": true,
+          "source_record": {
+            "key": "HPND-sell-regexpr",
+            "deprecated": false,
+            "osi": false,
+            "index": 105
+          },
+          "kind": "official"
+        },
+        {
+          "key": "Linux-man-pages-copyleft-2-para",
+          "expected": true,
+          "source_record": {
+            "key": "Linux-man-pages-copyleft-2-para",
+            "deprecated": false,
+            "osi": false,
+            "index": 486
+          },
+          "kind": "official"
+        },
+        {
+          "key": "NTIA-PD",
+          "expected": true,
+          "source_record": {
+            "key": "NTIA-PD",
+            "deprecated": false,
+            "osi": false,
+            "index": 445
+          },
+          "kind": "official"
+        },
+        {
+          "key": "PHP-3.0",
+          "expected": true,
+          "source_record": {
+            "key": "PHP-3.0",
+            "deprecated": false,
+            "osi": true,
+            "index": 617
+          },
+          "kind": "official"
+        },
+        {
+          "key": "SugarCRM-1.1.3",
+          "expected": true,
+          "source_record": {
+            "key": "SugarCRM-1.1.3",
+            "deprecated": false,
+            "osi": false,
+            "index": 510
+          },
+          "kind": "official"
+        },
+        {
+          "key": "ZPL-2.1",
+          "expected": true,
+          "source_record": {
+            "key": "ZPL-2.1",
+            "deprecated": false,
+            "osi": true,
+            "index": 705
+          },
+          "kind": "official"
+        },
+        {
+          "key": "xzoom",
+          "expected": true,
+          "source_record": {
+            "key": "xzoom",
+            "deprecated": false,
+            "osi": false,
+            "index": 114
+          },
+          "kind": "official"
+        },
+        {
+          "key": "SIEVE-R16-ABSENT-LICENSE-0001",
+          "expected": false,
+          "kind": "synthetic_absent_control",
+          "absence_checked_against_full_source": true
+        },
+        {
+          "key": "SIEVE-R16-ABSENT-LICENSE-0002",
+          "expected": false,
+          "kind": "synthetic_absent_control",
+          "absence_checked_against_full_source": true
+        },
+        {
+          "key": "SIEVE-R16-ABSENT-LICENSE-0003",
+          "expected": false,
+          "kind": "synthetic_absent_control",
+          "absence_checked_against_full_source": true
+        }
+      ],
+      "case_count": 15,
+      "source_sha256": "001f86240a9eee4fef6fb92911d8daafc3811b24a62859be325d83a8b06de99e"
+    },
+    {
+      "id": "C03",
+      "source": "UN",
+      "status": "FROZEN",
+      "eligible_unique": 124,
+      "full_source_unique": 248,
+      "sampling_indices": [
+        0,
+        11,
+        22,
+        33,
+        44,
+        55,
+        67,
+        78,
+        89,
+        100,
+        111,
+        123
+      ],
+      "cases": [
+        {
+          "key": "AD",
+          "expected": "AND",
+          "source_record": {
+            "alpha2": "AD",
+            "alpha3": "AND",
+            "numeric": "020",
+            "html_row": 1441
+          },
+          "kind": "official"
+        },
+        {
+          "key": "BH",
+          "expected": "BHR",
+          "source_record": {
+            "alpha2": "BH",
+            "alpha3": "BHR",
+            "numeric": "048",
+            "html_row": 1398
+          },
+          "kind": "official"
+        },
+        {
+          "key": "CK",
+          "expected": "COK",
+          "source_record": {
+            "alpha2": "CK",
+            "alpha3": "COK",
+            "numeric": "184",
+            "html_row": 1485
+          },
+          "kind": "official"
+        },
+        {
+          "key": "ER",
+          "expected": "ERI",
+          "source_record": {
+            "alpha2": "ER",
+            "alpha3": "ERI",
+            "numeric": "232",
+            "html_row": 1257
+          },
+          "kind": "official"
+        },
+        {
+          "key": "GR",
+          "expected": "GRC",
+          "source_record": {
+            "alpha2": "GR",
+            "alpha3": "GRC",
+            "numeric": "300",
+            "html_row": 1445
+          },
+          "kind": "official"
+        },
+        {
+          "key": "JE",
+          "expected": "JEY",
+          "source_record": {
+            "alpha2": "JE",
+            "alpha3": "JEY",
+            "numeric": "832",
+            "html_row": 1433
+          },
+          "kind": "official"
+        },
+        {
+          "key": "LV",
+          "expected": "LVA",
+          "source_record": {
+            "alpha2": "LV",
+            "alpha3": "LVA",
+            "numeric": "428",
+            "html_row": 1434
+          },
+          "kind": "official"
+        },
+        {
+          "key": "MX",
+          "expected": "MEX",
+          "source_record": {
+            "alpha2": "MX",
+            "alpha3": "MEX",
+            "numeric": "484",
+            "html_row": 1339
+          },
+          "kind": "official"
+        },
+        {
+          "key": "PL",
+          "expected": "POL",
+          "source_record": {
+            "alpha2": "PL",
+            "alpha3": "POL",
+            "numeric": "616",
+            "html_row": 1418
+          },
+          "kind": "official"
+        },
+        {
+          "key": "SJ",
+          "expected": "SJM",
+          "source_record": {
+            "alpha2": "SJ",
+            "alpha3": "SJM",
+            "numeric": "744",
+            "html_row": 1437
+          },
+          "kind": "official"
+        },
+        {
+          "key": "TN",
+          "expected": "TUN",
+          "source_record": {
+            "alpha2": "TN",
+            "alpha3": "TUN",
+            "numeric": "788",
+            "html_row": 1251
+          },
+          "kind": "official"
+        },
+        {
+          "key": "ZM",
+          "expected": "ZMB",
+          "source_record": {
+            "alpha2": "ZM",
+            "alpha3": "ZMB",
+            "numeric": "894",
+            "html_row": 1273
+          },
+          "kind": "official"
+        }
+      ],
+      "case_count": 12,
+      "source_sha256": "b9048114f6e7f2abda83bf03d4263c9d7cd1bd7230e3d0461025ee7839a7a1fb"
+    },
+    {
+      "id": "E01",
+      "source": "MIME",
+      "status": "FROZEN",
+      "eligible_unique": 89,
+      "full_source_unique": 89,
+      "sampling_indices": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56,
+        64,
+        72,
+        80,
+        88
+      ],
+      "cases": [
+        {
+          "key": "image/aces",
+          "expected": true,
+          "source_record": {
+            "key": "image/aces",
+            "value": true,
+            "line": 2
+          },
+          "kind": "official"
+        },
+        {
+          "key": "image/dpx",
+          "expected": true,
+          "source_record": {
+            "key": "image/dpx",
+            "value": true,
+            "line": 10
+          },
+          "kind": "official"
+        },
+        {
+          "key": "image/heif",
+          "expected": true,
+          "source_record": {
+            "key": "image/heif",
+            "value": true,
+            "line": 18
+          },
+          "kind": "official"
+        },
+        {
+          "key": "image/jls",
+          "expected": true,
+          "source_record": {
+            "key": "image/jls",
+            "value": true,
+            "line": 26
+          },
+          "kind": "official"
+        },
+        {
+          "key": "image/jxr",
+          "expected": true,
+          "source_record": {
+            "key": "image/jxr",
+            "value": true,
+            "line": 34
+          },
+          "kind": "official"
+        },
+        {
+          "key": "image/ktx2",
+          "expected": true,
+          "source_record": {
+            "key": "image/ktx2",
+            "value": true,
+            "line": 42
+          },
+          "kind": "official"
+        },
+        {
+          "key": "image/t38",
+          "expected": true,
+          "source_record": {
+            "key": "image/t38",
+            "value": true,
+            "line": 50
+          },
+          "kind": "official"
+        },
+        {
+          "key": "image/vnd.dece.graphic",
+          "expected": true,
+          "source_record": {
+            "key": "image/vnd.dece.graphic",
+            "value": true,
+            "line": 58
+          },
+          "kind": "official"
+        },
+        {
+          "key": "image/vnd.fujixerox.edmics-mmr",
+          "expected": true,
+          "source_record": {
+            "key": "image/vnd.fujixerox.edmics-mmr",
+            "value": true,
+            "line": 66
+          },
+          "kind": "official"
+        },
+        {
+          "key": "image/vnd.net-fpx",
+          "expected": true,
+          "source_record": {
+            "key": "image/vnd.net-fpx",
+            "value": true,
+            "line": 74
+          },
+          "kind": "official"
+        },
+        {
+          "key": "image/vnd.tencent.tap",
+          "expected": true,
+          "source_record": {
+            "key": "image/vnd.tencent.tap",
+            "value": true,
+            "line": 82
+          },
+          "kind": "official"
+        },
+        {
+          "key": "image/x-wmf",
+          "expected": true,
+          "source_record": {
+            "key": "image/x-wmf",
+            "value": true,
+            "line": 90
+          },
+          "kind": "official"
+        },
+        {
+          "key": "image/x-sieve-r16-absent-0001",
+          "expected": false,
+          "kind": "synthetic_absent_control",
+          "absence_checked_against_full_source": true
+        },
+        {
+          "key": "image/x-sieve-r16-absent-0002",
+          "expected": false,
+          "kind": "synthetic_absent_control",
+          "absence_checked_against_full_source": true
+        },
+        {
+          "key": "image/x-sieve-r16-absent-0003",
+          "expected": false,
+          "kind": "synthetic_absent_control",
+          "absence_checked_against_full_source": true
+        }
+      ],
+      "case_count": 15,
+      "source_sha256": "48c2a51460c805a3ff8debcdd01d7b3ac6dbcd031ada36cc55072d8858a107cb"
+    },
+    {
+      "id": "E02",
+      "source": "DNS",
+      "status": "FROZEN",
+      "eligible_unique": 102,
+      "full_source_unique": 102,
+      "sampling_indices": [
+        0,
+        9,
+        18,
+        27,
+        36,
+        45,
+        55,
+        64,
+        73,
+        82,
+        91,
+        101
+      ],
+      "cases": [
+        {
+          "key": "1",
+          "expected": "A",
+          "source_record": {
+            "key": "1",
+            "value": "A",
+            "line": 3
+          },
+          "kind": "official"
+        },
+        {
+          "key": "107",
+          "expected": "LP",
+          "source_record": {
+            "key": "107",
+            "value": "LP",
+            "line": 82
+          },
+          "kind": "official"
+        },
+        {
+          "key": "16",
+          "expected": "TXT",
+          "source_record": {
+            "key": "16",
+            "value": "TXT",
+            "line": 18
+          },
+          "kind": "official"
+        },
+        {
+          "key": "24",
+          "expected": "SIG",
+          "source_record": {
+            "key": "24",
+            "value": "SIG",
+            "line": 26
+          },
+          "kind": "official"
+        },
+        {
+          "key": "257",
+          "expected": "CAA",
+          "source_record": {
+            "key": "257",
+            "value": "CAA",
+            "line": 96
+          },
+          "kind": "official"
+        },
+        {
+          "key": "265",
+          "expected": "AIDISCA",
+          "source_record": {
+            "key": "265",
+            "value": "AIDISCA",
+            "line": 104
+          },
+          "kind": "official"
+        },
+        {
+          "key": "32769",
+          "expected": "DLV",
+          "source_record": {
+            "key": "32769",
+            "value": "DLV",
+            "line": 108
+          },
+          "kind": "official"
+        },
+        {
+          "key": "40",
+          "expected": "SINK",
+          "source_record": {
+            "key": "40",
+            "value": "SINK",
+            "line": 42
+          },
+          "kind": "official"
+        },
+        {
+          "key": "49",
+          "expected": "DHCID",
+          "source_record": {
+            "key": "49",
+            "value": "DHCID",
+            "line": 51
+          },
+          "kind": "official"
+        },
+        {
+          "key": "57",
+          "expected": "RKEY",
+          "source_record": {
+            "key": "57",
+            "value": "RKEY",
+            "line": 59
+          },
+          "kind": "official"
+        },
+        {
+          "key": "64",
+          "expected": "SVCB",
+          "source_record": {
+            "key": "64",
+            "value": "SVCB",
+            "line": 66
+          },
+          "kind": "official"
+        },
+        {
+          "key": "99",
+          "expected": "SPF",
+          "source_record": {
+            "key": "99",
+            "value": "SPF",
+            "line": 74
+          },
+          "kind": "official"
+        }
+      ],
+      "case_count": 12,
+      "source_sha256": "099d0341dc695a0db7a416f517ddb5d92b61596a5aa52d7952a696a6c54f6f9f"
+    },
+    {
+      "id": "E03",
+      "source": "PROTOCOL",
+      "status": "FROZEN",
+      "eligible_unique": 143,
+      "full_source_unique": 143,
+      "sampling_indices": [
+        0,
+        12,
+        25,
+        38,
+        51,
+        64,
+        77,
+        90,
+        103,
+        116,
+        129,
+        142
+      ],
+      "cases": [
+        {
+          "key": "0",
+          "expected": "HOPOPT",
+          "source_record": {
+            "key": "0",
+            "value": "HOPOPT",
+            "line": 2
+          },
+          "kind": "official"
+        },
+        {
+          "key": "109",
+          "expected": "SNP",
+          "source_record": {
+            "key": "109",
+            "value": "SNP",
+            "line": 111
+          },
+          "kind": "official"
+        },
+        {
+          "key": "121",
+          "expected": "SMP",
+          "source_record": {
+            "key": "121",
+            "value": "SMP",
+            "line": 123
+          },
+          "kind": "official"
+        },
+        {
+          "key": "133",
+          "expected": "FC",
+          "source_record": {
+            "key": "133",
+            "value": "FC",
+            "line": 135
+          },
+          "kind": "official"
+        },
+        {
+          "key": "145",
+          "expected": "NSH",
+          "source_record": {
+            "key": "145",
+            "value": "NSH",
+            "line": 147
+          },
+          "kind": "official"
+        },
+        {
+          "key": "24",
+          "expected": "TRUNK-2",
+          "source_record": {
+            "key": "24",
+            "value": "TRUNK-2",
+            "line": 26
+          },
+          "kind": "official"
+        },
+        {
+          "key": "36",
+          "expected": "XTP",
+          "source_record": {
+            "key": "36",
+            "value": "XTP",
+            "line": 38
+          },
+          "kind": "official"
+        },
+        {
+          "key": "48",
+          "expected": "DSR",
+          "source_record": {
+            "key": "48",
+            "value": "DSR",
+            "line": 50
+          },
+          "kind": "official"
+        },
+        {
+          "key": "6",
+          "expected": "TCP",
+          "source_record": {
+            "key": "6",
+            "value": "TCP",
+            "line": 8
+          },
+          "kind": "official"
+        },
+        {
+          "key": "74",
+          "expected": "WSN",
+          "source_record": {
+            "key": "74",
+            "value": "WSN",
+            "line": 76
+          },
+          "kind": "official"
+        },
+        {
+          "key": "86",
+          "expected": "DGP",
+          "source_record": {
+            "key": "86",
+            "value": "DGP",
+            "line": 88
+          },
+          "kind": "official"
+        },
+        {
+          "key": "98",
+          "expected": "ENCAP",
+          "source_record": {
+            "key": "98",
+            "value": "ENCAP",
+            "line": 100
+          },
+          "kind": "official"
+        }
+      ],
+      "case_count": 12,
+      "source_sha256": "ba37fe0a4e01e45fe172f212ade37b908f4d56bbab0be9a97423bcfb9b8271a9"
+    },
+    {
+      "id": "E04",
+      "source": "SPDX",
+      "status": "FROZEN",
+      "eligible_unique": 370,
+      "full_source_unique": 740,
+      "sampling_indices": [
+        0,
+        33,
+        67,
+        100,
+        134,
+        167,
+        201,
+        234,
+        268,
+        301,
+        335,
+        369
+      ],
+      "cases": [
+        {
+          "key": "3D-Slicer-1.0",
+          "expected": false,
+          "source_record": {
+            "key": "3D-Slicer-1.0",
+            "deprecated": false,
+            "osi": false,
+            "index": 622
+          },
+          "kind": "official"
+        },
+        {
+          "key": "BSD-3-Clause-Modification",
+          "expected": false,
+          "source_record": {
+            "key": "BSD-3-Clause-Modification",
+            "deprecated": false,
+            "osi": false,
+            "index": 508
+          },
+          "kind": "official"
+        },
+        {
+          "key": "CC-BY-NC-3.0-DE",
+          "expected": false,
+          "source_record": {
+            "key": "CC-BY-NC-3.0-DE",
+            "deprecated": false,
+            "osi": false,
+            "index": 666
+          },
+          "kind": "official"
+        },
+        {
+          "key": "CPOL-1.02",
+          "expected": false,
+          "source_record": {
+            "key": "CPOL-1.02",
+            "deprecated": false,
+            "osi": false,
+            "index": 359
+          },
+          "kind": "official"
+        },
+        {
+          "key": "GFDL-1.1-invariants-or-later",
+          "expected": false,
+          "source_record": {
+            "key": "GFDL-1.1-invariants-or-later",
+            "deprecated": false,
+            "osi": false,
+            "index": 345
+          },
+          "kind": "official"
+        },
+        {
+          "key": "HPND-export-US-acknowledgement",
+          "expected": false,
+          "source_record": {
+            "key": "HPND-export-US-acknowledgement",
+            "deprecated": false,
+            "osi": false,
+            "index": 609
+          },
+          "kind": "official"
+        },
+        {
+          "key": "Latex2e-translated-notice",
+          "expected": false,
+          "source_record": {
+            "key": "Latex2e-translated-notice",
+            "deprecated": false,
+            "osi": false,
+            "index": 102
+          },
+          "kind": "official"
+        },
+        {
+          "key": "NLOD-2.0",
+          "expected": false,
+          "source_record": {
+            "key": "NLOD-2.0",
+            "deprecated": false,
+            "osi": false,
+            "index": 550
+          },
+          "kind": "official"
+        },
+        {
+          "key": "OpenSSL",
+          "expected": false,
+          "source_record": {
+            "key": "OpenSSL",
+            "deprecated": false,
+            "osi": false,
+            "index": 391
+          },
+          "kind": "official"
+        },
+        {
+          "key": "Spencer-94",
+          "expected": false,
+          "source_record": {
+            "key": "Spencer-94",
+            "deprecated": false,
+            "osi": false,
+            "index": 315
+          },
+          "kind": "official"
+        },
+        {
+          "key": "Zed",
+          "expected": false,
+          "source_record": {
+            "key": "Zed",
+            "deprecated": false,
+            "osi": false,
+            "index": 595
+          },
+          "kind": "official"
+        },
+        {
+          "key": "zlib-acknowledgement",
+          "expected": false,
+          "source_record": {
+            "key": "zlib-acknowledgement",
+            "deprecated": false,
+            "osi": false,
+            "index": 263
+          },
+          "kind": "official"
+        }
+      ],
+      "case_count": 12,
+      "source_sha256": "001f86240a9eee4fef6fb92911d8daafc3811b24a62859be325d83a8b06de99e"
+    },
+    {
+      "id": "E05",
+      "source": "EXCEPTIONS",
+      "status": "FROZEN",
+      "eligible_unique": 85,
+      "full_source_unique": 86,
+      "sampling_indices": [
+        0,
+        7,
+        15,
+        22,
+        30,
+        38,
+        45,
+        53,
+        61,
+        68,
+        76,
+        84
+      ],
+      "cases": [
+        {
+          "key": "389-exception",
+          "expected": true,
+          "source_record": {
+            "key": "389-exception",
+            "deprecated": false,
+            "index": 71
+          },
+          "kind": "official"
+        },
+        {
+          "key": "Autoconf-exception-macro",
+          "expected": true,
+          "source_record": {
+            "key": "Autoconf-exception-macro",
+            "deprecated": false,
+            "index": 65
+          },
+          "kind": "official"
+        },
+        {
+          "key": "DigiRule-FOSS-exception",
+          "expected": true,
+          "source_record": {
+            "key": "DigiRule-FOSS-exception",
+            "deprecated": false,
+            "index": 73
+          },
+          "kind": "official"
+        },
+        {
+          "key": "GCC-exception-3.1",
+          "expected": true,
+          "source_record": {
+            "key": "GCC-exception-3.1",
+            "deprecated": false,
+            "index": 21
+          },
+          "kind": "official"
+        },
+        {
+          "key": "GPL-CC-1.0",
+          "expected": true,
+          "source_record": {
+            "key": "GPL-CC-1.0",
+            "deprecated": false,
+            "index": 0
+          },
+          "kind": "official"
+        },
+        {
+          "key": "LLGPL",
+          "expected": true,
+          "source_record": {
+            "key": "LLGPL",
+            "deprecated": false,
+            "index": 55
+          },
+          "kind": "official"
+        },
+        {
+          "key": "OpenJDK-assembly-exception-1.0",
+          "expected": true,
+          "source_record": {
+            "key": "OpenJDK-assembly-exception-1.0",
+            "deprecated": false,
+            "index": 10
+          },
+          "kind": "official"
+        },
+        {
+          "key": "SANE-exception",
+          "expected": true,
+          "source_record": {
+            "key": "SANE-exception",
+            "deprecated": false,
+            "index": 44
+          },
+          "kind": "official"
+        },
+        {
+          "key": "UBDL-exception",
+          "expected": true,
+          "source_record": {
+            "key": "UBDL-exception",
+            "deprecated": false,
+            "index": 68
+          },
+          "kind": "official"
+        },
+        {
+          "key": "freertos-exception-2.0",
+          "expected": true,
+          "source_record": {
+            "key": "freertos-exception-2.0",
+            "deprecated": false,
+            "index": 85
+          },
+          "kind": "official"
+        },
+        {
+          "key": "openvpn-openssl-exception",
+          "expected": true,
+          "source_record": {
+            "key": "openvpn-openssl-exception",
+            "deprecated": false,
+            "index": 76
+          },
+          "kind": "official"
+        },
+        {
+          "key": "x11vnc-openssl-exception",
+          "expected": true,
+          "source_record": {
+            "key": "x11vnc-openssl-exception",
+            "deprecated": false,
+            "index": 39
+          },
+          "kind": "official"
+        },
+        {
+          "key": "SIEVE-R16-ABSENT-EXCEPTION-0001",
+          "expected": false,
+          "kind": "synthetic_absent_control",
+          "absence_checked_against_full_source": true
+        },
+        {
+          "key": "SIEVE-R16-ABSENT-EXCEPTION-0002",
+          "expected": false,
+          "kind": "synthetic_absent_control",
+          "absence_checked_against_full_source": true
+        },
+        {
+          "key": "SIEVE-R16-ABSENT-EXCEPTION-0003",
+          "expected": false,
+          "kind": "synthetic_absent_control",
+          "absence_checked_against_full_source": true
+        }
+      ],
+      "case_count": 15,
+      "source_sha256": "9e9d77afcd3c29e047eee0ae2e857ba398fe98e80646606ccba749e06bc3203e"
+    },
+    {
+      "id": "E06",
+      "source": "UN",
+      "status": "FROZEN",
+      "eligible_unique": 124,
+      "full_source_unique": 248,
+      "sampling_indices": [
+        0,
+        11,
+        22,
+        33,
+        44,
+        55,
+        67,
+        78,
+        89,
+        100,
+        111,
+        123
+      ],
+      "cases": [
+        {
+          "key": "ABW",
+          "expected": "533",
+          "source_record": {
+            "alpha2": "AW",
+            "alpha3": "ABW",
+            "numeric": "533",
+            "html_row": 1308
+          },
+          "kind": "official"
+        },
+        {
+          "key": "BES",
+          "expected": "535",
+          "source_record": {
+            "alpha2": "BQ",
+            "alpha3": "BES",
+            "numeric": "535",
+            "html_row": 1311
+          },
+          "kind": "official"
+        },
+        {
+          "key": "CIV",
+          "expected": "384",
+          "source_record": {
+            "alpha2": "CI",
+            "alpha3": "CIV",
+            "numeric": "384",
+            "html_row": 1292
+          },
+          "kind": "official"
+        },
+        {
+          "key": "ESH",
+          "expected": "732",
+          "source_record": {
+            "alpha2": "EH",
+            "alpha3": "ESH",
+            "numeric": "732",
+            "html_row": 1252
+          },
+          "kind": "official"
+        },
+        {
+          "key": "GRL",
+          "expected": "304",
+          "source_record": {
+            "alpha2": "GL",
+            "alpha3": "GRL",
+            "numeric": "304",
+            "html_row": 1360
+          },
+          "kind": "official"
+        },
+        {
+          "key": "ITA",
+          "expected": "380",
+          "source_record": {
+            "alpha2": "IT",
+            "alpha3": "ITA",
+            "numeric": "380",
+            "html_row": 1447
+          },
+          "kind": "official"
+        },
+        {
+          "key": "LUX",
+          "expected": "442",
+          "source_record": {
+            "alpha2": "LU",
+            "alpha3": "LUX",
+            "numeric": "442",
+            "html_row": 1461
+          },
+          "kind": "official"
+        },
+        {
+          "key": "MYS",
+          "expected": "458",
+          "source_record": {
+            "alpha2": "MY",
+            "alpha3": "MYS",
+            "numeric": "458",
+            "html_row": 1380
+          },
+          "kind": "official"
+        },
+        {
+          "key": "PRI",
+          "expected": "630",
+          "source_record": {
+            "alpha2": "PR",
+            "alpha3": "PRI",
+            "numeric": "630",
+            "html_row": 1324
+          },
+          "kind": "official"
+        },
+        {
+          "key": "SOM",
+          "expected": "706",
+          "source_record": {
+            "alpha2": "SO",
+            "alpha3": "SOM",
+            "numeric": "706",
+            "html_row": 1269
+          },
+          "kind": "official"
+        },
+        {
+          "key": "TON",
+          "expected": "776",
+          "source_record": {
+            "alpha2": "TO",
+            "alpha3": "TON",
+            "numeric": "776",
+            "html_row": 1491
+          },
+          "kind": "official"
+        },
+        {
+          "key": "ZWE",
+          "expected": "716",
+          "source_record": {
+            "alpha2": "ZW",
+            "alpha3": "ZWE",
+            "numeric": "716",
+            "html_row": 1274
+          },
+          "kind": "official"
+        }
+      ],
+      "case_count": 12,
+      "source_sha256": "b9048114f6e7f2abda83bf03d4263c9d7cd1bd7230e3d0461025ee7839a7a1fb"
+    },
+    {
+      "id": "E07",
+      "source": "LANG",
+      "status": "FROZEN",
+      "eligible_unique": 183,
+      "full_source_unique": 183,
+      "sampling_indices": [
+        0,
+        16,
+        33,
+        49,
+        66,
+        82,
+        99,
+        115,
+        132,
+        148,
+        165,
+        182
+      ],
+      "cases": [
+        {
+          "key": "aar",
+          "expected": "aa",
+          "source_record": {
+            "key": "aar",
+            "value": "aa",
+            "line": 1
+          },
+          "kind": "official"
+        },
+        {
+          "key": "baq",
+          "expected": "eu",
+          "source_record": {
+            "key": "baq",
+            "value": "eu",
+            "line": 44
+          },
+          "kind": "official"
+        },
+        {
+          "key": "cze",
+          "expected": "cs",
+          "source_record": {
+            "key": "cze",
+            "value": "cs",
+            "line": 102
+          },
+          "kind": "official"
+        },
+        {
+          "key": "ger",
+          "expected": "de",
+          "source_record": {
+            "key": "ger",
+            "value": "de",
+            "line": 151
+          },
+          "kind": "official"
+        },
+        {
+          "key": "ice",
+          "expected": "is",
+          "source_record": {
+            "key": "ice",
+            "value": "is",
+            "line": 188
+          },
+          "kind": "official"
+        },
+        {
+          "key": "khm",
+          "expected": "km",
+          "source_record": {
+            "key": "khm",
+            "value": "km",
+            "line": 223
+          },
+          "kind": "official"
+        },
+        {
+          "key": "lug",
+          "expected": "lg",
+          "source_record": {
+            "key": "lug",
+            "value": "lg",
+            "line": 258
+          },
+          "kind": "official"
+        },
+        {
+          "key": "nno",
+          "expected": "nn",
+          "source_record": {
+            "key": "nno",
+            "value": "nn",
+            "line": 313
+          },
+          "kind": "official"
+        },
+        {
+          "key": "rum",
+          "expected": "ro",
+          "source_record": {
+            "key": "rum",
+            "value": "ro",
+            "line": 361
+          },
+          "kind": "official"
+        },
+        {
+          "key": "srp",
+          "expected": "sr",
+          "source_record": {
+            "key": "srp",
+            "value": "sr",
+            "line": 405
+          },
+          "kind": "official"
+        },
+        {
+          "key": "tuk",
+          "expected": "tk",
+          "source_record": {
+            "key": "tuk",
+            "value": "tk",
+            "line": 442
+          },
+          "kind": "official"
+        },
+        {
+          "key": "zul",
+          "expected": "zu",
+          "source_record": {
+            "key": "zul",
+            "value": "zu",
+            "line": 484
+          },
+          "kind": "official"
+        }
+      ],
+      "case_count": 12,
+      "source_sha256": "42b71885e4dc885559fda5ad059fd81838cf4782cedb5fd08cc3431f7d067371"
+    }
+  ],
+  "counts": {
+    "official": 120,
+    "controls": 9
+  },
+  "decision": "ALL_REFERENCE_TASKS_FROZEN",
+  "limitations": "Mutable official snapshots represented by exact observed hash/length and source records; full bytes not archived. No full registry correctness inferred from samples. Synthetic absent controls are not independent external records."
+}

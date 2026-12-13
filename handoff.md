@@ -120,3 +120,6 @@ Exact RFC4231 bytes recovered (run 49049891158); 7 HMAC cases per algorithm, all
 
 ### R16 official reference acquisition frozen
 `reference-execution.json` and `reference_acquire.py` fix exact field extraction, parity separation, deterministic 12-row sample, negative membership controls, no redirects/retries, explicit ambiguity rejection. Eight actual official public GET attempts in CI; source bytes hashed and exact source rows logged, not full mutable upstream HTML copied. No candidate discovery yet. Next archive all raw source/task rows; preserve unknowns. Global axes remain partial.
+
+### R16 independent official references frozen
+Run 49050594615, job 150878485183: all 8/8 public GETs HTTP 200 and byte hashes recorded, all 10 tasks frozen, 120 official records and 9 synthetic absent controls. UN 1,488 valid table rows deduplicated to 248 unique countries with disjoint parity partitions. Exact IANA/SPDX/UN/LOC fields and sample locations retained. No candidate search yet. Next implement complete bounded open artifact selector and independent behavior judge, freeze actual costs, calibrate before final execution. No promotion.
