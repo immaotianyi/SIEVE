@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R29-A2 frozen, NOT RUN
+[Contract](experiments/r29-a2-evidence-sufficiency/contract.json). External reference: AllenAI EntailmentBank Task 2 dev annotated proofs and two published T5 prediction files, pinned commit daac2fdb. Exclude two exposed schema rows, 185 claims / 370 model predictions + gold controls. Compare B0 strict source/step binding vs B1 root-connected acyclic coverage; evaluate against externally annotated leaf-set coverage, NOT semantic truth. Four full reference fetches max, independent Git hash verification, no gold labels in arms, no new models or upstream execution. Freeze runner next before full reference acquisition. A2 closes R29 bounded family; no scope or status change, no promotion.
+
 ## R29-A1 archive verification — complete
 [Archive verification](experiments/r29-a1-behavioral-claims/archive-verification.json): both GitHub readback encoded blob IDs independently matched local Git object hashes, both decoded files are byte-for-byte identical to original Python outputs, both SHA-256 match. This closes the pending archive check, not independent external acceptance. A1 STOP; no new probes. The next exact action remains the distinct evidence-sufficiency hypothesis only if a genuinely independent acceptance reference is available.
 
@@ -261,4 +264,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## R29-A1 archive verification — complete
 [Archive verification](experiments/r29-a1-behavioral-claims/archive-verification.json): both GitHub readback encoded blob IDs independently matched local Git object hashes, both decoded files are byte-for-byte identical to original Python outputs, both SHA-256 match. This closes the pending archive check, not independent external acceptance. A1 STOP; no new probes. The next exact action remains the distinct evidence-sufficiency hypothesis only if a genuinely independent acceptance reference is available.
+
+
+## Current continuation — R29-A2 frozen, NOT RUN
+[Contract](experiments/r29-a2-evidence-sufficiency/contract.json). External reference: AllenAI EntailmentBank Task 2 dev annotated proofs and two published T5 prediction files, pinned commit daac2fdb. Exclude two exposed schema rows, 185 claims / 370 model predictions + gold controls. Compare B0 strict source/step binding vs B1 root-connected acyclic coverage; evaluate against externally annotated leaf-set coverage, NOT semantic truth. Four full reference fetches max, independent Git hash verification, no gold labels in arms, no new models or upstream execution. Freeze runner next before full reference acquisition. A2 closes R29 bounded family; no scope or status change, no promotion.
 

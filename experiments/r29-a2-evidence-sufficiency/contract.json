@@ -1,0 +1,57 @@
+{
+  "id": "R29-A2-EXTERNAL-PROOF-COVERAGE",
+  "status": "FROZEN_NOT_RUN",
+  "parent": "07f559a4edc92f940bf1d6bc074934233ef7699c",
+  "objective": "Test whether adding root-connected acyclic proof-graph coverage checks to strong evidence binding has marginal ability to distinguish predictions missing externally annotated necessary premises from predictions containing the annotated premise set. The result may falsify the usefulness of structural coverage as a proxy for semantic sufficiency.",
+  "reference": {
+    "publisher": "AllenAI EntailmentBank, EMNLP 2021",
+    "paper": "https://arxiv.org/abs/2104.08661",
+    "repo": "allenai/entailment_bank",
+    "commit": "daac2fdb7ab52ec3ef8f2953f59288c1edd7c2f0",
+    "files": [
+      {
+        "role": "gold",
+        "path": "data/processed_data/angles/task_2/dev.jsonl",
+        "sha": "5e6f4d497c9c439d6037bbe8a957faafaa396a6e",
+        "size": 395780
+      },
+      {
+        "role": "large",
+        "path": "data/processed_data/predictions/emnlp_2021/task2/T5_large/dev.32K_steps.predictions.tsv",
+        "sha": "dc663d72fc6528b1644e6522d3a1546642eeb284",
+        "size": 33029
+      },
+      {
+        "role": "11B",
+        "path": "data/processed_data/predictions/emnlp_2021/task2/T5_11B/dev.32K_steps.predictions.tsv",
+        "sha": "faff46e6f7fa66ad6b6fec746608b23def5f55d7",
+        "size": 35685
+      },
+      {
+        "role": "alignment",
+        "path": "data/processed_data/tsvs/task_2/meta-dev.tsv",
+        "sha": "f5d89227224e43e65b822313509890c743942069",
+        "size": 4657
+      }
+    ],
+    "acquisition": "Four pinned file fetches maximum; independently calculate UTF-8 byte size and Git SHA-1. If mismatch or unavailable, BLOCKED, no substitution. Schema feasibility already read first 2 gold/model/meta lines, repository tree and README/license; exclude rows 1 and 2 from comparison for both models. No upstream execution. Full original texts not republished; archive per-row IDs, premise/step identifiers, verdicts, hashes, reference annotations and derived counts. Public reference is historical, not untouched holdout. The gold leaves are annotator-selected, may not be the only sufficient evidence."
+  },
+  "population": {
+    "expected_dev_rows": 187,
+    "eligible_rows": "All rows after first two, in original aligned order; 185 claim clusters, 370 historical model prediction pairs, plus 185 gold positive controls (not in model metric). Require equal file counts, exact unique IDs and meta IDs order. No dropping malformed predictions. Gold parse or alignment failure blocks execution; prediction parse failure is UNKNOWN both arms and report denominator. Model sessions are historical published predictions, not fresh SIEVE agent calls."
+  },
+  "input": "For each candidate, only opaque case ID, available context sent IDs and candidate proof text; gold proof/label never given to either arm. Context text not needed for structural checks; no semantic validation inferred. Parse the official $proof$ = format, semicolon steps, LHS sentN/intN references separated by &, RHS intN: intermediate text or hypothesis. Preserve unparseable outputs.",
+  "B0": "Strong binding baseline: parse every step, require nonempty premises and recognized node IDs, all cited sent IDs present in context, unique intermediate outputs, exactly one hypothesis, all referenced intermediate nodes defined somewhere. Return PASS_STRUCTURE only if all checks pass, otherwise HOLD (malformed syntax UNKNOWN). No gold IDs.",
+  "B1": "Same B0 plus backward DFS from hypothesis: acyclic reachable derivation, all declared intermediate outputs reachable from hypothesis, at least one reachable source leaf. Reject disconnected or cyclic graph; otherwise PASS_STRUCTURE. This is graph sufficiency only; not a semantic proof.",
+  "evaluator": "Parse gold proof and derive gold leaf set (unique sent IDs). For each model proof use all recognizable LHS sent IDs when parse succeeds; label ANNOTATED_SET_COVERED iff every gold leaf is present, else MISSING_ANNOTATED_PREMISE. On unparseable prediction reference UNKNOWN; preserve all in denominator and do not silently repair. Gold parse and positive controls required. Compare B0/B1 pass vs gold coverage; report false passes (missing annotated premise but structure passes) and false holds (covered but held), correct proxy decisions, paired wins/losses/ties; UNKNOWN is unresolved, no pair exclusion. Additional diagnostic root-connected gold-leaf coverage for parseable graphs, not primary label. Annotated coverage is necessary for this benchmark scoring definition, not necessarily real semantic sufficiency or a proof of correctness.",
+  "gate": "Scoped optional gate qualifies only if >=5 additional correct proxy decisions, no new false holds on covered predictions, no losses, full denominator and gold controls both pass 185/185. If not, reject as stand-alone evidence-sufficiency proxy; retain mandatory basic structural validity and any useful graph checks for graph integrity only. Even if gate passes, any residual missing-premise pass prohibits claiming semantic sufficiency; no automatic activation. Report all counterexamples and counts clustered by claim; no IID confidence claims.",
+  "budget": {
+    "external_reference_fetches": 4,
+    "arms_max": 1110,
+    "explanation": "370 historical model candidates and 185 gold controls x 2 arms; one verdict per arm/candidate. No new LLM inference, no third-party execution. Reference acquisition and processing separate. Native or Code Mode execution with source and fixture pin checks; exact runner must be committed before full fetch/probes. Record actual runtime and calls only if measured."
+  },
+  "stop": {
+    "family": "R29-A0 and A1 closed. A2 is the third bounded meta-verification diagnostic, not a retry by renaming. Stop R29 after A2; choose a new external task-level research objective only if independent evidence and the governing goal support it. No more proxy tuning on these cases. R17 unsigned and terminal family not reopened.",
+    "global": "DESF 0.3.1-preprod retained; M1-M4 PARTIAL, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED. No historical rewrite, no default activation or scope amendment."
+  }
+}
