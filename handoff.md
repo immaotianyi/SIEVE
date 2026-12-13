@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R31-U1 independent reference acquisition runner frozen
+[Reference acquisition](experiments/r31-u1-temporal/acquire-reference.cjs): PR-first fixed six-slot selection; strict standalone closing line, exact external repo/PR identity and final state/time/commit checks. Independent of U0/U1 selector decisions; same external publisher, no external human acceptance. At most seven logical requests per project. Next execute each project once and archive before reducing; no replacements. All six BOUND required before paired competition.
+
 ## R31-U1 native inherited replay — VERIFIED
 [CI evidence](experiments/r31-u1-temporal/native-ci.json) · [GitHub Actions run 49092669315](https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49092669315). Exact implementation commit 3ea3d812525328aa50ec5e4f246cebc8f1811c53, workflow status completed/success, all jobs success. Native U0/U1 controls and inherited DESF/Snowball/live-review regressions executed in bounded own-code workflow; unit stdout not separately retrieved. M0 preserved, no change to M1–M5. Next execute six independent reference slots.
 
@@ -394,4 +397,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## R31-U1 native inherited replay — VERIFIED
 [CI evidence](experiments/r31-u1-temporal/native-ci.json) · [GitHub Actions run 49092669315](https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49092669315). Exact implementation commit 3ea3d812525328aa50ec5e4f246cebc8f1811c53, workflow status completed/success, all jobs success. Native U0/U1 controls and inherited DESF/Snowball/live-review regressions executed in bounded own-code workflow; unit stdout not separately retrieved. M0 preserved, no change to M1–M5. Next execute six independent reference slots.
+
+
+## Current continuation — R31-U1 independent reference acquisition runner frozen
+[Reference acquisition](experiments/r31-u1-temporal/acquire-reference.cjs): PR-first fixed six-slot selection; strict standalone closing line, exact external repo/PR identity and final state/time/commit checks. Independent of U0/U1 selector decisions; same external publisher, no external human acceptance. At most seven logical requests per project. Next execute each project once and archive before reducing; no replacements. All six BOUND required before paired competition.
 
