@@ -81,3 +81,6 @@ Read the R12 final records and [goal](experiments/goal-m1-m4-001.json). Freeze a
 
 ### R14 A2 native result — FAIL/UNKNOWN, no promotion
 - GitHub run 49047898334 job 150869646739; Node 24.22.3 Unicode17, Python3.14.4. 53/53 attempts, 52 accepted pinned bytes; Unicode hash matched but 2,827,429 bytes exceeds 2,000,000 cap: all 20,034 UNKNOWN. CSV 10/12; location_coordinates mismatch and newlines_crlf mismatch, confirmed incompatible expected values for identical newlines input bytes. TOML valid 7/8, invalid 8/8; typed date discrepancy needs inspection. Schema 7/7+7/7+69/69. All 20,145 records retained: 108 PASS, 3 FAIL, 20,034 UNKNOWN. Raw logs parsed and stored; row counts independently recomputed. Known-candidate behavior only; all global axes unchanged. Next freeze a separate corrective run with actual reference conflict and size/date diagnoses; no retroactive acceptance.
+
+### R14 A3 freeze A2 failure hypotheses
+- Separate corrective feasibility only: Unicode oversize (3MB new bound), TOML temporal typed semantics and CSV reference conflicts. A2 preserved. 40 raw and 8 connector reference request caps; no invented input repairs or excluded cases. See `a3-inflection-contract.json`.

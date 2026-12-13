@@ -1,0 +1,30 @@
+{
+  "id": "R14-A3-REFERENCE-AND-JUDGE-INFLECTION-01",
+  "parent": "e1f9051fb420a4da89af27936b7d8052d966f2d8",
+  "scope": "A2 specific failed/unknown rows only; no selection promotion or rescoring",
+  "hypotheses": [
+    {
+      "id": "H1",
+      "cause": "Unicode oversize gate, not hash mismatch",
+      "test": "new bounded Unicode17 run, 3,000,000 byte cap derived from A2 observed 2,827,429; exact same pinned bytes, 20,034 rows and 400,680 equalities, Node runtime Unicode 17.0 mandatory"
+    },
+    {
+      "id": "H2",
+      "cause": "typed TOML date compare lexical offsets instead of temporal values",
+      "test": "read exact authoritative expected fixture and typed format documentation; compare semantic time only if published typed semantics support it; rerun all 8 valid + 8 invalid unchanged; preserve failure if type or value differs"
+    },
+    {
+      "id": "H3",
+      "cause": "CSV conflict due to Git line ending or dataset encoding transformation",
+      "test": "retrieve exact paired input and expected files plus repository README and .gitattributes if tree contains; inspect actual transformations explicitly documented; no speculative repair, no omitted failure; identical inputs with incompatible labels are invalid comparison pairs"
+    }
+  ],
+  "caps": {
+    "raw_external_attempts": 40,
+    "max_file_bytes": 3000000,
+    "connector_reference_requests": 8,
+    "retries": 0
+  },
+  "status": "FROZEN_BEFORE_ACQUISITION",
+  "stop": "Preserve A2 intact; record all attempted outcomes. No axis promotion or complete competition if independent task references remain invalid."
+}
