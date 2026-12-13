@@ -1,0 +1,26 @@
+{
+  "id": "OPS-INFRA-009-ARCHIVE-READBACK",
+  "family": "OPS-INFRA-009-PORTABLE-EVIDENCE-AND-RESTRICTIVE-REVIEW",
+  "based_on": "bf4734dcca0718a6d0ddd8652d8389a2778ce4d6",
+  "status": "FROZEN_NOT_RUN",
+  "archive_path": "operational/evidence-archive/ops009-synthetic-capsule.json",
+  "expected_sha256": "6634679b07c20183eaaab62ce9f2364742adaccf99de805b0bf740a67cabc54f",
+  "expected_ledger_head": "ebc3afa7affdf7dcf26bdccae69a8dc5cd5d16c24536638d7c952986bdee6ac9",
+  "expected_bytes": 14410,
+  "expected_events": 17,
+  "expected_responses": 7,
+  "source_run": 49136761191,
+  "scope": "Read-only verification of exact synthetic artifact in fresh GitHub runner; not a repeated acquisition.",
+  "criteria": [
+    "Python independently computes file SHA256, event chain, seven response SHA256 and Git blob SHA1, actual eight runtime source file digests; exact fixture URLs and adoption blocked.",
+    "Native evidence CLI verifies archived file copied to a private temporary directory at exact expected SHA256 and ledger head; no source ledger present, no server started, no public requests.",
+    "No semantic credit, global promotion or gate opening."
+  ],
+  "budget": {
+    "external_task_acquisitions": 0,
+    "loopback_requests": 0,
+    "third_party_execution": 0,
+    "native_ci_attempts": 1
+  },
+  "stop": "One readback attempt. Preserve failure if version/runtime mismatch or corruption; do not rerun acquisition."
+}

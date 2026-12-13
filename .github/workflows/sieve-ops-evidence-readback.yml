@@ -1,0 +1,34 @@
+name: SIEVE synthetic capsule fresh-runner readback
+on:
+  push:
+    paths:
+      - 'operational/infra-evidence-readback-contract.json'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout exact archive and independently verify its bytes
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init pilot
+          cd pilot
+          git fetch --depth=1 https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded.git "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python3 -B operational/verify-synthetic-archive.py
+      - name: Replay archived evidence in a private directory without transport
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd pilot
+          umask 077
+          d="$(mktemp -d)"
+          trap 'rm -rf "$d"' EXIT
+          cp operational/evidence-archive/ops009-synthetic-capsule.json "$d/capsule.json"
+          chmod 600 "$d/capsule.json"
+          node --version
+          node operational/evidence-cli.mjs verify "$d/capsule.json" 6634679b07c20183eaaab62ce9f2364742adaccf99de805b0bf740a67cabc54f ebc3afa7affdf7dcf26bdccae69a8dc5cd5d16c24536638d7c952986bdee6ac9
