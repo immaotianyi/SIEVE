@@ -1,0 +1,324 @@
+{
+  "id": "R15-COMPLETE-WORKFLOW-EXECUTION-01",
+  "parent": "2dd6ee8d76f36692ccaffca546f4054a73d99923",
+  "scope": "Trusted installed CPython 3.14.4 runtime methods, authorized own adapters; not general arbitrary projects/papers. Both versions are prospective complete scoped comparator/challenger, not promotion of historical DESF. Retain historical and R12 default.",
+  "catalog": [
+    {
+      "id": "csv.reader",
+      "module": "csv",
+      "apis": [
+        "reader"
+      ],
+      "input_shape": "csv-text",
+      "output_shape": "rows",
+      "tags": [
+        "csv",
+        "read",
+        "records",
+        "quoted fields",
+        "embedded newline",
+        "escaped quote",
+        "arrays"
+      ]
+    },
+    {
+      "id": "csv.DictReader",
+      "module": "csv",
+      "apis": [
+        "DictReader"
+      ],
+      "input_shape": "csv-text",
+      "output_shape": "objects",
+      "tags": [
+        "csv",
+        "read",
+        "records",
+        "quoted fields",
+        "embedded newline",
+        "escaped quote",
+        "header mapping",
+        "objects"
+      ]
+    },
+    {
+      "id": "base64.b16",
+      "module": "base64",
+      "apis": [
+        "b16encode",
+        "b16decode"
+      ],
+      "input_shape": "bytes",
+      "output_shape": "encoded-and-decoded",
+      "tags": [
+        "base16",
+        "uppercase",
+        "encode",
+        "decode",
+        "bytes"
+      ]
+    },
+    {
+      "id": "base64.b64",
+      "module": "base64",
+      "apis": [
+        "b64encode",
+        "b64decode"
+      ],
+      "input_shape": "bytes",
+      "output_shape": "encoded-and-decoded",
+      "tags": [
+        "base64",
+        "encode",
+        "decode",
+        "padding",
+        "standard alphabet",
+        "bytes"
+      ]
+    },
+    {
+      "id": "base64.b32",
+      "module": "base64",
+      "apis": [
+        "b32encode",
+        "b32decode"
+      ],
+      "input_shape": "bytes",
+      "output_shape": "encoded-and-decoded",
+      "tags": [
+        "base32",
+        "encode",
+        "decode",
+        "padding",
+        "standard alphabet",
+        "bytes"
+      ]
+    },
+    {
+      "id": "base64.b32hex",
+      "module": "base64",
+      "apis": [
+        "b32hexencode",
+        "b32hexdecode"
+      ],
+      "input_shape": "bytes",
+      "output_shape": "encoded-and-decoded",
+      "tags": [
+        "base32hex",
+        "encode",
+        "decode",
+        "padding",
+        "extended hex alphabet",
+        "bytes"
+      ]
+    },
+    {
+      "id": "base64.urlsafe",
+      "module": "base64",
+      "apis": [
+        "urlsafe_b64encode",
+        "urlsafe_b64decode"
+      ],
+      "input_shape": "bytes",
+      "output_shape": "encoded-and-decoded",
+      "tags": [
+        "base64url",
+        "encode",
+        "decode",
+        "padding",
+        "url safe alphabet",
+        "bytes"
+      ]
+    },
+    {
+      "id": "urllib.parse.urlsplit",
+      "module": "urllib.parse",
+      "apis": [
+        "urlsplit"
+      ],
+      "input_shape": "uri",
+      "output_shape": "components",
+      "tags": [
+        "uri",
+        "split",
+        "scheme",
+        "authority",
+        "path",
+        "query",
+        "fragment"
+      ]
+    },
+    {
+      "id": "urllib.parse.urlparse",
+      "module": "urllib.parse",
+      "apis": [
+        "urlparse"
+      ],
+      "input_shape": "uri",
+      "output_shape": "six-components",
+      "tags": [
+        "uri",
+        "split",
+        "scheme",
+        "authority",
+        "path",
+        "params",
+        "query",
+        "fragment"
+      ]
+    },
+    {
+      "id": "urllib.parse.urljoin",
+      "module": "urllib.parse",
+      "apis": [
+        "urljoin"
+      ],
+      "input_shape": "base-relative",
+      "output_shape": "uri",
+      "tags": [
+        "uri",
+        "resolve",
+        "relative",
+        "reference",
+        "base",
+        "dot segments",
+        "query",
+        "fragment"
+      ]
+    },
+    {
+      "id": "hmac.digest",
+      "module": "hmac",
+      "apis": [
+        "digest"
+      ],
+      "input_shape": "key-message-tag-length",
+      "output_shape": "tag",
+      "tags": [
+        "hmac",
+        "sha224",
+        "sha256",
+        "sha512",
+        "keyed",
+        "message authentication",
+        "truncation"
+      ]
+    },
+    {
+      "id": "hmac.new",
+      "module": "hmac",
+      "apis": [
+        "new"
+      ],
+      "input_shape": "key-message-tag-length",
+      "output_shape": "tag",
+      "tags": [
+        "hmac",
+        "sha224",
+        "sha256",
+        "sha512",
+        "keyed",
+        "message authentication",
+        "truncation"
+      ]
+    },
+    {
+      "id": "hashlib.sha256",
+      "module": "hashlib",
+      "apis": [
+        "sha256"
+      ],
+      "input_shape": "bytes",
+      "output_shape": "digest",
+      "tags": [
+        "sha256",
+        "unkeyed",
+        "digest",
+        "bytes"
+      ]
+    },
+    {
+      "id": "json.loads",
+      "module": "json",
+      "apis": [
+        "loads"
+      ],
+      "input_shape": "json-text",
+      "output_shape": "json-value",
+      "tags": [
+        "json",
+        "parse",
+        "string",
+        "unicode",
+        "escape",
+        "surrogate pair",
+        "object",
+        "array",
+        "number",
+        "boolean",
+        "null"
+      ]
+    },
+    {
+      "id": "ast.literal_eval",
+      "module": "ast",
+      "apis": [
+        "literal_eval"
+      ],
+      "input_shape": "python-literal",
+      "output_shape": "python-value",
+      "tags": [
+        "python",
+        "literal",
+        "parse",
+        "string",
+        "number",
+        "object",
+        "array"
+      ]
+    }
+  ],
+  "source_pin": "source-pin.json",
+  "task_input": "tasks.json",
+  "judge_cases": "judge-cases.json",
+  "calibration": {
+    "tasks": [
+      "CAL-01",
+      "CAL-02",
+      "CAL-03",
+      "CAL-04"
+    ],
+    "routes": [
+      "catalog",
+      "docs_inventory",
+      "github_tree"
+    ],
+    "arms": 12,
+    "per_arm_cache": "isolated",
+    "credit": "Independent reviewed PASS earns one qualified distinct task-route observation; FAIL and UNKNOWN retained; actual attempts including failed calls; contextual yield=verified task outcome/attempts, no credit for lexical hits, no blacklist. Same task may be shared across routes for comparison but not unique discovery count. Shared candidate identity explicit.",
+    "ledger": "Freeze actual independently adjudicated calibration outcomes and exact source/review traces before evaluation; minimum one observation per domain/route, sparse estimates advisory only."
+  },
+  "evaluation": {
+    "tasks": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E07"
+    ],
+    "incumbent": "Strong direct catalog with exact I/O and requirement matching, direct pinned source and fallback; at every fourth evaluation task, reserve alternate official-doc discovery probe before direct. Same cache and source gate.",
+    "challenger": "Same complete workflow, choose first route by independently calibrated contextual qualified yield per actual attempt, tie prefer direct catalog then docs then tree; fixed every-fourth probe chooses best noncatalog route by credit; failures fallback to remaining routes; no lower-quality channel permanently blocked.",
+    "route_order": "Predeclared fixed evaluation order; separate per-version caches persisted in memory across tasks, never shared across versions or calibration. Both use same candidate ranking and source proof; distinguish route observations from distinct candidates.",
+    "comparison": "Seven complete paired task outcomes, independent judge, same known catalog/source pin/requirements/budget. PASS iff all frozen records exact, including controls, source and runtime proof. Cost win only equal PASS and >=1 and >=20% fewer actual external calls; outcome wins PASS vs non-PASS when neither invalid/censored. Critical integrity/permission regression veto; invalid/missing pair blocks promotion; >=5/7 strict wins, overall cost-only gain >=20%. Do not aggregate cases as task wins. Same independently derived judge, no self-judging.",
+    "cap": "6 actual external attempts per task per version, <=42 per version; 4*3*6=72 calibration cap. 20s per request, no retries; max response 3.5MB, decompressed inventory <=8MB. Within-arm cache equal. Record latency and actual attempts, unknown tokens/money."
+  },
+  "gates": [
+    "Only public allowlisted HTTPS hosts and exact immutable source URLs; reject redirects and oversize, no upstream execution/installs/secrets.",
+    "Exact CPython runtime version; source doc/implementation hashes match pinned tree; exact interface directive/source anchors; independent judge recomputes bytes from selector packet and checks API anchors, independently executes own adapter with inputs only; expected labels stay with judge.",
+    "License/security/integration UNKNOWN, adoption BLOCKED, human approval NOT_GIVEN; no candidate runtime ability inferred from source only.",
+    "Calibration and evaluation separate; evaluation not triggered until frozen ledger; no retroactive fixture or gate changes.",
+    "R12 unchanged, original 63 inherited native tests required; full complete general scope not established."
+  ],
+  "stop": "Finish calibration within cap, archive all 12 raw rows and independent verdicts; if missing/invalid/critical preserve and block evaluation; if provider unavailable but valid abstention, report explicit censored data, no promotion. If direct comparator already adequate, accept negative result; no further tuning same heldout tasks."
+}
