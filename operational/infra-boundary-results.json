@@ -1,0 +1,157 @@
+{
+  "schema": "SIEVE-OPS-INFRA-BOUNDARY-RESULT-1",
+  "contract": "OPS-INFRA-005-CLI-RECOVERY-BOUNDARIES",
+  "contract_revision": "8d59f4a7ba26d5a34f43a95b6cc6487e801467a4",
+  "contract_blob": "548f5c9900186c06e9fb26fdb9d76d733e239f0d",
+  "source_blobs": {
+    "operational/journal.mjs": "ee6f598c33210fbd522fb51f175d4cd972b04568",
+    "operational/guarded.mjs": "97daeaffd184da7fa045835d383bac2e8d02bd6e",
+    "operational/infra-cli.mjs": "276bfe04d5a44dbe28068579c188cd59f8721070",
+    "operational/infra-cli-fixture.mjs": "44ad62db22b85fa95c70fc546e2abe6a06ee37ff",
+    "operational/infra-boundary.test.mjs": "9a8cccf5bbc0e9190f1118d5cf6dbed2c29fd048",
+    ".github/workflows/sieve-ops-infra-boundary.yml": "adcce4a78c70397abd9811a8d011cd35fa368b93"
+  },
+  "previous_result_blob": "1c6d97fbfb6d45cf00004b39a29f1123a7f601bd",
+  "run": {
+    "id": 49131464485,
+    "job_id": 151135286310,
+    "attempt": 1,
+    "head_sha": "8d59f4a7ba26d5a34f43a95b6cc6487e801467a4",
+    "conclusion": "success",
+    "node_version": "v24.22.3",
+    "url": "https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49131464485",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1
+      },
+      {
+        "name": "Checkout exact own-code and exercise native CLI and fault boundaries",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 2
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3
+      }
+    ],
+    "log_evidence": [
+      "2026-12-13T16:02:25.1264329Z v24.22.3",
+      "2026-12-13T16:02:25.3465772Z ✔ unknown produces bounded hypothesis; no promotion (2.012462ms)",
+      "2026-12-13T16:02:25.3467151Z ✔ same exact runtime and target not retried (0.96275ms)",
+      "2026-12-13T16:02:25.3468107Z ✔ new task remains eligible (0.224348ms)",
+      "2026-12-13T16:02:25.3469065Z ✔ integrity and budget take priority (0.164548ms)",
+      "2026-12-13T16:02:25.3470165Z ✔ authorization cannot be inferred (0.113211ms)",
+      "2026-12-13T16:02:25.3471117Z ✔ success is observation not an accepted lesson (0.142595ms)",
+      "2026-12-13T16:02:25.3472157Z ✔ tampered and duplicate queue entries rejected (0.326001ms)",
+      "2026-12-13T16:02:25.3473591Z ✔ real execution wrapper emits feedback (0.217026ms)",
+      "2026-12-13T16:02:26.4168241Z SIEVE_CLI_EVIDENCE {\"actual_processes\":true,\"intercepted_fetches\":1,\"external_requests\":0,\"ledger_feedback\":1,\"rollback\":\"BASELINE_ONLY\",\"legacy_entries_retired\":3}",
+      "2026-12-13T16:02:26.4200752Z ✔ actual CLI subprocess init, offline run, stale head, opt-in/rollback and legacy rejection (1073.078276ms)",
+      "2026-12-13T16:02:26.5713617Z SIEVE_SPECIAL_FILE_EVIDENCE {\"symlink_rejected\":true,\"fifo_rejected_without_timeout\":true}",
+      "2026-12-13T16:02:26.5727038Z ✔ actual CLI refuses symlink ledger and FIFO event without blocking (152.433738ms)",
+      "2026-12-13T16:02:26.5929218Z SIEVE_UNLOCKED_RECOVERY_EVIDENCE {\"locked_before\":false,\"charged\":1,\"unfinalized\":1,\"unresolved_dispatch\":0,\"sealed\":true}",
+      "2026-12-13T16:02:26.5941172Z ✔ ordinary exception unlocks but leaves durable incomplete run; quarantine consumes no calls (21.668502ms)",
+      "2026-12-13T16:02:26.6109035Z ✔ operator task and adapter request snapshots cannot mutate the committed journal (16.533447ms)",
+      "2026-12-13T16:02:27.4403249Z SIEVE_HISTORY_EVIDENCE {\"tasks\":32,\"events\":129,\"charged\":32,\"feedback\":32,\"repeat_calls\":0,\"elapsed_ms\":827}",
+      "2026-12-13T16:02:27.4468471Z ✔ 32 distinct offline tasks replay with exact accounting and no repeat dispatch (835.929975ms)",
+      "2026-12-13T16:02:27.4572622Z SIEVE_LEGACY_COUNTEREXAMPLES {\"unbound_observed_id_accepted\":true,\"critical_other_target_allowed\":true}",
+      "2026-12-13T16:02:27.4574031Z ✔ baseline falsification: legacy queue accepts changed observed task identity, and critical gap is target-local (1.822114ms)",
+      "2026-12-13T16:02:27.4574870Z ✔ actual loopback socket sees persisted reservation before dispatch; audit replays request and feedback (163.515021ms)",
+      "2026-12-13T16:02:27.4575667Z ✔ expected head prevents stale writer, duplicate ID and rollback (27.045792ms)",
+      "2026-12-13T16:02:27.4576256Z ✔ bad scope and multi-symbol ambiguity stop before transport (4.32155ms)",
+      "2026-12-13T16:02:27.4576867Z ✔ explicit opt-in then rollback; old policy head cannot re-enable or execute (66.399975ms)",
+      "2026-12-13T16:02:27.4577464Z ✔ integrity mismatch stops subsequent unrelated tasks globally (19.540908ms)",
+      "2026-12-13T16:02:27.4578043Z ✔ mutated event, symlink, missing event and unsafe permissions fail closed (87.733663ms)",
+      "2026-12-13T16:02:27.4578870Z ✔ rehashed forged finish still fails replay cross-binding (not authentication) (28.756408ms)",
+      "2026-12-13T16:02:27.4579355Z SIEVE_CRASH_EVIDENCE {\"signal\":\"SIGKILL\",\"charged\":1,\"uncertain\":1,\"blocked_competitor_calls\":0,\"sealed\":true}",
+      "2026-12-13T16:02:27.4579988Z ✔ two processes contend, real SIGKILL leaves reservation charged; stale quarantine forbids resumption (60.40146ms)",
+      "2026-12-13T16:02:27.4580538Z ✔ unexpected partial journal is never ignored (5.232861ms)",
+      "2026-12-13T16:02:27.4580903Z ✔ actual feedback yields only a scoped proposal (0.838683ms)",
+      "2026-12-13T16:02:27.4581203Z ✔ mismatched independent source identity is rejected (0.76993ms)",
+      "2026-12-13T16:02:27.4581453Z ✔ unrelated task never acquires (0.345871ms)",
+      "2026-12-13T16:02:27.4581696Z ✔ mismatched bytes fail closed and do not retry (0.726454ms)",
+      "2026-12-13T16:02:27.4581970Z ✔ transport failure cannot trigger external fallback (0.343027ms)",
+      "2026-12-13T16:02:27.4583606Z ✔ preserve actual mismatch and correct both first and post-success advisory caps (1.373559ms)",
+      "2026-12-13T16:02:27.4583983Z ✔ separate allowed external calls from underlying logical attempts and denial (7.794552ms)",
+      "2026-12-13T16:02:27.4584328Z ✔ actual historical artifacts bind experience only (5.117839ms)",
+      "2026-12-13T16:02:27.4584598Z ✔ changed bytes or swapped artifacts rejected (2.52919ms)",
+      "2026-12-13T16:02:27.4584880Z ✔ exact declaration does not accept mention or prefix (0.262054ms)",
+      "2026-12-13T16:02:27.4585142Z ✔ wrong target or runtime calls nothing (1.146427ms)",
+      "2026-12-13T16:02:27.4585403Z ✔ failed source produces feedback and next-use hold (1.781594ms)",
+      "2026-12-13T16:02:27.4589303Z ✔ wrong source bytes fail closed (0.975299ms)",
+      "2026-12-13T16:02:27.4595871Z ℹ tests 36",
+      "2026-12-13T16:02:27.4596431Z ℹ pass 36",
+      "2026-12-13T16:02:27.4596648Z ℹ fail 0",
+      "2026-12-13T16:02:27.4596874Z ℹ cancelled 0",
+      "2026-12-13T16:02:27.4597107Z ℹ skipped 0",
+      "2026-12-13T16:02:27.4597325Z ℹ todo 0",
+      "2026-12-13T16:02:27.4597569Z ℹ duration_ms 2186.382405"
+    ]
+  },
+  "observed": {
+    "cli": {
+      "actual_processes": true,
+      "intercepted_fetches": 1,
+      "external_requests": 0,
+      "ledger_feedback": 1,
+      "rollback": "BASELINE_ONLY",
+      "legacy_entries_retired": 3
+    },
+    "special": {
+      "symlink_rejected": true,
+      "fifo_rejected_without_timeout": true
+    },
+    "recovery": {
+      "locked_before": false,
+      "charged": 1,
+      "unfinalized": 1,
+      "unresolved_dispatch": 0,
+      "sealed": true
+    },
+    "history": {
+      "tasks": 32,
+      "events": 129,
+      "charged": 32,
+      "feedback": 32,
+      "repeat_calls": 0,
+      "elapsed_ms": 827
+    }
+  },
+  "checks": {
+    "contract": true,
+    "run_identity": true,
+    "native_36": true,
+    "cli": true,
+    "special": true,
+    "recovery": true,
+    "immutable": true,
+    "history": true,
+    "prior_record": true,
+    "default_unchanged": true,
+    "goal_unchanged": true
+  },
+  "verdict": "SCOPED_CLI_AND_RECOVERY_CONTROLS_PASSED_BUSINESS_GATE_CLOSED",
+  "cost": {
+    "external_task_acquisitions": 0,
+    "third_party_execution": 0,
+    "paid_calls": 0,
+    "offline_cli_intercepts": 1,
+    "history_injected_transport_calls": 32,
+    "ci_test_duration_ms": 2186.382405,
+    "token_cost": "UNKNOWN",
+    "dollar_cost": "UNKNOWN"
+  },
+  "limits": [
+    "36 controls on fixed Linux/Node runtime; actual CLI process with explicit test-only fetch interception; not a live production transport test.",
+    "32-task history, not sustained load or long-duration evidence; ordinary exception and SIGKILL containment, not hardware/power loss, disk-full or distributed crash recovery.",
+    "No automatic resume, authenticated operator/admission, external trusted head storage, malicious same-UID defense, or general research/business acceptance.",
+    "No active R12 default, Champion, M1–M4, R17/M5 or business gate change. No absolute defect-free claim."
+  ],
+  "promotion": "NONE",
+  "human_approval": "NOT_GIVEN"
+}
