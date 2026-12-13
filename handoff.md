@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R33-F0 STOP_BLOCKED
+[Actual result](experiments/r33-external-research-transport/results.json): PROVIDER_ANSWER_NOT_BOUND_TO_PINNED_PRIMARY_LINES Logical calls {"dataset_reads":1,"research_calls":1,"pinned_reads":2,"provider_internal_action_count":13,"token_cost":"UNKNOWN","dollar_cost":"UNKNOWN"}. Reference answer/checklist excluded from research input. No semantic judge, actual comparable budget, paired competition or promotion. Next qualify an independently adjudicated complete workflow on external tasks only with evidence-supported model/tool transport and bounded comparable costs; if blocked, preserve exact dependency, no retry without new evidence. R32 F1 remains structural repair only, original Discussion resolution UNKNOWN. All global axes unchanged.
+
 ## Current continuation — R33-F0 actual external research transport frozen, NOT RUN
 [R33 contract](experiments/r33-external-research-transport/contract.json): one fixed RepoProbe real development question (openapi-ts-0) at repaired canonical repo/commit, question-only input with answer/checklist isolated. Single low-effort Parallel external research invocation plus <=2 exact cited source reads, no retry or paid purchase. Archive actual provider status/actions and independent blob checks; no semantic correctness or matched budget assumed. R32 F1 bound 6/6 syntactic rows/3 commits, original Discussion resolution still UNKNOWN. Next execute frozen input and transport; stop on auth/rate limit. Global axes unchanged.
 
@@ -478,4 +481,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R33-F0 actual external research transport frozen, NOT RUN
 [R33 contract](experiments/r33-external-research-transport/contract.json): one fixed RepoProbe real development question (openapi-ts-0) at repaired canonical repo/commit, question-only input with answer/checklist isolated. Single low-effort Parallel external research invocation plus <=2 exact cited source reads, no retry or paid purchase. Archive actual provider status/actions and independent blob checks; no semantic correctness or matched budget assumed. R32 F1 bound 6/6 syntactic rows/3 commits, original Discussion resolution still UNKNOWN. Next execute frozen input and transport; stop on auth/rate limit. Global axes unchanged.
+
+
+## Current continuation — R33-F0 STOP_BLOCKED
+[Actual result](experiments/r33-external-research-transport/results.json): PROVIDER_ANSWER_NOT_BOUND_TO_PINNED_PRIMARY_LINES Logical calls {"dataset_reads":1,"research_calls":1,"pinned_reads":2,"provider_internal_action_count":13,"token_cost":"UNKNOWN","dollar_cost":"UNKNOWN"}. Reference answer/checklist excluded from research input. No semantic judge, actual comparable budget, paired competition or promotion. Next qualify an independently adjudicated complete workflow on external tasks only with evidence-supported model/tool transport and bounded comparable costs; if blocked, preserve exact dependency, no retry without new evidence. R32 F1 remains structural repair only, original Discussion resolution UNKNOWN. All global axes unchanged.
 

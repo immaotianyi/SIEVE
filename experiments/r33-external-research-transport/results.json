@@ -1,0 +1,279 @@
+{
+  "id": "R33-F0-RESULT-01",
+  "contract_commit": "80a600f5e7f512a1a60b6248bec33846083545ce",
+  "status": "STOP_BLOCKED",
+  "trace": [
+    {
+      "kind": "dataset",
+      "status": "FETCHED",
+      "blob": "dd245f3c91bd8b8d570d19c9f3c85c84e0321be0",
+      "recomputed": {
+        "sha": "dd245f3c91bd8b8d570d19c9f3c85c84e0321be0",
+        "size": 57153
+      }
+    },
+    {
+      "kind": "external_research",
+      "status": "completed"
+    },
+    {
+      "kind": "pinned_file",
+      "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts",
+      "status": "FETCHED"
+    },
+    {
+      "kind": "pinned_file",
+      "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/config.ts",
+      "status": "FETCHED"
+    }
+  ],
+  "reference": {
+    "row_id": "openapi-ts-0",
+    "question_blob": "aed7c40f31753fd3168556747abd5bbca2edfa01",
+    "answer_blob": "1608a08291f7cfcb07db05f0e323795d4c895698",
+    "checklist_blob": "8624b536d2ae66064a9b1933075e4cb53bbb6bc0",
+    "status": "BOUND_DATASET_STRUCTURE_ONLY"
+  },
+  "provider": {
+    "id": "resp_47def367-47d2-4e25-9eab-8cf78453330b",
+    "status": "completed",
+    "effort_used": "low",
+    "error": null,
+    "actions": [
+      {
+        "type": "web_search_call",
+        "status": "completed",
+        "action": "search",
+        "query_hashes": [
+          "281db9862c8dc04a79828c3fde493acf5fe82a4a"
+        ],
+        "url": null,
+        "server_label": null,
+        "name": null
+      },
+      {
+        "type": "web_search_call",
+        "status": "completed",
+        "action": "search",
+        "query_hashes": [
+          "00507daf1e565d01234ad4f1b8bf3d89c6b9da2f"
+        ],
+        "url": null,
+        "server_label": null,
+        "name": null
+      },
+      {
+        "type": "web_search_call",
+        "status": "completed",
+        "action": "search",
+        "query_hashes": [
+          "038f172cccada83ad50f707e682e5d4725ebd951"
+        ],
+        "url": null,
+        "server_label": null,
+        "name": null
+      },
+      {
+        "type": "web_search_call",
+        "status": "completed",
+        "action": "search",
+        "query_hashes": [
+          "f8014784db79952196e56dcbd8d74dc9a0ad7013"
+        ],
+        "url": null,
+        "server_label": null,
+        "name": null
+      },
+      {
+        "type": "web_search_call",
+        "status": "completed",
+        "action": "search",
+        "query_hashes": [
+          "eb590d25bcc9b46a95b8e7214db82f457ee762f4"
+        ],
+        "url": null,
+        "server_label": null,
+        "name": null
+      },
+      {
+        "type": "web_search_call",
+        "status": "completed",
+        "action": "open_page",
+        "query_hashes": [],
+        "url": "https://github.com/hey-api/hey-api/blob/2bfc2d0790576be6b47640b88f723e9d24c46c99/packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts",
+        "server_label": null,
+        "name": null
+      },
+      {
+        "type": "web_search_call",
+        "status": "completed",
+        "action": "open_page",
+        "query_hashes": [],
+        "url": "https://github.com/hey-api/hey-api/blob/2bfc2d0790576be6b47640b88f723e9d24c46c99/packages/openapi-ts/src/plugins/@tanstack/react-query/config.ts",
+        "server_label": null,
+        "name": null
+      },
+      {
+        "type": "web_search_call",
+        "status": "completed",
+        "action": "open_page",
+        "query_hashes": [],
+        "url": "https://github.com/hey-api/hey-api/blob/2bfc2d0790576be6b47640b88f723e9d24c46c99/packages/openapi-ts/src/plugins/@tanstack/react-query/plugin.ts",
+        "server_label": null,
+        "name": null
+      },
+      {
+        "type": "web_search_call",
+        "status": "completed",
+        "action": "open_page",
+        "query_hashes": [],
+        "url": "https://github.com/hey-api/hey-api/commit/2bfc2d0790576be6b47640b88f723e9d24c46c99",
+        "server_label": null,
+        "name": null
+      },
+      {
+        "type": "web_search_call",
+        "status": "completed",
+        "action": "open_page",
+        "query_hashes": [],
+        "url": "https://raw.githubusercontent.com/hey-api/hey-api/2bfc2d0790576be6b47640b88f723e9d24c46c99/packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts",
+        "server_label": null,
+        "name": null
+      },
+      {
+        "type": "web_search_call",
+        "status": "completed",
+        "action": "open_page",
+        "query_hashes": [],
+        "url": "https://raw.githubusercontent.com/hey-api/hey-api/2bfc2d0790576be6b47640b88f723e9d24c46c99/packages/openapi-ts/src/plugins/@tanstack/react-query/config.ts",
+        "server_label": null,
+        "name": null
+      },
+      {
+        "type": "web_search_call",
+        "status": "completed",
+        "action": "open_page",
+        "query_hashes": [],
+        "url": "https://raw.githubusercontent.com/hey-api/hey-api/2bfc2d0790576be6b47640b88f723e9d24c46c99/docs/openapi-ts/plugins/tanstack-query.md",
+        "server_label": null,
+        "name": null
+      },
+      {
+        "type": "web_search_call",
+        "status": "completed",
+        "action": "open_page",
+        "query_hashes": [],
+        "url": "https://raw.githubusercontent.com/hey-api/hey-api/2bfc2d0790576be6b47640b88f723e9d24c46c99/packages/openapi-ts/src/plugins/@tanstack/react-query/plugin.ts",
+        "server_label": null,
+        "name": null
+      }
+    ],
+    "action_count": 13,
+    "answer_blob": "f9ac55f0574504f8d95af2fd3749b78184fc4e6d",
+    "answer_chars": 1301,
+    "answer_words": 112,
+    "citations": [
+      {
+        "url": "https://raw.githubusercontent.com/hey-api/hey-api/main/packages/openapi-ts/CHANGELOG.md",
+        "url_hash": "151c1a6140da5225e30bfaea59c13f545719d135",
+        "start_index": 60,
+        "end_index": 251
+      },
+      {
+        "url": "https://raw.githubusercontent.com/hey-api/hey-api/main/packages/openapi-ts/CHANGELOG.md",
+        "url_hash": "151c1a6140da5225e30bfaea59c13f545719d135",
+        "start_index": 1064,
+        "end_index": 1204
+      },
+      {
+        "url": "https://raw.githubusercontent.com/hey-api/hey-api/main/packages/openapi-ts/CHANGELOG.md",
+        "url_hash": "151c1a6140da5225e30bfaea59c13f545719d135",
+        "start_index": 1206,
+        "end_index": 1301
+      },
+      {
+        "url": null,
+        "url_hash": "f5738bd01cd34a15ea40bfd54b8fdc0877d7926a",
+        "start_index": 346,
+        "end_index": 447
+      },
+      {
+        "url": "https://raw.githubusercontent.com/hey-api/hey-api/main/packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts",
+        "url_hash": "998624041790bfc9b674acda649aca276b246831",
+        "start_index": 448,
+        "end_index": 575
+      },
+      {
+        "url": "https://raw.githubusercontent.com/hey-api/openapi-ts/2026-04-20/packages/openapi-ts/src/plugins/%40tanstack/react-query/config.ts",
+        "url_hash": "703e219a60dfd79afb009e3e38410b20f86fa481",
+        "start_index": 576,
+        "end_index": 667
+      },
+      {
+        "url": "https://raw.githubusercontent.com/hey-api/openapi-ts/2026-04-20/packages/openapi-ts/src/plugins/%40tanstack/react-query/config.ts",
+        "url_hash": "703e219a60dfd79afb009e3e38410b20f86fa481",
+        "start_index": 892,
+        "end_index": 1063
+      },
+      {
+        "url": "https://github.com/hey-api/openapi-ts/blob/main/packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts",
+        "url_hash": "857f6ae9c37b25a837862b2e9928c0b580d145b4",
+        "start_index": 721,
+        "end_index": 891
+      }
+    ]
+  },
+  "source_bindings": [
+    {
+      "url": "https://github.com/hey-api/hey-api/blob/2bfc2d0790576be6b47640b88f723e9d24c46c99/packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts",
+      "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts",
+      "start": null,
+      "end": null,
+      "provider_blob": "7022351dc2e1e773cc31ee55c3e924e17342b29d",
+      "recomputed_blob": "7022351dc2e1e773cc31ee55c3e924e17342b29d",
+      "byte_size": 16935,
+      "line_count": 528,
+      "blob_bound": true,
+      "explicit_line_range_valid": false
+    },
+    {
+      "url": "https://github.com/hey-api/hey-api/blob/2bfc2d0790576be6b47640b88f723e9d24c46c99/packages/openapi-ts/src/plugins/@tanstack/react-query/config.ts",
+      "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/config.ts",
+      "start": null,
+      "end": null,
+      "provider_blob": "41ee1f1fa45d57b78b0aadb531bbc87e3051692c",
+      "recomputed_blob": "41ee1f1fa45d57b78b0aadb531bbc87e3051692c",
+      "byte_size": 3522,
+      "line_count": 119,
+      "blob_bound": true,
+      "explicit_line_range_valid": false
+    }
+  ],
+  "decision": "PROVIDER_ANSWER_NOT_BOUND_TO_PINNED_PRIMARY_LINES",
+  "global": {
+    "champion": "DESF 0.3.1-preprod",
+    "M1": "PARTIAL",
+    "M2": "PARTIAL",
+    "M3": "PARTIAL",
+    "M4": "PARTIAL",
+    "M5": "NOT_GIVEN",
+    "absolute": "NOT_DEMONSTRATED"
+  },
+  "request": {
+    "input_blob": "417d80dcec3a22ae29c066b74d49a500d6929b10",
+    "question_blob": "aed7c40f31753fd3168556747abd5bbca2edfa01",
+    "provided_reference_fields": [],
+    "reasoning_effort": "low",
+    "prior_response_id": null
+  },
+  "generated_answer": "***At the pinned commit: exact line ranges are UNKNOWN.***\n\nThe pre-rename customization options were `queryOptionsNameBuilder`, `infiniteQueryOptionsNameBuilder`, `mutationOptionsNameBuilder`, `queryKeyNameBuilder`, and `infiniteQueryKeyNameBuilder`. Their exact signatures at commit `2bfc2d0790576be6b47640b88f723e9d24c46c99` are **UNKNOWN**.\n\nLater plugin documentation describes customization through each helper’s `.name` and `.case` options. The documented shorthand accepts a boolean, string, or function, with a string or function treated as shorthand for `{ name }`. Defaults include `{{name}}Options` for query options and `{{name}}QueryKey` for query keys.\n\nPinned source links to verify against that commit:\n\n- https://github.com/hey-api/hey-api/blob/2bfc2d0790576be6b47640b88f723e9d24c46c99/packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts — line range **UNKNOWN**\n- https://github.com/hey-api/hey-api/blob/2bfc2d0790576be6b47640b88f723e9d24c46c99/packages/openapi-ts/src/plugins/@tanstack/react-query/config.ts — line range **UNKNOWN**\n- https://github.com/hey-api/hey-api/blob/2bfc2d0790576be6b47640b88f723e9d24c46c99/packages/openapi-ts/CHANGELOG.md — line range **UNKNOWN**\n\nDo not assume the newer `.name`/`.case` forms were available at the pinned commit: **UNKNOWN**.",
+  "answer_archive": "GENERATED_ANSWER_STORED_AFTER_BOUNDED_OVERLAP_AND_SAFETY_CHECK",
+  "cost": {
+    "dataset_reads": 1,
+    "research_calls": 1,
+    "pinned_reads": 2,
+    "provider_internal_action_count": 13,
+    "token_cost": "UNKNOWN",
+    "dollar_cost": "UNKNOWN"
+  }
+}
