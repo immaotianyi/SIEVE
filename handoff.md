@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R31-U0 controls PASS
+[Control results](experiments/r31-unified-workflow/controls.json): 14/14 actual frozen JS controls; source bytes and Git blob verified. Native Node replay not performed. Proceed with exactly the two frozen live smoke slots. No global upgrade.
+
 ## Current continuation — R31-U0 executable frozen, NOT RUN
 [Runner](experiments/r31-unified-workflow/run.cjs) has task validation, bounded read-only transport, explicit timeline/search routing, source identity/merge/file binding, 8-claim ledger, HOLD/REVIEW decision and failure audit, with 14 frozen controls. Native Node CLI is available but not yet executed. Next verify exact code and run controls before the two fixed fresh smoke slots. No activation or promotion.
 
@@ -331,4 +334,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R31-U0 executable frozen, NOT RUN
 [Runner](experiments/r31-unified-workflow/run.cjs) has task validation, bounded read-only transport, explicit timeline/search routing, source identity/merge/file binding, 8-claim ledger, HOLD/REVIEW decision and failure audit, with 14 frozen controls. Native Node CLI is available but not yet executed. Next verify exact code and run controls before the two fixed fresh smoke slots. No activation or promotion.
+
+
+## Current continuation — R31-U0 controls PASS
+[Control results](experiments/r31-unified-workflow/controls.json): 14/14 actual frozen JS controls; source bytes and Git blob verified. Native Node replay not performed. Proceed with exactly the two frozen live smoke slots. No global upgrade.
 

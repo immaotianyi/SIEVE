@@ -1,0 +1,106 @@
+{
+  "id": "R31-U0-CONTROLS",
+  "status": "PASS",
+  "execution_commit": "98be71e77667442afd809b34dcfb5fe951280b4c",
+  "runner_blob": "095ab54a72313006924517600fdb094f6d1378a7",
+  "environment": "Code Mode JS isolate, source exact readback and Git SHA-1 verified. Not native Node replay.",
+  "tests": [
+    {
+      "id": "explicit_closer",
+      "pass": true,
+      "actual": "COMPLETE_NARROW_DOSSIER",
+      "calls": 5,
+      "decision": "REVIEW_SOURCE_ONLY"
+    },
+    {
+      "id": "commit_match",
+      "pass": true,
+      "actual": "COMPLETE_NARROW_DOSSIER",
+      "calls": 5,
+      "decision": "REVIEW_SOURCE_ONLY"
+    },
+    {
+      "id": "issue_identity",
+      "pass": true,
+      "actual": "ISSUE_IDENTITY_OR_STATE_UNBOUND",
+      "calls": 1,
+      "decision": "HOLD_UNKNOWN"
+    },
+    {
+      "id": "wrong_repo",
+      "pass": true,
+      "actual": "PR_IDENTITY_OR_MERGE_UNBOUND",
+      "calls": 3,
+      "decision": "HOLD_UNKNOWN"
+    },
+    {
+      "id": "ambiguous",
+      "pass": true,
+      "actual": "AMBIGUOUS_CROSS_REFERENCES",
+      "calls": 2,
+      "decision": "HOLD_UNKNOWN"
+    },
+    {
+      "id": "file_unavailable",
+      "pass": true,
+      "actual": "PINNED_FILE_UNAVAILABLE",
+      "calls": 5,
+      "decision": "HOLD_UNKNOWN"
+    },
+    {
+      "id": "transport_failure",
+      "pass": true,
+      "actual": "ISSUE_IDENTITY_OR_STATE_UNBOUND",
+      "calls": 1,
+      "decision": "HOLD_UNKNOWN"
+    },
+    {
+      "id": "unsupported",
+      "pass": true,
+      "actual": "INVALID_OR_UNSUPPORTED_TASK",
+      "calls": 0,
+      "decision": "HOLD_UNKNOWN"
+    },
+    {
+      "id": "malformed",
+      "pass": true,
+      "actual": "INVALID_OR_UNSUPPORTED_TASK",
+      "calls": 0,
+      "decision": "HOLD_UNKNOWN"
+    },
+    {
+      "id": "budget",
+      "pass": true,
+      "actual": "BUDGET_EXHAUSTED",
+      "calls": 1,
+      "decision": "HOLD_UNKNOWN"
+    },
+    {
+      "id": "hash_mismatch",
+      "pass": true,
+      "actual": "PINNED_FILE_HASH_MISMATCH",
+      "calls": 5,
+      "decision": "HOLD_UNKNOWN"
+    },
+    {
+      "id": "search_recovery",
+      "pass": true,
+      "actual": "COMPLETE_NARROW_DOSSIER",
+      "calls": 6,
+      "decision": "REVIEW_SOURCE_ONLY"
+    },
+    {
+      "id": "sensitive",
+      "pass": true,
+      "actual": "SENSITIVE_RECORD_NOT_PROCESSED",
+      "calls": 1,
+      "decision": "HOLD_UNKNOWN"
+    },
+    {
+      "id": "known_empty_git_blob",
+      "pass": true
+    }
+  ],
+  "passed": 14,
+  "total": 14
+}
