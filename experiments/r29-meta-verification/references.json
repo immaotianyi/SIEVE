@@ -1,0 +1,113 @@
+{
+  "id": "R29-A0-REFERENCE-01",
+  "status": "FETCHED_PROJECTED",
+  "attempts": 6,
+  "cap": 6,
+  "raw_digest_status": "UNKNOWN: provider returned blob SHA, but full source bytes were not independently hashed in acquisition call; no extra source requests allowed. Exact pin is provider-reported; projections are not raw source. No external adjudication.",
+  "sources": [
+    {
+      "id": "S1",
+      "repo": "spdx/license-list-data",
+      "path": "json/licenses.json",
+      "default_branch": "main",
+      "commit": "cc4fe1ac462bd3ad3c81a07234baf7d9541ee871",
+      "blob": "3b3812e1bb7f9956a1574fb66daf00a9599b1478",
+      "source_size_utf8": 342397,
+      "distinct_keys": 745,
+      "selected": [
+        {
+          "key": "CC-BY-NC-SA-2.0-DE",
+          "name": "Creative Commons Attribution Non Commercial Share Alike 2.0 Germany",
+          "position": 149
+        },
+        {
+          "key": "GPL-2.0-only",
+          "name": "GNU General Public License v2.0 only",
+          "position": 298
+        },
+        {
+          "key": "Mackerras-3-Clause",
+          "name": "Mackerras 3-Clause License",
+          "position": 447
+        },
+        {
+          "key": "SSPL-1.0",
+          "name": "Server Side Public License, v 1",
+          "position": 596
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "repo": "unicode-org/cldr-json",
+      "path": "cldr-json/cldr-localenames-full/main/en/territories.json",
+      "default_branch": "main",
+      "commit": "7d2b9cb11cec08f4d333ad73209deb3df0711c3b",
+      "blob": "be20511f9b4b3230c09639e43c6a1ba532dc83b5",
+      "source_size_utf8": 10190,
+      "distinct_keys": 320,
+      "selected": [
+        {
+          "key": "BS",
+          "name": "Bahamas",
+          "position": 64
+        },
+        {
+          "key": "GH",
+          "name": "Ghana",
+          "position": 128
+        },
+        {
+          "key": "MG",
+          "name": "Madagascar",
+          "position": 192
+        },
+        {
+          "key": "SH",
+          "name": "St. Helena, Ascension & Tristan da Cunha",
+          "position": 256
+        }
+      ]
+    }
+  ],
+  "trace": [
+    {
+      "source": "S1",
+      "kind": "metadata",
+      "status": "FETCHED",
+      "default_branch": "main"
+    },
+    {
+      "source": "S1",
+      "kind": "ref",
+      "status": "FETCHED",
+      "sha": "cc4fe1ac462bd3ad3c81a07234baf7d9541ee871"
+    },
+    {
+      "source": "S1",
+      "kind": "file",
+      "status": "FETCHED",
+      "blob": "3b3812e1bb7f9956a1574fb66daf00a9599b1478",
+      "source_size_utf8": 342397
+    },
+    {
+      "source": "S2",
+      "kind": "metadata",
+      "status": "FETCHED",
+      "default_branch": "main"
+    },
+    {
+      "source": "S2",
+      "kind": "ref",
+      "status": "FETCHED",
+      "sha": "7d2b9cb11cec08f4d333ad73209deb3df0711c3b"
+    },
+    {
+      "source": "S2",
+      "kind": "file",
+      "status": "FETCHED",
+      "blob": "be20511f9b4b3230c09639e43c6a1ba532dc83b5",
+      "source_size_utf8": 10190
+    }
+  ]
+}

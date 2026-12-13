@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R29-A0 (references acquired; NOT RUN)
+[Reference record](experiments/r29-meta-verification/references.json): 6/6 frozen source requests succeeded; 745 SPDX keys and 320 CLDR territory keys, four deterministic positions per source. Exact source commits and provider-reported blobs retained. Independent raw byte digest UNKNOWN; no extra acquisition beyond cap. Eight selected facts seed controlled projected snapshots only; external independent verification not claimed. Next freeze fixture generator and two verifier implementations, then execute frozen 80-case comparison. No promotion or goal/scope change.
+
 ## Current continuation — R29-A0 (contract frozen, NOT RUN)
 The user authorized starting R29 and updating GitHub and this handoff at material checkpoints. [Frozen contract](experiments/r29-meta-verification/contract.json) tests the marginal value of a second deterministic verifier against a strong explicit-key baseline on 80 controlled cases derived from two public publisher data sets. This is a distinct meta-verifier diagnostic, not a continuation of R17's terminal family, not external independent acceptance, and not a promotion attempt. R28's historical result remains intact; the claim that only external blockers remain is challenged by selector/evaluator leakage and uniqueness defects. Next: resolve and bind the two frozen references within six external reference requests, preserve every failure, then freeze executable implementation and fixtures before execution. Stop on the frozen conditions. Champion DESF 0.3.1-preprod, all M1–M4 PARTIAL, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED; R17 scope draft unsigned.
 
@@ -212,4 +215,8 @@ Next exact action is external, not technical: an independent party must accept t
 
 ## R29-A0 frozen — test the verifier, not its own score
 The user authorized starting R29 and updating GitHub and this handoff at material checkpoints. [Frozen contract](experiments/r29-meta-verification/contract.json) tests the marginal value of a second deterministic verifier against a strong explicit-key baseline on 80 controlled cases derived from two public publisher data sets. This is a distinct meta-verifier diagnostic, not a continuation of R17's terminal family, not external independent acceptance, and not a promotion attempt. R28's historical result remains intact; the claim that only external blockers remain is challenged by selector/evaluator leakage and uniqueness defects. Next: resolve and bind the two frozen references within six external reference requests, preserve every failure, then freeze executable implementation and fixtures before execution. Stop on the frozen conditions. Champion DESF 0.3.1-preprod, all M1–M4 PARTIAL, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED; R17 scope draft unsigned.
+
+
+## Current continuation — R29-A0 (references acquired; NOT RUN)
+[Reference record](experiments/r29-meta-verification/references.json): 6/6 frozen source requests succeeded; 745 SPDX keys and 320 CLDR territory keys, four deterministic positions per source. Exact source commits and provider-reported blobs retained. Independent raw byte digest UNKNOWN; no extra acquisition beyond cap. Eight selected facts seed controlled projected snapshots only; external independent verification not claimed. Next freeze fixture generator and two verifier implementations, then execute frozen 80-case comparison. No promotion or goal/scope change.
 
