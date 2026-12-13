@@ -1,0 +1,1549 @@
+{
+  "id": "R13-F3-D01-PARTIAL",
+  "execution_commit": "5e0b8debc7b5d79ccc78a864b3516ee3ee86dd2e",
+  "run_id": 49047074494,
+  "job_id": 150866956735,
+  "task": {
+    "id": "D01",
+    "split": "regression",
+    "attempts": 46,
+    "arms": [
+      {
+        "version": "incumbent",
+        "route": "github",
+        "status": "HOLD_UNKNOWN",
+        "attempts": 10
+      },
+      {
+        "version": "incumbent",
+        "route": "npm",
+        "status": "SOURCE_REVIEW_ONLY",
+        "attempts": 12
+      },
+      {
+        "version": "challenger",
+        "route": "github",
+        "status": "SOURCE_REVIEW_ONLY",
+        "attempts": 11
+      },
+      {
+        "version": "challenger",
+        "route": "npm",
+        "status": "SOURCE_REVIEW_ONLY",
+        "attempts": 13
+      }
+    ],
+    "scope": "diagnostic source acquisition only; no capability grade"
+  },
+  "raw_arms": [
+    {
+      "version": "incumbent",
+      "id": "D01",
+      "domain": "schema validation",
+      "route": "github",
+      "discoveries": [
+        {
+          "rank": 1,
+          "repo": "ajv-validator/ajv",
+          "repo_id": 35914020,
+          "archived": false,
+          "description": "The fastest JSON schema Validator. Supports JSON Schema draft-04/06/07/2019-09/2020-12 and JSON Type Definition (RFC8927)",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "rank": 2,
+          "repo": "zaggino/z-schema",
+          "repo_id": 11597304,
+          "archived": false,
+          "description": "JSON Schema validator written in JavaScript for NodeJS and Browsers",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "rank": 3,
+          "repo": "burningtree/awesome-json",
+          "repo_id": 33020765,
+          "archived": false,
+          "description": "A curated list of awesome JSON libraries and resources.",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "rank": 4,
+          "repo": "ajv-validator/ajv-cli",
+          "repo_id": 39486873,
+          "archived": false,
+          "description": "Command-line interface for Ajv JSON Validator",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "rank": 5,
+          "repo": "sinclairzx81/typebox",
+          "repo_id": 87454905,
+          "archived": false,
+          "description": "JSON Schema Type Builder with Static Type Resolution for TypeScript",
+          "eligible": true,
+          "reason": null
+        }
+      ],
+      "reviews": [
+        {
+          "rank": 1,
+          "repo": "ajv-validator/ajv",
+          "discovery_name": null,
+          "discovery_version": null,
+          "repo_id": 35914020,
+          "default_branch": "master",
+          "declared_repo_license": "MIT",
+          "discovery_manifest": {
+            "blob": "50fa6a639c704492f0a6c0c28a3c86d20321a395",
+            "name": "ajv",
+            "version": "8.20.0",
+            "private": null
+          },
+          "release": {
+            "name": "ajv",
+            "version": "8.20.0",
+            "gitHead": "0fba0b8e649909613cfce0999b149cd08f4a4987",
+            "repository": "ajv-validator/ajv",
+            "license": "MIT",
+            "dist_integrity": "sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA=="
+          },
+          "tree": "5e1ba82d5eb5454bcfdc2ca6c3ab8ba0cd3f8eb0",
+          "manifest": {
+            "path": "package.json",
+            "sha": "50fa6a639c704492f0a6c0c28a3c86d20321a395",
+            "size": 4405,
+            "name": "ajv",
+            "version": "8.20.0",
+            "license": "MIT",
+            "repository": null,
+            "main": "dist/ajv.js",
+            "exports": null,
+            "types": "dist/ajv.d.ts"
+          },
+          "status": "HOLD_UNKNOWN",
+          "reason": "MANIFEST_REGISTRY_MISMATCH",
+          "capability": "UNKNOWN",
+          "license_compatibility": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN",
+          "adoption": "BLOCKED"
+        },
+        {
+          "rank": 2,
+          "repo": "zaggino/z-schema",
+          "discovery_name": null,
+          "discovery_version": null,
+          "repo_id": 11597304,
+          "default_branch": "main",
+          "declared_repo_license": "NOASSERTION",
+          "discovery_manifest": {
+            "blob": "0e855222a8aadcd2309c3d016fd31749ad2812bb",
+            "name": "z-schema",
+            "version": "12.9.0",
+            "private": null
+          },
+          "release": {
+            "name": "z-schema",
+            "version": "12.9.0",
+            "gitHead": null,
+            "repository": "zaggino/z-schema",
+            "license": "MIT",
+            "dist_integrity": "sha512-bdV9kbshhosv+7l+HpLGjaPWkXC49r0Ea7Y+d21MZMcbnjK2oWxMl6qpDFdQN4tTWskA4K61ase3htKVqwnXDw=="
+          },
+          "status": "HOLD_UNKNOWN",
+          "reason": "RELEASE_IDENTITY_OR_LOCATOR_UNKNOWN",
+          "capability": "UNKNOWN",
+          "license_compatibility": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN",
+          "adoption": "BLOCKED"
+        }
+      ],
+      "unreviewed": [
+        {
+          "rank": 3,
+          "repo": "burningtree/awesome-json"
+        },
+        {
+          "rank": 4,
+          "repo": "ajv-validator/ajv-cli"
+        },
+        {
+          "rank": 5,
+          "repo": "sinclairzx81/typebox"
+        }
+      ],
+      "search_error": null,
+      "attempts": 10,
+      "limit": 15,
+      "cache_hits": [],
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "search_github",
+          "url": "https://api.github.com/search/repositories?q=json%20schema%20draft%202020-12%20validator%20javascript%20in%3Aname%2Cdescription%2Creadme&per_page=5&page=1",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 26730,
+          "response_blob": "210a188e1f2aa3c4dbca8d3407aaf4291729ea4a",
+          "elapsed_ms": 368
+        },
+        {
+          "ordinal": 2,
+          "kind": "public_repo_metadata",
+          "url": "https://api.github.com/repos/ajv-validator/ajv",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 6437,
+          "response_blob": "25609801f9501907f914096ed1ae6a5bf8f949c3",
+          "elapsed_ms": 163
+        },
+        {
+          "ordinal": 3,
+          "kind": "discover_root_package",
+          "url": "https://api.github.com/repos/ajv-validator/ajv/contents/package.json?ref=master",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 6864,
+          "response_blob": "ed8a4238c1bebdda4dfec789f598e4f434bbcb0b",
+          "elapsed_ms": 78
+        },
+        {
+          "ordinal": 4,
+          "kind": "npm_exact_version",
+          "url": "https://registry.npmjs.org/ajv/8.20.0",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 4682,
+          "response_blob": "1f93ec79e15805c4298e271418ec4f8e3d610e88",
+          "elapsed_ms": 28
+        },
+        {
+          "ordinal": 5,
+          "kind": "pinned_git_commit",
+          "url": "https://api.github.com/repos/ajv-validator/ajv/git/commits/0fba0b8e649909613cfce0999b149cd08f4a4987",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 2232,
+          "response_blob": "fb8547fcdba2a74f56bce0e636e5cb6346de5bc1",
+          "elapsed_ms": 136
+        },
+        {
+          "ordinal": 6,
+          "kind": "pinned_root_tree",
+          "url": "https://api.github.com/repos/ajv-validator/ajv/git/trees/5e1ba82d5eb5454bcfdc2ca6c3ab8ba0cd3f8eb0",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 4710,
+          "response_blob": "0850265148ec1fa4d656a2e98531f984f47b7f2d",
+          "elapsed_ms": 102
+        },
+        {
+          "ordinal": 7,
+          "kind": "pinned_manifest_bytes",
+          "url": "https://raw.githubusercontent.com/ajv-validator/ajv/0fba0b8e649909613cfce0999b149cd08f4a4987/package.json",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 4405,
+          "response_blob": "50fa6a639c704492f0a6c0c28a3c86d20321a395",
+          "elapsed_ms": 59
+        },
+        {
+          "ordinal": 8,
+          "kind": "public_repo_metadata",
+          "url": "https://api.github.com/repos/zaggino/z-schema",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 5101,
+          "response_blob": "11a13926e71694b060d2839baccc4945cf4f4c43",
+          "elapsed_ms": 149
+        },
+        {
+          "ordinal": 9,
+          "kind": "discover_root_package",
+          "url": "https://api.github.com/repos/zaggino/z-schema/contents/package.json?ref=main",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 5269,
+          "response_blob": "02537d5f97c169f6c066db6b055a18d4973df7c4",
+          "elapsed_ms": 122
+        },
+        {
+          "ordinal": 10,
+          "kind": "npm_exact_version",
+          "url": "https://registry.npmjs.org/z-schema/12.9.0",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 4099,
+          "response_blob": "3c5aca3da2f2d6ebec675cfd30d49e6e3ca67e27",
+          "elapsed_ms": 115
+        }
+      ],
+      "elapsed_ms": 1322,
+      "status": "HOLD_UNKNOWN",
+      "capability": "UNKNOWN",
+      "semantic_claim": "UNKNOWN",
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN"
+    },
+    {
+      "version": "incumbent",
+      "id": "D01",
+      "domain": "schema validation",
+      "route": "npm",
+      "discoveries": [
+        {
+          "rank": 1,
+          "repo": "ajv-validator/ajv",
+          "name": "ajv",
+          "version": "8.20.0",
+          "description": "Another JSON Schema Validator",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "rank": 2,
+          "repo": "Redocly/ajv",
+          "name": "@redocly/ajv",
+          "version": "8.18.3",
+          "description": "Another JSON Schema Validator",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "rank": 3,
+          "repo": "RemyRylan/json-schema-typed",
+          "name": "json-schema-typed",
+          "version": "9.0.0",
+          "description": "JSON Schema TypeScript definitions with complete inline documentation.",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "rank": 4,
+          "repo": "epoberezkin/json-schema-migrate",
+          "name": "json-schema-migrate",
+          "version": "2.0.0",
+          "description": "Migrate JSON-Schema to draft-06",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "rank": 5,
+          "repo": "ExodusMovement/schemasafe",
+          "name": "@exodus/schemasafe",
+          "version": "1.3.0",
+          "description": "JSON Safe Parser & Schema Validator",
+          "eligible": true,
+          "reason": null
+        }
+      ],
+      "reviews": [
+        {
+          "rank": 1,
+          "repo": "ajv-validator/ajv",
+          "discovery_name": "ajv",
+          "discovery_version": "8.20.0",
+          "repo_id": 35914020,
+          "default_branch": "master",
+          "declared_repo_license": "MIT",
+          "release": {
+            "name": "ajv",
+            "version": "8.20.0",
+            "gitHead": "0fba0b8e649909613cfce0999b149cd08f4a4987",
+            "repository": "ajv-validator/ajv",
+            "license": "MIT",
+            "dist_integrity": "sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA=="
+          },
+          "tree": "5e1ba82d5eb5454bcfdc2ca6c3ab8ba0cd3f8eb0",
+          "manifest": {
+            "path": "package.json",
+            "sha": "50fa6a639c704492f0a6c0c28a3c86d20321a395",
+            "size": 4405,
+            "name": "ajv",
+            "version": "8.20.0",
+            "license": "MIT",
+            "repository": null,
+            "main": "dist/ajv.js",
+            "exports": null,
+            "types": "dist/ajv.d.ts"
+          },
+          "status": "HOLD_UNKNOWN",
+          "reason": "MANIFEST_REGISTRY_MISMATCH",
+          "capability": "UNKNOWN",
+          "license_compatibility": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN",
+          "adoption": "BLOCKED"
+        },
+        {
+          "rank": 2,
+          "repo": "Redocly/ajv",
+          "discovery_name": "@redocly/ajv",
+          "discovery_version": "8.18.3",
+          "repo_id": 274891643,
+          "default_branch": "master",
+          "declared_repo_license": "MIT",
+          "release": {
+            "name": "@redocly/ajv",
+            "version": "8.18.3",
+            "gitHead": "8338bdafdc3f3f77f66120927343cdc4395988c7",
+            "repository": "Redocly/ajv",
+            "license": "MIT",
+            "dist_integrity": "sha512-l42u0of3hY98sN2A+M4qTX1O/KrpgGH32Hu9kP2GtHyD5Dfqq86PKFLe5dwaD8DEnNmlOlll2BAmeEtf0DaySg=="
+          },
+          "tree": "bf6e7f07d109c861b589ebbbee9dfc9930542a8e",
+          "manifest": {
+            "path": "package.json",
+            "sha": "02b88210ec2933c14d2dc94de4c62b0f085e8c61",
+            "size": 4530,
+            "name": "@redocly/ajv",
+            "version": "8.18.3",
+            "license": "MIT",
+            "repository": "Redocly/ajv",
+            "main": "dist/ajv.js",
+            "exports": null,
+            "types": "dist/ajv.d.ts"
+          },
+          "readme": {
+            "path": "README.md",
+            "sha": "d8ee276cefbea36c9816c7b8dc35b556eed262d3",
+            "size": 13781,
+            "groups": [
+              {
+                "terms": [
+                  "json schema",
+                  "json-schema"
+                ],
+                "anchors": [
+                  {
+                    "line": 5,
+                    "term": "json schema",
+                    "excerpt": "# Ajv JSON schema validator",
+                    "excerpt_start_column": 1
+                  },
+                  {
+                    "line": 9,
+                    "term": "json schema",
+                    "excerpt": "Supports JSON Schema draft-04/06/07/2019-09/2020-12 ([draft-04 support](https://ajv.js.org/json-schema.html#draft-04) requires ajv-draft-04 package) and JSON Type Definition [RFC8927](https://datatracker.ietf.org/doc/rfc",
+                    "excerpt_start_column": 1
+                  },
+                  {
+                    "line": 40,
+                    "term": "json schema",
+                    "excerpt": "- [JSON Schema vs JSON Type Definition](https://ajv.js.org/guide/schema-language.html)",
+                    "excerpt_start_column": 1
+                  }
+                ]
+              },
+              {
+                "terms": [
+                  "2020-12",
+                  "2020 12"
+                ],
+                "anchors": [
+                  {
+                    "line": 9,
+                    "term": "2020-12",
+                    "excerpt": "Supports JSON Schema draft-04/06/07/2019-09/2020-12 ([draft-04 support](https://ajv.js.org/json-schema.html#draft-04) requires ajv-draft-04 package) and JSON Type Definition [RFC8927](https://datatracker.ietf.org/doc/rfc",
+                    "excerpt_start_column": 1
+                  },
+                  {
+                    "line": 108,
+                    "term": "2020-12",
+                    "excerpt": "- Ajv implements JSON Schema [draft-06/07/2019-09/2020-12](http://json-schema.org/) standards (draft-04 is supported in v6):",
+                    "excerpt_start_column": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "status": "SOURCE_REVIEW_ONLY",
+          "reason": "LEXICAL_SOURCE_CANDIDATE_ONLY",
+          "capability": "UNKNOWN",
+          "license_compatibility": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN",
+          "adoption": "BLOCKED",
+          "release_binding": "BOUND",
+          "semantic_claim": "UNKNOWN",
+          "source_scope": "Published release identity and exact README lexical anchors only; no capability or semantic support inferred"
+        }
+      ],
+      "unreviewed": [
+        {
+          "rank": 3,
+          "repo": "RemyRylan/json-schema-typed"
+        },
+        {
+          "rank": 4,
+          "repo": "epoberezkin/json-schema-migrate"
+        },
+        {
+          "rank": 5,
+          "repo": "ExodusMovement/schemasafe"
+        }
+      ],
+      "search_error": null,
+      "attempts": 12,
+      "limit": 15,
+      "cache_hits": [],
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "search_npm",
+          "url": "https://registry.npmjs.org/-/v1/search?text=json%20schema%20draft%202020-12%20validator%20javascript&size=5",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 5309,
+          "response_blob": "78b4b369957e102c5c7b5c4bcd7bb349daee2640",
+          "elapsed_ms": 264
+        },
+        {
+          "ordinal": 2,
+          "kind": "public_repo_metadata",
+          "url": "https://api.github.com/repos/ajv-validator/ajv",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 6437,
+          "response_blob": "25609801f9501907f914096ed1ae6a5bf8f949c3",
+          "elapsed_ms": 6
+        },
+        {
+          "ordinal": 3,
+          "kind": "npm_exact_version",
+          "url": "https://registry.npmjs.org/ajv/8.20.0",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 4682,
+          "response_blob": "1f93ec79e15805c4298e271418ec4f8e3d610e88",
+          "elapsed_ms": 12
+        },
+        {
+          "ordinal": 4,
+          "kind": "pinned_git_commit",
+          "url": "https://api.github.com/repos/ajv-validator/ajv/git/commits/0fba0b8e649909613cfce0999b149cd08f4a4987",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 2232,
+          "response_blob": "fb8547fcdba2a74f56bce0e636e5cb6346de5bc1",
+          "elapsed_ms": 6
+        },
+        {
+          "ordinal": 5,
+          "kind": "pinned_root_tree",
+          "url": "https://api.github.com/repos/ajv-validator/ajv/git/trees/5e1ba82d5eb5454bcfdc2ca6c3ab8ba0cd3f8eb0",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 4710,
+          "response_blob": "0850265148ec1fa4d656a2e98531f984f47b7f2d",
+          "elapsed_ms": 5
+        },
+        {
+          "ordinal": 6,
+          "kind": "pinned_manifest_bytes",
+          "url": "https://raw.githubusercontent.com/ajv-validator/ajv/0fba0b8e649909613cfce0999b149cd08f4a4987/package.json",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 4405,
+          "response_blob": "50fa6a639c704492f0a6c0c28a3c86d20321a395",
+          "elapsed_ms": 7
+        },
+        {
+          "ordinal": 7,
+          "kind": "public_repo_metadata",
+          "url": "https://api.github.com/repos/Redocly/ajv",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 16570,
+          "response_blob": "05af665059fc80dd0f0a89eda1d53277082b4a7d",
+          "elapsed_ms": 198
+        },
+        {
+          "ordinal": 8,
+          "kind": "npm_exact_version",
+          "url": "https://registry.npmjs.org/%40redocly%2Fajv/8.18.3",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 5362,
+          "response_blob": "aa39c0255d4548cf75d25ba61c072059199bca9f",
+          "elapsed_ms": 152
+        },
+        {
+          "ordinal": 9,
+          "kind": "pinned_git_commit",
+          "url": "https://api.github.com/repos/Redocly/ajv/git/commits/8338bdafdc3f3f77f66120927343cdc4395988c7",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 2200,
+          "response_blob": "1af06d11492fcbc75ce21e752f19945b10123b8e",
+          "elapsed_ms": 147
+        },
+        {
+          "ordinal": 10,
+          "kind": "pinned_root_tree",
+          "url": "https://api.github.com/repos/Redocly/ajv/git/trees/bf6e7f07d109c861b589ebbbee9dfc9930542a8e",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 4578,
+          "response_blob": "c0e5ca3f6193ca853fd8d51a888dc6489a43d979",
+          "elapsed_ms": 93
+        },
+        {
+          "ordinal": 11,
+          "kind": "pinned_manifest_bytes",
+          "url": "https://raw.githubusercontent.com/Redocly/ajv/8338bdafdc3f3f77f66120927343cdc4395988c7/package.json",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 4530,
+          "response_blob": "02b88210ec2933c14d2dc94de4c62b0f085e8c61",
+          "elapsed_ms": 64
+        },
+        {
+          "ordinal": 12,
+          "kind": "pinned_readme_bytes",
+          "url": "https://raw.githubusercontent.com/Redocly/ajv/8338bdafdc3f3f77f66120927343cdc4395988c7/README.md",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 13781,
+          "response_blob": "d8ee276cefbea36c9816c7b8dc35b556eed262d3",
+          "elapsed_ms": 69
+        }
+      ],
+      "elapsed_ms": 1024,
+      "status": "SOURCE_REVIEW_ONLY",
+      "capability": "UNKNOWN",
+      "semantic_claim": "UNKNOWN",
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN"
+    },
+    {
+      "version": "challenger",
+      "id": "D01",
+      "domain": "schema validation",
+      "route": "github",
+      "discoveries": [
+        {
+          "rank": 1,
+          "repo": "ajv-validator/ajv",
+          "repo_id": 35914020,
+          "archived": false,
+          "description": "The fastest JSON schema Validator. Supports JSON Schema draft-04/06/07/2019-09/2020-12 and JSON Type Definition (RFC8927)",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "rank": 2,
+          "repo": "zaggino/z-schema",
+          "repo_id": 11597304,
+          "archived": false,
+          "description": "JSON Schema validator written in JavaScript for NodeJS and Browsers",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "rank": 3,
+          "repo": "burningtree/awesome-json",
+          "repo_id": 33020765,
+          "archived": false,
+          "description": "A curated list of awesome JSON libraries and resources.",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "rank": 4,
+          "repo": "ajv-validator/ajv-cli",
+          "repo_id": 39486873,
+          "archived": false,
+          "description": "Command-line interface for Ajv JSON Validator",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "rank": 5,
+          "repo": "sinclairzx81/typebox",
+          "repo_id": 87454905,
+          "archived": false,
+          "description": "JSON Schema Type Builder with Static Type Resolution for TypeScript",
+          "eligible": true,
+          "reason": null
+        }
+      ],
+      "reviews": [
+        {
+          "rank": 1,
+          "repo": "ajv-validator/ajv",
+          "discovery_name": null,
+          "discovery_version": null,
+          "repo_id": 35914020,
+          "default_branch": "master",
+          "declared_repo_license": "MIT",
+          "discovery_manifest": {
+            "blob": "50fa6a639c704492f0a6c0c28a3c86d20321a395",
+            "name": "ajv",
+            "version": "8.20.0",
+            "private": null
+          },
+          "release": {
+            "name": "ajv",
+            "version": "8.20.0",
+            "gitHead": "0fba0b8e649909613cfce0999b149cd08f4a4987",
+            "repository": "ajv-validator/ajv",
+            "directory": "",
+            "license": "MIT",
+            "dist_integrity": "sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA=="
+          },
+          "tree": "5e1ba82d5eb5454bcfdc2ca6c3ab8ba0cd3f8eb0",
+          "package_tree": "5e1ba82d5eb5454bcfdc2ca6c3ab8ba0cd3f8eb0",
+          "package_directory": "",
+          "manifest": {
+            "path": "package.json",
+            "sha": "50fa6a639c704492f0a6c0c28a3c86d20321a395",
+            "size": 4405,
+            "name": "ajv",
+            "version": "8.20.0",
+            "license": "MIT",
+            "repository": "ajv-validator/ajv",
+            "directory": "",
+            "main": "dist/ajv.js",
+            "exports": null,
+            "types": "dist/ajv.d.ts"
+          },
+          "readme": {
+            "path": "README.md",
+            "sha": "d0c4c08a5bd5ac198a84298da09d3e76a7684322",
+            "size": 13781,
+            "groups": [
+              {
+                "terms": [
+                  "json schema",
+                  "json-schema"
+                ],
+                "anchors": [
+                  {
+                    "line": 5,
+                    "term": "json schema",
+                    "excerpt": "# Ajv JSON schema validator",
+                    "excerpt_start_column": 1
+                  },
+                  {
+                    "line": 9,
+                    "term": "json schema",
+                    "excerpt": "Supports JSON Schema draft-04/06/07/2019-09/2020-12 ([draft-04 support](https://ajv.js.org/json-schema.html#draft-04) requires ajv-draft-04 package) and JSON Type Definition [RFC8927](https://datatracker.ietf.org/doc/rfc",
+                    "excerpt_start_column": 1
+                  },
+                  {
+                    "line": 40,
+                    "term": "json schema",
+                    "excerpt": "- [JSON Schema vs JSON Type Definition](https://ajv.js.org/guide/schema-language.html)",
+                    "excerpt_start_column": 1
+                  }
+                ]
+              },
+              {
+                "terms": [
+                  "2020-12",
+                  "2020 12"
+                ],
+                "anchors": [
+                  {
+                    "line": 9,
+                    "term": "2020-12",
+                    "excerpt": "Supports JSON Schema draft-04/06/07/2019-09/2020-12 ([draft-04 support](https://ajv.js.org/json-schema.html#draft-04) requires ajv-draft-04 package) and JSON Type Definition [RFC8927](https://datatracker.ietf.org/doc/rfc",
+                    "excerpt_start_column": 1
+                  },
+                  {
+                    "line": 108,
+                    "term": "2020-12",
+                    "excerpt": "- Ajv implements JSON Schema [draft-06/07/2019-09/2020-12](http://json-schema.org/) standards (draft-04 is supported in v6):",
+                    "excerpt_start_column": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "status": "SOURCE_REVIEW_ONLY",
+          "reason": "LEXICAL_SOURCE_CANDIDATE_ONLY",
+          "capability": "UNKNOWN",
+          "license_compatibility": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN",
+          "adoption": "BLOCKED",
+          "release_binding": "BOUND",
+          "semantic_claim": "UNKNOWN",
+          "source_scope": "Published release identity and exact README lexical anchors only; no capability or semantic support inferred"
+        },
+        {
+          "rank": 2,
+          "repo": "zaggino/z-schema",
+          "discovery_name": null,
+          "discovery_version": null,
+          "repo_id": 11597304,
+          "default_branch": "main",
+          "declared_repo_license": "NOASSERTION",
+          "discovery_manifest": {
+            "blob": "0e855222a8aadcd2309c3d016fd31749ad2812bb",
+            "name": "z-schema",
+            "version": "12.9.0",
+            "private": null
+          },
+          "release": {
+            "name": "z-schema",
+            "version": "12.9.0",
+            "gitHead": null,
+            "repository": "zaggino/z-schema",
+            "directory": "",
+            "license": "MIT",
+            "dist_integrity": "sha512-bdV9kbshhosv+7l+HpLGjaPWkXC49r0Ea7Y+d21MZMcbnjK2oWxMl6qpDFdQN4tTWskA4K61ase3htKVqwnXDw=="
+          },
+          "status": "HOLD_UNKNOWN",
+          "reason": "RELEASE_IDENTITY_OR_LOCATOR_UNKNOWN",
+          "capability": "UNKNOWN",
+          "license_compatibility": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN",
+          "adoption": "BLOCKED"
+        }
+      ],
+      "unreviewed": [
+        {
+          "rank": 3,
+          "repo": "burningtree/awesome-json"
+        },
+        {
+          "rank": 4,
+          "repo": "ajv-validator/ajv-cli"
+        },
+        {
+          "rank": 5,
+          "repo": "sinclairzx81/typebox"
+        }
+      ],
+      "search_error": null,
+      "attempts": 11,
+      "limit": 15,
+      "cache_hits": [],
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "search_github",
+          "url": "https://api.github.com/search/repositories?q=json%20schema%20draft%202020-12%20validator%20javascript%20in%3Aname%2Cdescription%2Creadme&per_page=5&page=1",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 26730,
+          "response_blob": "210a188e1f2aa3c4dbca8d3407aaf4291729ea4a",
+          "elapsed_ms": 7
+        },
+        {
+          "ordinal": 2,
+          "kind": "public_repo_metadata",
+          "url": "https://api.github.com/repos/ajv-validator/ajv",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 6437,
+          "response_blob": "25609801f9501907f914096ed1ae6a5bf8f949c3",
+          "elapsed_ms": 5
+        },
+        {
+          "ordinal": 3,
+          "kind": "discover_root_package",
+          "url": "https://api.github.com/repos/ajv-validator/ajv/contents/package.json?ref=master",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 6864,
+          "response_blob": "ed8a4238c1bebdda4dfec789f598e4f434bbcb0b",
+          "elapsed_ms": 5
+        },
+        {
+          "ordinal": 4,
+          "kind": "npm_exact_version",
+          "url": "https://registry.npmjs.org/ajv/8.20.0",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 4682,
+          "response_blob": "1f93ec79e15805c4298e271418ec4f8e3d610e88",
+          "elapsed_ms": 12
+        },
+        {
+          "ordinal": 5,
+          "kind": "pinned_git_commit",
+          "url": "https://api.github.com/repos/ajv-validator/ajv/git/commits/0fba0b8e649909613cfce0999b149cd08f4a4987",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 2232,
+          "response_blob": "fb8547fcdba2a74f56bce0e636e5cb6346de5bc1",
+          "elapsed_ms": 5
+        },
+        {
+          "ordinal": 6,
+          "kind": "pinned_root_tree",
+          "url": "https://api.github.com/repos/ajv-validator/ajv/git/trees/5e1ba82d5eb5454bcfdc2ca6c3ab8ba0cd3f8eb0",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 4710,
+          "response_blob": "0850265148ec1fa4d656a2e98531f984f47b7f2d",
+          "elapsed_ms": 5
+        },
+        {
+          "ordinal": 7,
+          "kind": "pinned_manifest_bytes",
+          "url": "https://raw.githubusercontent.com/ajv-validator/ajv/0fba0b8e649909613cfce0999b149cd08f4a4987/package.json",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 4405,
+          "response_blob": "50fa6a639c704492f0a6c0c28a3c86d20321a395",
+          "elapsed_ms": 2
+        },
+        {
+          "ordinal": 8,
+          "kind": "pinned_readme_bytes",
+          "url": "https://raw.githubusercontent.com/ajv-validator/ajv/0fba0b8e649909613cfce0999b149cd08f4a4987/README.md",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 13781,
+          "response_blob": "d0c4c08a5bd5ac198a84298da09d3e76a7684322",
+          "elapsed_ms": 79
+        },
+        {
+          "ordinal": 9,
+          "kind": "public_repo_metadata",
+          "url": "https://api.github.com/repos/zaggino/z-schema",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 5101,
+          "response_blob": "11a13926e71694b060d2839baccc4945cf4f4c43",
+          "elapsed_ms": 5
+        },
+        {
+          "ordinal": 10,
+          "kind": "discover_root_package",
+          "url": "https://api.github.com/repos/zaggino/z-schema/contents/package.json?ref=main",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 5269,
+          "response_blob": "02537d5f97c169f6c066db6b055a18d4973df7c4",
+          "elapsed_ms": 4
+        },
+        {
+          "ordinal": 11,
+          "kind": "npm_exact_version",
+          "url": "https://registry.npmjs.org/z-schema/12.9.0",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 4099,
+          "response_blob": "3c5aca3da2f2d6ebec675cfd30d49e6e3ca67e27",
+          "elapsed_ms": 13
+        }
+      ],
+      "elapsed_ms": 147,
+      "status": "SOURCE_REVIEW_ONLY",
+      "capability": "UNKNOWN",
+      "semantic_claim": "UNKNOWN",
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN"
+    },
+    {
+      "version": "challenger",
+      "id": "D01",
+      "domain": "schema validation",
+      "route": "npm",
+      "discoveries": [
+        {
+          "rank": 1,
+          "repo": "ajv-validator/ajv",
+          "name": "ajv",
+          "version": "8.20.0",
+          "description": "Another JSON Schema Validator",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "rank": 2,
+          "repo": "Redocly/ajv",
+          "name": "@redocly/ajv",
+          "version": "8.18.3",
+          "description": "Another JSON Schema Validator",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "rank": 3,
+          "repo": "RemyRylan/json-schema-typed",
+          "name": "json-schema-typed",
+          "version": "9.0.0",
+          "description": "JSON Schema TypeScript definitions with complete inline documentation.",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "rank": 4,
+          "repo": "epoberezkin/json-schema-migrate",
+          "name": "json-schema-migrate",
+          "version": "2.0.0",
+          "description": "Migrate JSON-Schema to draft-06",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "rank": 5,
+          "repo": "ExodusMovement/schemasafe",
+          "name": "@exodus/schemasafe",
+          "version": "1.3.0",
+          "description": "JSON Safe Parser & Schema Validator",
+          "eligible": true,
+          "reason": null
+        }
+      ],
+      "reviews": [
+        {
+          "rank": 1,
+          "repo": "ajv-validator/ajv",
+          "discovery_name": "ajv",
+          "discovery_version": "8.20.0",
+          "repo_id": 35914020,
+          "default_branch": "master",
+          "declared_repo_license": "MIT",
+          "release": {
+            "name": "ajv",
+            "version": "8.20.0",
+            "gitHead": "0fba0b8e649909613cfce0999b149cd08f4a4987",
+            "repository": "ajv-validator/ajv",
+            "directory": "",
+            "license": "MIT",
+            "dist_integrity": "sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA=="
+          },
+          "tree": "5e1ba82d5eb5454bcfdc2ca6c3ab8ba0cd3f8eb0",
+          "package_tree": "5e1ba82d5eb5454bcfdc2ca6c3ab8ba0cd3f8eb0",
+          "package_directory": "",
+          "manifest": {
+            "path": "package.json",
+            "sha": "50fa6a639c704492f0a6c0c28a3c86d20321a395",
+            "size": 4405,
+            "name": "ajv",
+            "version": "8.20.0",
+            "license": "MIT",
+            "repository": "ajv-validator/ajv",
+            "directory": "",
+            "main": "dist/ajv.js",
+            "exports": null,
+            "types": "dist/ajv.d.ts"
+          },
+          "readme": {
+            "path": "README.md",
+            "sha": "d0c4c08a5bd5ac198a84298da09d3e76a7684322",
+            "size": 13781,
+            "groups": [
+              {
+                "terms": [
+                  "json schema",
+                  "json-schema"
+                ],
+                "anchors": [
+                  {
+                    "line": 5,
+                    "term": "json schema",
+                    "excerpt": "# Ajv JSON schema validator",
+                    "excerpt_start_column": 1
+                  },
+                  {
+                    "line": 9,
+                    "term": "json schema",
+                    "excerpt": "Supports JSON Schema draft-04/06/07/2019-09/2020-12 ([draft-04 support](https://ajv.js.org/json-schema.html#draft-04) requires ajv-draft-04 package) and JSON Type Definition [RFC8927](https://datatracker.ietf.org/doc/rfc",
+                    "excerpt_start_column": 1
+                  },
+                  {
+                    "line": 40,
+                    "term": "json schema",
+                    "excerpt": "- [JSON Schema vs JSON Type Definition](https://ajv.js.org/guide/schema-language.html)",
+                    "excerpt_start_column": 1
+                  }
+                ]
+              },
+              {
+                "terms": [
+                  "2020-12",
+                  "2020 12"
+                ],
+                "anchors": [
+                  {
+                    "line": 9,
+                    "term": "2020-12",
+                    "excerpt": "Supports JSON Schema draft-04/06/07/2019-09/2020-12 ([draft-04 support](https://ajv.js.org/json-schema.html#draft-04) requires ajv-draft-04 package) and JSON Type Definition [RFC8927](https://datatracker.ietf.org/doc/rfc",
+                    "excerpt_start_column": 1
+                  },
+                  {
+                    "line": 108,
+                    "term": "2020-12",
+                    "excerpt": "- Ajv implements JSON Schema [draft-06/07/2019-09/2020-12](http://json-schema.org/) standards (draft-04 is supported in v6):",
+                    "excerpt_start_column": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "status": "SOURCE_REVIEW_ONLY",
+          "reason": "LEXICAL_SOURCE_CANDIDATE_ONLY",
+          "capability": "UNKNOWN",
+          "license_compatibility": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN",
+          "adoption": "BLOCKED",
+          "release_binding": "BOUND",
+          "semantic_claim": "UNKNOWN",
+          "source_scope": "Published release identity and exact README lexical anchors only; no capability or semantic support inferred"
+        },
+        {
+          "rank": 2,
+          "repo": "Redocly/ajv",
+          "discovery_name": "@redocly/ajv",
+          "discovery_version": "8.18.3",
+          "repo_id": 274891643,
+          "default_branch": "master",
+          "declared_repo_license": "MIT",
+          "release": {
+            "name": "@redocly/ajv",
+            "version": "8.18.3",
+            "gitHead": "8338bdafdc3f3f77f66120927343cdc4395988c7",
+            "repository": "Redocly/ajv",
+            "directory": "",
+            "license": "MIT",
+            "dist_integrity": "sha512-l42u0of3hY98sN2A+M4qTX1O/KrpgGH32Hu9kP2GtHyD5Dfqq86PKFLe5dwaD8DEnNmlOlll2BAmeEtf0DaySg=="
+          },
+          "tree": "bf6e7f07d109c861b589ebbbee9dfc9930542a8e",
+          "package_tree": "bf6e7f07d109c861b589ebbbee9dfc9930542a8e",
+          "package_directory": "",
+          "manifest": {
+            "path": "package.json",
+            "sha": "02b88210ec2933c14d2dc94de4c62b0f085e8c61",
+            "size": 4530,
+            "name": "@redocly/ajv",
+            "version": "8.18.3",
+            "license": "MIT",
+            "repository": "Redocly/ajv",
+            "directory": "",
+            "main": "dist/ajv.js",
+            "exports": null,
+            "types": "dist/ajv.d.ts"
+          },
+          "readme": {
+            "path": "README.md",
+            "sha": "d8ee276cefbea36c9816c7b8dc35b556eed262d3",
+            "size": 13781,
+            "groups": [
+              {
+                "terms": [
+                  "json schema",
+                  "json-schema"
+                ],
+                "anchors": [
+                  {
+                    "line": 5,
+                    "term": "json schema",
+                    "excerpt": "# Ajv JSON schema validator",
+                    "excerpt_start_column": 1
+                  },
+                  {
+                    "line": 9,
+                    "term": "json schema",
+                    "excerpt": "Supports JSON Schema draft-04/06/07/2019-09/2020-12 ([draft-04 support](https://ajv.js.org/json-schema.html#draft-04) requires ajv-draft-04 package) and JSON Type Definition [RFC8927](https://datatracker.ietf.org/doc/rfc",
+                    "excerpt_start_column": 1
+                  },
+                  {
+                    "line": 40,
+                    "term": "json schema",
+                    "excerpt": "- [JSON Schema vs JSON Type Definition](https://ajv.js.org/guide/schema-language.html)",
+                    "excerpt_start_column": 1
+                  }
+                ]
+              },
+              {
+                "terms": [
+                  "2020-12",
+                  "2020 12"
+                ],
+                "anchors": [
+                  {
+                    "line": 9,
+                    "term": "2020-12",
+                    "excerpt": "Supports JSON Schema draft-04/06/07/2019-09/2020-12 ([draft-04 support](https://ajv.js.org/json-schema.html#draft-04) requires ajv-draft-04 package) and JSON Type Definition [RFC8927](https://datatracker.ietf.org/doc/rfc",
+                    "excerpt_start_column": 1
+                  },
+                  {
+                    "line": 108,
+                    "term": "2020-12",
+                    "excerpt": "- Ajv implements JSON Schema [draft-06/07/2019-09/2020-12](http://json-schema.org/) standards (draft-04 is supported in v6):",
+                    "excerpt_start_column": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "status": "SOURCE_REVIEW_ONLY",
+          "reason": "LEXICAL_SOURCE_CANDIDATE_ONLY",
+          "capability": "UNKNOWN",
+          "license_compatibility": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN",
+          "adoption": "BLOCKED",
+          "release_binding": "BOUND",
+          "semantic_claim": "UNKNOWN",
+          "source_scope": "Published release identity and exact README lexical anchors only; no capability or semantic support inferred"
+        }
+      ],
+      "unreviewed": [
+        {
+          "rank": 3,
+          "repo": "RemyRylan/json-schema-typed"
+        },
+        {
+          "rank": 4,
+          "repo": "epoberezkin/json-schema-migrate"
+        },
+        {
+          "rank": 5,
+          "repo": "ExodusMovement/schemasafe"
+        }
+      ],
+      "search_error": null,
+      "attempts": 13,
+      "limit": 15,
+      "cache_hits": [],
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "search_npm",
+          "url": "https://registry.npmjs.org/-/v1/search?text=json%20schema%20draft%202020-12%20validator%20javascript&size=5",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 5309,
+          "response_blob": "78b4b369957e102c5c7b5c4bcd7bb349daee2640",
+          "elapsed_ms": 14
+        },
+        {
+          "ordinal": 2,
+          "kind": "public_repo_metadata",
+          "url": "https://api.github.com/repos/ajv-validator/ajv",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 6437,
+          "response_blob": "25609801f9501907f914096ed1ae6a5bf8f949c3",
+          "elapsed_ms": 6
+        },
+        {
+          "ordinal": 3,
+          "kind": "npm_exact_version",
+          "url": "https://registry.npmjs.org/ajv/8.20.0",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 4682,
+          "response_blob": "1f93ec79e15805c4298e271418ec4f8e3d610e88",
+          "elapsed_ms": 16
+        },
+        {
+          "ordinal": 4,
+          "kind": "pinned_git_commit",
+          "url": "https://api.github.com/repos/ajv-validator/ajv/git/commits/0fba0b8e649909613cfce0999b149cd08f4a4987",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 2232,
+          "response_blob": "fb8547fcdba2a74f56bce0e636e5cb6346de5bc1",
+          "elapsed_ms": 5
+        },
+        {
+          "ordinal": 5,
+          "kind": "pinned_root_tree",
+          "url": "https://api.github.com/repos/ajv-validator/ajv/git/trees/5e1ba82d5eb5454bcfdc2ca6c3ab8ba0cd3f8eb0",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 4710,
+          "response_blob": "0850265148ec1fa4d656a2e98531f984f47b7f2d",
+          "elapsed_ms": 5
+        },
+        {
+          "ordinal": 6,
+          "kind": "pinned_manifest_bytes",
+          "url": "https://raw.githubusercontent.com/ajv-validator/ajv/0fba0b8e649909613cfce0999b149cd08f4a4987/package.json",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 4405,
+          "response_blob": "50fa6a639c704492f0a6c0c28a3c86d20321a395",
+          "elapsed_ms": 3
+        },
+        {
+          "ordinal": 7,
+          "kind": "pinned_readme_bytes",
+          "url": "https://raw.githubusercontent.com/ajv-validator/ajv/0fba0b8e649909613cfce0999b149cd08f4a4987/README.md",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 13781,
+          "response_blob": "d0c4c08a5bd5ac198a84298da09d3e76a7684322",
+          "elapsed_ms": 5
+        },
+        {
+          "ordinal": 8,
+          "kind": "public_repo_metadata",
+          "url": "https://api.github.com/repos/Redocly/ajv",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 16570,
+          "response_blob": "05af665059fc80dd0f0a89eda1d53277082b4a7d",
+          "elapsed_ms": 5
+        },
+        {
+          "ordinal": 9,
+          "kind": "npm_exact_version",
+          "url": "https://registry.npmjs.org/%40redocly%2Fajv/8.18.3",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 5362,
+          "response_blob": "aa39c0255d4548cf75d25ba61c072059199bca9f",
+          "elapsed_ms": 123
+        },
+        {
+          "ordinal": 10,
+          "kind": "pinned_git_commit",
+          "url": "https://api.github.com/repos/Redocly/ajv/git/commits/8338bdafdc3f3f77f66120927343cdc4395988c7",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 2200,
+          "response_blob": "1af06d11492fcbc75ce21e752f19945b10123b8e",
+          "elapsed_ms": 6
+        },
+        {
+          "ordinal": 11,
+          "kind": "pinned_root_tree",
+          "url": "https://api.github.com/repos/Redocly/ajv/git/trees/bf6e7f07d109c861b589ebbbee9dfc9930542a8e",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 4578,
+          "response_blob": "c0e5ca3f6193ca853fd8d51a888dc6489a43d979",
+          "elapsed_ms": 4
+        },
+        {
+          "ordinal": 12,
+          "kind": "pinned_manifest_bytes",
+          "url": "https://raw.githubusercontent.com/Redocly/ajv/8338bdafdc3f3f77f66120927343cdc4395988c7/package.json",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 4530,
+          "response_blob": "02b88210ec2933c14d2dc94de4c62b0f085e8c61",
+          "elapsed_ms": 8
+        },
+        {
+          "ordinal": 13,
+          "kind": "pinned_readme_bytes",
+          "url": "https://raw.githubusercontent.com/Redocly/ajv/8338bdafdc3f3f77f66120927343cdc4395988c7/README.md",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 13781,
+          "response_blob": "d8ee276cefbea36c9816c7b8dc35b556eed262d3",
+          "elapsed_ms": 5
+        }
+      ],
+      "elapsed_ms": 205,
+      "status": "SOURCE_REVIEW_ONLY",
+      "capability": "UNKNOWN",
+      "semantic_claim": "UNKNOWN",
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN"
+    }
+  ],
+  "raw_controls": {
+    "checks": [
+      {
+        "input": "owner/repo",
+        "expected": {
+          "repo": "owner/repo",
+          "directory": ""
+        },
+        "actual": {
+          "repo": "owner/repo",
+          "directory": ""
+        },
+        "pass": true
+      },
+      {
+        "input": "github:owner/repo",
+        "expected": {
+          "repo": "owner/repo",
+          "directory": ""
+        },
+        "actual": {
+          "repo": "owner/repo",
+          "directory": ""
+        },
+        "pass": true
+      },
+      {
+        "input": {
+          "type": "git",
+          "url": "git+https://github.com/owner/repo.git",
+          "directory": "packages/tool"
+        },
+        "expected": {
+          "repo": "owner/repo",
+          "directory": "packages/tool"
+        },
+        "actual": {
+          "repo": "owner/repo",
+          "directory": "packages/tool"
+        },
+        "pass": true
+      },
+      {
+        "input": "https://github.com/owner/repo.git",
+        "expected": {
+          "repo": "owner/repo",
+          "directory": ""
+        },
+        "actual": {
+          "repo": "owner/repo",
+          "directory": ""
+        },
+        "pass": true
+      },
+      {
+        "input": "../repo",
+        "expected": null,
+        "actual": null,
+        "pass": true
+      },
+      {
+        "input": "owner/..",
+        "expected": null,
+        "actual": null,
+        "pass": true
+      },
+      {
+        "input": "https://github.com/owner/../repo",
+        "expected": null,
+        "actual": null,
+        "pass": true
+      },
+      {
+        "input": "https://github.com/owner/%2e%2e/repo",
+        "expected": null,
+        "actual": null,
+        "pass": true
+      },
+      {
+        "input": "https://github.com/owner/repo#different",
+        "expected": null,
+        "actual": null,
+        "pass": true
+      },
+      {
+        "input": "https://github.com.evil.com/owner/repo",
+        "expected": null,
+        "actual": null,
+        "pass": true
+      },
+      {
+        "input": "https://user@github.com/owner/repo",
+        "expected": null,
+        "actual": null,
+        "pass": true
+      },
+      {
+        "input": "https://github.com:444/owner/repo",
+        "expected": null,
+        "actual": null,
+        "pass": true
+      },
+      {
+        "input": "https://github.com/owner/repo?x=1",
+        "expected": null,
+        "actual": null,
+        "pass": true
+      },
+      {
+        "input": "github:owner/..",
+        "expected": null,
+        "actual": null,
+        "pass": true
+      },
+      {
+        "input": {
+          "url": "owner/repo",
+          "directory": "../pkg"
+        },
+        "expected": null,
+        "actual": null,
+        "pass": true
+      },
+      {
+        "input": {
+          "url": "owner/repo",
+          "directory": "packages//tool"
+        },
+        "expected": null,
+        "actual": null,
+        "pass": true
+      },
+      {
+        "input": {
+          "url": "owner/repo",
+          "directory": "packages/%2e%2e"
+        },
+        "expected": null,
+        "actual": null,
+        "pass": true
+      },
+      {
+        "input": {
+          "url": "owner/repo",
+          "directory": "/etc"
+        },
+        "expected": null,
+        "actual": null,
+        "pass": true
+      },
+      {
+        "input": {
+          "url": "owner/repo",
+          "directory": "packages\\tool"
+        },
+        "expected": null,
+        "actual": null,
+        "pass": true
+      },
+      {
+        "input": {
+          "url": "owner/repo",
+          "directory": null
+        },
+        "expected": null,
+        "actual": null,
+        "pass": true
+      },
+      {
+        "input": {
+          "type": "svn",
+          "url": "owner/repo"
+        },
+        "expected": null,
+        "actual": null,
+        "pass": true
+      }
+    ],
+    "pass": 21,
+    "total": 21
+  },
+  "independent_log_recompute": {
+    "arms": 4,
+    "attempts": 46,
+    "controls": "21/21",
+    "incumbent_attempts": 22,
+    "challenger_attempts": 24,
+    "source_only_arm_counts": [
+      1,
+      2
+    ]
+  },
+  "finding": "Actual ajv shorthand recovery in both prospective routes. Both versions have at least one source-only candidate, so no task quality win inferred; challenger spent 2 extra calls. Independent semantic and behavior acceptance pending.",
+  "status": "PARTIAL_BATCH_NO_PROMOTION"
+}

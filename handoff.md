@@ -51,3 +51,6 @@ Read the R12 final records and [goal](experiments/goal-m1-m4-001.json). Freeze a
 
 ### R13 F3 candidate and native execution frozen
 [Candidate](sieve_live/general_research_r13_v2.mjs) supports documented shorthand and explicit relative repository.directory, verifies each immutable package tree and file path, retains strict identity/manifest/license/byte gates. Historical F2 unchanged. [Paired runner](experiments/snowball-r13-generalization/f3-paired.mjs) includes controlled locator checks and fixed arm order; [CI](.github/workflows/sieve-r13-f3.yml) triggered by [marker](experiments/snowball-r13-generalization/f3-execution.json). Results NOT RUN at checkpoint. Next archive all 5 tasks/20 arms or explicit blockers and independently review source declarations; no capability/promotion claim.
+
+### R13 F3 D01 partial execution checkpoint
+[D01 raw record](experiments/snowball-r13-generalization/f3-d01-results.json): four native arms/46 calls, controls 21/21. Actual ajv shorthand recovered in both challenger routes, incumbent fails manifest repository normalization. Both versions have at least one source-only candidate; challenger 24 vs incumbent 22 requests, no quality or cost victory inferred. Remaining D03/N01/N02/N03 pending at this checkpoint. Preserve all results; no promotion.
