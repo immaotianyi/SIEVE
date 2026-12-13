@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## R31-U1 native inherited replay — VERIFIED
+[CI evidence](experiments/r31-u1-temporal/native-ci.json) · [GitHub Actions run 49092669315](https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49092669315). Exact implementation commit 3ea3d812525328aa50ec5e4f246cebc8f1811c53, workflow status completed/success, all jobs success. Native U0/U1 controls and inherited DESF/Snowball/live-review regressions executed in bounded own-code workflow; unit stdout not separately retrieved. M0 preserved, no change to M1–M5. Next execute six independent reference slots.
+
 ## Current continuation — R31-U1 REG2 recorded; independent reference PENDING
 [Recurrence REG2](experiments/r31-u1-temporal/recurrence-reg2.json): HOLD_UNKNOWN NO_UNIQUE_CLOSING_PR, 3/9 calls. Old U0 reason MULTIPLE_CLOSE_EVENTS_UNRESOLVED. Candidate lifecycle is recorded; no claim of independent task correctness. REG1 retained exact binding. Next execute the six preregistered PR-first slots with frozen selection, preserve every invalid reference, preflight before competition. All axes unchanged.
 
@@ -387,4 +390,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R31-U1 REG2 recorded; independent reference PENDING
 [Recurrence REG2](experiments/r31-u1-temporal/recurrence-reg2.json): HOLD_UNKNOWN NO_UNIQUE_CLOSING_PR, 3/9 calls. Old U0 reason MULTIPLE_CLOSE_EVENTS_UNRESOLVED. Candidate lifecycle is recorded; no claim of independent task correctness. REG1 retained exact binding. Next execute the six preregistered PR-first slots with frozen selection, preserve every invalid reference, preflight before competition. All axes unchanged.
+
+
+## R31-U1 native inherited replay — VERIFIED
+[CI evidence](experiments/r31-u1-temporal/native-ci.json) · [GitHub Actions run 49092669315](https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49092669315). Exact implementation commit 3ea3d812525328aa50ec5e4f246cebc8f1811c53, workflow status completed/success, all jobs success. Native U0/U1 controls and inherited DESF/Snowball/live-review regressions executed in bounded own-code workflow; unit stdout not separately retrieved. M0 preserved, no change to M1–M5. Next execute six independent reference slots.
 

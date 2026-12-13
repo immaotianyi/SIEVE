@@ -1,0 +1,39 @@
+{
+  "id": "R31-U1-NATIVE-CI",
+  "run_id": 49092669315,
+  "run_url": "https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49092669315",
+  "expected_head": "3ea3d812525328aa50ec5e4f246cebc8f1811c53",
+  "head_sha": "3ea3d812525328aa50ec5e4f246cebc8f1811c53",
+  "status": "completed",
+  "conclusion": "success",
+  "event": "push",
+  "run_attempt": 1,
+  "jobs": [
+    {
+      "id": 151012511963,
+      "name": "controls",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Replay pinned own-code controls and historical gates",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ],
+  "interpretation": "Actual GitHub Actions status, exact workflow head verified; own-code native U0/U1 selftests, DESF archived verify/test/fresh replay, Snowball frozen inputs/protocol tests, sieve_live tests in one set -euo pipefail shell. No live reference tests or global promotion.",
+  "log_limit": "Individual unit-test stdout not retrieved; do not infer exact test counts from CI alone.",
+  "qualified": true
+}
