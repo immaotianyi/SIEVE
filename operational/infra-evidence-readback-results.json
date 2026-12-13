@@ -1,0 +1,105 @@
+{
+  "schema": "SIEVE-OPS-INFRA-EVIDENCE-READBACK-RESULT-1",
+  "contract": "OPS-INFRA-009-ARCHIVE-READBACK",
+  "family": "OPS-INFRA-009-PORTABLE-EVIDENCE-AND-RESTRICTIVE-REVIEW",
+  "contract_revision": "2ec1fe8afb25d0143fb7e620f0137a92252de732",
+  "contract_blob": "249130f05b16a8db759873155be35b8bf8efd6db",
+  "previous_result_blob": "4b0289772b99ea790d2db08c8bff30925bf8cac1",
+  "archive_path": "operational/evidence-archive/ops009-synthetic-capsule.json",
+  "archive_blob": "e2d49491cdabd620d86878d40e4ab657a8fe99c1",
+  "source_blobs": {
+    "operational/verify-synthetic-archive.py": "9b7ee2657acd4c31dacf8c352ba00cc82b9e138a",
+    ".github/workflows/sieve-ops-evidence-readback.yml": "2003b271afe40c0f5799b39ee988ff4c081d41ad"
+  },
+  "run": {
+    "id": 49136926988,
+    "job_id": 151152723287,
+    "attempt": 1,
+    "head_sha": "2ec1fe8afb25d0143fb7e620f0137a92252de732",
+    "conclusion": "success",
+    "url": "https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49136926988",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1
+      },
+      {
+        "name": "Checkout exact archive and independently verify its bytes",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 2
+      },
+      {
+        "name": "Replay archived evidence in a private directory without transport",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 4
+      }
+    ],
+    "log_evidence": [
+      "2026-12-13T16:53:41.1345327Z SIEVE_ARCHIVE_PYTHON_VERIFY {\"sha256\":\"6634679b07c20183eaaab62ce9f2364742adaccf99de805b0bf740a67cabc54f\",\"bytes\":14410,\"head\":\"ebc3afa7affdf7dcf26bdccae69a8dc5cd5d16c24536638d7c952986bdee6ac9\",\"events\":17,\"response_hashes\":7,\"runtime_files\":8,\"source_ledger_required\":false,\"scope\":\"SYNTHETIC_ONLY\"}",
+      "2026-12-13T16:53:41.2131265Z v24.22.3",
+      "2026-12-13T16:53:41.3988943Z {\"scope\":\"PRIVATE_LOOPBACK_ONLY\",\"head\":\"ebc3afa7affdf7dcf26bdccae69a8dc5cd5d16c24536638d7c952986bdee6ac9\",\"event_count\":17,\"completed\":1,\"charged\":7,\"request_starts\":7,\"halted\":false,\"semantic_credit\":\"NOT_MEASURED\",\"adoption\":\"BLOCKED\",\"human_approval\":\"NOT_GIVEN\",\"resumable\":false,\"capsule_sha256\":\"6634679b07c20183eaaab62ce9f2364742adaccf99de805b0bf740a67cabc54f\",\"capsule_bytes\":14410}"
+    ]
+  },
+  "observed": {
+    "python": {
+      "sha256": "6634679b07c20183eaaab62ce9f2364742adaccf99de805b0bf740a67cabc54f",
+      "bytes": 14410,
+      "head": "ebc3afa7affdf7dcf26bdccae69a8dc5cd5d16c24536638d7c952986bdee6ac9",
+      "events": 17,
+      "response_hashes": 7,
+      "runtime_files": 8,
+      "source_ledger_required": false,
+      "scope": "SYNTHETIC_ONLY"
+    },
+    "native_replay": {
+      "scope": "PRIVATE_LOOPBACK_ONLY",
+      "head": "ebc3afa7affdf7dcf26bdccae69a8dc5cd5d16c24536638d7c952986bdee6ac9",
+      "event_count": 17,
+      "completed": 1,
+      "charged": 7,
+      "request_starts": 7,
+      "halted": false,
+      "semantic_credit": "NOT_MEASURED",
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN",
+      "resumable": false,
+      "capsule_sha256": "6634679b07c20183eaaab62ce9f2364742adaccf99de805b0bf740a67cabc54f",
+      "capsule_bytes": 14410
+    }
+  },
+  "checks": {
+    "run_identity": true,
+    "prior": true,
+    "archive_identity": true,
+    "python": true,
+    "node": true,
+    "read_only_steps": true
+  },
+  "verdict": "SYNTHETIC_CAPSULE_PERSISTED_AND_FRESH_RUNNER_VERIFIED_BUSINESS_GATE_CLOSED",
+  "cost": {
+    "external_task_acquisitions": 0,
+    "loopback_requests": 0,
+    "third_party_execution": 0,
+    "paid_calls": 0,
+    "token_cost": "UNKNOWN",
+    "dollar_cost": "UNKNOWN"
+  },
+  "limits": [
+    "Independent implementation of digest checks and separate runner, not independent semantic or task acceptance. Native replay uses the same fixed R13 code.",
+    "The archived bytes are deliberately synthetic loopback responses, not previous npm public bytes or real business evidence. No original ledger/server needed; no resumable restore.",
+    "Runtime and Node identities are pinned; portability across different versions and arbitrary operating environments is not qualified. No encrypted private artifact service or real public/general live evidence approval.",
+    "Signed restrictive fixture advice in previous native run remains opt-in, locally provisioned test key only. No positive learning/adoption, global quota, production acceptance or M1-M4 change. Prior public budget exhausted."
+  ],
+  "promotion": "NONE",
+  "human_approval": "NOT_GIVEN"
+}
