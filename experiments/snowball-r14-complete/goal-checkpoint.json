@@ -1,0 +1,34 @@
+{
+  "id": "GOAL-M1-M4-001-checkpoint-R14-A3",
+  "goal": "experiments/goal-m1-m4-001.json",
+  "champion": "DESF 0.3.1-preprod",
+  "champion_subtree": "6c4bc2300c2815852d8f3075ec1e806c7aca5eb7",
+  "axes": {
+    "M1": {
+      "status": "PARTIAL_SCOPED_ROUTE_CREDIT_VERIFIED",
+      "reason": "R12 scoped route credit retained; R13 actual two-channel discovery and counterevidence, but no complete general contextual credit calibrated from independent behavioral outcomes"
+    },
+    "M2": {
+      "status": "PARTIAL_WITH_SCOPED_E4_RUNTIME",
+      "reason": "R12 scoped behavior plus R13 source adjudication and R14 actual independent native tests; not same complete open selector, unresolved C01 and authorization gates"
+    },
+    "M3": {
+      "status": "PARTIAL_SCOPED_COMPETITION_PASSED",
+      "reason": "R12 scoped 7/7 cost wins; R13 invalid/censored pairs, R14 not a complete matched competition"
+    },
+    "M4": {
+      "status": "PARTIAL_SCOPED_DEFAULT_INTERNALIZED",
+      "reason": "R12 scoped executable default retained; later diagnostics and corrections do not constitute adopted complete winning version"
+    }
+  },
+  "M0": "historical regression retained",
+  "M5": "NOT_GIVEN",
+  "absolute_preproduction": "NOT_DEMONSTRATED",
+  "completion": "NOT_COMPLETE",
+  "blockers": [
+    "No credible independent complete matched evaluation on one accepted general version yet",
+    "R14 C01 unresolved independent reference disagreement invalidates full frozen competition",
+    "General third-party runtime behavior and adoption remain gated by authorization; no permission assumed"
+  ],
+  "next": "End corrective feasibility family. R14 reference C01 remains invalid for promotion. Next round must freeze a fresh independent complete task set including valid tabular reference and alternative domains; construct a runnable strongest complete baseline and complete challenger before final acquisition, with real contextual credit, authorized behavior and independent adjudication. No new source-only or known-candidate pilot counts as general promotion."
+}

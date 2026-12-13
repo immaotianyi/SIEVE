@@ -90,3 +90,6 @@ Read the R12 final records and [goal](experiments/goal-m1-m4-001.json). Freeze a
 
 ### R14 A3 corrective native execution frozen
 - 35 raw GET cap, 3MB new file cap; 3 CSV rows, all 16 TOML and all 20,034 Unicode records. Document-bound CRLF materialization with derived digest, timezone-aware typed comparison plus five controls, retain original A2 and unresolved location case. Workflow `r14-a3-native.yml` triggered, no promotion. Next reconcile native traces.
+
+### R14 A3 results and global gate — NOT COMPLETE
+- Run 49048092328 job 150870281809: 35/35 bound requests, Unicode17 20,034/20,034 records, 400,680 checks; TOML 8/8 valid + 8/8 invalid and 5/5 date controls; CSV 2/3 diagnostic rows (documented CRLF derivation fixed, location_coordinates remains incompatible independent reference). Total A3 20,052 PASS, 1 FAIL, 0 UNKNOWN. A2 remains immutable. Corrective feasibility family ends; known-candidate scope, not complete selector or promotion. Global M1–M4 remain PARTIAL, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED, Champion 0.3.1-preprod. Explicit `goal-checkpoint.json` records blockers. Next fresh independent valid tabular and alternative-domain task set, strongest runnable complete baseline/challenger, contextual credit, independent behavior adjudication. No narrowing denominator or source-only victory; no unsupported ongoing-work promise.

@@ -1,0 +1,511 @@
+{
+  "id": "R14-A3-NATIVE-CORRECTIVE-FEASIBILITY-01",
+  "run_id": 49048092328,
+  "job_id": 150870281809,
+  "head": "e35b3053a83aa31841f307d28ffffed95c63db67",
+  "native": {
+    "id": "R14-A3-NATIVE-CORRECTIVE-FEASIBILITY-01",
+    "mode": "separate corrective known-candidate behavior feasibility; preserve A2; not competition",
+    "node": "v24.22.3",
+    "unicodeRuntime": "17.0",
+    "python": "Python 3.14.4",
+    "requests": [
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/.gitattributes",
+        "expected": "4772f3d10d241f09e3134d5d7738619aa3d44644",
+        "http": 200,
+        "bytes": 24,
+        "sha": "4772f3d10d241f09e3134d5d7738619aa3d44644",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/readme.md",
+        "expected": "98af14edbbdd56a7863ade6342788faf6064572d",
+        "http": 200,
+        "bytes": 1824,
+        "sha": "98af14edbbdd56a7863ade6342788faf6064572d",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/README.md",
+        "expected": "52b06b6565cff2c310cd08ba0553273d3f72ea0f",
+        "http": 200,
+        "bytes": 10095,
+        "sha": "52b06b6565cff2c310cd08ba0553273d3f72ea0f",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/csvs/location_coordinates.csv",
+        "expected": "3846c396a2d4ce9b8a74659d7b630805af6d06b7",
+        "http": 200,
+        "bytes": 117,
+        "sha": "3846c396a2d4ce9b8a74659d7b630805af6d06b7",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/json/location_coordinates.json",
+        "expected": "2a15d9a6d62743c7c75d9a8fcb3208c93d587795",
+        "http": 200,
+        "bytes": 155,
+        "sha": "2a15d9a6d62743c7c75d9a8fcb3208c93d587795",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/csvs/newlines.csv",
+        "expected": "e034f33f496a2a46304c1823e6aec0742edaf913",
+        "http": 200,
+        "bytes": 42,
+        "sha": "e034f33f496a2a46304c1823e6aec0742edaf913",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/json/newlines.json",
+        "expected": "cb71f1a37a5be6567944ddd5161547a5670596fe",
+        "http": 200,
+        "bytes": 170,
+        "sha": "cb71f1a37a5be6567944ddd5161547a5670596fe",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/csvs/newlines_crlf.csv",
+        "expected": "e034f33f496a2a46304c1823e6aec0742edaf913",
+        "http": 200,
+        "bytes": 42,
+        "sha": "e034f33f496a2a46304c1823e6aec0742edaf913",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/json/newlines_crlf.json",
+        "expected": "bf1311367c2b1eb57985c842959feaa1b683d1f7",
+        "http": 200,
+        "bytes": 172,
+        "sha": "bf1311367c2b1eb57985c842959feaa1b683d1f7",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/files-toml-1.0.0",
+        "expected": "b12adf41ed902c31dea790819bf7e54d352bc034",
+        "http": 200,
+        "bytes": 30797,
+        "sha": "b12adf41ed902c31dea790819bf7e54d352bc034",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/array-subtables.toml",
+        "expected": "7075307841176177e69db71f34ffd3d1e5a5659d",
+        "http": 200,
+        "bytes": 55,
+        "sha": "7075307841176177e69db71f34ffd3d1e5a5659d",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/array-subtables.json",
+        "expected": "3e034d0a71be7012e649ff69bc6f984ddb5a2eee",
+        "http": 200,
+        "bytes": 254,
+        "sha": "3e034d0a71be7012e649ff69bc6f984ddb5a2eee",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/array.toml",
+        "expected": "6ba440275528c46ff7cda508fd3c6d104646ed5f",
+        "http": 200,
+        "bytes": 202,
+        "sha": "6ba440275528c46ff7cda508fd3c6d104646ed5f",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/array.json",
+        "expected": "382c03fb30d1d3179c2c616269bc07d8137affba",
+        "http": 200,
+        "bytes": 822,
+        "sha": "382c03fb30d1d3179c2c616269bc07d8137affba",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/bool.toml",
+        "expected": "d2010c5870335b867fd042e43e36c37cc58003eb",
+        "http": 200,
+        "bytes": 18,
+        "sha": "d2010c5870335b867fd042e43e36c37cc58003eb",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/bool.json",
+        "expected": "3d156c9de3e2ce07fbf9a0f5c462d0bcacc24cb0",
+        "http": 200,
+        "bytes": 107,
+        "sha": "3d156c9de3e2ce07fbf9a0f5c462d0bcacc24cb0",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/empty.toml",
+        "expected": "fa58dc63d48803656e188ede9452726f79e6f5c2",
+        "http": 200,
+        "bytes": 21,
+        "sha": "fa58dc63d48803656e188ede9452726f79e6f5c2",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/empty.json",
+        "expected": "1d03d0be133e0460d24cbde920a3f6b8cdd52bbd",
+        "http": 200,
+        "bytes": 30,
+        "sha": "1d03d0be133e0460d24cbde920a3f6b8cdd52bbd",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/hetergeneous.toml",
+        "expected": "a246fcf1deb371f8f4452eea08503b23a987fb25",
+        "http": 200,
+        "bytes": 41,
+        "sha": "a246fcf1deb371f8f4452eea08503b23a987fb25",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/hetergeneous.json",
+        "expected": "b7327822fb2abf4c6c020a819689f2c85c9f0f6f",
+        "http": 200,
+        "bytes": 364,
+        "sha": "b7327822fb2abf4c6c020a819689f2c85c9f0f6f",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/mixed-int-array.toml",
+        "expected": "051ec73136b2b6c2f933a5a380253aa42bb0b848",
+        "http": 200,
+        "bytes": 53,
+        "sha": "051ec73136b2b6c2f933a5a380253aa42bb0b848",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/mixed-int-array.json",
+        "expected": "f8d36c33a1ac34e19c835f67b367755212fd0d9c",
+        "http": 200,
+        "bytes": 144,
+        "sha": "f8d36c33a1ac34e19c835f67b367755212fd0d9c",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/mixed-int-float.toml",
+        "expected": "a5aa9b7a03375a0d7971260daa1aee51b518951f",
+        "http": 200,
+        "bytes": 27,
+        "sha": "a5aa9b7a03375a0d7971260daa1aee51b518951f",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/mixed-int-float.json",
+        "expected": "98f355542529bf37580c0625484e1928b75bb08e",
+        "http": 200,
+        "bytes": 120,
+        "sha": "98f355542529bf37580c0625484e1928b75bb08e",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/mixed-int-string.toml",
+        "expected": "f3483080532f395b58b60fb58a3c80ef564d1a91",
+        "http": 200,
+        "bytes": 30,
+        "sha": "f3483080532f395b58b60fb58a3c80ef564d1a91",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/mixed-int-string.json",
+        "expected": "2b35093ef5573086319251b92c614c1df938c265",
+        "http": 200,
+        "bytes": 122,
+        "sha": "2b35093ef5573086319251b92c614c1df938c265",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/invalid/array/double-comma-01.toml",
+        "expected": "581710a512be15ed8f7eb77dae2f49b9f94a82d6",
+        "http": 200,
+        "bytes": 25,
+        "sha": "581710a512be15ed8f7eb77dae2f49b9f94a82d6",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/invalid/array/double-comma-02.toml",
+        "expected": "2fccf269cd88cd7422108034ab024fd252128532",
+        "http": 200,
+        "bytes": 26,
+        "sha": "2fccf269cd88cd7422108034ab024fd252128532",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/invalid/array/extend-defined-aot.toml",
+        "expected": "1c3c34b8571fa58ca31d741440b9921b7c7c8eb6",
+        "http": 200,
+        "bytes": 29,
+        "sha": "1c3c34b8571fa58ca31d741440b9921b7c7c8eb6",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/invalid/array/extending-table.toml",
+        "expected": "a6b7ce4b05b77609e7c4fb1ceca8b9d176a4284c",
+        "http": 200,
+        "bytes": 122,
+        "sha": "a6b7ce4b05b77609e7c4fb1ceca8b9d176a4284c",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/invalid/array/missing-separator-01.toml",
+        "expected": "9431d907995706cecb64f74e5a94bea8156d5a41",
+        "http": 200,
+        "bytes": 20,
+        "sha": "9431d907995706cecb64f74e5a94bea8156d5a41",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/invalid/array/missing-separator-02.toml",
+        "expected": "ab3791afa638ab52feedbfaeb7f621b014b6cf35",
+        "http": 200,
+        "bytes": 18,
+        "sha": "ab3791afa638ab52feedbfaeb7f621b014b6cf35",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/invalid/array/no-close-01.toml",
+        "expected": "151607371298457f1d6c06758b9259da9e4f7c43",
+        "http": 200,
+        "bytes": 24,
+        "sha": "151607371298457f1d6c06758b9259da9e4f7c43",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/invalid/array/no-close-02.toml",
+        "expected": "d971094ceacc923f72b16bece69ffc89c6e1f81a",
+        "http": 200,
+        "bytes": 18,
+        "sha": "d971094ceacc923f72b16bece69ffc89c6e1f81a",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/unicode-org/unicodetools/dab2709cbea876ec702b6cb150921e8e611e4891/unicodetools/data/ucd/17.0.0/NormalizationTest.txt",
+        "expected": "97b4e4e6202e595f88f07e3a94e8e71b180f66be",
+        "http": 200,
+        "bytes": 2827429,
+        "sha": "97b4e4e6202e595f88f07e3a94e8e71b180f66be",
+        "status": "PASS"
+      }
+    ],
+    "summary": {
+      "C01": {
+        "expected": 3,
+        "pass": 2,
+        "fail": 1,
+        "unknown": 0
+      },
+      "T01": {
+        "expected": 8,
+        "pass": 8,
+        "fail": 0,
+        "unknown": 0
+      },
+      "T02": {
+        "expected": 8,
+        "pass": 8,
+        "fail": 0,
+        "unknown": 0
+      },
+      "U01": {
+        "id": "U01",
+        "records": 20034,
+        "pass": 20034,
+        "fail": 0,
+        "unknown": 0,
+        "checks": 400680,
+        "runtime": "17.0",
+        "failures": []
+      }
+    },
+    "rows": [
+      {
+        "id": "C01",
+        "name": "csvs/location_coordinates.csv",
+        "match": false,
+        "reason": "expected object and source values disagree; unresolved reference conflict",
+        "status": "FAIL"
+      },
+      {
+        "id": "C01",
+        "name": "csvs/newlines.csv",
+        "match": true,
+        "actual": null,
+        "status": "PASS"
+      },
+      {
+        "id": "C01",
+        "name": "csvs/newlines_crlf.csv",
+        "match": true,
+        "actual": null,
+        "status": "PASS"
+      },
+      {
+        "id": "T01",
+        "name": "tests/valid/array/array-subtables.toml",
+        "match": true,
+        "actual": null,
+        "status": "PASS"
+      },
+      {
+        "id": "T01",
+        "name": "tests/valid/array/array.toml",
+        "match": true,
+        "actual": null,
+        "status": "PASS"
+      },
+      {
+        "id": "T01",
+        "name": "tests/valid/array/bool.toml",
+        "match": true,
+        "actual": null,
+        "status": "PASS"
+      },
+      {
+        "id": "T01",
+        "name": "tests/valid/array/empty.toml",
+        "match": true,
+        "actual": null,
+        "status": "PASS"
+      },
+      {
+        "id": "T01",
+        "name": "tests/valid/array/hetergeneous.toml",
+        "match": true,
+        "actual": null,
+        "status": "PASS"
+      },
+      {
+        "id": "T01",
+        "name": "tests/valid/array/mixed-int-array.toml",
+        "match": true,
+        "actual": null,
+        "status": "PASS"
+      },
+      {
+        "id": "T01",
+        "name": "tests/valid/array/mixed-int-float.toml",
+        "match": true,
+        "actual": null,
+        "status": "PASS"
+      },
+      {
+        "id": "T01",
+        "name": "tests/valid/array/mixed-int-string.toml",
+        "match": true,
+        "actual": null,
+        "status": "PASS"
+      },
+      {
+        "id": "T02",
+        "name": "tests/invalid/array/double-comma-01.toml",
+        "match": true,
+        "status": "PASS"
+      },
+      {
+        "id": "T02",
+        "name": "tests/invalid/array/double-comma-02.toml",
+        "match": true,
+        "status": "PASS"
+      },
+      {
+        "id": "T02",
+        "name": "tests/invalid/array/extend-defined-aot.toml",
+        "match": true,
+        "status": "PASS"
+      },
+      {
+        "id": "T02",
+        "name": "tests/invalid/array/extending-table.toml",
+        "match": true,
+        "status": "PASS"
+      },
+      {
+        "id": "T02",
+        "name": "tests/invalid/array/missing-separator-01.toml",
+        "match": true,
+        "status": "PASS"
+      },
+      {
+        "id": "T02",
+        "name": "tests/invalid/array/missing-separator-02.toml",
+        "match": true,
+        "status": "PASS"
+      },
+      {
+        "id": "T02",
+        "name": "tests/invalid/array/no-close-01.toml",
+        "match": true,
+        "status": "PASS"
+      },
+      {
+        "id": "T02",
+        "name": "tests/invalid/array/no-close-02.toml",
+        "match": true,
+        "status": "PASS"
+      }
+    ],
+    "conflicts": [
+      {
+        "a": "newlines",
+        "b": "newlines_crlf",
+        "input": "e034f33f496a2a46304c1823e6aec0742edaf913",
+        "reason": "identical bytes, incompatible decoded expected values"
+      }
+    ],
+    "manifestOK": true,
+    "attrsOK": true,
+    "docOK": true,
+    "controls": {
+      "match": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "derivations": [
+      {
+        "name": "newlines_crlf",
+        "rawBlob": "e034f33f496a2a46304c1823e6aec0742edaf913",
+        "derivedSha256": "20e00691b31630d2413c3972d7ca63303ee51a178675bbccac99c5359a8c03b4",
+        "rawBytes": 42,
+        "derivedBytes": 47,
+        "rule": "4772f3d10d241f09e3134d5d7738619aa3d44644"
+      }
+    ],
+    "denominatorPreserved": true,
+    "promotion": false
+  },
+  "recomputed": {
+    "C01": {
+      "pass": 2,
+      "fail": 1,
+      "unknown": 0
+    },
+    "T01": {
+      "pass": 8,
+      "fail": 0,
+      "unknown": 0
+    },
+    "T02": {
+      "pass": 8,
+      "fail": 0,
+      "unknown": 0
+    }
+  },
+  "decision": "CORRECTIVE_FEASIBILITY_PARTIAL_PASS_COMPLETE_COMPETITION_BLOCKED",
+  "findings": [
+    "35/35 bound raw requests accepted; all denominators retained.",
+    "20,034 Unicode17 records and 400,680 normalization equalities passed after new bounded capacity; original A2 unknown retained.",
+    "8/8 valid, 8/8 invalid TOML with documented semantic date comparison; 5/5 temporal controls. Original A2 mismatch retained.",
+    "CRLF documented checkout derivation passes previously failed newline row, original raw conflict preserved. location_coordinates remains FAIL due incompatible reference values/output shape; no arbitrary normalization.",
+    "No whole-version selector/competition performed in R14; these are known-candidate adapters, not independent open acquisition or full evaluation. No aggregation with R13 source-only results to claim complete version."
+  ],
+  "next": "End corrective feasibility family. R14 reference C01 remains invalid for promotion. Next round must freeze a fresh independent complete task set including valid tabular reference and alternative domains; construct a runnable strongest complete baseline and complete challenger before final acquisition, with real contextual credit, authorized behavior and independent adjudication. No new source-only or known-candidate pilot counts as general promotion."
+}
