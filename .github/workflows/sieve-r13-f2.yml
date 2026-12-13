@@ -1,0 +1,29 @@
+name: SIEVE R13 F2 open research acquisition
+on:
+  push:
+    paths:
+      - 'experiments/snowball-r13-generalization/f2-execution.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout frozen own code without third-party actions
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init pilot
+          cd pilot
+          git fetch --depth=1 https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded.git "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          node --check sieve_live/general_research_r13.mjs
+      - name: Run prospective two-provider open research
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd pilot
+          node sieve_live/general_research_r13.mjs --contract experiments/snowball-r13-generalization/f2-contract.json

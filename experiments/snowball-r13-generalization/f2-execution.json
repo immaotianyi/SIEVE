@@ -1,0 +1,7 @@
+{
+  "id": "R13-F2-EXECUTION-01",
+  "contract_commit": "5eb11ebc68c1aff09f94eb269468b6eff7da938d",
+  "policy": "Development open package research, no default activation",
+  "run": "native CI on push; 6 route arms, logs per arm",
+  "cost_limit": 90
+}
