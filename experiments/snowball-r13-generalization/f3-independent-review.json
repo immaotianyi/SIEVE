@@ -1,0 +1,258 @@
+{
+  "id": "R13-F3-INDEPENDENT-REVIEW-01",
+  "parent": "e0e6314081ad634d9bdcee495eace99468b55eae",
+  "review": [
+    {
+      "repo": "Redocly/ajv",
+      "commit": "8338bdafdc3f3f77f66120927343cdc4395988c7",
+      "task": "D01",
+      "manifest": "02b88210ec2933c14d2dc94de4c62b0f085e8c61",
+      "readme": "d8ee276cefbea36c9816c7b8dc35b556eed262d3",
+      "source": [
+        {
+          "path": "lib/2020.ts",
+          "sha": "6145c2acb64fd31f669e16763dd9dcc826c7bbd3",
+          "lines": [
+            4,
+            40
+          ],
+          "finding": "Ajv2020 class imports 2020 vocabularies and metaschema, sets dynamicRef/next/unevaluated, adds vocabularies, exports class."
+        }
+      ],
+      "cached_manifest_readme": "F2 exact pinned independent review, 5/5 anchors",
+      "outcome": "SOURCE_DECLARATION_VERIFIED",
+      "limitations": "No published artifact build/run verification."
+    },
+    {
+      "repo": "ajv-validator/ajv",
+      "commit": "0fba0b8e649909613cfce0999b149cd08f4a4987",
+      "task": "D01",
+      "manifest": "50fa6a639c704492f0a6c0c28a3c86d20321a395",
+      "readme": "d0c4c08a5bd5ac198a84298da09d3e76a7684322",
+      "anchors": "5/5",
+      "source": [
+        {
+          "path": "lib/2020.ts",
+          "sha": "cfb36af9d7822ec5d2a1783806d85d16e018b6b8",
+          "lines": [
+            4,
+            40
+          ],
+          "finding": "Actual exported Ajv2020 entry sets draft-specific vocabularies and metaschema."
+        }
+      ],
+      "outcome": "SOURCE_DECLARATION_VERIFIED",
+      "limitations": "Manifest/build target is declaration; no external package execution or shipped tarball verification."
+    },
+    {
+      "repo": "iuccio/csvToJson",
+      "commit": "52eda69de245fb9984ac8c8f88c413bf04e2373c",
+      "task": "D03",
+      "manifest": "ea2e745a56109fe580e5731fa985944d74c3a9e3",
+      "readme": "de4e1b1a94abb7561230bb10818794caa82d9aaa",
+      "source": [
+        {
+          "path": "index.js",
+          "sha": "9dbc36c0c3c7d4baa7e9d7b4e833b3ee553ed7a9",
+          "lines": [
+            52,
+            59
+          ],
+          "finding": "supportQuotedField option explicitly documents delimiters/newlines, default false."
+        },
+        {
+          "path": "src/csvToJson.js",
+          "sha": "2b77508f9a043d4d38de15a60882be30a1b6cac7",
+          "lines": [
+            167,
+            219
+          ],
+          "finding": "parseRecords toggles quote state and handles line endings only outside quotes, validates mismatched quote; separate field parse conditional at 280."
+        }
+      ],
+      "outcome": "SOURCE_DECLARATION_VERIFIED",
+      "limitations": "Conditional quoted field configuration and JSON-object output; no full conformance, runtime or streaming test."
+    },
+    {
+      "repo": "donatj/CsvToMarkdownTable",
+      "commit": "dfa6eed1325061c69ab64c46bab53a14d98174e1",
+      "task": "D03",
+      "manifest": "bfe6221be0673099d2a73df5e6a9b2f832ccdfc1",
+      "readme": "fb43720cf2e8e31f0448bef7939c6ca0a4c42cdf",
+      "source": [
+        {
+          "path": "lib/CsvToMarkdown.mjs",
+          "sha": "d60827009dead6f63881e05a2931b4f4e793e8ab",
+          "lines": [
+            1,
+            36
+          ],
+          "finding": "Imports csv-walker parser, transforms parsed values into Markdown table. Export at 98 is csvToMarkdown, not generic parsing interface."
+        }
+      ],
+      "outcome": "COUNTEREVIDENCE",
+      "limitations": "Useful conversion library, but not the requested reusable general parsing interface; lexical match is false positive for this task. Dependency not reviewed."
+    },
+    {
+      "repo": "adaltas/node-csv",
+      "commit": "594c6469c4a7376c1048d13c47859c2f91674206",
+      "task": "D03",
+      "manifest": "7232e89f1e24e9fa436369c953b4f951b91d5a1a",
+      "readme": "180e320dfc7c07ad4dcfd04fac133409d0356787",
+      "anchors": "5/5",
+      "source": [
+        {
+          "path": "packages/csv-parse/lib/index.js",
+          "sha": "4aefe2a2602d22f6a696ddb5880536a72053f1a1",
+          "lines": [
+            79,
+            144
+          ],
+          "finding": "Exported parse and Parser, callback/stream interface."
+        },
+        {
+          "path": "packages/csv-parse/lib/api/index.js",
+          "sha": "8f69bf98d32a0c32e2a01083c038d74064e87ada",
+          "lines": [
+            188,
+            370
+          ],
+          "finding": "Quote/escape state; record delimiter processing only outside quoting."
+        }
+      ],
+      "outcome": "SOURCE_DECLARATION_VERIFIED",
+      "limitations": "Exact declared packages/csv-parse path proven, no actual package runtime or complete RFC4180 claim."
+    },
+    {
+      "repo": "commonmark/commonmark.js",
+      "commit": "cb2c2303d3550ec6ef28ceb2841f148e8761eebf",
+      "task": "N02",
+      "manifest": "20f6c93a3bd7c86d6e1ebe371252b9204da7d2b6",
+      "readme": "c956d40ea326e11f47c10f1c249a39363f166401",
+      "anchors": "6/6",
+      "source": [
+        {
+          "path": "lib/index.js",
+          "sha": "355715b2e999659ef48cd8b96adf0264197ef698",
+          "lines": [
+            13,
+            17
+          ],
+          "finding": "Parser exported from blocks.js; README 77-100 documents AST and parser usage."
+        }
+      ],
+      "outcome": "SOURCE_DECLARATION_VERIFIED",
+      "limitations": "README and manifest support exact API. Source comment BSD3 vs package BSD-2-Clause is a license-evidence discrepancy; compatibility remains UNKNOWN pending actual LICENSE review. No CommonMark conformance execution."
+    },
+    {
+      "repo": "stoplightio/yaml-ast-parser",
+      "commit": "09bc40b16e128657b379ba73af4a840ecbe6942a",
+      "task": "N03",
+      "manifest": "01d2d80ea28fe35873678833106b0d99b9a25ae4",
+      "readme": "3decaeb29c44223c55be1ac01cf11ff63d78d104",
+      "source": [
+        {
+          "path": "src/index.ts",
+          "sha": "88f550d39df350fedb37d9a6ae8994711cd897ee",
+          "lines": [
+            6,
+            7
+          ],
+          "finding": "Exports load, loadAll, safeLoad, safeLoadAll and options."
+        },
+        {
+          "path": "src/loader.ts",
+          "sha": "036ef7398ba0b6868fac4a0772eb27c2002a5dc0",
+          "lines": [
+            176,
+            183
+          ],
+          "finding": "Schema selected from options, defaults full; lines 293-304 version check says 1.2 required; lines 1830 and 1850-1861 load/safeLoad/options."
+        }
+      ],
+      "outcome": "SOURCE_DECLARATION_VERIFIED",
+      "limitations": "AST parser, version and schema support at source only; default full schema, no claim safe parsing untrusted input or full YAML conformance."
+    }
+  ],
+  "paired": [
+    {
+      "id": "D01",
+      "incumbent": "SOURCE_DECLARATION_VERIFIED",
+      "challenger": "SOURCE_DECLARATION_VERIFIED",
+      "costs": [
+        22,
+        24
+      ],
+      "observation": "Shorthand recovery adds upstream candidate but baseline already has adequate fork; no task-level outcome win."
+    },
+    {
+      "id": "D03",
+      "incumbent": "SOURCE_DECLARATION_VERIFIED",
+      "challenger": "SOURCE_DECLARATION_VERIFIED",
+      "costs": [
+        24,
+        30
+      ],
+      "observation": "Explicit monorepo locator recovered real parser, both have conditional CSV-to-JSON parser; converter is counterevidence in both. No task-level outcome win."
+    },
+    {
+      "id": "N01",
+      "incumbent": "UNKNOWN_CENSORED",
+      "challenger": "UNKNOWN_CENSORED",
+      "costs": [
+        8,
+        6
+      ],
+      "observation": "HTTP403 during candidate retrieval; invalid pair, no inferred cost win."
+    },
+    {
+      "id": "N02",
+      "incumbent": "NO_VERIFIED_CANDIDATE",
+      "challenger": "SOURCE_DECLARATION_VERIFIED",
+      "costs": [
+        16,
+        12
+      ],
+      "observation": "Actual commonmark shorthand recovered, one scope-level source outcome improvement. No runtime/quality promotion."
+    },
+    {
+      "id": "N03",
+      "incumbent": "SOURCE_DECLARATION_VERIFIED_CENSORED",
+      "challenger": "SOURCE_DECLARATION_VERIFIED_CENSORED",
+      "costs": [
+        10,
+        10
+      ],
+      "observation": "Both npm candidates source-verified; GitHub 403 for both; full two-channel pair incomplete, no calibrated credit."
+    }
+  ],
+  "counts": {
+    "unique_candidates": 7,
+    "source_declarations_verified": 6,
+    "semantic_counterevidence": 1,
+    "file_attempts": 28,
+    "cap": 28,
+    "tree_attempts": 0,
+    "manifest_readme_blob_ids": "14/14 match including two cached F2 files; independent connector-returned SHA compared to native exact-byte digest",
+    "new_mechanically_recomputed_anchor_matches": "16/16 across ajv, csv-parse and commonmark",
+    "cached_mechanical_anchor_matches": "5/5 Redocly from F2",
+    "other_candidates": "source semantic excerpts/paths independently inspected; not all original lexical anchors mechanically rechecked",
+    "local_formatting_errors": 2,
+    "explanation": "Two manifest reads succeeded but output formatter had a JS call typo; repeated those reads within frozen cap. Both actual attempts counted."
+  },
+  "decision": "RETAIN_CHAMPION_NO_GENERAL_PROMOTION",
+  "inflection": {
+    "verified": "Documented owner/repo correction recurs on ajv and new commonmark; explicit nested directory correction recurs on csv-parse; original provenance gates retained.",
+    "counterevidence": "Lexical match accepted converter in both versions; source-only lookup cannot establish actual capability. Two tasks censored by 403. Challenger total cost +2. No complete independent strict win fraction can be assigned; even one apparent source improvement is far below 70%.",
+    "stop": "End this source-only diagnostic family; do not continue tuning these known cases. Candidate remains development, not active."
+  },
+  "axes": {
+    "M0": "F1 63 native inherited checks passed",
+    "M1": "actual two-provider acquisition and trace advanced; independent contextual outcome credit/allocation still unverified",
+    "M2": "scoped source declarations and F1 behavioral evidence; complete task-specific substantive evidence not verified",
+    "M3": "invalid pairs and no complete behavioral acceptance; partial",
+    "M4": "actual correction and limited recurrence, no full winner/default internalization; partial",
+    "M5": "NOT_GIVEN"
+  },
+  "next": "A complete-version experiment must combine open discovery, source evidence, independently evaluated actual task behavior where capability is claimed, evidence-aware abstention, fair strong baseline and contextual credit. Freeze genuinely new task references and evaluation before acquisition; preserve failures and run permission. Stop if no independent semantic/behavior acceptance without executing unauthorized third-party code; use native installed runtime / external observed evidence when appropriate. No more lexical/source-only proxy promotion."
+}
