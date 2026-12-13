@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R31-U0 QUALIFIED_NARROW_WORKFLOW_SMOKE; STOP_U0
+[Live results](experiments/r31-unified-workflow/live-results.json) · [S1](experiments/r31-unified-workflow/live-slot-s1.json) · [S2](experiments/r31-unified-workflow/live-slot-s2.json) · [runner](experiments/r31-unified-workflow/run.cjs) · [controls](experiments/r31-unified-workflow/controls.json). {"sampling_calls":2,"workflow_calls":8,"slots":2,"executed":2,"bound":1}. S1 EXECUTED COMPLETE_NARROW_DOSSIER; S2 EXECUTED MULTIPLE_CLOSE_EVENTS_UNRESOLVED. Narrow end-to-end source workflow smoke qualified; retain as experimental runnable slice, no global activation. Need independent task acceptance and fair matched complete comparator on fresh tasks. No external independent task acceptance, no full-version competition or promotion; R17 unsigned and all global axes unchanged. Native CLI replay not run.
+
 ## Current continuation — R31-U0 S1 recorded; S2 PENDING
 [First smoke slot](experiments/r31-unified-workflow/live-slot-s1.json): EXECUTED COMPLETE_NARROW_DOSSIER. Sampling call 1/2; workflow calls 6/9. No replacement or retry. Next exactly S2 encode/httpx under original contract; preserve S1, then decide U0. All global axes unchanged.
 
@@ -345,4 +348,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R31-U0 S1 recorded; S2 PENDING
 [First smoke slot](experiments/r31-unified-workflow/live-slot-s1.json): EXECUTED COMPLETE_NARROW_DOSSIER. Sampling call 1/2; workflow calls 6/9. No replacement or retry. Next exactly S2 encode/httpx under original contract; preserve S1, then decide U0. All global axes unchanged.
+
+
+## Current continuation — R31-U0 QUALIFIED_NARROW_WORKFLOW_SMOKE; STOP_U0
+[Live results](experiments/r31-unified-workflow/live-results.json) · [S1](experiments/r31-unified-workflow/live-slot-s1.json) · [S2](experiments/r31-unified-workflow/live-slot-s2.json) · [runner](experiments/r31-unified-workflow/run.cjs) · [controls](experiments/r31-unified-workflow/controls.json). {"sampling_calls":2,"workflow_calls":8,"slots":2,"executed":2,"bound":1}. S1 EXECUTED COMPLETE_NARROW_DOSSIER; S2 EXECUTED MULTIPLE_CLOSE_EVENTS_UNRESOLVED. Narrow end-to-end source workflow smoke qualified; retain as experimental runnable slice, no global activation. Need independent task acceptance and fair matched complete comparator on fresh tasks. No external independent task acceptance, no full-version competition or promotion; R17 unsigned and all global axes unchanged. Native CLI replay not run.
 

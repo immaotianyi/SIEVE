@@ -1,0 +1,150 @@
+{
+  "id": "R31-U0-LIVE-RESULT-01",
+  "status": "QUALIFIED_NARROW_WORKFLOW_SMOKE",
+  "contract_commit": "c76d429292ca307542889df8c0f1f532f96192c8",
+  "execution_commit": "98be71e77667442afd809b34dcfb5fe951280b4c",
+  "control_commit": "e7fcda7c83539b349322b6301773d9d7bd73c8f0",
+  "runner_blob": "095ab54a72313006924517600fdb094f6d1378a7",
+  "environment": "Code Mode JS isolate, live GitHub connector transport injected into exact frozen workflow functions. Native Node CLI not executed.",
+  "slot_artifacts": [
+    "live-slot-s1.json",
+    "live-slot-s2.json"
+  ],
+  "slots": [
+    {
+      "id": "S1",
+      "repo": "pallets/click",
+      "status": "EXECUTED",
+      "issue": 1394,
+      "decision": "REVIEW_SOURCE_ONLY",
+      "reason": "COMPLETE_NARROW_DOSSIER",
+      "calls": 6,
+      "claims": {
+        "issue_identity": {
+          "status": "VERIFIED",
+          "evidence": {
+            "url": "https://github.com/pallets/click/issues/1394",
+            "number": 1394,
+            "closed_at": "2024-11-03T19:56:43Z"
+          }
+        },
+        "documented_closure_relationship": {
+          "status": "VERIFIED",
+          "evidence": {
+            "route": "search_explicit_keyword",
+            "pr": 1489,
+            "explicit_closer": false,
+            "closed_commit_matches_merge": false,
+            "closing_keyword": true,
+            "merge_close_delta_seconds": 1,
+            "qualification": "Documented relationship/corroboration, not runtime causal proof"
+          }
+        },
+        "merged_change": {
+          "status": "VERIFIED",
+          "evidence": {
+            "url": "https://github.com/pallets/click/pull/1489",
+            "commit": "d8763b93021c416549b5f8b4b5497234619410db",
+            "merged_at": "2024-11-03T19:56:42Z"
+          }
+        },
+        "pinned_changed_file": {
+          "status": "VERIFIED",
+          "evidence": {
+            "url": "https://github.com/pallets/click/blob/d8763b93021c416549b5f8b4b5497234619410db/CHANGES.rst",
+            "commit": "d8763b93021c416549b5f8b4b5497234619410db",
+            "path": "CHANGES.rst",
+            "blob": "540bbe2de98bce9c25488cee5226428aeea700cf",
+            "size": 50406,
+            "limitation": "One changed file, not proof that this file fixes the issue"
+          }
+        },
+        "capability": {
+          "status": "UNKNOWN",
+          "reason": "NOT_ESTABLISHED"
+        },
+        "licence": {
+          "status": "UNKNOWN",
+          "reason": "NOT_ESTABLISHED"
+        },
+        "security": {
+          "status": "UNKNOWN",
+          "reason": "NOT_ESTABLISHED"
+        },
+        "integration": {
+          "status": "UNKNOWN",
+          "reason": "NOT_ESTABLISHED"
+        }
+      }
+    },
+    {
+      "id": "S2",
+      "repo": "encode/httpx",
+      "status": "EXECUTED",
+      "issue": 1171,
+      "decision": "HOLD_UNKNOWN",
+      "reason": "MULTIPLE_CLOSE_EVENTS_UNRESOLVED",
+      "calls": 2,
+      "claims": {
+        "issue_identity": {
+          "status": "VERIFIED",
+          "evidence": {
+            "url": "https://github.com/encode/httpx/issues/1171",
+            "number": 1171,
+            "closed_at": "2024-02-12T11:20:32Z"
+          }
+        },
+        "documented_closure_relationship": {
+          "status": "UNKNOWN",
+          "reason": "NOT_ESTABLISHED"
+        },
+        "merged_change": {
+          "status": "UNKNOWN",
+          "reason": "NOT_ESTABLISHED"
+        },
+        "pinned_changed_file": {
+          "status": "UNKNOWN",
+          "reason": "NOT_ESTABLISHED"
+        },
+        "capability": {
+          "status": "UNKNOWN",
+          "reason": "NOT_ESTABLISHED"
+        },
+        "licence": {
+          "status": "UNKNOWN",
+          "reason": "NOT_ESTABLISHED"
+        },
+        "security": {
+          "status": "UNKNOWN",
+          "reason": "NOT_ESTABLISHED"
+        },
+        "integration": {
+          "status": "UNKNOWN",
+          "reason": "NOT_ESTABLISHED"
+        }
+      }
+    }
+  ],
+  "counts": {
+    "sampling_calls": 2,
+    "workflow_calls": 8,
+    "slots": 2,
+    "executed": 2,
+    "bound": 1
+  },
+  "decision": "Narrow end-to-end source workflow smoke qualified; retain as experimental runnable slice, no global activation. Need independent task acceptance and fair matched complete comparator on fresh tasks.",
+  "global": {
+    "champion": "DESF 0.3.1-preprod",
+    "M1": "PARTIAL",
+    "M2": "PARTIAL",
+    "M3": "PARTIAL",
+    "M4": "PARTIAL",
+    "M5": "NOT_GIVEN",
+    "absolute": "NOT_DEMONSTRATED"
+  },
+  "limitations": [
+    "Historical convenience smoke selected using one provider; not independently judged or prospective general task acceptance.",
+    "Only documented closure/change provenance, not runtime correctness. No upstream execution, no channel credit competition, no inherited M0 fresh replay.",
+    "Logical connector calls, not HTTP/token/dollar costs. Native Node CLI not run."
+  ]
+}
