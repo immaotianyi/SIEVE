@@ -1,0 +1,184 @@
+{
+  "id": "R34-OBJECTIVE-EVALUATOR-PREFLIGHT",
+  "contract_commit": "2bd318ae3f32e75fc991bddebf7311e34b28d2c2",
+  "goal": "GOAL-M1-M4-001",
+  "status": "DETERMINISTIC_SCORE_PATH_STATICALLY_IDENTIFIED_NOT_QUALIFIED_FOR_ACCEPTANCE",
+  "archival_note": "Recovered 2026-12-13 from the previous execution's actual three fetch_file results and unconfirmed archival payload. The earlier main update was not confirmed. Current recovery does not re-fetch the upstream sources, run a scorer, resample tasks, or revise previous experimental results. This is a recovered observation record, not a fresh run.",
+  "source_repo": "UKGovernmentBEIS/inspect_evals",
+  "source_commit": "463b5bd38e1b2c537a9ba771770912e248cc5882",
+  "sources": [
+    {
+      "path": "src/inspect_evals/assistant_bench/scoring.py",
+      "blob": "9a8902c324e28e771b95f373c6ac1c5724ebbbce",
+      "status": "CONNECTOR_REPORTED_BLOB_MATCH",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_evals/blob/463b5bd38e1b2c537a9ba771770912e248cc5882/src/inspect_evals/assistant_bench/scoring.py"
+    },
+    {
+      "path": "src/inspect_evals/assistant_bench/dataset.py",
+      "blob": "506386ad4bad22dbfda9072b9af60affc1c48192",
+      "status": "CONNECTOR_REPORTED_BLOB_MATCH",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_evals/blob/463b5bd38e1b2c537a9ba771770912e248cc5882/src/inspect_evals/assistant_bench/dataset.py"
+    },
+    {
+      "path": "src/inspect_evals/assistant_bench/assistant_bench.py",
+      "blob": "7e29391352648c11fad9edbf0565effe152458ae",
+      "status": "CONNECTOR_REPORTED_BLOB_MATCH",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_evals/blob/463b5bd38e1b2c537a9ba771770912e248cc5882/src/inspect_evals/assistant_bench/assistant_bench.py"
+    }
+  ],
+  "source_binding": "Three fixed connector-reported blob IDs match frozen directory inventory; full text read at exact ref in previous execution. Independent byte rehash NOT_PERFORMED.",
+  "actual_cost": {
+    "pinned_file_reads": 3,
+    "pinned_file_read_cap": 3,
+    "matched_blobs": 3,
+    "dataset_row_reads": 0,
+    "live_model_calls": 0,
+    "third_party_execution": 0,
+    "purchases": 0,
+    "retries": 0,
+    "discovery_logical_calls": {
+      "web_search_queries": 2,
+      "web_open": 1,
+      "web_click": 1,
+      "github_commit": 1,
+      "github_directory": 1
+    },
+    "token_cost": "UNKNOWN",
+    "dollar_cost": "UNKNOWN",
+    "latency": "NOT_MEASURED",
+    "recovery_new_upstream_reads": 0,
+    "recovery_new_model_calls": 0,
+    "recovery_repository_operations": "Separate archival operations, not experiment acquisition cost."
+  },
+  "findings": [
+    {
+      "id": "O1",
+      "type": "NEW_FEASIBILITY_EVIDENCE",
+      "observation": "Visible scorer closure extracts completion answer, calls score_answer against one target, emits score and is_answered. No live model call in displayed scoring path; string F1 delegated to an unread inspect_ai helper. Independently authored deterministic metric candidate, not an installed or executed independent evaluator.",
+      "evidence": [
+        {
+          "url": "https://github.com/UKGovernmentBEIS/inspect_evals/blob/463b5bd38e1b2c537a9ba771770912e248cc5882/src/inspect_evals/assistant_bench/scoring.py",
+          "symbols": [
+            "score_answer",
+            "assistant_bench_scorer",
+            "score"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "O2",
+      "type": "STATIC_COUNTEREXAMPLE",
+      "observation": "extract_number removes comma and space and takes the first numeric substring. parse_and_classify falls back to it for arbitrary text. Invented control strings 'ISO 123' and 'RFC 123' both classify as 123.0 and would receive 1.0 via numeric equality. Currency/unit meaning may also be lost. This is a static deduction, not a benchmark row, executed result, or upstream defect claim outside strict SIEVE applicability.",
+      "evidence": [
+        {
+          "url": "https://github.com/UKGovernmentBEIS/inspect_evals/blob/463b5bd38e1b2c537a9ba771770912e248cc5882/src/inspect_evals/assistant_bench/scoring.py",
+          "symbols": [
+            "extract_number",
+            "parse_and_classify",
+            "calculate_number_score",
+            "score_answer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "O3",
+      "type": "PARTIAL_CREDIT_NOT_STRICT_ACCEPTANCE",
+      "observation": "Numeric approximation and token overlap are rewarded; missing dictionary keys get zero for that key, averaged over all keys. Static examples, not executed: {a:1} vs {a:1,b:2} yields 0.5; 100 vs 110 yields 1-log10(1.1), about 0.959. High score cannot imply every required claim is correct. Any future strict typed gate must be prospectively specified and reported separately from published metrics.",
+      "evidence": [
+        {
+          "url": "https://github.com/UKGovernmentBEIS/inspect_evals/blob/463b5bd38e1b2c537a9ba771770912e248cc5882/src/inspect_evals/assistant_bench/scoring.py",
+          "symbols": [
+            "calculate_number_score",
+            "calculate_json_score",
+            "score_answer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "O4",
+      "type": "DENOMINATOR_AND_BUDGET",
+      "observation": "Explicit token/search limit error gives score zero and unanswered. Accuracy aggregation uses on_missing='skip'; missing scores can be omitted. SIEVE must keep every prespecified pair, distinguishing failed work and invalid/missing evidence. Task default token limit is 500000, search cap delegated to unread solver; total provider token and dollar cost not established.",
+      "evidence": [
+        {
+          "url": "https://github.com/UKGovernmentBEIS/inspect_evals/blob/463b5bd38e1b2c537a9ba771770912e248cc5882/src/inspect_evals/assistant_bench/scoring.py",
+          "symbols": [
+            "assistant_bench_accuracy",
+            "answer_rate",
+            "does_state_show_error",
+            "score"
+          ]
+        },
+        {
+          "url": "https://github.com/UKGovernmentBEIS/inspect_evals/blob/463b5bd38e1b2c537a9ba771770912e248cc5882/src/inspect_evals/assistant_bench/assistant_bench.py",
+          "symbols": [
+            "DEFAULT_TOKEN_LIMIT",
+            "assistant_bench_web_search_zero_shot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "O5",
+      "type": "PINNED_REFERENCE_CANDIDATE_NOT_FRESH_HOLDOUT",
+      "observation": "Loader pins AssistantBench/AssistantBench revision 482cbbc0400f6d048438c4021727f21a10cbff49, validation task as input, answer as target, explanation and difficulty as metadata; shuffle defaults true and seed None. Public validation labels are not a fresh sealed test, and explanation can leak answers if forwarded. Access, license, task labels, isolation, source snapshot/time applicability not verified; zero dataset rows fetched.",
+      "evidence": [
+        {
+          "url": "https://github.com/UKGovernmentBEIS/inspect_evals/blob/463b5bd38e1b2c537a9ba771770912e248cc5882/src/inspect_evals/assistant_bench/dataset.py",
+          "symbols": [
+            "ASSISTANT_BENCH_DATASET_REVISION",
+            "record_to_sample_with_shot_prompts",
+            "assistant_bench_dataset"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "O6",
+      "type": "PROVENANCE_AND_EXECUTION_GAP",
+      "observation": "Visible answer-target scorer does not independently validate source claims, bytes, timestamps, applicability, counterevidence, or authorized behavior. Browser config combines web search and sandboxed Playwright; this is not actual separate live retrieval or a common SIEVE executable. Prior R34 F0 recorded Docker absent; not re-probed here.",
+      "evidence": [
+        {
+          "url": "https://github.com/UKGovernmentBEIS/inspect_evals/blob/463b5bd38e1b2c537a9ba771770912e248cc5882/src/inspect_evals/assistant_bench/scoring.py",
+          "symbols": [
+            "assistant_bench_scorer"
+          ]
+        },
+        {
+          "url": "https://github.com/UKGovernmentBEIS/inspect_evals/blob/463b5bd38e1b2c537a9ba771770912e248cc5882/src/inspect_evals/assistant_bench/assistant_bench.py",
+          "symbols": [
+            "assistant_bench_web_browser"
+          ]
+        }
+      ]
+    }
+  ],
+  "inflection": {
+    "expectation": "An independently authored deterministic outcome metric might remove live semantic judge dependency for closed-form tasks.",
+    "observation": "Model-free visible score path identified; lossy parsing, partial credit, missing aggregation, validation label leakage risk and absent source checks prevent direct strict acceptance.",
+    "cause_hypotheses": [
+      "Published benchmark score measures graded answer agreement rather than strict evidence acceptance.",
+      "A fixed dataset revision does not pin mutable underlying web sources or prove current applicability.",
+      "Independent acceptance, common executable complete workflow, two observable independent acquisition channels, and matched total budgets remain separate prerequisites."
+    ],
+    "alternatives": [
+      "Keep published score as secondary metric only if independently qualified; freeze strict typed acceptance and evidence validation before tasks.",
+      "Obtain authorized independent review for open-ended semantic claims; do not conflate closed-form answers with general scope.",
+      "Stop dataset sampling and opaque model/judge calls until feasible acceptance and matched costs exist."
+    ],
+    "decision": "RETAIN_CHAMPION; CLOSE_THIS_PREFLIGHT. No adoption unchanged, task execution, semantic judgement, pair competition or M-axis advance. Reopen only upon material new dependency evidence; do not rename or repeat the family."
+  },
+  "global": {
+    "champion": "DESF 0.3.1-preprod",
+    "M0": "VERIFIED_HISTORICAL_NATIVE_NOT_RERUN",
+    "M1": "PARTIAL",
+    "M2": "PARTIAL",
+    "M3": "PARTIAL_BLOCKED",
+    "M4": "PARTIAL",
+    "M5": "NOT_GIVEN",
+    "absolute": "NOT_DEMONSTRATED",
+    "scope_amendment": "DRAFT_AWAITING_COUNTERSIGN"
+  }
+}

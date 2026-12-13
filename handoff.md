@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## R34 objective-evaluator preflight CLOSED — archived prior actual review
+[Recovered results and Inflection](experiments/r34-independent-acceptance-preflight/objective-evaluator-results.json): 3/3 fixed upstream source reads from previous execution, three connector-reported blob identities match frozen inventory. Independent rehash NOT_PERFORMED. Visible deterministic score path identified, but lossy numeric extraction, partial credit, missing-score aggregation and no primary-source verification do not qualify strict acceptance. Public validation explanations must be isolated, and mutable source applicability is UNKNOWN. No new upstream read, task row, model call, third-party execution, competition, promotion or default activation. Archive recovery only; R34 closed, no repeat without materially new evidence of independently checkable acceptance and two separately executable, observable bounded retrieval channels with matched total budgets. Champion and all axes unchanged; R17 unsigned/M5 NOT_GIVEN.
+
 ## R34 objective-evaluator preflight frozen, NOT RUN
 [Contract](experiments/r34-independent-acceptance-preflight/objective-evaluator-contract.json): prospectively audit three exact pinned external Inspect Evals AssistantBench files for a deterministic outcome acceptance route. No new task sampling, no third-party execution or semantic judge, no promotion. Prior R34 F0 remains blocked; all global axes and Champion unchanged. Next read exactly three frozen blobs and record actual findings.
 
