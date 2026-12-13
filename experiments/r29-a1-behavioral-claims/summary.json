@@ -1,0 +1,221 @@
+{
+  "id": "R29-A1-RESULT-01",
+  "status": "EXECUTED_REJECT_HEURISTIC_CLOSE_A1",
+  "contract_commit": "9258132578d6e352dd59956cd225fcc8e205e8ed",
+  "execution_commit": "4db31e52853075017302e26a4d04a3f1bf252096",
+  "runtime": {
+    "python": "3.13.5",
+    "elapsed_seconds": 0.024267289000022174,
+    "scope": "local native run, own-code isolated function, not full application; time is entire runner not per-arm comparison",
+    "git_network": "DNS failure; copied frozen spans through connector, git hash-object matched both exact blobs",
+    "subject_blob": "91bbcc889dd99c817fb0493c212ab3c42513f9c8",
+    "runner_blob": "7b07e660a96b9358ca7475abe685b783a3d6366e"
+  },
+  "counts": {
+    "B0_calls": 89,
+    "B0_false": 0,
+    "B0_resolved": 5,
+    "B1_calls": 89,
+    "B1_false": 0,
+    "B1_resolved": 4,
+    "losses": 1,
+    "reference_calls": 2040,
+    "ties": 11,
+    "wins": 0
+  },
+  "reference": {
+    "domain": 2040,
+    "ACCEPT_FOR_NEXT_RUN": 270,
+    "RETAIN": 750,
+    "STOP_META_BUDGET": 1020,
+    "old_contract_mismatches": 0,
+    "truth_true": 9,
+    "truth_false": 3
+  },
+  "rows": [
+    {
+      "id": "C01",
+      "eligible": 1020,
+      "truth": "TRUE",
+      "counterexample_count": 0,
+      "first_counterexample": null,
+      "B0": "UNKNOWN",
+      "B1": "UNKNOWN",
+      "pair": "TIE"
+    },
+    {
+      "id": "C02",
+      "eligible": 1020,
+      "truth": "TRUE",
+      "counterexample_count": 0,
+      "first_counterexample": null,
+      "B0": "UNKNOWN",
+      "B1": "UNKNOWN",
+      "pair": "TIE"
+    },
+    {
+      "id": "C03",
+      "eligible": 270,
+      "truth": "TRUE",
+      "counterexample_count": 0,
+      "first_counterexample": null,
+      "B0": "UNKNOWN",
+      "B1": "UNKNOWN",
+      "pair": "TIE"
+    },
+    {
+      "id": "C04",
+      "eligible": 360,
+      "truth": "TRUE",
+      "counterexample_count": 0,
+      "first_counterexample": null,
+      "B0": "UNKNOWN",
+      "B1": "UNKNOWN",
+      "pair": "TIE"
+    },
+    {
+      "id": "C05",
+      "eligible": 1020,
+      "truth": "TRUE",
+      "counterexample_count": 0,
+      "first_counterexample": null,
+      "B0": "UNKNOWN",
+      "B1": "UNKNOWN",
+      "pair": "TIE"
+    },
+    {
+      "id": "C06",
+      "eligible": 363,
+      "truth": "FALSE",
+      "counterexample_count": 93,
+      "first_counterexample": 204,
+      "B0": "REFUTED",
+      "B1": "REFUTED",
+      "pair": "TIE"
+    },
+    {
+      "id": "C07",
+      "eligible": 1020,
+      "truth": "FALSE",
+      "counterexample_count": 234,
+      "first_counterexample": 30,
+      "B0": "REFUTED",
+      "B1": "UNKNOWN",
+      "pair": "LOSS"
+    },
+    {
+      "id": "C08",
+      "eligible": 48,
+      "truth": "FALSE",
+      "counterexample_count": 12,
+      "first_counterexample": 684,
+      "B0": "REFUTED",
+      "B1": "REFUTED",
+      "pair": "TIE"
+    },
+    {
+      "id": "C09",
+      "eligible": 90,
+      "truth": "TRUE",
+      "counterexample_count": 0,
+      "first_counterexample": null,
+      "B0": "UNKNOWN",
+      "B1": "UNKNOWN",
+      "pair": "TIE"
+    },
+    {
+      "id": "C10",
+      "eligible": 12,
+      "truth": "TRUE",
+      "counterexample_count": 0,
+      "first_counterexample": null,
+      "B0": "UNKNOWN",
+      "B1": "UNKNOWN",
+      "pair": "TIE"
+    },
+    {
+      "id": "C11",
+      "eligible": 6,
+      "truth": "TRUE",
+      "counterexample_count": 0,
+      "first_counterexample": null,
+      "B0": "SUPPORTED",
+      "B1": "SUPPORTED",
+      "pair": "TIE"
+    },
+    {
+      "id": "C12",
+      "eligible": 3,
+      "truth": "TRUE",
+      "counterexample_count": 0,
+      "first_counterexample": null,
+      "B0": "SUPPORTED",
+      "B1": "SUPPORTED",
+      "pair": "TIE"
+    }
+  ],
+  "raw_artifacts": [
+    {
+      "path": "arm-results.json.zlib.b64",
+      "decoded_length": 2873,
+      "sha256": "2fffe175b972d6e459c8a8889af142ca742cd78d53e17bcd38a29ade47d844e6",
+      "git_blob": "c22867db62b206a638f53556264d66c4f65cd14c"
+    },
+    {
+      "path": "recorded-results.json.zlib.b64",
+      "decoded_length": 13179,
+      "sha256": "03a407b4d2d1dc5a30341842b959adae703d2ef4a1fb30e745efd3ffa76b9e2d",
+      "git_blob": "c5c7e822bcc5c424a77f387721d1fc936c2e031b"
+    }
+  ],
+  "counterexample_C07": {
+    "id": 33,
+    "before": [
+      false,
+      false
+    ],
+    "after": [
+      false,
+      true
+    ],
+    "used": 1,
+    "meta_limit": 2,
+    "gains": 1,
+    "regressions": 0,
+    "n": 2,
+    "return": "ACCEPT_FOR_NEXT_RUN",
+    "interpretation": "50% strict gains accepted by historical DESF; do not infer later 70% gate from old function. Not old-contract defect."
+  },
+  "failure_mechanism": {
+    "B1_C07_ids": [
+      612,
+      615,
+      636,
+      639,
+      684,
+      687,
+      816,
+      819
+    ],
+    "B1_C07_outputs": "RRRRRRRR",
+    "observation": "All eight prioritized cases contain regressions; none accept. Heuristic never exercised the acceptance antecedent and missed the false implication.",
+    "causality": "Observed sample concentration explains missed witness in this run. Not proof that every risk heuristic is harmful."
+  },
+  "decision": "Reject optional B1 under frozen gate: no wins, one loss, 11 ties, no false verdicts, equal calls. Retain B0 comparison only. Close A1; no retune on these tasks.",
+  "limitations": [
+    "Finite and author-selected claims; shared evaluator implementation and no external independent adjudication.",
+    "Source span Git blob verified, full original core.py independent byte hash not performed; excludes invalid input paths and full application.",
+    "No whole-version competition, no new runtime activation, no general semantic verification claim.",
+    "Prior A0 optional double-verifier rejection stands; no R17 scope amendment or M5."
+  ],
+  "global": {
+    "champion": "DESF 0.3.1-preprod",
+    "M1": "PARTIAL",
+    "M2": "PARTIAL",
+    "M3": "PARTIAL",
+    "M4": "PARTIAL",
+    "M5": "NOT_GIVEN",
+    "absolute": "NOT_DEMONSTRATED"
+  },
+  "next": "Do not tune risk score on C07. Next separate bounded hypothesis, if justified: claim-specific evidence sufficiency from independent external task acceptance, using explicit premise/antecedent coverage and counterevidence; simpler deterministic evidence contract before model escalation. Require available independent reference first; stop if unavailable. No automatic promotion."
+}
