@@ -1,0 +1,124 @@
+{
+  "id": "R34-F0-INDEPENDENT-ACCEPTANCE-PREFLIGHT",
+  "status": "BLOCKED_OFFICIAL_JUDGE_EXECUTION_AND_ACCEPTANCE_NOT_QUALIFIED",
+  "based_on": "cd7aec39d495fd511c0819d16305674f93392deb",
+  "goal": "GOAL-M1-M4-001",
+  "method": "Read-only static inspection of pinned upstream evaluation source and local runtime availability probe. Source files were not executed; provider blob IDs from connector recorded, independent byte rehash not performed in this review. No scoring API request, credential inspection, installation, payment, or third-party execution. Findings below are code-level implications, not observations of an actual score or security incident.",
+  "sources": [
+    {
+      "path": "scorer.py",
+      "blob": "d73fb59cd2e79b1bdc5fe2fa74afa4d2dc0d29d6",
+      "lines": 329
+    },
+    {
+      "path": "evaluator.py",
+      "blob": "06c7b9af7d6619346172e735ec0fab5129003602",
+      "lines": 700
+    },
+    {
+      "path": "prompt_templates_en.py",
+      "blob": "fab1b00eec59c9556ba8de615af26e72a329d7f6",
+      "lines": 73
+    },
+    {
+      "path": "agent_configs/model_client.py",
+      "blob": "3fdeb7126f2c8ffebe9bbf62d59e13a8f116cd83",
+      "lines": 249
+    },
+    {
+      "path": "requirements.txt",
+      "blob": "53ce980196014f9d567ecc9c7ebab320f8d6779b"
+    }
+  ],
+  "source_repo": "Tencent-Hunyuan/RepoProbe",
+  "source_commit": "5ac4212c5e26f9d0104d16f379cff727d9c35a1e",
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "ACCEPTANCE_LIMITATION",
+      "observation": "The official scorer calls a model endpoint and constructs a prompt with candidate answer, reference answer, rubric and repository directory structure. The displayed prompt construction does not provide exact source bytes or validate claimed line ranges. It is a rubric model evaluation, not by itself a primary-source verification.",
+      "evidence": [
+        "https://github.com/Tencent-Hunyuan/RepoProbe/blob/5ac4212c5e26f9d0104d16f379cff727d9c35a1e/scorer.py#L164-L178",
+        "https://github.com/Tencent-Hunyuan/RepoProbe/blob/5ac4212c5e26f9d0104d16f379cff727d9c35a1e/scorer.py#L205-L216",
+        "https://github.com/Tencent-Hunyuan/RepoProbe/blob/5ac4212c5e26f9d0104d16f379cff727d9c35a1e/prompt_templates_en.py#L57-L72"
+      ],
+      "required_for_SIEVE": "Retain independent task rubric and model review as possible semantic evidence, separately verify exact source claims and appropriate executed behavior; do not infer correctness solely from score."
+    },
+    {
+      "id": "F2",
+      "severity": "RESULT_SCHEMA_LIMITATION",
+      "observation": "_parse_single_score returns success=True for any parsed dictionary whose conversions do not raise. Missing fields use numeric/string defaults; no explicit complete-field, integer, finite-range or sum consistency checks are present. For example, {} can produce success=True with score=0 and max_score=10; this is a direct code deduction, not an executed upstream test.",
+      "evidence": [
+        "https://github.com/Tencent-Hunyuan/RepoProbe/blob/5ac4212c5e26f9d0104d16f379cff727d9c35a1e/scorer.py#L180-L203",
+        "https://github.com/Tencent-Hunyuan/RepoProbe/blob/5ac4212c5e26f9d0104d16f379cff727d9c35a1e/prompt_templates_en.py#L29-L52"
+      ],
+      "required_for_SIEVE": "Require schema-complete, task-bound, finite, permitted-range results; malformed responses UNKNOWN, never a valid scored pair."
+    },
+    {
+      "id": "F3",
+      "severity": "DENOMINATOR_LIMITATION",
+      "observation": "_build_model_records skips missing/failed answers and empty score lists. print_summary averages over len(records), not the frozen full task denominator. Within a kept score list, averages include all ModelScore entries without filtering success in that method. This behavior cannot be copied directly into the SIEVE all-predefined-pair promotion gate.",
+      "evidence": [
+        "https://github.com/Tencent-Hunyuan/RepoProbe/blob/5ac4212c5e26f9d0104d16f379cff727d9c35a1e/evaluator.py#L546-L602",
+        "https://github.com/Tencent-Hunyuan/RepoProbe/blob/5ac4212c5e26f9d0104d16f379cff727d9c35a1e/evaluator.py#L614-L634",
+        "https://github.com/Tencent-Hunyuan/RepoProbe/blob/5ac4212c5e26f9d0104d16f379cff727d9c35a1e/scorer.py#L235-L246"
+      ],
+      "required_for_SIEVE": "Every prespecified slot recorded; missing/invalid pairs block promotion. Preserve failures and UNKNOWN, no silent deletion; evaluate strict wins / all pairs."
+    },
+    {
+      "id": "F4",
+      "severity": "CACHE_AND_INDEPENDENCE_LIMITATION",
+      "observation": "score_answer_multiple returns a nonempty cached list without a visible requested-iteration count check in that function. Scoring credentials/base URL may fall back to agent settings; repeated calls or a separately named scorer alone do not establish evaluator independence. Exact cache behavior outside the reviewed function not fully audited.",
+      "evidence": [
+        "https://github.com/Tencent-Hunyuan/RepoProbe/blob/5ac4212c5e26f9d0104d16f379cff727d9c35a1e/scorer.py#L215-L233",
+        "https://github.com/Tencent-Hunyuan/RepoProbe/blob/5ac4212c5e26f9d0104d16f379cff727d9c35a1e/scorer.py#L248-L256",
+        "https://github.com/Tencent-Hunyuan/RepoProbe/blob/5ac4212c5e26f9d0104d16f379cff727d9c35a1e/agent_configs/model_client.py#L181-L202"
+      ],
+      "required_for_SIEVE": "Bind evaluator/version/rubric/iteration/task IDs, preserve each actual response and model/endpoint provenance, demonstrate label isolation and independent review."
+    },
+    {
+      "id": "F5",
+      "severity": "CREDENTIAL_LOGGING_RISK_STATIC",
+      "observation": "The container command is built with environment values for configured passthrough entries and then printed in full before subprocess.run. If a credential-bearing variable is included, command logging may expose its value. This is a potential risk from code, not a claim that any credential was exposed.",
+      "evidence": [
+        "https://github.com/Tencent-Hunyuan/RepoProbe/blob/5ac4212c5e26f9d0104d16f379cff727d9c35a1e/evaluator.py#L38-L47",
+        "https://github.com/Tencent-Hunyuan/RepoProbe/blob/5ac4212c5e26f9d0104d16f379cff727d9c35a1e/evaluator.py#L185-L213"
+      ],
+      "required_for_SIEVE": "Do not run upstream harness with real credentials until redaction, separation, permission and sandbox checks independently reviewed. No secrets inspected or printed in this audit."
+    },
+    {
+      "id": "F6",
+      "severity": "BUDGET_LIMITATION",
+      "observation": "Model client call sets model and messages, optional tools; displayed call does not pass an explicit token limit. It supports a configurable timeout, not a proved matched total token/request/dollar cap. No live model/judge endpoint or independent evaluator session has been demonstrated here.",
+      "evidence": [
+        "https://github.com/Tencent-Hunyuan/RepoProbe/blob/5ac4212c5e26f9d0104d16f379cff727d9c35a1e/agent_configs/model_client.py#L174-L179",
+        "https://github.com/Tencent-Hunyuan/RepoProbe/blob/5ac4212c5e26f9d0104d16f379cff727d9c35a1e/agent_configs/model_client.py#L204-L234",
+        "https://github.com/Tencent-Hunyuan/RepoProbe/blob/5ac4212c5e26f9d0104d16f379cff727d9c35a1e/evaluator.py#L168-L194"
+      ],
+      "required_for_SIEVE": "Predeclare actual observable transport limits, enforce cap across failures/retries, retain usage or UNKNOWN. Do not treat same reasoning effort as proved equal total budgets."
+    }
+  ],
+  "runtime_preflight": {
+    "environment": "Current isolated task container only; not user's Mac, Codex or production environment",
+    "python": "3.13.5",
+    "docker_executable": false,
+    "node_executable": true,
+    "git_executable": true,
+    "openai_sdk_installed": true,
+    "credentials_inspected": false,
+    "network_or_upstream_code_executed": false
+  },
+  "decision": "Do not execute or adopt official RepoProbe harness unchanged; no external judge score, no claimed accepted model endpoint, no matched competition. R33-F1 remains closed. Need a new prospectively frozen complete task workflow with independent objective acceptance (prefer directly checkable artifacts/authorized tests), or explicitly authorized independent semantic evaluator with reproducible input/result and bounded transport. Do not keep sampling datasets without a feasible acceptance mechanism. This is a prerequisite assessment, not a new optional metric or new scope approval.",
+  "next_concrete": "Build/qualify the complete experimental research entrypoint with shared task/required-claim contract and two separately observable acquisition transports, choosing independently checkable acceptance before execution. Use an existing qualified deterministic or independently adjudicated reference; no new opaque model-research call until the independent judge and comparable budget preflight is passed. Preserve all old cases as regression only; never treat user desire to continue as M5 approval.",
+  "global": {
+    "champion": "DESF 0.3.1-preprod",
+    "M0": "VERIFIED_HISTORICAL_NATIVE",
+    "M1": "PARTIAL",
+    "M2": "PARTIAL",
+    "M3": "PARTIAL",
+    "M4": "PARTIAL",
+    "M5": "NOT_GIVEN",
+    "absolute": "NOT_DEMONSTRATED",
+    "scope_amendment": "DRAFT_AWAITING_COUNTERSIGN"
+  }
+}

@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R34 independent acceptance preflight BLOCKED
+[Actual source and runtime preflight](experiments/r34-independent-acceptance-preflight/preflight.json): pinned RepoProbe scorer/evaluator/prompt/client inspected. External model rubric review is not pinned-source proof; result-schema defaults, skipped failures, cache/independence, possible credential command logging and unproven total budgets require explicit SIEVE gates. Local Python/Node available, Docker absent; no credentials inspected, no upstream execution or live judge. R33-F1 CLOSED; no further same-row tuning. Next qualify a complete common task workflow with independent objective acceptance or authorized independent judge and two separately observable acquisition channels; do not repeat dataset sampling without a feasible evaluator. Global Champion and M1–M4 PARTIAL unchanged, M5 NOT_GIVEN, R17 unsigned.
+
 ## Current continuation — R33-F1 postmortem, CLOSED
 [Postmortem](experiments/r33-external-research-transport/recurrence-postmortem.json): separate pinned directory metadata diagnostic (one call), plugin.ts presence=false. No retry, no alternative file fetched and no regrading. Discovery actions are not verified reads. Four partial facts remain useful, but the three-file requirement was an acquisition-path proxy rather than an outcome criterion. Next design a truly task-required, independently evaluated end-to-end workflow contract on new tasks; budget failures must count. M1–M4 PARTIAL, Champion unchanged.
 
@@ -527,4 +530,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R33-F1 postmortem, CLOSED
 [Postmortem](experiments/r33-external-research-transport/recurrence-postmortem.json): separate pinned directory metadata diagnostic (one call), plugin.ts presence=false. No retry, no alternative file fetched and no regrading. Discovery actions are not verified reads. Four partial facts remain useful, but the three-file requirement was an acquisition-path proxy rather than an outcome criterion. Next design a truly task-required, independently evaluated end-to-end workflow contract on new tasks; budget failures must count. M1–M4 PARTIAL, Champion unchanged.
+
+
+## Current continuation — R34 independent acceptance preflight BLOCKED
+[Actual source and runtime preflight](experiments/r34-independent-acceptance-preflight/preflight.json): pinned RepoProbe scorer/evaluator/prompt/client inspected. External model rubric review is not pinned-source proof; result-schema defaults, skipped failures, cache/independence, possible credential command logging and unproven total budgets require explicit SIEVE gates. Local Python/Node available, Docker absent; no credentials inspected, no upstream execution or live judge. R33-F1 CLOSED; no further same-row tuning. Next qualify a complete common task workflow with independent objective acceptance or authorized independent judge and two separately observable acquisition channels; do not repeat dataset sampling without a feasible evaluator. Global Champion and M1–M4 PARTIAL unchanged, M5 NOT_GIVEN, R17 unsigned.
 
