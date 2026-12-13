@@ -1,0 +1,44 @@
+{
+  "id": "R31-U1-INFLECTION",
+  "status": "CLOSED_NO_PROMOTION",
+  "contract_commit": "7a5ad515addc5cf7b8276412f64be8d4bd5afe75",
+  "candidate_commit": "3ea3d812525328aa50ec5e4f246cebc8f1811c53",
+  "control_results": {
+    "U0": "14/14",
+    "U1": "28/28"
+  },
+  "native_run": {
+    "id": 49092669315,
+    "head": "3ea3d812525328aa50ec5e4f246cebc8f1811c53",
+    "status": "success"
+  },
+  "recurrence": {
+    "REG1": "Exact historical source binding retained, 6 calls",
+    "REG2": "Final lifecycle identified; no unique closing PR; HOLD_UNKNOWN, 3 calls"
+  },
+  "reference": {
+    "bound": 2,
+    "total": 6,
+    "calls": 13,
+    "cap": 21,
+    "blocked": 4,
+    "reason": "NO_UNIQUE_STANDALONE_CLOSING_LINE"
+  },
+  "paired_competition": "NOT_RUN",
+  "expectation": "Correct final lifecycle improves ability to retrieve valid closure evidence while retaining old accepted behavior.",
+  "observation": "Controls and one historical binding retained; HTTPX uncertainty more precise but unresolved. Fresh reference selection failed frozen gate before arms.",
+  "causal_hypotheses": [
+    {
+      "hypothesis": "State selection was the only blocker in HTTPX",
+      "status": "NOT_SUPPORTED_BY_RECURRENCE",
+      "evidence": "Candidate passed state validation but still could not establish unique closing PR."
+    },
+    {
+      "hypothesis": "Broad search term 'fixes' yields a sufficiently dense set of explicitly bound closure references",
+      "status": "FAILED_FOR_SIX_FROZEN_SLOTS",
+      "evidence": "Four of six PR records lacked unique standalone closing lines. Cannot infer actual issue closure absence; sampling/reference rule is limiting."
+    }
+  ],
+  "decision": "Retain U0 as the scoped experimental comparison reference, U1 as archived candidate, no promotion/default activation. Close U1. Do not retune closing heuristics on these six rows or change denominator. Return to original general research objective using externally authored real tasks with independently checkable primary artifacts, not more issue-specific proxy variants.",
+  "global": "Original GOAL-M1-M4-001, 70% strict gate, M5 NOT_GIVEN, unsigned R17 scope and global DESF Champion retained."
+}

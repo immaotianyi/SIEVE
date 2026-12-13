@@ -1,0 +1,40 @@
+{
+  "id": "R32-F0-EXTERNAL-REAL-RESEARCH-REFERENCE",
+  "status": "FROZEN_NOT_RUN",
+  "parent": "9eb81fdec4def3a2e02991201bdccd8b3b8c2154",
+  "goal": "GOAL-M1-M4-001",
+  "purpose": "Qualify a genuinely external real repository-research question/reference modality before spending on complete workflow competition. Not another issue-closure sampling retry or R17 amendment. No local proxy accepted as semantic truth.",
+  "source": "Tencent-Hunyuan/RepoProbe",
+  "source_commit": "5ac4212c5e26f9d0104d16f379cff727d9c35a1e",
+  "selection": [
+    {
+      "repo": "unclecode/crawl4ai",
+      "commit": "aa7b05072d5b6deb9d1b85f9bb8b8561b936ac5e",
+      "dataset": "dataset/crawl4ai.csv",
+      "blob": "1ed6ff7bc107ed8ac2602df13a715dd1d2037840",
+      "size": 70723
+    },
+    {
+      "repo": "sgl-project/sglang",
+      "commit": "7cf0551014953c89738504803efb0b30f491f4ed",
+      "dataset": "dataset/sglang.csv",
+      "blob": "3474d687b5abd83dba5f5c213b0d0153967bb961",
+      "size": 26598
+    },
+    {
+      "repo": "hey-api/openapi-ts",
+      "commit": "2bfc2d0790576be6b47640b88f723e9d24c46c99",
+      "dataset": "dataset/openapi-ts.csv",
+      "blob": "dd245f3c91bd8b8d570d19c9f3c85c84e0321be0",
+      "size": 57153
+    }
+  ],
+  "method": {
+    "dataset": "Read the three frozen CSV blobs once each; independently verify full UTF-8 Git object hash and byte size against tree. Parse RFC4180-style quoted fields/newlines; required header repo_name,question_id,discussion_id,taxonomy,difficulty,question,answer,checklist. Select first two data records in source order per file, exactly six slots. No replacement, no filtering based on answer or rubric. Require distinct IDs per project, nonempty question/answer/checklist, matching repo metadata and discussion identifier. Inspect checklist parse shape without republishing text. Record row/question/reference digests and counts; exclude any security-sensitive item from processing and mark unresolved. No full original question/answer text in committed artifacts.",
+    "upstream": "Fetch each exact upstream commit via GitHub metadata once (3 calls); require exact commit SHA and tree SHA. No upstream execution. Clean metadata alone not full reconstruction proof; check commit existence only. Record UNKNOWN if unavailable.",
+    "budget": "3 dataset + 3 upstream commit reads maximum, no retries, no alternate rows. Actual tool calls separate from internal GitHub bookkeeping. Public read-only.",
+    "acceptance": "All six task rows structurally valid, all three raw dataset blobs independently bound, all three upstream commit pins verified. This qualifies reference ingestion only, not semantic correctness or evaluator independence. Freeze separate selector-only task packets vs reference metadata before any actual comparison. If incomplete STOP_BLOCKED; preserve all slots.",
+    "next_gate": "Need actual complete matched executable research workflows on fresh external tasks, independently qualified item-level acceptance against pinned code, real two-channel acquisition and bounded model/tool transport. Native inherited regression preserved. If no controllable model/judge or external independent acceptance, record exact blocker; do not fabricate model sessions or widen permissions. A human-verified rubric can guide adjudication, not replace evidence of actual correctness."
+  },
+  "global": "DESF Champion retained, M1-M4 PARTIAL, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED; R17 unsigned. No default activation. User explicitly authorized ongoing bounded research until all four substantive axes VERIFIED."
+}

@@ -1,0 +1,53 @@
+{
+  "id": "R32-REFERENCE-SCREENING-01",
+  "status": "DISCOVERY_ONLY_NO_TASK_ANSWERS_READ",
+  "publisher": "Tencent-Hunyuan/RepoProbe",
+  "commit": "5ac4212c5e26f9d0104d16f379cff727d9c35a1e",
+  "tree": "92568715946a2376013287b1940311b5cf0a0616",
+  "metadata": {
+    "path": "repos_info.json",
+    "blob": "285b24286d5244af08b6005df42719d96ec6b36a",
+    "count": 50,
+    "dirty": 40,
+    "clean": 10,
+    "unknown": 0,
+    "clean_without_submodules": 9
+  },
+  "observations": [
+    "Publisher documents real GitHub Discussion question/answer pairs, LLM-generated checklists verified by human expert annotators, fixed per-repository snapshot metadata; semantic judge uses rubric, not deterministic truth.",
+    "40/50 snapshot metadata entries dirty=true; exact committed tree alone does not reconstruct dirty working tree, nature of changes UNKNOWN. Exclude dirty and submodule-dependent snapshots for a clean-source feasibility experiment, not a judgment of benchmark quality.",
+    "Data NOTICE: original benchmark contributions CC BY 4.0, original Discussion question/answer text retains authors' rights. No wholesale redistribution.",
+    "Agent integration requires separate model gateway/endpoint and matched scaffolding. Current environment has not demonstrated a controllable model endpoint or independent rubric judge. Do not claim execution or compare hidden budget."
+  ],
+  "selected_before_answers": {
+    "rationale": "Clean, no submodules, relevant general software/AI research domains across Python and TypeScript; choose from metadata only before reading question or checklist rows.",
+    "projects": [
+      {
+        "repo": "unclecode/crawl4ai",
+        "commit": "aa7b05072d5b6deb9d1b85f9bb8b8561b936ac5e",
+        "dataset": "dataset/crawl4ai.csv",
+        "blob": "1ed6ff7bc107ed8ac2602df13a715dd1d2037840",
+        "size": 70723
+      },
+      {
+        "repo": "sgl-project/sglang",
+        "commit": "7cf0551014953c89738504803efb0b30f491f4ed",
+        "dataset": "dataset/sglang.csv",
+        "blob": "3474d687b5abd83dba5f5c213b0d0153967bb961",
+        "size": 26598
+      },
+      {
+        "repo": "hey-api/openapi-ts",
+        "commit": "2bfc2d0790576be6b47640b88f723e9d24c46c99",
+        "dataset": "dataset/openapi-ts.csv",
+        "blob": "dd245f3c91bd8b8d570d19c9f3c85c84e0321be0",
+        "size": 57153
+      }
+    ]
+  },
+  "source_links": [
+    "https://github.com/Tencent-Hunyuan/RepoProbe/blob/5ac4212c5e26f9d0104d16f379cff727d9c35a1e/repos_info.json",
+    "https://github.com/Tencent-Hunyuan/RepoProbe/blob/5ac4212c5e26f9d0104d16f379cff727d9c35a1e/dataset/NOTICE",
+    "https://github.com/Tencent-Hunyuan/RepoProbe/blob/5ac4212c5e26f9d0104d16f379cff727d9c35a1e/docs/AGENT_INTEGRATION.md"
+  ]
+}
