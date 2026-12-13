@@ -1,0 +1,167 @@
+{
+  "schema": "SIEVE-OPS-INFRA-BUDGET-RESULT-1",
+  "contract": "OPS-INFRA-006-CUMULATIVE-BUDGET-REVIEW-STORAGE",
+  "contract_revision": "ff3cbae52062060a53397d012498408a3a57365a",
+  "contract_blob": "0448d7049976c77935d39b3aec6b10b1a362e041",
+  "source_blobs": {
+    "operational/journal.mjs": "9d4dd44f3e3a3303c824caebea1b7f28104aea31",
+    "operational/guarded.mjs": "a273c4912342675458f26473144ea8a25066abca",
+    "operational/infra-cli.mjs": "bdb5b2fd3d0a12c3afc33c533173ea3db9c6d627",
+    "operational/infra-rlimit-worker.mjs": "2484e2cddc5cded0cf844bdf946be5978a12f4f2",
+    "operational/infra-budget.test.mjs": "c26017c7f23c675479c9bcf2026924179b7332cf",
+    ".github/workflows/sieve-ops-infra-budget.yml": "ce9e91a51b6334daafdf3ea89ae18748b604de4f"
+  },
+  "previous_result_blob": "b7ef9a4c365349d42eabd8fd18a45b542ab205f4",
+  "run": {
+    "id": 49132752015,
+    "job_id": 151139466044,
+    "attempt": 1,
+    "head_sha": "ff3cbae52062060a53397d012498408a3a57365a",
+    "conclusion": "success",
+    "node_version": "v24.22.3",
+    "url": "https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49132752015",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1
+      },
+      {
+        "name": "Checkout exact own-code and run native controls",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 2
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3
+      }
+    ],
+    "log_evidence": [
+      "2026-12-13T16:14:37.3704007Z v24.22.3",
+      "2026-12-13T16:14:39.1068842Z ✔ unknown produces bounded hypothesis; no promotion (3.508499ms)",
+      "2026-12-13T16:14:39.1070176Z ✔ same exact runtime and target not retried (0.955538ms)",
+      "2026-12-13T16:14:39.1070921Z ✔ new task remains eligible (0.177045ms)",
+      "2026-12-13T16:14:39.1071565Z ✔ integrity and budget take priority (0.15561ms)",
+      "2026-12-13T16:14:39.1072147Z ✔ authorization cannot be inferred (0.126656ms)",
+      "2026-12-13T16:14:39.1072797Z ✔ success is observation not an accepted lesson (0.141979ms)",
+      "2026-12-13T16:14:39.1073429Z ✔ tampered and duplicate queue entries rejected (0.272039ms)",
+      "2026-12-13T16:14:39.1074107Z ✔ real execution wrapper emits feedback (0.138546ms)",
+      "2026-12-13T16:14:40.4388187Z ✔ actual CLI subprocess init, offline run, stale head, opt-in/rollback and legacy rejection (1355.499605ms)",
+      "2026-12-13T16:14:40.6039085Z ✔ actual CLI refuses symlink ledger and FIFO event without blocking (165.68681ms)",
+      "2026-12-13T16:14:40.6264688Z ✔ ordinary exception unlocks but leaves durable incomplete run; quarantine consumes no calls (22.629087ms)",
+      "2026-12-13T16:14:40.6399905Z ✔ operator task and adapter request snapshots cannot mutate the committed journal (13.902595ms)",
+      "2026-12-13T16:14:41.5343571Z ✔ 32 distinct offline tasks replay with exact accounting and no repeat dispatch (894.276335ms)",
+      "2026-12-13T16:14:41.5422237Z SIEVE_SESSION_BUDGET {\"cap\":4,\"charged\":4,\"remaining\":0,\"blocked_dispatches\":0,\"transport_invocations\":4}",
+      "2026-12-13T16:14:41.5423462Z ✔ immutable cumulative cap across distinct tasks and modes; no recredit or partial admission (527.168616ms)",
+      "2026-12-13T16:14:41.5424620Z ✔ v1 historical ledger audit works but acquisition/config cannot reset unknown cumulative budget (7.431454ms)",
+      "2026-12-13T16:14:41.5425912Z SIEVE_SIGNED_REVIEW {\"wrong_key_rejected\":true,\"cross_ledger_rejected\":true,\"replay_rejected\":true,\"revoked\":true,\"reenable_rejected\":true,\"scope\":\"LOCAL_TRIAL_ONLY\"}",
+      "2026-12-13T16:14:41.5427109Z ✔ signed local review bound to ledger, exact head and policy; permanent revoke cannot be reversed (86.073856ms)",
+      "2026-12-13T16:14:41.5438193Z ✔ unsigned pilot explicitly marked; terminal revocation distinct from reversible disable (19.555364ms)",
+      "2026-12-13T16:14:41.5455135Z ✔ real CLI accepts external public key and signed policy file, refuses unsigned changes and replays (604.303126ms)",
+      "2026-12-13T16:14:41.5456715Z SIEVE_OS_WRITE_FAULTS [{\"phase\":\"before\",\"os_error\":\"EFBIG\",\"dispatches\":0,\"persisted_reservations\":0,\"finished_runs\":0,\"additional_dispatches\":0,\"partial_file_preserved\":true},{\"phase\":\"after\",\"os_error\":\"EFBIG\",\"dispatches\":1,\"persisted_reservations\":1,\"finished_runs\":0,\"additional_dispatches\":0,\"partial_file_preserved\":true}]",
+      "2026-12-13T16:14:41.5457864Z ✔ actual OS file-size limit failure before dispatch and after reservation fails closed (144.333256ms)",
+      "2026-12-13T16:14:41.5459133Z ✔ baseline falsification: legacy queue accepts changed observed task identity, and critical gap is target-local (2.418691ms)",
+      "2026-12-13T16:14:41.5460122Z ✔ actual loopback socket sees persisted reservation before dispatch; audit replays request and feedback (240.853763ms)",
+      "2026-12-13T16:14:41.5460719Z ✔ expected head prevents stale writer, duplicate ID and rollback (21.427273ms)",
+      "2026-12-13T16:14:41.5461197Z ✔ bad scope and multi-symbol ambiguity stop before transport (3.36231ms)",
+      "2026-12-13T16:14:41.5461692Z ✔ explicit opt-in then rollback; old policy head cannot re-enable or execute (35.809782ms)",
+      "2026-12-13T16:14:41.5462175Z ✔ integrity mismatch stops subsequent unrelated tasks globally (19.438291ms)",
+      "2026-12-13T16:14:41.5462699Z ✔ mutated event, symlink, missing event and unsafe permissions fail closed (48.143781ms)",
+      "2026-12-13T16:14:41.5463246Z ✔ rehashed forged finish still fails replay cross-binding (not authentication) (21.59388ms)",
+      "2026-12-13T16:14:41.5464400Z ✔ two processes contend, real SIGKILL leaves reservation charged; stale quarantine forbids resumption (76.47242ms)",
+      "2026-12-13T16:14:41.5464915Z ✔ unexpected partial journal is never ignored (4.296829ms)",
+      "2026-12-13T16:14:41.5465303Z ✔ actual feedback yields only a scoped proposal (1.261674ms)",
+      "2026-12-13T16:14:41.5465981Z ✔ mismatched independent source identity is rejected (0.622817ms)",
+      "2026-12-13T16:14:41.5466558Z ✔ unrelated task never acquires (0.612154ms)",
+      "2026-12-13T16:14:41.5466997Z ✔ mismatched bytes fail closed and do not retry (0.881893ms)",
+      "2026-12-13T16:14:41.5467581Z ✔ transport failure cannot trigger external fallback (0.371212ms)",
+      "2026-12-13T16:14:41.5469320Z ✔ preserve actual mismatch and correct both first and post-success advisory caps (2.030497ms)",
+      "2026-12-13T16:14:41.5469864Z ✔ separate allowed external calls from underlying logical attempts and denial (12.483188ms)",
+      "2026-12-13T16:14:41.5470409Z ✔ actual historical artifacts bind experience only (6.264879ms)",
+      "2026-12-13T16:14:41.5470802Z ✔ changed bytes or swapped artifacts rejected (2.420699ms)",
+      "2026-12-13T16:14:41.5471179Z ✔ exact declaration does not accept mention or prefix (0.200695ms)",
+      "2026-12-13T16:14:41.5471714Z ✔ wrong target or runtime calls nothing (1.133557ms)",
+      "2026-12-13T16:14:41.5472102Z ✔ failed source produces feedback and next-use hold (1.676114ms)",
+      "2026-12-13T16:14:41.5472485Z ✔ wrong source bytes fail closed (0.817798ms)",
+      "2026-12-13T16:14:41.5472785Z ℹ tests 42",
+      "2026-12-13T16:14:41.5473253Z ℹ pass 42",
+      "2026-12-13T16:14:41.5473471Z ℹ fail 0",
+      "2026-12-13T16:14:41.5473721Z ℹ cancelled 0",
+      "2026-12-13T16:14:41.5473959Z ℹ skipped 0",
+      "2026-12-13T16:14:41.5474172Z ℹ todo 0",
+      "2026-12-13T16:14:41.5474441Z ℹ duration_ms 2582.997483"
+    ]
+  },
+  "observed": {
+    "budget": {
+      "cap": 4,
+      "charged": 4,
+      "remaining": 0,
+      "blocked_dispatches": 0,
+      "transport_invocations": 4
+    },
+    "review": {
+      "wrong_key_rejected": true,
+      "cross_ledger_rejected": true,
+      "replay_rejected": true,
+      "revoked": true,
+      "reenable_rejected": true,
+      "scope": "LOCAL_TRIAL_ONLY"
+    },
+    "faults": [
+      {
+        "phase": "before",
+        "os_error": "EFBIG",
+        "dispatches": 0,
+        "persisted_reservations": 0,
+        "finished_runs": 0,
+        "additional_dispatches": 0,
+        "partial_file_preserved": true
+      },
+      {
+        "phase": "after",
+        "os_error": "EFBIG",
+        "dispatches": 1,
+        "persisted_reservations": 1,
+        "finished_runs": 0,
+        "additional_dispatches": 0,
+        "partial_file_preserved": true
+      }
+    ]
+  },
+  "checks": {
+    "contract": true,
+    "run_identity": true,
+    "native_42": true,
+    "budget": true,
+    "review": true,
+    "signed_cli": true,
+    "v1": true,
+    "faults": true,
+    "previous_result": true,
+    "goal_unchanged": true,
+    "default_unchanged": true
+  },
+  "verdict": "SCOPED_BUDGET_REVIEW_OS_FAULT_CONTROLS_PASSED_BUSINESS_GATE_CLOSED",
+  "cost": {
+    "external_task_acquisitions": 0,
+    "third_party_execution": 0,
+    "paid_calls": 0,
+    "ci_test_duration_ms": 2582.997483,
+    "token_cost": "UNKNOWN",
+    "dollar_cost": "UNKNOWN"
+  },
+  "limits": [
+    "42 native controls at fixed Linux/Node commit; includes legacy counterexample reproduction, not a proof of complete absence of defects.",
+    "Aggregate reservation cap is per ledger, not a global or monetary cap; default 128 is a chosen local pilot limit. V1 forbids new runs/configuration; historical audit retained.",
+    "Ed25519 signatures use ephemeral test keys only; locally pinned key proves possession, not actual reviewer identity, independent semantic approval or M5. Unsigned trial remains possible and explicitly untrusted. No production credential setup.",
+    "EFBIG is actual OS-enforced file-size failure, not ENOSPC, device damage, power loss or successful storage recovery. Partial files are preserved and all subsequent requests denied; no automated repair.",
+    "No general workflow adapter, independent evaluation, sustained production load, or business integration. Original Champion, R12 default, M1–M4, R17/M5 unchanged."
+  ],
+  "promotion": "NONE",
+  "human_approval": "NOT_GIVEN"
+}
