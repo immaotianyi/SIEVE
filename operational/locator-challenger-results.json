@@ -1,0 +1,241 @@
+{
+  "schema": "SIEVE-OPS-LOCATOR-CHALLENGE-RESULT-1",
+  "contract": "OPS-INFLECTION-001-LOCATOR-CHALLENGE",
+  "contract_revision": "ae98006ddb3886d7e5abde54832462d1159d9419",
+  "baseline_blob": "211a7c50d71a72091487bc5ea1191f31ec8886b9",
+  "execution": "Exact checked repository function bodies in Code Mode, actual connector fetch of the frozen upstream source; not native CLI or independent behavior validation.",
+  "source_blobs": [
+    {
+      "path": "sieve_live/connector_review.mjs",
+      "sha": "29d85f354915fb997e3ad546f0bb68f02b459e51"
+    },
+    {
+      "path": "sieve_live/runtime_research_r12.mjs",
+      "sha": "0634a1e675b9d0d176965d2279744f4e3b185be5"
+    },
+    {
+      "path": "sieve_live/runtime_default_r12.mjs",
+      "sha": "eb9dfb7e6e2eb85fbcab544a2cd1ed1d2562d88c"
+    },
+    {
+      "path": "operational/feedback.mjs",
+      "sha": "9f047f15bc6b19646728726e47a2efc0d00851e0"
+    },
+    {
+      "path": "operational/locator-challenger.mjs",
+      "sha": "aa3f2527e8b67570c4ab1e505d5cbbf07b670868"
+    },
+    {
+      "path": "operational/pilot-results.json",
+      "sha": "211a7c50d71a72091487bc5ea1191f31ec8886b9"
+    },
+    {
+      "path": "operational/locator-challenger-contract.json",
+      "sha": "71a26fd166bc2da6ca38df5b76872b8f74c928a4"
+    }
+  ],
+  "source_checks": [
+    {
+      "name": "sha1",
+      "match": true
+    },
+    {
+      "name": "gitBlob",
+      "match": true
+    },
+    {
+      "name": "require",
+      "match": true
+    },
+    {
+      "name": "decode",
+      "match": true
+    },
+    {
+      "name": "anchor",
+      "match": true
+    },
+    {
+      "name": "chooseRoute",
+      "match": true
+    },
+    {
+      "name": "claims",
+      "match": true
+    },
+    {
+      "name": "runTask",
+      "match": true
+    },
+    {
+      "name": "freeze",
+      "match": true
+    },
+    {
+      "name": "target",
+      "match": true
+    },
+    {
+      "name": "metaOK",
+      "match": true
+    },
+    {
+      "name": "diagnose",
+      "match": true
+    },
+    {
+      "name": "queue",
+      "match": true
+    },
+    {
+      "name": "makeProposal",
+      "match": true
+    },
+    {
+      "name": "runLocatorChallenge",
+      "match": true
+    }
+  ],
+  "output": {
+    "proposal": {
+      "schema": "SIEVE-LOCATOR-PROPOSAL-1",
+      "id": "LOCATOR-65cdfa78fb49",
+      "target": "[\"known-official-runtime-document\",\"doc/api/globals.md\",[\"AbortSignal.timeout\"]]",
+      "feedback_run": "OPS-ABORT-TIMEOUT-LIVE-01",
+      "feedback_revision": "020577b017ce558ab0bbc20cc6b446a9763f34e2",
+      "repo": "nodejs/node",
+      "repo_id": 27193779,
+      "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+      "path": "doc/api/globals.md",
+      "blob": "65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad",
+      "size": 28370,
+      "anchor": {
+        "symbol": "AbortSignal.timeout",
+        "line": 112,
+        "heading": "#### Static method: `AbortSignal.timeout(delay)`"
+      },
+      "status": "CHALLENGER_ONLY",
+      "promotion": "NONE",
+      "human_approval": "NOT_GIVEN"
+    },
+    "result": {
+      "id": "OPS-ABORT-TIMEOUT-01",
+      "split": "evaluation",
+      "context": "known-official-runtime-document",
+      "policy": "candidate",
+      "route": "direct",
+      "attempts": 1,
+      "limit": 3,
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "pinned_doc",
+          "args": {
+            "repo": "nodejs/node",
+            "path": "doc/api/globals.md",
+            "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec"
+          },
+          "status": "FETCHED",
+          "proof": {
+            "path": "doc/api/globals.md",
+            "blob_sha": "65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad",
+            "size": 28370,
+            "anchors": [
+              {
+                "symbol": "AbortSignal.timeout",
+                "line": 112,
+                "heading": "#### Static method: `AbortSignal.timeout(delay)`"
+              }
+            ]
+          }
+        }
+      ],
+      "source_reviews": [
+        {
+          "path": "doc/api/globals.md",
+          "route": "direct",
+          "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+          "expected_blob": "65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad",
+          "status": "BOUND",
+          "anchors": [
+            {
+              "symbol": "AbortSignal.timeout",
+              "line": 112,
+              "heading": "#### Static method: `AbortSignal.timeout(delay)`"
+            }
+          ],
+          "blob_sha": "65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad",
+          "size": 28370
+        }
+      ],
+      "selected": {
+        "api": "AbortSignal.timeout",
+        "source": {
+          "repo": "nodejs/node",
+          "repo_id": 27193779,
+          "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+          "path": "doc/api/globals.md",
+          "blob_sha": "65cdfa78fb49c43c65e315d5b6996ed0c9b0a4ad",
+          "line": 112,
+          "heading": "#### Static method: `AbortSignal.timeout(delay)`"
+        },
+        "route": "direct"
+      },
+      "claims": {
+        "source_binding": "VERIFIED",
+        "declared_interface": "VERIFIED",
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "decision": "PENDING_INDEPENDENT_BEHAVIOR",
+      "integrity_failure": false,
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN"
+    },
+    "actual_external_calls": 1,
+    "denied_attempts": 0,
+    "default_modified": false,
+    "promotion": "NONE",
+    "human_approval": "NOT_GIVEN"
+  },
+  "checks": {
+    "exact_locator": true,
+    "one_external_call": true,
+    "source_binding": true,
+    "other_claims_unknown": true,
+    "no_adoption": true,
+    "unchanged_default": true,
+    "prior_failure_preserved": true
+  },
+  "verdict": "SCOPED_ORIGINAL_CASE_RECOVERED_NOT_ADMITTED",
+  "comparison": {
+    "baseline_external_calls": 2,
+    "baseline_decision": "HOLD_UNKNOWN",
+    "candidate_external_calls": 1,
+    "candidate_decision": "PENDING_INDEPENDENT_BEHAVIOR",
+    "scope": "historical same-case comparison, not prospective matched competition; one locator check used during learning, so end-to-end initial feedback+challenge cost is 4 external acquisition calls on success; not an overall 50% gain"
+  },
+  "cost": {
+    "new_external_pinned_reads": 1,
+    "third_party_execution": 0,
+    "retries": 0,
+    "purchases": 0,
+    "token_cost": "UNKNOWN",
+    "dollar_cost": "UNKNOWN",
+    "latency": "NOT_MEASURED"
+  },
+  "native_controls": {
+    "run_id": 49129799426,
+    "conclusion": "success",
+    "scope": "native offline controls; actual candidate acquisition above connector-injected"
+  },
+  "limitations": [
+    "Original task known to candidate; not fresh independent task.",
+    "Only source binding and declared interface verified; actual runtime behavior, integration, licence, security and general utility remain UNKNOWN.",
+    "No automatic acceptance or change to Champion, default registry, M1-M4, R17 or M5. No production deployment."
+  ],
+  "promotion": "NONE",
+  "human_approval": "NOT_GIVEN"
+}
