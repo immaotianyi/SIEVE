@@ -1,0 +1,75 @@
+{
+  "id": "R30-F0B-RESULT-01",
+  "status": "STOP_BLOCKED",
+  "contract_commit": "a23689d9a498a661757e7e43f1ee6e307060abcf",
+  "attempt_count": 2,
+  "cap": 18,
+  "trace": [
+    {
+      "ordinal": 1,
+      "kind": "issue_search",
+      "locator": "repo:pallets/flask is:issue is:closed reason:completed linked:pr closed:2024-01-01..2024-12-31",
+      "status": "FETCHED",
+      "returned": 2,
+      "issue_numbers": [
+        null,
+        null
+      ]
+    },
+    {
+      "ordinal": 2,
+      "kind": "issue_search",
+      "locator": "repo:psf/requests is:issue is:closed reason:completed linked:pr closed:2024-01-01..2024-12-31",
+      "status": "FETCHED",
+      "returned": 2,
+      "issue_numbers": [
+        null,
+        null
+      ]
+    }
+  ],
+  "slots": [
+    {
+      "id": "Q01",
+      "repo": "pallets/flask",
+      "issue": null,
+      "status": "UNKNOWN",
+      "reason": "MISSING_OR_INVALID_FIXED_SLOT"
+    },
+    {
+      "id": "Q02",
+      "repo": "pallets/flask",
+      "issue": null,
+      "status": "UNKNOWN",
+      "reason": "MISSING_OR_INVALID_FIXED_SLOT"
+    },
+    {
+      "id": "Q03",
+      "repo": "psf/requests",
+      "issue": null,
+      "status": "UNKNOWN",
+      "reason": "MISSING_OR_INVALID_FIXED_SLOT"
+    },
+    {
+      "id": "Q04",
+      "repo": "psf/requests",
+      "issue": null,
+      "status": "UNKNOWN",
+      "reason": "MISSING_OR_INVALID_FIXED_SLOT"
+    }
+  ],
+  "bound_count": 0,
+  "both_repositories": false,
+  "decision": "STOP_BLOCKED; last reference path of this round, retain every unresolved slot. No dataset swap or competition. Next review exact reference or interface blocker before separately authorized research plan.",
+  "limitation": "Historical convenience sample, one provider and same-agent reference acquisition. No selector or complete-version arms run. Source binding is not behavioral proof. No primary-source prose or issue bodies republished.",
+  "global": {
+    "champion": "DESF 0.3.1-preprod",
+    "M0": "VERIFIED_HISTORICAL_NATIVE",
+    "M1": "PARTIAL",
+    "M2": "PARTIAL",
+    "M3": "PARTIAL",
+    "M4": "PARTIAL",
+    "M5": "NOT_GIVEN",
+    "absolute": "NOT_DEMONSTRATED"
+  }
+}
