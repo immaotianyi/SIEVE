@@ -72,3 +72,6 @@ Read the R12 final records and [goal](experiments/goal-m1-m4-001.json). Freeze a
 
 ### R14 A1 reference recovery frozen
 - Scope C01/U01 only; preserve A0 failure records, cap 10 external attempts, inspect canonical CSV repository and official Unicode 17 data source. No selection score or status change.
+
+### R14 A1 reference recovery completed
+- Original A0 records preserved. CSV redirect ID 13183748 matched canonical `max-mapper/csv-spectrum`; 12 paired fixtures pinned at d30e80f. Unicode official 17.0.0 reference text 20,034 records at dab2709. Native byte verification remains pending. CSV same-input/different-expected blob counterexample preserved. 10 connector requests incl. denied redirect endpoint, one separate local encoding validation failure. No behavior/selection promotion. Next frozen native reference execution.

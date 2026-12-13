@@ -1,0 +1,192 @@
+{
+  "id": "R14-A1-REFERENCE-RECOVERY-01",
+  "contract_commit": "171615133c7bb43245aec066af45d8ecdc40e31f",
+  "attempts": {
+    "cap": 10,
+    "connector_requests": 10,
+    "including_blocked_endpoint": 1,
+    "local_schema_rejection": 1,
+    "note": "One utf8 encoding rejected by schema before remote retrieval; 10 bounded connector requests, including duplicate metadata/search calls due to incomplete field output."
+  },
+  "csv": {
+    "status": "TREE_PINNED_BYTES_PENDING",
+    "old_repo": "maxogden/csv-spectrum",
+    "redirect": "https://api.github.com/repositories/13183748",
+    "redirect_connector_denied": true,
+    "canonical_repo": "max-mapper/csv-spectrum",
+    "id": "13183748",
+    "identity_confirmation": "search result repository ID equals redirect ID",
+    "commit": "d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec",
+    "tree": "7462fcaeb04b112037db6ae476f2c9a1ad26c35d",
+    "pairs": [
+      {
+        "name": "comma_in_quotes",
+        "input": {
+          "path": "csvs/comma_in_quotes.csv",
+          "sha": "2aed6c15fb43a016cb83b914f235f712d1d18e68",
+          "size": 68
+        },
+        "expected": {
+          "path": "json/comma_in_quotes.json",
+          "sha": "91f3297e5ec209dd0ff22c3878a817a34fadbf80",
+          "size": 127
+        }
+      },
+      {
+        "name": "empty",
+        "input": {
+          "path": "csvs/empty.csv",
+          "sha": "7fc5cfa29858f8bb49e02bc239cdfa520b2a6f82",
+          "size": 19
+        },
+        "expected": {
+          "path": "json/empty.json",
+          "sha": "c9a079d4e236839e2570df3e20367e23c85dbc8b",
+          "size": 72
+        }
+      },
+      {
+        "name": "empty_crlf",
+        "input": {
+          "path": "csvs/empty_crlf.csv",
+          "sha": "7fc5cfa29858f8bb49e02bc239cdfa520b2a6f82",
+          "size": 19
+        },
+        "expected": {
+          "path": "json/empty_crlf.json",
+          "sha": "c9a079d4e236839e2570df3e20367e23c85dbc8b",
+          "size": 72
+        }
+      },
+      {
+        "name": "escaped_quotes",
+        "input": {
+          "path": "csvs/escaped_quotes.csv",
+          "sha": "d4a05cbf045506be50de6271986960513dc4090c",
+          "size": 25
+        },
+        "expected": {
+          "path": "json/escaped_quotes.json",
+          "sha": "bfc19b2eebabd1fbeeefba36831b863f5789865a",
+          "size": 85
+        }
+      },
+      {
+        "name": "json",
+        "input": {
+          "path": "csvs/json.csv",
+          "sha": "f2c2812b9d18ce0be62e04c7cf5f3fbc740fc8e6",
+          "size": 65
+        },
+        "expected": {
+          "path": "json/json.json",
+          "sha": "72f21d23759d2decfcc2829ac808abed32dd129c",
+          "size": 93
+        }
+      },
+      {
+        "name": "location_coordinates",
+        "input": {
+          "path": "csvs/location_coordinates.csv",
+          "sha": "3846c396a2d4ce9b8a74659d7b630805af6d06b7",
+          "size": 117
+        },
+        "expected": {
+          "path": "json/location_coordinates.json",
+          "sha": "2a15d9a6d62743c7c75d9a8fcb3208c93d587795",
+          "size": 155
+        }
+      },
+      {
+        "name": "newlines",
+        "input": {
+          "path": "csvs/newlines.csv",
+          "sha": "e034f33f496a2a46304c1823e6aec0742edaf913",
+          "size": 42
+        },
+        "expected": {
+          "path": "json/newlines.json",
+          "sha": "cb71f1a37a5be6567944ddd5161547a5670596fe",
+          "size": 170
+        }
+      },
+      {
+        "name": "newlines_crlf",
+        "input": {
+          "path": "csvs/newlines_crlf.csv",
+          "sha": "e034f33f496a2a46304c1823e6aec0742edaf913",
+          "size": 42
+        },
+        "expected": {
+          "path": "json/newlines_crlf.json",
+          "sha": "bf1311367c2b1eb57985c842959feaa1b683d1f7",
+          "size": 172
+        }
+      },
+      {
+        "name": "quotes_and_newlines",
+        "input": {
+          "path": "csvs/quotes_and_newlines.csv",
+          "sha": "0d911b8880e23e0b5e8e8e3c0d17c36de45530b1",
+          "size": 27
+        },
+        "expected": {
+          "path": "json/quotes_and_newlines.json",
+          "sha": "160bd3a3b4186689d926729b1ef6fa6fa542d8cd",
+          "size": 89
+        }
+      },
+      {
+        "name": "simple",
+        "input": {
+          "path": "csvs/simple.csv",
+          "sha": "bfde6bfa0b87d3c089263d782faeab07f298ab14",
+          "size": 12
+        },
+        "expected": {
+          "path": "json/simple.json",
+          "sha": "e44a0f72c94758c6dd3adef666864892ee17334f",
+          "size": 53
+        }
+      },
+      {
+        "name": "simple_crlf",
+        "input": {
+          "path": "csvs/simple_crlf.csv",
+          "sha": "bfde6bfa0b87d3c089263d782faeab07f298ab14",
+          "size": 12
+        },
+        "expected": {
+          "path": "json/simple_crlf.json",
+          "sha": "1381377ef667ecf8aed73184d36778011bb99f72",
+          "size": 52
+        }
+      },
+      {
+        "name": "utf8",
+        "input": {
+          "path": "csvs/utf8.csv",
+          "sha": "45049640d76d6aa1df51b34f47fadd064c6cba5d",
+          "size": 18
+        },
+        "expected": {
+          "path": "json/utf8.json",
+          "sha": "8ced204d3ebde3373980f15e1b9f7fdc3492af28",
+          "size": 103
+        }
+      }
+    ],
+    "counterexample": "newlines and newlines_crlf share exact input blob, expected JSON blob differs. Do not normalize or alter inputs; inspect semantic discrepancy during behavior execution."
+  },
+  "unicode": {
+    "status": "TEXT_HEADER_VERIFIED_BYTES_PENDING",
+    "repo": "unicode-org/unicodetools",
+    "commit": "dab2709cbea876ec702b6cb150921e8e611e4891",
+    "path": "unicodetools/data/ucd/17.0.0/NormalizationTest.txt",
+    "sha": "97b4e4e6202e595f88f07e3a94e8e71b180f66be",
+    "header": "NormalizationTest-17.0.0.txt",
+    "records": 20034,
+    "require_runtime": "17.0"
+  },
+  "decision": "RECOVERED_REFERENCE_LOCATORS_ONLY_NO_PROMOTION"
+}
