@@ -1,0 +1,11 @@
+{
+  "id": "R13-F3-EXECUTION-01",
+  "contract_commit": "9723e845da2b860cc348849338497a798e56e773",
+  "baseline": "historical F2 exact module, not edited",
+  "candidate": "minimal safe npm repository normalization and explicit directory tree traversal",
+  "controlled_locator_tests": 21,
+  "order": "D01,N01,N03 incumbent first; D03,N02 challenger first; fixed counterbalanced arm order in runner only, never selector",
+  "budget": 300,
+  "ci_matrix": "5 tasks, maximum 2 simultaneous jobs, no retries or rate limit bypass",
+  "disclaimer": "No global promotion; scope source-only diagnostic."
+}

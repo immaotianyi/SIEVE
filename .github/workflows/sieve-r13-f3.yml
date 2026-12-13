@@ -1,0 +1,28 @@
+name: SIEVE R13 F3 locator recurrence and open paired diagnostic
+on:
+  push:
+    paths:
+      - 'experiments/snowball-r13-generalization/f3-execution.json'
+permissions:
+  contents: read
+jobs:
+  judge:
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        task: [D01, D03, N01, N02, N03]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Run frozen paired task
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init pilot
+          cd pilot
+          git fetch --depth=1 https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded.git "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          node --check sieve_live/general_research_r13_v2.mjs
+          node experiments/snowball-r13-generalization/f3-paired.mjs "${{ matrix.task }}"
