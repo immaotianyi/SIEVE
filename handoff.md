@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R32-F1 repair implementation frozen, NOT RUN
+[Repair runner](experiments/r32-real-research-reference/repair-ingest.cjs): exact original CSV parser with opaque discussion IDs, diagnostic hashes on rejected rows, duplicate identity checks, safe same-commit canonical redirect validation, frozen deterministic controls. No invented original Discussion URL. Next verify exact source, run controls, then fixed six-slot recurrence only if controls pass.
+
 ## Current continuation — R32-F1 frozen repair recurrence, NOT RUN
 [F0 Inflection](experiments/r32-real-research-reference/inflection-f0.json): opaque Discussion node IDs demonstrated on crawl4ai, redirect response demonstrated on openapi-ts; original 0/6 unchanged. [F1 contract](experiments/r32-real-research-reference/repair-contract.json): same fixed six rows, no resampling; preserve opaque IDs and UNKNOWN original Discussion object resolution, bounded validated same-commit redirect recovery only for openapi-ts. Max 8 external calls; freeze code and controls before execution. Reference ingestion is not semantic truth or independent task acceptance. All global axes unchanged; no R17 amendment/M5.
 
@@ -450,4 +453,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R32-F1 frozen repair recurrence, NOT RUN
 [F0 Inflection](experiments/r32-real-research-reference/inflection-f0.json): opaque Discussion node IDs demonstrated on crawl4ai, redirect response demonstrated on openapi-ts; original 0/6 unchanged. [F1 contract](experiments/r32-real-research-reference/repair-contract.json): same fixed six rows, no resampling; preserve opaque IDs and UNKNOWN original Discussion object resolution, bounded validated same-commit redirect recovery only for openapi-ts. Max 8 external calls; freeze code and controls before execution. Reference ingestion is not semantic truth or independent task acceptance. All global axes unchanged; no R17 amendment/M5.
+
+
+## Current continuation — R32-F1 repair implementation frozen, NOT RUN
+[Repair runner](experiments/r32-real-research-reference/repair-ingest.cjs): exact original CSV parser with opaque discussion IDs, diagnostic hashes on rejected rows, duplicate identity checks, safe same-commit canonical redirect validation, frozen deterministic controls. No invented original Discussion URL. Next verify exact source, run controls, then fixed six-slot recurrence only if controls pass.
 
