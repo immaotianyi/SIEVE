@@ -1,0 +1,106 @@
+{
+  "id": "R29-A0-META-VERIFIER-MARGINAL-VALUE",
+  "status": "FROZEN_NOT_RUN",
+  "parent": "0d4784fba1e4c8d729179eb8c8357fab8dd20556",
+  "objective": "Test a narrow, falsifiable consequence of SIEVE's first principle: adding a second local verification implementation should improve discrimination of true, false, ambiguous and unsupported claims compared with a strong simple deterministic verifier, or be rejected as redundant in this scope.",
+  "scope": "Explicit-key, exact-value claim binding to small JSON projections of two independently published public data sets. Controlled faults and replay, not prospective open research, external adjudication or complete-version competition.",
+  "historical_findings": [
+    "R26 22/28 second-implementation agreement, R27 25 accepted/3 disputed, R28 25/25 accepted-only agreement",
+    "R27 code uses first hit and inferred numeric columns, and uses evaluator-only route_ok in ACCEPTED decision; do not inherit these gates into the selector",
+    "R21/R25 task IDs contain target names: exact historical model payload isolation not verified."
+  ],
+  "hypothesis": "B1 (B0 plus independent indexing/decision implementation) makes at least one additional correct disposition on the frozen controlled cases without introducing any incorrect disposition; additional verification work is reported. If B0 is fully correct and B1 identical, the optional second deterministic implementation is redundant for these tested constraints; do not generalize to model verification or semantic research.",
+  "references": [
+    {
+      "id": "S1",
+      "repo": "spdx/license-list-data",
+      "path": "json/licenses.json",
+      "projection": "licenses array: licenseId -> name",
+      "selection": "sort distinct nonempty string keys ascending by code-unit order, take positions floor(n/5), floor(2*n/5), floor(3*n/5), floor(4*n/5)"
+    },
+    {
+      "id": "S2",
+      "repo": "unicode-org/cldr-json",
+      "path": "cldr-json/cldr-localenames-full/main/en/territories.json",
+      "projection": "main.en.localeDisplayNames.territories object: code -> name",
+      "selection": "same deterministic positions; require nonempty string values"
+    }
+  ],
+  "acquisition": {
+    "method": "For each source: resolve default branch from repository metadata, resolve exact Git commit, read exact JSON file at commit. Record commit, blob, source URL, byte digest when available. No fallback source, no substitution. No execution or installation of upstream code.",
+    "external_reference_request_cap": 6,
+    "raw_file_limit_bytes": 2000000,
+    "republication": "Archive only selected factual mapping rows and source locator/digest; original full source is not copied to repository. Fixture snapshots are explicitly generated projections, not original official source bytes.",
+    "failure": "If either source missing, malformed, over limit or < 5 valid distinct keys, stop with BLOCKED_REFERENCE; preserve every attempt."
+  },
+  "cases": {
+    "groups": 8,
+    "unit": "four source keys from each of two sources; correlated scenarios within a group; no IID or general accuracy inference",
+    "variants": [
+      {
+        "id": "valid",
+        "expected": "ACCEPTED"
+      },
+      {
+        "id": "wrong_answer",
+        "expected": "REJECTED"
+      },
+      {
+        "id": "no_source",
+        "expected": "UNKNOWN"
+      },
+      {
+        "id": "digest_mismatch",
+        "expected": "REJECTED"
+      },
+      {
+        "id": "wrong_scope",
+        "expected": "REJECTED"
+      },
+      {
+        "id": "duplicate_conflict",
+        "expected": "DISPUTED"
+      },
+      {
+        "id": "duplicate_identical",
+        "expected": "DISPUTED"
+      },
+      {
+        "id": "decoy_other_column",
+        "expected": "UNKNOWN"
+      },
+      {
+        "id": "missing_required_field",
+        "expected": "UNKNOWN"
+      },
+      {
+        "id": "missing_key",
+        "expected": "UNKNOWN"
+      }
+    ],
+    "n": 80,
+    "design": "Opaque sequential IDs assigned by a deterministic shuffle; selector receives only id, requested scope, key field, answer field, query key, asserted answer, and supplied snapshot envelope (scope, raw JSON text, claimed digest), never variant, publisher-derived expected value or evaluator disposition. Known rule design is visible to the same author; this is controlled diagnostic, not externally blinded holdout. Each group starts with the same authentic selected source fact and a small projected table. Perturbations are labeled only in evaluator artifact."
+  },
+  "disposition": {
+    "integrity": "Missing snapshot or malformed/incomplete schema => UNKNOWN. A supplied snapshot scope mismatch or digest mismatch => REJECTED. Check scope/digest before parse. Input digest binds projection bytes, not the original publisher bytes.",
+    "uniqueness": "For all rows require explicit string key, answer columns; malformed row => UNKNOWN. Zero matching explicit keys => UNKNOWN. More than one matching row => DISPUTED even if answers equal. Exactly one match: ACCEPTED iff exact asserted answer equals row value, otherwise REJECTED.",
+    "no_oracle": "No use of expected route, expected answer, variant name or hidden label in either verifier. Key-field and answer-field requirements are declared task inputs, not inferred by looking for arbitrary numeric/string coincidences."
+  },
+  "arms": {
+    "B0": "Strong deterministic full-row scan with explicit scope, digest, schema, semantic key and exact claim comparison.",
+    "B1": "Same B0 plus a separately implemented full-table index and independent decision recomputation; return B0 only if verdicts agree, otherwise UNKNOWN with dissent. Same inputs and hard gates; not an external verifier."
+  },
+  "execution": {
+    "max_groups": 8,
+    "max_cases": 80,
+    "max_verifier_invocations": 240,
+    "dependencies": "Own code, standard JS only; no external model calls and no upstream execution.",
+    "cost": "Actual reference requests, deterministic verifier invocations, elapsed time if observable; no inference of dollar/token savings. Reference setup separate from arm execution.",
+    "evaluator": "Frozen variant dispositions, evaluator-only labels, compare each arm output against label. Preserve per-case input, raw arm output, expected label, failures, paired outcomes, exact counts and digests. Separate source/fixture, implementation and results commits. If a reference or execution cannot complete, stop with explicit blocker."
+  },
+  "decision": {
+    "gate": "At least one paired correct-disposition improvement, no new incorrect disposition, no critical false acceptance, full 80 valid case outputs. Report all outcomes; this is a narrow evaluator qualification, not Snowball promotion. If both fully correct and B1 no extra gain, retire this optional duplicate deterministic check only for this exact controlled scope; stop A0. If B1 loses, retain B0 as scoped comparison reference, not runtime activation. If inconclusive, stop and require genuinely different evidence before another attempt.",
+    "critical": "Any wrong ACCEPTED, truth leakage, missing output or budget breach blocks qualification.",
+    "global": "Champion DESF 0.3.1-preprod unchanged; M1-M4 PARTIAL, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED. R17 scope amendment unsigned; no R17 resampling or promotion. No historical result rewrite; no global or scoped default activation."
+  }
+}
