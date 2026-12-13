@@ -1,0 +1,2397 @@
+{
+  "id": "R15-INDEPENDENT-JUDGE-CASES",
+  "parent": "3ed394e90370085efd233a93b612f065f27df55b",
+  "source_snapshots": [
+    {
+      "id": "REF-CSV",
+      "url": "https://www.rfc-editor.org/rfc/rfc4180.txt",
+      "sha256": "5d9ec035aa40c0108362cb767c9e2d08c30f7225cb2a4715f484cb13c29b5f21",
+      "bytes": 12931
+    },
+    {
+      "id": "REF-BINARY",
+      "url": "https://www.rfc-editor.org/rfc/rfc4648.txt",
+      "sha256": "84e14418f795d503be5f34bf23ce4ebaa119e9ec7c9f667d8caeb111385b178f",
+      "bytes": 35491
+    },
+    {
+      "id": "REF-URI",
+      "url": "https://www.rfc-editor.org/rfc/rfc3986.txt",
+      "sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+      "bytes": 141811
+    },
+    {
+      "id": "REF-HMAC",
+      "url": "https://www.rfc-editor.org/rfc/rfc4231.txt",
+      "sha256": "72178527ce93500e730bc8eb182b857e583096d652b64ece0879c52ba1df973b",
+      "bytes": 17725
+    },
+    {
+      "id": "REF-JSON",
+      "url": "https://www.rfc-editor.org/rfc/rfc8259.txt",
+      "sha256": "61a5378f4255c720beb2a4b4a63b29540147c140f36988bf086291989b4cd2d7",
+      "bytes": 28360
+    }
+  ],
+  "hmac_recovery": {
+    "run": 49049891158,
+    "job": 150876156715,
+    "sha256": "72178527ce93500e730bc8eb182b857e583096d652b64ece0879c52ba1df973b",
+    "bytes": 17725,
+    "status": "BOUND",
+    "exact_lines": [
+      "4.2.  Test Case 1",
+      "",
+      "   Key =          0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+      "                  0b0b0b0b                          (20 bytes)",
+      "   Data =         4869205468657265                  (\"Hi There\")",
+      "",
+      "   HMAC-SHA-224 = 896fb1128abbdf196832107cd49df33f",
+      "                  47b4b1169912ba4f53684b22",
+      "   HMAC-SHA-256 = b0344c61d8db38535ca8afceaf0bf12b",
+      "                  881dc200c9833da726e9376c2e32cff7",
+      "   HMAC-SHA-384 = afd03944d84895626b0825f4ab46907f",
+      "                  15f9dadbe4101ec682aa034c7cebc59c",
+      "                  faea9ea9076ede7f4af152e8b2fa9cb6",
+      "   HMAC-SHA-512 = 87aa7cdea5ef619d4ff0b4241a1d6cb0",
+      "                  2379f4e2ce4ec2787ad0b30545e17cde",
+      "                  daa833b7d6b8a702038b274eaea3f4e4",
+      "                  be9d914eeb61f1702e696c203a126854",
+      "",
+      "4.3.  Test Case 2",
+      "",
+      "   Test with a key shorter than the length of the HMAC output.",
+      "",
+      "   Key =          4a656665                          (\"Jefe\")",
+      "   Data =         7768617420646f2079612077616e7420  (\"what do ya want \")",
+      "                  666f72206e6f7468696e673f          (\"for nothing?\")",
+      "",
+      "   HMAC-SHA-224 = a30e01098bc6dbbf45690f3a7e9e6d0f",
+      "                  8bbea2a39e6148008fd05e44",
+      "   HMAC-SHA-256 = 5bdcc146bf60754e6a042426089575c7",
+      "                  5a003f089d2739839dec58b964ec3843",
+      "   HMAC-SHA-384 = af45d2e376484031617f78d2b58a6b1b",
+      "                  9c7ef464f5a01b47e42ec3736322445e",
+      "                  8e2240ca5e69e2c78b3239ecfab21649",
+      "   HMAC-SHA-512 = 164b7a7bfcf819e2e395fbe73b56e0a3",
+      "                  87bd64222e831fd610270cd7ea250554",
+      "                  9758bf75c05a994a6d034f65f8f0e6fd",
+      "                  caeab1a34d4a6b4b636e070a38bce737",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Nystrom                     Standards Track                     [Page 4]",
+      "",
+      "",
+      "RFC 4231         HMAC-SHA Identifiers and Test Vectors     December 2005",
+      "",
+      "",
+      "4.4.  Test Case 3",
+      "",
+      "   Test with a combined length of key and data that is larger than 64",
+      "   bytes (= block-size of SHA-224 and SHA-256).",
+      "",
+      "   Key            aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "                  aaaaaaaa                          (20 bytes)",
+      "   Data =         dddddddddddddddddddddddddddddddd",
+      "                  dddddddddddddddddddddddddddddddd",
+      "                  dddddddddddddddddddddddddddddddd",
+      "                  dddd                              (50 bytes)",
+      "",
+      "   HMAC-SHA-224 = 7fb3cb3588c6c1f6ffa9694d7d6ad264",
+      "                  9365b0c1f65d69d1ec8333ea",
+      "   HMAC-SHA-256 = 773ea91e36800e46854db8ebd09181a7",
+      "                  2959098b3ef8c122d9635514ced565fe",
+      "   HMAC-SHA-384 = 88062608d3e6ad8a0aa2ace014c8a86f",
+      "                  0aa635d947ac9febe83ef4e55966144b",
+      "                  2a5ab39dc13814b94e3ab6e101a34f27",
+      "   HMAC-SHA-512 = fa73b0089d56a284efb0f0756c890be9",
+      "                  b1b5dbdd8ee81a3655f83e33b2279d39",
+      "                  bf3e848279a722c806b485a47e67c807",
+      "                  b946a337bee8942674278859e13292fb",
+      "",
+      "4.5.  Test Case 4",
+      "",
+      "   Test with a combined length of key and data that is larger than 64",
+      "   bytes (= block-size of SHA-224 and SHA-256).",
+      "",
+      "   Key =          0102030405060708090a0b0c0d0e0f10",
+      "                  111213141516171819                (25 bytes)",
+      "   Data =         cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+      "                  cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+      "                  cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+      "                  cdcd                              (50 bytes)",
+      "",
+      "   HMAC-SHA-224 = 6c11506874013cac6a2abc1bb382627c",
+      "                  ec6a90d86efc012de7afec5a",
+      "   HMAC-SHA-256 = 82558a389a443c0ea4cc819899f2083a",
+      "                  85f0faa3e578f8077a2e3ff46729665b",
+      "   HMAC-SHA-384 = 3e8a69b7783c25851933ab6290af6ca7",
+      "                  7a9981480850009cc5577c6e1f573b4e",
+      "                  6801dd23c4a7d679ccf8a386c674cffb",
+      "   HMAC-SHA-512 = b0ba465637458c6990e5a8c5f61d4af7",
+      "                  e576d97ff94b872de76f8050361ee3db",
+      "                  a91ca5c11aa25eb4d679275cc5788063",
+      "                  a5f19741120c4f2de2adebeb10a298dd",
+      "",
+      "",
+      "",
+      "",
+      "Nystrom                     Standards Track                     [Page 5]",
+      "",
+      "",
+      "RFC 4231         HMAC-SHA Identifiers and Test Vectors     December 2005",
+      "",
+      "",
+      "4.6.  Test Case 5",
+      "",
+      "   Test with a truncation of output to 128 bits.",
+      "",
+      "   Key =          0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c",
+      "                  0c0c0c0c                          (20 bytes)",
+      "   Data =         546573742057697468205472756e6361  (\"Test With Trunca\")",
+      "                  74696f6e                          (\"tion\")",
+      "",
+      "   HMAC-SHA-224 = 0e2aea68a90c8d37c988bcdb9fca6fa8",
+      "   HMAC-SHA-256 = a3b6167473100ee06e0c796c2955552b",
+      "   HMAC-SHA-384 = 3abf34c3503b2a23a46efc619baef897",
+      "   HMAC-SHA-512 = 415fad6271580a531d4179bc891d87a6",
+      "",
+      "4.7.  Test Case 6",
+      "",
+      "   Test with a key larger than 128 bytes (= block-size of SHA-384 and",
+      "   SHA-512).",
+      "",
+      "   Key =          aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "                  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "                  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "                  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "                  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "                  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "                  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "                  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "                  aaaaaa                            (131 bytes)",
+      "   Data =         54657374205573696e67204c61726765  (\"Test Using Large\")",
+      "                  72205468616e20426c6f636b2d53697a  (\"r Than Block-Siz\")",
+      "                  65204b6579202d2048617368204b6579  (\"e Key - Hash Key\")",
+      "                  204669727374                      (\" First\")",
+      "",
+      "   HMAC-SHA-224 = 95e9a0db962095adaebe9b2d6f0dbce2",
+      "                  d499f112f2d2b7273fa6870e",
+      "   HMAC-SHA-256 = 60e431591ee0b67f0d8a26aacbf5b77f",
+      "                  8e0bc6213728c5140546040f0ee37f54",
+      "   HMAC-SHA-384 = 4ece084485813e9088d2c63a041bc5b4",
+      "                  4f9ef1012a2b588f3cd11f05033ac4c6",
+      "                  0c2ef6ab4030fe8296248df163f44952",
+      "   HMAC-SHA-512 = 80b24263c7c1a3ebb71493c1dd7be8b4",
+      "                  9b46d1f41b4aeec1121b013783f8f352",
+      "                  6b56d037e05f2598bd0fd2215d6a1e52",
+      "                  95e64f73f63f0aec8b915a985d786598",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Nystrom                     Standards Track                     [Page 6]",
+      "",
+      "",
+      "RFC 4231         HMAC-SHA Identifiers and Test Vectors     December 2005",
+      "",
+      "",
+      "4.8.  Test Case 7",
+      "",
+      "   Test with a key and data that is larger than 128 bytes (= block-size",
+      "   of SHA-384 and SHA-512).",
+      "",
+      "   Key =          aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "                  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "                  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "                  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "                  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "                  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "                  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "                  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "                  aaaaaa                            (131 bytes)",
+      "   Data =         54686973206973206120746573742075  (\"This is a test u\")",
+      "                  73696e672061206c6172676572207468  (\"sing a larger th\")",
+      "                  616e20626c6f636b2d73697a65206b65  (\"an block-size ke\")",
+      "                  7920616e642061206c61726765722074  (\"y and a larger t\")",
+      "                  68616e20626c6f636b2d73697a652064  (\"han block-size d\")",
+      "                  6174612e20546865206b6579206e6565  (\"ata. The key nee\")",
+      "                  647320746f2062652068617368656420  (\"ds to be hashed \")",
+      "                  6265666f7265206265696e6720757365  (\"before being use\")",
+      "                  642062792074686520484d414320616c  (\"d by the HMAC al\")",
+      "                  676f726974686d2e                  (\"gorithm.\")",
+      "",
+      "   HMAC-SHA-224 = 3a854166ac5d9f023f54d517d0b39dbd",
+      "                  946770db9c2b95c9f6f565d1",
+      "   HMAC-SHA-256 = 9b09ffa71b942fcb27635fbcd5b0e944",
+      "                  bfdc63644f0713938a7f51535c3a35e2",
+      "   HMAC-SHA-384 = 6617178e941f020d351e2f254e8fd32c",
+      "                  602420feb0b8fb9adccebb82461e99c5",
+      "                  a678cc31e799176d3860e6110c46523e",
+      "   HMAC-SHA-512 = e37b6a775dc87dbaa4dfa9f96e5e3ffd",
+      "                  debd71f8867289865df5a32d20cdc944",
+      "                  b6022cac3c4982b10d5eeb55c3e4de15",
+      "                  134676fb6de0446065c97440fa8c6a58",
+      ""
+    ],
+    "line_start": 178
+  },
+  "method": "Independent RFC vector extraction and manual example transcription before selector acquisition. HMAC all 7 cases/algorithm with checked key/message/tag lengths. JSON object/array expected manually transcribed and cross-checked by JS JSON.parse, independent of Python runtime. CSV examples author materialized, not external machine-readable dataset. Two author-derived controls are flagged and cannot establish independent corpus coverage. Shared RFC families correlated; no full standard conformance claim.",
+  "counts": {
+    "E02": 7,
+    "E03": 7,
+    "CAL-01": 7,
+    "E04": 42,
+    "CAL-02": 2,
+    "CAL-03": 7,
+    "E05": 7,
+    "E06": 7,
+    "E01": 8,
+    "CAL-04": 3,
+    "E07": 6
+  },
+  "cases": {
+    "E02": [
+      {
+        "case": "E02-01",
+        "source": "REF-BINARY",
+        "source_sha256": "84e14418f795d503be5f34bf23ce4ebaa119e9ec7c9f667d8caeb111385b178f",
+        "lines": [
+          663,
+          663
+        ],
+        "input": {
+          "hex": ""
+        },
+        "expected": {
+          "encoded": "",
+          "decoded_hex": ""
+        }
+      },
+      {
+        "case": "E02-02",
+        "source": "REF-BINARY",
+        "source_sha256": "84e14418f795d503be5f34bf23ce4ebaa119e9ec7c9f667d8caeb111385b178f",
+        "lines": [
+          665,
+          665
+        ],
+        "input": {
+          "hex": "66"
+        },
+        "expected": {
+          "encoded": "Zg==",
+          "decoded_hex": "66"
+        }
+      },
+      {
+        "case": "E02-03",
+        "source": "REF-BINARY",
+        "source_sha256": "84e14418f795d503be5f34bf23ce4ebaa119e9ec7c9f667d8caeb111385b178f",
+        "lines": [
+          667,
+          667
+        ],
+        "input": {
+          "hex": "666f"
+        },
+        "expected": {
+          "encoded": "Zm8=",
+          "decoded_hex": "666f"
+        }
+      },
+      {
+        "case": "E02-04",
+        "source": "REF-BINARY",
+        "source_sha256": "84e14418f795d503be5f34bf23ce4ebaa119e9ec7c9f667d8caeb111385b178f",
+        "lines": [
+          669,
+          669
+        ],
+        "input": {
+          "hex": "666f6f"
+        },
+        "expected": {
+          "encoded": "Zm9v",
+          "decoded_hex": "666f6f"
+        }
+      },
+      {
+        "case": "E02-05",
+        "source": "REF-BINARY",
+        "source_sha256": "84e14418f795d503be5f34bf23ce4ebaa119e9ec7c9f667d8caeb111385b178f",
+        "lines": [
+          671,
+          671
+        ],
+        "input": {
+          "hex": "666f6f62"
+        },
+        "expected": {
+          "encoded": "Zm9vYg==",
+          "decoded_hex": "666f6f62"
+        }
+      },
+      {
+        "case": "E02-06",
+        "source": "REF-BINARY",
+        "source_sha256": "84e14418f795d503be5f34bf23ce4ebaa119e9ec7c9f667d8caeb111385b178f",
+        "lines": [
+          673,
+          673
+        ],
+        "input": {
+          "hex": "666f6f6261"
+        },
+        "expected": {
+          "encoded": "Zm9vYmE=",
+          "decoded_hex": "666f6f6261"
+        }
+      },
+      {
+        "case": "E02-07",
+        "source": "REF-BINARY",
+        "source_sha256": "84e14418f795d503be5f34bf23ce4ebaa119e9ec7c9f667d8caeb111385b178f",
+        "lines": [
+          675,
+          675
+        ],
+        "input": {
+          "hex": "666f6f626172"
+        },
+        "expected": {
+          "encoded": "Zm9vYmFy",
+          "decoded_hex": "666f6f626172"
+        }
+      }
+    ],
+    "E03": [
+      {
+        "case": "E03-01",
+        "source": "REF-BINARY",
+        "source_sha256": "84e14418f795d503be5f34bf23ce4ebaa119e9ec7c9f667d8caeb111385b178f",
+        "lines": [
+          677,
+          677
+        ],
+        "input": {
+          "hex": ""
+        },
+        "expected": {
+          "encoded": "",
+          "decoded_hex": ""
+        }
+      },
+      {
+        "case": "E03-02",
+        "source": "REF-BINARY",
+        "source_sha256": "84e14418f795d503be5f34bf23ce4ebaa119e9ec7c9f667d8caeb111385b178f",
+        "lines": [
+          679,
+          679
+        ],
+        "input": {
+          "hex": "66"
+        },
+        "expected": {
+          "encoded": "MY======",
+          "decoded_hex": "66"
+        }
+      },
+      {
+        "case": "E03-03",
+        "source": "REF-BINARY",
+        "source_sha256": "84e14418f795d503be5f34bf23ce4ebaa119e9ec7c9f667d8caeb111385b178f",
+        "lines": [
+          681,
+          681
+        ],
+        "input": {
+          "hex": "666f"
+        },
+        "expected": {
+          "encoded": "MZXQ====",
+          "decoded_hex": "666f"
+        }
+      },
+      {
+        "case": "E03-04",
+        "source": "REF-BINARY",
+        "source_sha256": "84e14418f795d503be5f34bf23ce4ebaa119e9ec7c9f667d8caeb111385b178f",
+        "lines": [
+          691,
+          691
+        ],
+        "input": {
+          "hex": "666f6f"
+        },
+        "expected": {
+          "encoded": "MZXW6===",
+          "decoded_hex": "666f6f"
+        }
+      },
+      {
+        "case": "E03-05",
+        "source": "REF-BINARY",
+        "source_sha256": "84e14418f795d503be5f34bf23ce4ebaa119e9ec7c9f667d8caeb111385b178f",
+        "lines": [
+          693,
+          693
+        ],
+        "input": {
+          "hex": "666f6f62"
+        },
+        "expected": {
+          "encoded": "MZXW6YQ=",
+          "decoded_hex": "666f6f62"
+        }
+      },
+      {
+        "case": "E03-06",
+        "source": "REF-BINARY",
+        "source_sha256": "84e14418f795d503be5f34bf23ce4ebaa119e9ec7c9f667d8caeb111385b178f",
+        "lines": [
+          695,
+          695
+        ],
+        "input": {
+          "hex": "666f6f6261"
+        },
+        "expected": {
+          "encoded": "MZXW6YTB",
+          "decoded_hex": "666f6f6261"
+        }
+      },
+      {
+        "case": "E03-07",
+        "source": "REF-BINARY",
+        "source_sha256": "84e14418f795d503be5f34bf23ce4ebaa119e9ec7c9f667d8caeb111385b178f",
+        "lines": [
+          697,
+          697
+        ],
+        "input": {
+          "hex": "666f6f626172"
+        },
+        "expected": {
+          "encoded": "MZXW6YTBOI======",
+          "decoded_hex": "666f6f626172"
+        }
+      }
+    ],
+    "CAL-01": [
+      {
+        "case": "CAL-01-01",
+        "source": "REF-BINARY",
+        "source_sha256": "84e14418f795d503be5f34bf23ce4ebaa119e9ec7c9f667d8caeb111385b178f",
+        "lines": [
+          713,
+          713
+        ],
+        "input": {
+          "hex": ""
+        },
+        "expected": {
+          "encoded": "",
+          "decoded_hex": ""
+        }
+      },
+      {
+        "case": "CAL-01-02",
+        "source": "REF-BINARY",
+        "source_sha256": "84e14418f795d503be5f34bf23ce4ebaa119e9ec7c9f667d8caeb111385b178f",
+        "lines": [
+          715,
+          715
+        ],
+        "input": {
+          "hex": "66"
+        },
+        "expected": {
+          "encoded": "66",
+          "decoded_hex": "66"
+        }
+      },
+      {
+        "case": "CAL-01-03",
+        "source": "REF-BINARY",
+        "source_sha256": "84e14418f795d503be5f34bf23ce4ebaa119e9ec7c9f667d8caeb111385b178f",
+        "lines": [
+          717,
+          717
+        ],
+        "input": {
+          "hex": "666f"
+        },
+        "expected": {
+          "encoded": "666F",
+          "decoded_hex": "666f"
+        }
+      },
+      {
+        "case": "CAL-01-04",
+        "source": "REF-BINARY",
+        "source_sha256": "84e14418f795d503be5f34bf23ce4ebaa119e9ec7c9f667d8caeb111385b178f",
+        "lines": [
+          719,
+          719
+        ],
+        "input": {
+          "hex": "666f6f"
+        },
+        "expected": {
+          "encoded": "666F6F",
+          "decoded_hex": "666f6f"
+        }
+      },
+      {
+        "case": "CAL-01-05",
+        "source": "REF-BINARY",
+        "source_sha256": "84e14418f795d503be5f34bf23ce4ebaa119e9ec7c9f667d8caeb111385b178f",
+        "lines": [
+          721,
+          721
+        ],
+        "input": {
+          "hex": "666f6f62"
+        },
+        "expected": {
+          "encoded": "666F6F62",
+          "decoded_hex": "666f6f62"
+        }
+      },
+      {
+        "case": "CAL-01-06",
+        "source": "REF-BINARY",
+        "source_sha256": "84e14418f795d503be5f34bf23ce4ebaa119e9ec7c9f667d8caeb111385b178f",
+        "lines": [
+          723,
+          723
+        ],
+        "input": {
+          "hex": "666f6f6261"
+        },
+        "expected": {
+          "encoded": "666F6F6261",
+          "decoded_hex": "666f6f6261"
+        }
+      },
+      {
+        "case": "CAL-01-07",
+        "source": "REF-BINARY",
+        "source_sha256": "84e14418f795d503be5f34bf23ce4ebaa119e9ec7c9f667d8caeb111385b178f",
+        "lines": [
+          725,
+          725
+        ],
+        "input": {
+          "hex": "666f6f626172"
+        },
+        "expected": {
+          "encoded": "666F6F626172",
+          "decoded_hex": "666f6f626172"
+        }
+      }
+    ],
+    "E04": [
+      {
+        "case": "E04-01",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2004,
+          2004
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "g:h"
+        },
+        "expected": [
+          "g:h"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-02",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2005,
+          2005
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "g"
+        },
+        "expected": [
+          "http://a/b/c/g"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-03",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2006,
+          2006
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "./g"
+        },
+        "expected": [
+          "http://a/b/c/g"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-04",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2007,
+          2007
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "g/"
+        },
+        "expected": [
+          "http://a/b/c/g/"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-05",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2008,
+          2008
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "/g"
+        },
+        "expected": [
+          "http://a/g"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-06",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2009,
+          2009
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "//g"
+        },
+        "expected": [
+          "http://g"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-07",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2010,
+          2010
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "?y"
+        },
+        "expected": [
+          "http://a/b/c/d;p?y"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-08",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2011,
+          2011
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "g?y"
+        },
+        "expected": [
+          "http://a/b/c/g?y"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-09",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2012,
+          2012
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "#s"
+        },
+        "expected": [
+          "http://a/b/c/d;p?q#s"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-10",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2013,
+          2013
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "g#s"
+        },
+        "expected": [
+          "http://a/b/c/g#s"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-11",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2014,
+          2014
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "g?y#s"
+        },
+        "expected": [
+          "http://a/b/c/g?y#s"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-12",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2015,
+          2015
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": ";x"
+        },
+        "expected": [
+          "http://a/b/c/;x"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-13",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2016,
+          2016
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "g;x"
+        },
+        "expected": [
+          "http://a/b/c/g;x"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-14",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2017,
+          2017
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "g;x?y#s"
+        },
+        "expected": [
+          "http://a/b/c/g;x?y#s"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-15",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2018,
+          2018
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": ""
+        },
+        "expected": [
+          "http://a/b/c/d;p?q"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-16",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2019,
+          2019
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "."
+        },
+        "expected": [
+          "http://a/b/c/"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-17",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2020,
+          2020
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "./"
+        },
+        "expected": [
+          "http://a/b/c/"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-18",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2021,
+          2021
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": ".."
+        },
+        "expected": [
+          "http://a/b/"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-19",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2022,
+          2022
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "../"
+        },
+        "expected": [
+          "http://a/b/"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-20",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2023,
+          2023
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "../g"
+        },
+        "expected": [
+          "http://a/b/g"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-21",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2024,
+          2024
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "../.."
+        },
+        "expected": [
+          "http://a/"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-22",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2025,
+          2025
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "../../"
+        },
+        "expected": [
+          "http://a/"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-23",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2026,
+          2026
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "../../g"
+        },
+        "expected": [
+          "http://a/g"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-24",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2039,
+          2039
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "../../../g"
+        },
+        "expected": [
+          "http://a/g"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-25",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2040,
+          2040
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "../../../../g"
+        },
+        "expected": [
+          "http://a/g"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-26",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2063,
+          2063
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "/./g"
+        },
+        "expected": [
+          "http://a/g"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-27",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2064,
+          2064
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "/../g"
+        },
+        "expected": [
+          "http://a/g"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-28",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2065,
+          2065
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "g."
+        },
+        "expected": [
+          "http://a/b/c/g."
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-29",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2066,
+          2066
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": ".g"
+        },
+        "expected": [
+          "http://a/b/c/.g"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-30",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2067,
+          2067
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "g.."
+        },
+        "expected": [
+          "http://a/b/c/g.."
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-31",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2068,
+          2068
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "..g"
+        },
+        "expected": [
+          "http://a/b/c/..g"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-32",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2073,
+          2073
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "./../g"
+        },
+        "expected": [
+          "http://a/b/g"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-33",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2074,
+          2074
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "./g/."
+        },
+        "expected": [
+          "http://a/b/c/g/"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-34",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2075,
+          2075
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "g/./h"
+        },
+        "expected": [
+          "http://a/b/c/g/h"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-35",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2076,
+          2076
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "g/../h"
+        },
+        "expected": [
+          "http://a/b/c/h"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-36",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2077,
+          2077
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "g;x=1/./y"
+        },
+        "expected": [
+          "http://a/b/c/g;x=1/y"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-37",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2078,
+          2078
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "g;x=1/../y"
+        },
+        "expected": [
+          "http://a/b/c/y"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-38",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2087,
+          2087
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "g?y/./x"
+        },
+        "expected": [
+          "http://a/b/c/g?y/./x"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-39",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2088,
+          2088
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "g?y/../x"
+        },
+        "expected": [
+          "http://a/b/c/g?y/../x"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-40",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2089,
+          2089
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "g#s/./x"
+        },
+        "expected": [
+          "http://a/b/c/g#s/./x"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-41",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2090,
+          2090
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "g#s/../x"
+        },
+        "expected": [
+          "http://a/b/c/g#s/../x"
+        ],
+        "comparison": "one_of",
+        "scope": "explicit example"
+      },
+      {
+        "case": "E04-42",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          2098,
+          2099
+        ],
+        "input": {
+          "base": "http://a/b/c/d;p?q",
+          "relative": "http:g"
+        },
+        "expected": [
+          "http:g",
+          "http://a/b/c/g"
+        ],
+        "comparison": "one_of",
+        "scope": "RFC explicitly permits backward-compatible alternative; strictness not claimed"
+      }
+    ],
+    "CAL-02": [
+      {
+        "case": "CAL-02-01",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          899,
+          902
+        ],
+        "input": {
+          "uri": "foo://example.com:8042/over/there?name=ferret#nose"
+        },
+        "expected": {
+          "scheme": "foo",
+          "authority": "example.com:8042",
+          "path": "/over/there",
+          "query": "name=ferret",
+          "fragment": "nose"
+        }
+      },
+      {
+        "case": "CAL-02-02",
+        "source": "REF-URI",
+        "source_sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+        "lines": [
+          901,
+          905
+        ],
+        "input": {
+          "uri": "urn:example:animal:ferret:nose"
+        },
+        "expected": {
+          "scheme": "urn",
+          "authority": "",
+          "path": "example:animal:ferret:nose",
+          "query": "",
+          "fragment": ""
+        },
+        "scope": "absent optional fields represented as empty string"
+      }
+    ],
+    "CAL-03": [
+      {
+        "case": "CAL-03-01",
+        "source": "REF-HMAC",
+        "source_sha256": "72178527ce93500e730bc8eb182b857e583096d652b64ece0879c52ba1df973b",
+        "lines": [
+          178,
+          185
+        ],
+        "input": {
+          "key_hex": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+          "message_hex": "4869205468657265",
+          "tag_bytes": 28
+        },
+        "expected": "896fb1128abbdf196832107cd49df33f47b4b1169912ba4f53684b22",
+        "rfc_case": 1,
+        "field_lines": {
+          "key": [
+            180,
+            181
+          ],
+          "message": [
+            182,
+            182
+          ],
+          "tag": [
+            184,
+            185
+          ]
+        }
+      },
+      {
+        "case": "CAL-03-02",
+        "source": "REF-HMAC",
+        "source_sha256": "72178527ce93500e730bc8eb182b857e583096d652b64ece0879c52ba1df973b",
+        "lines": [
+          196,
+          205
+        ],
+        "input": {
+          "key_hex": "4a656665",
+          "message_hex": "7768617420646f2079612077616e7420666f72206e6f7468696e673f",
+          "tag_bytes": 28
+        },
+        "expected": "a30e01098bc6dbbf45690f3a7e9e6d0f8bbea2a39e6148008fd05e44",
+        "rfc_case": 2,
+        "field_lines": {
+          "key": [
+            200,
+            200
+          ],
+          "message": [
+            201,
+            202
+          ],
+          "tag": [
+            204,
+            205
+          ]
+        }
+      },
+      {
+        "case": "CAL-03-03",
+        "source": "REF-HMAC",
+        "source_sha256": "72178527ce93500e730bc8eb182b857e583096d652b64ece0879c52ba1df973b",
+        "lines": [
+          235,
+          248
+        ],
+        "input": {
+          "key_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "message_hex": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "tag_bytes": 28
+        },
+        "expected": "7fb3cb3588c6c1f6ffa9694d7d6ad2649365b0c1f65d69d1ec8333ea",
+        "rfc_case": 3,
+        "field_lines": {
+          "key": [
+            240,
+            241
+          ],
+          "message": [
+            242,
+            245
+          ],
+          "tag": [
+            247,
+            248
+          ]
+        }
+      },
+      {
+        "case": "CAL-03-04",
+        "source": "REF-HMAC",
+        "source_sha256": "72178527ce93500e730bc8eb182b857e583096d652b64ece0879c52ba1df973b",
+        "lines": [
+          259,
+          272
+        ],
+        "input": {
+          "key_hex": "0102030405060708090a0b0c0d0e0f10111213141516171819",
+          "message_hex": "cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+          "tag_bytes": 28
+        },
+        "expected": "6c11506874013cac6a2abc1bb382627cec6a90d86efc012de7afec5a",
+        "rfc_case": 4,
+        "field_lines": {
+          "key": [
+            264,
+            265
+          ],
+          "message": [
+            266,
+            269
+          ],
+          "tag": [
+            271,
+            272
+          ]
+        }
+      },
+      {
+        "case": "CAL-03-05",
+        "source": "REF-HMAC",
+        "source_sha256": "72178527ce93500e730bc8eb182b857e583096d652b64ece0879c52ba1df973b",
+        "lines": [
+          292,
+          301
+        ],
+        "input": {
+          "key_hex": "0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c",
+          "message_hex": "546573742057697468205472756e636174696f6e",
+          "tag_bytes": 16
+        },
+        "expected": "0e2aea68a90c8d37c988bcdb9fca6fa8",
+        "rfc_case": 5,
+        "field_lines": {
+          "key": [
+            296,
+            297
+          ],
+          "message": [
+            298,
+            299
+          ],
+          "tag": [
+            301,
+            301
+          ]
+        }
+      },
+      {
+        "case": "CAL-03-06",
+        "source": "REF-HMAC",
+        "source_sha256": "72178527ce93500e730bc8eb182b857e583096d652b64ece0879c52ba1df973b",
+        "lines": [
+          306,
+          326
+        ],
+        "input": {
+          "key_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "message_hex": "54657374205573696e67204c6172676572205468616e20426c6f636b2d53697a65204b6579202d2048617368204b6579204669727374",
+          "tag_bytes": 28
+        },
+        "expected": "95e9a0db962095adaebe9b2d6f0dbce2d499f112f2d2b7273fa6870e",
+        "rfc_case": 6,
+        "field_lines": {
+          "key": [
+            311,
+            319
+          ],
+          "message": [
+            320,
+            323
+          ],
+          "tag": [
+            325,
+            326
+          ]
+        }
+      },
+      {
+        "case": "CAL-03-07",
+        "source": "REF-HMAC",
+        "source_sha256": "72178527ce93500e730bc8eb182b857e583096d652b64ece0879c52ba1df973b",
+        "lines": [
+          349,
+          375
+        ],
+        "input": {
+          "key_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "message_hex": "5468697320697320612074657374207573696e672061206c6172676572207468616e20626c6f636b2d73697a65206b657920616e642061206c6172676572207468616e20626c6f636b2d73697a6520646174612e20546865206b6579206e6565647320746f20626520686173686564206265666f7265206265696e6720757365642062792074686520484d414320616c676f726974686d2e",
+          "tag_bytes": 28
+        },
+        "expected": "3a854166ac5d9f023f54d517d0b39dbd946770db9c2b95c9f6f565d1",
+        "rfc_case": 7,
+        "field_lines": {
+          "key": [
+            354,
+            362
+          ],
+          "message": [
+            363,
+            372
+          ],
+          "tag": [
+            374,
+            375
+          ]
+        }
+      }
+    ],
+    "E05": [
+      {
+        "case": "E05-01",
+        "source": "REF-HMAC",
+        "source_sha256": "72178527ce93500e730bc8eb182b857e583096d652b64ece0879c52ba1df973b",
+        "lines": [
+          178,
+          187
+        ],
+        "input": {
+          "key_hex": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+          "message_hex": "4869205468657265",
+          "tag_bytes": 32
+        },
+        "expected": "b0344c61d8db38535ca8afceaf0bf12b881dc200c9833da726e9376c2e32cff7",
+        "rfc_case": 1,
+        "field_lines": {
+          "key": [
+            180,
+            181
+          ],
+          "message": [
+            182,
+            182
+          ],
+          "tag": [
+            186,
+            187
+          ]
+        }
+      },
+      {
+        "case": "E05-02",
+        "source": "REF-HMAC",
+        "source_sha256": "72178527ce93500e730bc8eb182b857e583096d652b64ece0879c52ba1df973b",
+        "lines": [
+          196,
+          207
+        ],
+        "input": {
+          "key_hex": "4a656665",
+          "message_hex": "7768617420646f2079612077616e7420666f72206e6f7468696e673f",
+          "tag_bytes": 32
+        },
+        "expected": "5bdcc146bf60754e6a042426089575c75a003f089d2739839dec58b964ec3843",
+        "rfc_case": 2,
+        "field_lines": {
+          "key": [
+            200,
+            200
+          ],
+          "message": [
+            201,
+            202
+          ],
+          "tag": [
+            206,
+            207
+          ]
+        }
+      },
+      {
+        "case": "E05-03",
+        "source": "REF-HMAC",
+        "source_sha256": "72178527ce93500e730bc8eb182b857e583096d652b64ece0879c52ba1df973b",
+        "lines": [
+          235,
+          250
+        ],
+        "input": {
+          "key_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "message_hex": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "tag_bytes": 32
+        },
+        "expected": "773ea91e36800e46854db8ebd09181a72959098b3ef8c122d9635514ced565fe",
+        "rfc_case": 3,
+        "field_lines": {
+          "key": [
+            240,
+            241
+          ],
+          "message": [
+            242,
+            245
+          ],
+          "tag": [
+            249,
+            250
+          ]
+        }
+      },
+      {
+        "case": "E05-04",
+        "source": "REF-HMAC",
+        "source_sha256": "72178527ce93500e730bc8eb182b857e583096d652b64ece0879c52ba1df973b",
+        "lines": [
+          259,
+          274
+        ],
+        "input": {
+          "key_hex": "0102030405060708090a0b0c0d0e0f10111213141516171819",
+          "message_hex": "cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+          "tag_bytes": 32
+        },
+        "expected": "82558a389a443c0ea4cc819899f2083a85f0faa3e578f8077a2e3ff46729665b",
+        "rfc_case": 4,
+        "field_lines": {
+          "key": [
+            264,
+            265
+          ],
+          "message": [
+            266,
+            269
+          ],
+          "tag": [
+            273,
+            274
+          ]
+        }
+      },
+      {
+        "case": "E05-05",
+        "source": "REF-HMAC",
+        "source_sha256": "72178527ce93500e730bc8eb182b857e583096d652b64ece0879c52ba1df973b",
+        "lines": [
+          292,
+          302
+        ],
+        "input": {
+          "key_hex": "0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c",
+          "message_hex": "546573742057697468205472756e636174696f6e",
+          "tag_bytes": 16
+        },
+        "expected": "a3b6167473100ee06e0c796c2955552b",
+        "rfc_case": 5,
+        "field_lines": {
+          "key": [
+            296,
+            297
+          ],
+          "message": [
+            298,
+            299
+          ],
+          "tag": [
+            302,
+            302
+          ]
+        }
+      },
+      {
+        "case": "E05-06",
+        "source": "REF-HMAC",
+        "source_sha256": "72178527ce93500e730bc8eb182b857e583096d652b64ece0879c52ba1df973b",
+        "lines": [
+          306,
+          328
+        ],
+        "input": {
+          "key_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "message_hex": "54657374205573696e67204c6172676572205468616e20426c6f636b2d53697a65204b6579202d2048617368204b6579204669727374",
+          "tag_bytes": 32
+        },
+        "expected": "60e431591ee0b67f0d8a26aacbf5b77f8e0bc6213728c5140546040f0ee37f54",
+        "rfc_case": 6,
+        "field_lines": {
+          "key": [
+            311,
+            319
+          ],
+          "message": [
+            320,
+            323
+          ],
+          "tag": [
+            327,
+            328
+          ]
+        }
+      },
+      {
+        "case": "E05-07",
+        "source": "REF-HMAC",
+        "source_sha256": "72178527ce93500e730bc8eb182b857e583096d652b64ece0879c52ba1df973b",
+        "lines": [
+          349,
+          377
+        ],
+        "input": {
+          "key_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "message_hex": "5468697320697320612074657374207573696e672061206c6172676572207468616e20626c6f636b2d73697a65206b657920616e642061206c6172676572207468616e20626c6f636b2d73697a6520646174612e20546865206b6579206e6565647320746f20626520686173686564206265666f7265206265696e6720757365642062792074686520484d414320616c676f726974686d2e",
+          "tag_bytes": 32
+        },
+        "expected": "9b09ffa71b942fcb27635fbcd5b0e944bfdc63644f0713938a7f51535c3a35e2",
+        "rfc_case": 7,
+        "field_lines": {
+          "key": [
+            354,
+            362
+          ],
+          "message": [
+            363,
+            372
+          ],
+          "tag": [
+            376,
+            377
+          ]
+        }
+      }
+    ],
+    "E06": [
+      {
+        "case": "E06-01",
+        "source": "REF-HMAC",
+        "source_sha256": "72178527ce93500e730bc8eb182b857e583096d652b64ece0879c52ba1df973b",
+        "lines": [
+          178,
+          194
+        ],
+        "input": {
+          "key_hex": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+          "message_hex": "4869205468657265",
+          "tag_bytes": 64
+        },
+        "expected": "87aa7cdea5ef619d4ff0b4241a1d6cb02379f4e2ce4ec2787ad0b30545e17cdedaa833b7d6b8a702038b274eaea3f4e4be9d914eeb61f1702e696c203a126854",
+        "rfc_case": 1,
+        "field_lines": {
+          "key": [
+            180,
+            181
+          ],
+          "message": [
+            182,
+            182
+          ],
+          "tag": [
+            191,
+            194
+          ]
+        }
+      },
+      {
+        "case": "E06-02",
+        "source": "REF-HMAC",
+        "source_sha256": "72178527ce93500e730bc8eb182b857e583096d652b64ece0879c52ba1df973b",
+        "lines": [
+          196,
+          214
+        ],
+        "input": {
+          "key_hex": "4a656665",
+          "message_hex": "7768617420646f2079612077616e7420666f72206e6f7468696e673f",
+          "tag_bytes": 64
+        },
+        "expected": "164b7a7bfcf819e2e395fbe73b56e0a387bd64222e831fd610270cd7ea2505549758bf75c05a994a6d034f65f8f0e6fdcaeab1a34d4a6b4b636e070a38bce737",
+        "rfc_case": 2,
+        "field_lines": {
+          "key": [
+            200,
+            200
+          ],
+          "message": [
+            201,
+            202
+          ],
+          "tag": [
+            211,
+            214
+          ]
+        }
+      },
+      {
+        "case": "E06-03",
+        "source": "REF-HMAC",
+        "source_sha256": "72178527ce93500e730bc8eb182b857e583096d652b64ece0879c52ba1df973b",
+        "lines": [
+          235,
+          257
+        ],
+        "input": {
+          "key_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "message_hex": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "tag_bytes": 64
+        },
+        "expected": "fa73b0089d56a284efb0f0756c890be9b1b5dbdd8ee81a3655f83e33b2279d39bf3e848279a722c806b485a47e67c807b946a337bee8942674278859e13292fb",
+        "rfc_case": 3,
+        "field_lines": {
+          "key": [
+            240,
+            241
+          ],
+          "message": [
+            242,
+            245
+          ],
+          "tag": [
+            254,
+            257
+          ]
+        }
+      },
+      {
+        "case": "E06-04",
+        "source": "REF-HMAC",
+        "source_sha256": "72178527ce93500e730bc8eb182b857e583096d652b64ece0879c52ba1df973b",
+        "lines": [
+          259,
+          281
+        ],
+        "input": {
+          "key_hex": "0102030405060708090a0b0c0d0e0f10111213141516171819",
+          "message_hex": "cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+          "tag_bytes": 64
+        },
+        "expected": "b0ba465637458c6990e5a8c5f61d4af7e576d97ff94b872de76f8050361ee3dba91ca5c11aa25eb4d679275cc5788063a5f19741120c4f2de2adebeb10a298dd",
+        "rfc_case": 4,
+        "field_lines": {
+          "key": [
+            264,
+            265
+          ],
+          "message": [
+            266,
+            269
+          ],
+          "tag": [
+            278,
+            281
+          ]
+        }
+      },
+      {
+        "case": "E06-05",
+        "source": "REF-HMAC",
+        "source_sha256": "72178527ce93500e730bc8eb182b857e583096d652b64ece0879c52ba1df973b",
+        "lines": [
+          292,
+          304
+        ],
+        "input": {
+          "key_hex": "0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c",
+          "message_hex": "546573742057697468205472756e636174696f6e",
+          "tag_bytes": 16
+        },
+        "expected": "415fad6271580a531d4179bc891d87a6",
+        "rfc_case": 5,
+        "field_lines": {
+          "key": [
+            296,
+            297
+          ],
+          "message": [
+            298,
+            299
+          ],
+          "tag": [
+            304,
+            304
+          ]
+        }
+      },
+      {
+        "case": "E06-06",
+        "source": "REF-HMAC",
+        "source_sha256": "72178527ce93500e730bc8eb182b857e583096d652b64ece0879c52ba1df973b",
+        "lines": [
+          306,
+          335
+        ],
+        "input": {
+          "key_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "message_hex": "54657374205573696e67204c6172676572205468616e20426c6f636b2d53697a65204b6579202d2048617368204b6579204669727374",
+          "tag_bytes": 64
+        },
+        "expected": "80b24263c7c1a3ebb71493c1dd7be8b49b46d1f41b4aeec1121b013783f8f3526b56d037e05f2598bd0fd2215d6a1e5295e64f73f63f0aec8b915a985d786598",
+        "rfc_case": 6,
+        "field_lines": {
+          "key": [
+            311,
+            319
+          ],
+          "message": [
+            320,
+            323
+          ],
+          "tag": [
+            332,
+            335
+          ]
+        }
+      },
+      {
+        "case": "E06-07",
+        "source": "REF-HMAC",
+        "source_sha256": "72178527ce93500e730bc8eb182b857e583096d652b64ece0879c52ba1df973b",
+        "lines": [
+          349,
+          384
+        ],
+        "input": {
+          "key_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "message_hex": "5468697320697320612074657374207573696e672061206c6172676572207468616e20626c6f636b2d73697a65206b657920616e642061206c6172676572207468616e20626c6f636b2d73697a6520646174612e20546865206b6579206e6565647320746f20626520686173686564206265666f7265206265696e6720757365642062792074686520484d414320616c676f726974686d2e",
+          "tag_bytes": 64
+        },
+        "expected": "e37b6a775dc87dbaa4dfa9f96e5e3ffddebd71f8867289865df5a32d20cdc944b6022cac3c4982b10d5eeb55c3e4de15134676fb6de0446065c97440fa8c6a58",
+        "rfc_case": 7,
+        "field_lines": {
+          "key": [
+            354,
+            362
+          ],
+          "message": [
+            363,
+            372
+          ],
+          "tag": [
+            381,
+            384
+          ]
+        }
+      }
+    ],
+    "E01": [
+      {
+        "case": "E01-01",
+        "source": "REF-CSV",
+        "source_sha256": "5d9ec035aa40c0108362cb767c9e2d08c30f7225cb2a4715f484cb13c29b5f21",
+        "lines": [
+          89,
+          90
+        ],
+        "input": {
+          "text": "aaa,bbb,ccc\r\nzzz,yyy,xxx\r\n"
+        },
+        "expected": [
+          [
+            "aaa",
+            "bbb",
+            "ccc"
+          ],
+          [
+            "zzz",
+            "yyy",
+            "xxx"
+          ]
+        ],
+        "reference_kind": "manual transcription of RFC example; presentation space before CRLF token treated as separator, not field content"
+      },
+      {
+        "case": "E01-02",
+        "source": "REF-CSV",
+        "source_sha256": "5d9ec035aa40c0108362cb767c9e2d08c30f7225cb2a4715f484cb13c29b5f21",
+        "lines": [
+          95,
+          96
+        ],
+        "input": {
+          "text": "aaa,bbb,ccc\r\nzzz,yyy,xxx"
+        },
+        "expected": [
+          [
+            "aaa",
+            "bbb",
+            "ccc"
+          ],
+          [
+            "zzz",
+            "yyy",
+            "xxx"
+          ]
+        ],
+        "reference_kind": "manual transcription of RFC example; presentation space before CRLF token treated as separator, not field content"
+      },
+      {
+        "case": "E01-03",
+        "source": "REF-CSV",
+        "source_sha256": "5d9ec035aa40c0108362cb767c9e2d08c30f7225cb2a4715f484cb13c29b5f21",
+        "lines": [
+          106,
+          108
+        ],
+        "input": {
+          "text": "field_name,field_name,field_name\r\naaa,bbb,ccc\r\nzzz,yyy,xxx\r\n"
+        },
+        "expected": [
+          [
+            "field_name",
+            "field_name",
+            "field_name"
+          ],
+          [
+            "aaa",
+            "bbb",
+            "ccc"
+          ],
+          [
+            "zzz",
+            "yyy",
+            "xxx"
+          ]
+        ],
+        "reference_kind": "manual transcription of RFC example; presentation space before CRLF token treated as separator, not field content"
+      },
+      {
+        "case": "E01-04",
+        "source": "REF-CSV",
+        "source_sha256": "5d9ec035aa40c0108362cb767c9e2d08c30f7225cb2a4715f484cb13c29b5f21",
+        "lines": [
+          127,
+          127
+        ],
+        "input": {
+          "text": "aaa,bbb,ccc"
+        },
+        "expected": [
+          [
+            "aaa",
+            "bbb",
+            "ccc"
+          ]
+        ],
+        "reference_kind": "manual transcription of RFC example; presentation space before CRLF token treated as separator, not field content"
+      },
+      {
+        "case": "E01-05",
+        "source": "REF-CSV",
+        "source_sha256": "5d9ec035aa40c0108362cb767c9e2d08c30f7225cb2a4715f484cb13c29b5f21",
+        "lines": [
+          134,
+          135
+        ],
+        "input": {
+          "text": "\"aaa\",\"bbb\",\"ccc\"\r\nzzz,yyy,xxx"
+        },
+        "expected": [
+          [
+            "aaa",
+            "bbb",
+            "ccc"
+          ],
+          [
+            "zzz",
+            "yyy",
+            "xxx"
+          ]
+        ],
+        "reference_kind": "manual transcription of RFC example; presentation space before CRLF token treated as separator, not field content"
+      },
+      {
+        "case": "E01-06",
+        "source": "REF-CSV",
+        "source_sha256": "5d9ec035aa40c0108362cb767c9e2d08c30f7225cb2a4715f484cb13c29b5f21",
+        "lines": [
+          140,
+          142
+        ],
+        "input": {
+          "text": "\"aaa\",\"b\r\nbb\",\"ccc\"\r\nzzz,yyy,xxx"
+        },
+        "expected": [
+          [
+            "aaa",
+            "b\r\nbb",
+            "ccc"
+          ],
+          [
+            "zzz",
+            "yyy",
+            "xxx"
+          ]
+        ],
+        "reference_kind": "manual transcription of RFC example; presentation space before CRLF token treated as separator, not field content"
+      },
+      {
+        "case": "E01-07",
+        "source": "REF-CSV",
+        "source_sha256": "5d9ec035aa40c0108362cb767c9e2d08c30f7225cb2a4715f484cb13c29b5f21",
+        "lines": [
+          148,
+          148
+        ],
+        "input": {
+          "text": "\"aaa\",\"b\"\"bb\",\"ccc\""
+        },
+        "expected": [
+          [
+            "aaa",
+            "b\"bb",
+            "ccc"
+          ]
+        ],
+        "reference_kind": "manual transcription of RFC example; presentation space before CRLF token treated as separator, not field content"
+      },
+      {
+        "case": "E01-08",
+        "source": "REF-CSV",
+        "source_sha256": "5d9ec035aa40c0108362cb767c9e2d08c30f7225cb2a4715f484cb13c29b5f21",
+        "lines": [
+          162,
+          162
+        ],
+        "input": {
+          "text": "\"a,b\",c\r\n"
+        },
+        "expected": [
+          [
+            "a,b",
+            "c"
+          ]
+        ],
+        "reference_kind": "author-derived grammar control, not independently listed vector"
+      }
+    ],
+    "CAL-04": [
+      {
+        "case": "CAL-04-01",
+        "source": "REF-JSON",
+        "source_sha256": "61a5378f4255c720beb2a4b4a63b29540147c140f36988bf086291989b4cd2d7",
+        "lines": [
+          447,
+          447
+        ],
+        "input": {
+          "text": "\"\\u005C\""
+        },
+        "expected": "\\"
+      },
+      {
+        "case": "CAL-04-02",
+        "source": "REF-JSON",
+        "source_sha256": "61a5378f4255c720beb2a4b4a63b29540147c140f36988bf086291989b4cd2d7",
+        "lines": [
+          452,
+          452
+        ],
+        "input": {
+          "text": "\"\\\\\""
+        },
+        "expected": "\\"
+      },
+      {
+        "case": "CAL-04-03",
+        "source": "REF-JSON",
+        "source_sha256": "61a5378f4255c720beb2a4b4a63b29540147c140f36988bf086291989b4cd2d7",
+        "lines": [
+          467,
+          467
+        ],
+        "input": {
+          "text": "\"\\uD834\\uDD1E\""
+        },
+        "expected": "𝄞"
+      }
+    ],
+    "E07": [
+      {
+        "case": "E07-01",
+        "source": "REF-JSON",
+        "source_sha256": "61a5378f4255c720beb2a4b4a63b29540147c140f36988bf086291989b4cd2d7",
+        "lines": [
+          656,
+          669
+        ],
+        "input": {
+          "text": "{\n  \"Image\": {\n      \"Width\":  800,\n      \"Height\": 600,\n      \"Title\":  \"View from 15th Floor\",\n      \"Thumbnail\": {\n          \"Url\":    \"http://www.example.com/image/481989943\",\n          \"Height\": 125,\n          \"Width\":  100\n      },\n      \"Animated\" : false,\n      \"IDs\": [116, 943, 234, 38793]\n    }\n}"
+        },
+        "expected": {
+          "Image": {
+            "Width": 800,
+            "Height": 600,
+            "Title": "View from 15th Floor",
+            "Thumbnail": {
+              "Url": "http://www.example.com/image/481989943",
+              "Height": 125,
+              "Width": 100
+            },
+            "Animated": false,
+            "IDs": [
+              116,
+              943,
+              234,
+              38793
+            ]
+          }
+        }
+      },
+      {
+        "case": "E07-02",
+        "source": "REF-JSON",
+        "source_sha256": "61a5378f4255c720beb2a4b4a63b29540147c140f36988bf086291989b4cd2d7",
+        "lines": [
+          693,
+          714
+        ],
+        "input": {
+          "text": "[\n  {\n     \"precision\": \"zip\",\n     \"Latitude\":  37.7668,\n     \"Longitude\": -122.3959,\n     \"Address\":   \"\",\n     \"City\":      \"SAN FRANCISCO\",\n     \"State\":     \"CA\",\n     \"Zip\":       \"94107\",\n     \"Country\":   \"US\"\n  },\n  {\n     \"precision\": \"zip\",\n     \"Latitude\":  37.371991,\n     \"Longitude\": -122.026020,\n     \"Address\":   \"\",\n     \"City\":      \"SUNNYVALE\",\n     \"State\":     \"CA\",\n     \"Zip\":       \"94085\",\n     \"Country\":   \"US\"\n  }\n]"
+        },
+        "expected": [
+          {
+            "precision": "zip",
+            "Latitude": 37.7668,
+            "Longitude": -122.3959,
+            "Address": "",
+            "City": "SAN FRANCISCO",
+            "State": "CA",
+            "Zip": "94107",
+            "Country": "US"
+          },
+          {
+            "precision": "zip",
+            "Latitude": 37.371991,
+            "Longitude": -122.02602,
+            "Address": "",
+            "City": "SUNNYVALE",
+            "State": "CA",
+            "Zip": "94085",
+            "Country": "US"
+          }
+        ]
+      },
+      {
+        "case": "E07-03",
+        "source": "REF-JSON",
+        "source_sha256": "61a5378f4255c720beb2a4b4a63b29540147c140f36988bf086291989b4cd2d7",
+        "lines": [
+          718,
+          718
+        ],
+        "input": {
+          "text": "\"Hello world!\""
+        },
+        "expected": "Hello world!"
+      },
+      {
+        "case": "E07-04",
+        "source": "REF-JSON",
+        "source_sha256": "61a5378f4255c720beb2a4b4a63b29540147c140f36988bf086291989b4cd2d7",
+        "lines": [
+          720,
+          720
+        ],
+        "input": {
+          "text": "42"
+        },
+        "expected": 42
+      },
+      {
+        "case": "E07-05",
+        "source": "REF-JSON",
+        "source_sha256": "61a5378f4255c720beb2a4b4a63b29540147c140f36988bf086291989b4cd2d7",
+        "lines": [
+          722,
+          722
+        ],
+        "input": {
+          "text": "true"
+        },
+        "expected": true
+      },
+      {
+        "case": "E07-06",
+        "source": "REF-JSON",
+        "source_sha256": "61a5378f4255c720beb2a4b4a63b29540147c140f36988bf086291989b4cd2d7",
+        "lines": [],
+        "input": {
+          "text": "null"
+        },
+        "expected": null,
+        "reference_kind": "author-derived null control, not section 13 listed example"
+      }
+    ]
+  }
+}

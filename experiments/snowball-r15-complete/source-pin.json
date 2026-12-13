@@ -1,0 +1,96 @@
+{
+  "id": "R15-COMMON-CPYTHON-SOURCE-PIN",
+  "repo": "python/cpython",
+  "version": "3.14.4",
+  "commit": "23116f998f6789d8c2fbe5ed5b8146854c8c2a4f",
+  "tree": "5723a64087aac28748c76db183a37f217e167467",
+  "doc_tree": "e07651b72ea922606270e96c2b4e6c64907328a4",
+  "connector_preflight_calls": 6,
+  "files": {
+    "ast": {
+      "doc": {
+        "path": "Doc/library/ast.rst",
+        "sha": "31c406c62b171fc1f308fa92e143db5da69ee215",
+        "size": 92288
+      },
+      "source": {
+        "path": "Lib/ast.py",
+        "sha": "2f11683ecf7c681d4c76cb0c234587370aea08d5",
+        "size": 25479
+      }
+    },
+    "base64": {
+      "doc": {
+        "path": "Doc/library/base64.rst",
+        "sha": "1c2c57448ceeca1bc9187ad5aa5b4fa93f7534ce",
+        "size": 12455
+      },
+      "source": {
+        "path": "Lib/base64.py",
+        "sha": "f95132a42740517665dd4a75678aa3a29191165a",
+        "size": 22029
+      }
+    },
+    "csv": {
+      "doc": {
+        "path": "Doc/library/csv.rst",
+        "sha": "5c086ab94229ac75884e056d33f6765b29aa7034",
+        "size": 23760
+      },
+      "source": {
+        "path": "Lib/csv.py",
+        "sha": "0a627ba7a512fa8ab84dc9d442d5724bf2eaf9f2",
+        "size": 19186
+      }
+    },
+    "hashlib": {
+      "doc": {
+        "path": "Doc/library/hashlib.rst",
+        "sha": "84039ad28182d52ccd73722151d8885a2747477e",
+        "size": 31325
+      },
+      "source": {
+        "path": "Lib/hashlib.py",
+        "sha": "0e9bd98aa1fc31b5dccef0d34780b86ae05f6ab3",
+        "size": 9459
+      }
+    },
+    "hmac": {
+      "doc": {
+        "path": "Doc/library/hmac.rst",
+        "sha": "d5608bd7543eb1874f8546d7686e377569895369",
+        "size": 5102
+      },
+      "source": {
+        "path": "Lib/hmac.py",
+        "sha": "2d6016cda11c0e5791ef361a80795d44126acaf4",
+        "size": 9589
+      }
+    },
+    "json": {
+      "doc": {
+        "path": "Doc/library/json.rst",
+        "sha": "57aad5ba9d17933e4e69a77ce7691b0486adb09b",
+        "size": 31043
+      },
+      "source": {
+        "path": "Lib/json/__init__.py",
+        "sha": "9eaa4f3fbc16793adc061f9f5ee9dd0aab159b20",
+        "size": 14066
+      }
+    },
+    "urllib.parse": {
+      "doc": {
+        "path": "Doc/library/urllib.parse.rst",
+        "sha": "f893039c9ac83a1ca77edd240b901b370cf1ecc6",
+        "size": 32488
+      },
+      "source": {
+        "path": "Lib/urllib/parse.py",
+        "sha": "a651e815ddc84e06f1c8867a9a7871da3c3cb1d7",
+        "size": 46970
+      }
+    }
+  },
+  "note": "Source paths and hashes from exact release tree, not API answers or independent runtime proof. All candidate catalog modules exposed equally. Python binary exact patch version required; source pin not binary attestation."
+}
