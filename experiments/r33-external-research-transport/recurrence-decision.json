@@ -1,0 +1,189 @@
+{
+  "id": "R33-F1-DECISION-01",
+  "status": "STOP_BLOCKED_PRIMARY_INVENTORY",
+  "contract_commit": "832c31baec75658117426bb06db3a065547149a1",
+  "inventory_commit": "cbf9543db9d55afc7b42c0bd39b3f59e02152ad1",
+  "runner_blob": "13265382fb69c3b9b49550c0b1fb466a1a85a992",
+  "inventory_files": 2,
+  "required_files": 3,
+  "actual_calls": {
+    "dataset": 1,
+    "primary_files": 3,
+    "research_provider": 0,
+    "external_checklist": 0
+  },
+  "packet": {
+    "id": "R33-F1-PARTIAL-SOURCE-OBSERVATIONS",
+    "status": "PARTIAL_OBSERVATIONS_NOT_ACCEPTED_TASK",
+    "claims": [
+      {
+        "id": "C1",
+        "status": "SOURCE_BOUND_STATIC",
+        "statement": "The pinned React Query plugin types declare queryOptions and infiniteQueryOptions accepting boolean, NameTransformer or a configuration object. Documentation explicitly describes string/function shorthand for a name option.",
+        "spans": [
+          {
+            "id": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts#L227-L248",
+            "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts",
+            "start": 227,
+            "end": 248,
+            "blob": "7022351dc2e1e773cc31ee55c3e924e17342b29d",
+            "span_blob": "510c1adea9a1123fa41d5c517e4faa0fff79aa2c",
+            "line_count": 22,
+            "anchor_count": 2,
+            "option_count": 1,
+            "repo": "hey-api/hey-api",
+            "commit": "2bfc2d0790576be6b47640b88f723e9d24c46c99"
+          },
+          {
+            "id": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts#L57-L78",
+            "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts",
+            "start": 57,
+            "end": 78,
+            "blob": "7022351dc2e1e773cc31ee55c3e924e17342b29d",
+            "span_blob": "ac3bbc51d3108d1f745f898ee1f59864c2074c65",
+            "line_count": 22,
+            "anchor_count": 2,
+            "option_count": 1,
+            "repo": "hey-api/hey-api",
+            "commit": "2bfc2d0790576be6b47640b88f723e9d24c46c99"
+          }
+        ]
+      },
+      {
+        "id": "C2",
+        "status": "SOURCE_BOUND_STATIC",
+        "statement": "The pinned query options configuration declares a name transformer and documents the default {{name}}Options. The config normalization assigns that default and inherits plugin casing or camelCase.",
+        "spans": [
+          {
+            "id": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts#L284-L296",
+            "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts",
+            "start": 284,
+            "end": 296,
+            "blob": "7022351dc2e1e773cc31ee55c3e924e17342b29d",
+            "span_blob": "84e581893ad172e21f74e74ed940b07f2b2cf434",
+            "line_count": 13,
+            "anchor_count": 1,
+            "option_count": 2,
+            "repo": "hey-api/hey-api",
+            "commit": "2bfc2d0790576be6b47640b88f723e9d24c46c99"
+          },
+          {
+            "id": "packages/openapi-ts/src/plugins/@tanstack/react-query/config.ts#L54-L74",
+            "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/config.ts",
+            "start": 54,
+            "end": 74,
+            "blob": "41ee1f1fa45d57b78b0aadb531bbc87e3051692c",
+            "span_blob": "f7884eb1a2be4a74ccc84644a86bccc4e51c8177",
+            "line_count": 21,
+            "anchor_count": 2,
+            "option_count": 4,
+            "repo": "hey-api/hey-api",
+            "commit": "2bfc2d0790576be6b47640b88f723e9d24c46c99"
+          }
+        ]
+      },
+      {
+        "id": "C3",
+        "status": "SOURCE_BOUND_STATIC",
+        "statement": "The pinned config normalization sets infiniteQueryOptions.name to {{name}}InfiniteOptions, mutationOptions.name to {{name}}Mutation and queryKeys.name to {{name}}QueryKey; the cited blocks set their casing default to plugin.config.case or camelCase.",
+        "spans": [
+          {
+            "id": "packages/openapi-ts/src/plugins/@tanstack/react-query/config.ts#L22-L44",
+            "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/config.ts",
+            "start": 22,
+            "end": 44,
+            "blob": "41ee1f1fa45d57b78b0aadb531bbc87e3051692c",
+            "span_blob": "977dbd62bcead7b6036c83d9e8f0dfa7412332e3",
+            "line_count": 23,
+            "anchor_count": 3,
+            "option_count": 4,
+            "repo": "hey-api/hey-api",
+            "commit": "2bfc2d0790576be6b47640b88f723e9d24c46c99"
+          },
+          {
+            "id": "packages/openapi-ts/src/plugins/@tanstack/react-query/config.ts#L40-L52",
+            "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/config.ts",
+            "start": 40,
+            "end": 52,
+            "blob": "41ee1f1fa45d57b78b0aadb531bbc87e3051692c",
+            "span_blob": "6be235fdb9b9b03bea87f29306fc859f93631052",
+            "line_count": 13,
+            "anchor_count": 1,
+            "option_count": 3,
+            "repo": "hey-api/hey-api",
+            "commit": "2bfc2d0790576be6b47640b88f723e9d24c46c99"
+          }
+        ]
+      },
+      {
+        "id": "C4",
+        "status": "SOURCE_BOUND_STATIC",
+        "statement": "The pinned types expose mutationOptions as boolean, NameTransformer or a configuration object; infinite query key configuration documents a name transformer and default {{name}}InfiniteQueryKey.",
+        "spans": [
+          {
+            "id": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts#L126-L138",
+            "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts",
+            "start": 126,
+            "end": 138,
+            "blob": "7022351dc2e1e773cc31ee55c3e924e17342b29d",
+            "span_blob": "cdad15f9e119e8be81a78342c6c84e32b5092437",
+            "line_count": 13,
+            "anchor_count": 1,
+            "option_count": 1,
+            "repo": "hey-api/hey-api",
+            "commit": "2bfc2d0790576be6b47640b88f723e9d24c46c99"
+          },
+          {
+            "id": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts#L41-L53",
+            "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts",
+            "start": 41,
+            "end": 53,
+            "blob": "7022351dc2e1e773cc31ee55c3e924e17342b29d",
+            "span_blob": "e24e36f64590c6a3764b807c4e2e0da4d9e1497c",
+            "line_count": 13,
+            "anchor_count": 1,
+            "option_count": 1,
+            "repo": "hey-api/hey-api",
+            "commit": "2bfc2d0790576be6b47640b88f723e9d24c46c99"
+          }
+        ]
+      },
+      {
+        "id": "C5",
+        "status": "UNKNOWN",
+        "statement": "The precise end-to-end naming transformation implementation, complete configuration example, function callback signature, legacy compatibility and generated output are not established by the two bound files alone.",
+        "spans": []
+      }
+    ],
+    "adoption": "BLOCKED",
+    "human_approval": "NOT_GIVEN",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN",
+    "runtime_behavior": "UNKNOWN",
+    "limitation": "Static observations only. No full answer accepted, no external checklist revealed, no semantic judge, no runtime execution."
+  },
+  "mechanical_check": {
+    "valid": true,
+    "errors": [],
+    "claims": 5,
+    "source_bound": 4,
+    "unknown": 1,
+    "limitation": "Mechanical identity/range checks only; not semantic entailment."
+  },
+  "findings": [
+    "The old provider explicitly marked newer name/case forms at pinned revision UNKNOWN. Bound types and config establish those fields/defaults in the historical revision; this narrows uncertainty but does not prove complete task success.",
+    "The third previously reported provider action path plugin.ts returned 404 from direct exact-commit file retrieval. Existence of that path in the tree and reason for previous provider action remain unresolved; no silent replacement.",
+    "F1's primary inventory prerequisite failed. Preserve partial bound facts; do not evaluate gold or mark accepted. Do not repeat F1 or reinterpret as comparison."
+  ],
+  "next": "Close R33-F1. Reassess acquisition method and independent task reference on a genuinely different predeclared real task before any competition. Separate deterministic source binding from task-specific semantic review. Existing research provider has unbounded internal action count/cost and no independent judge; do not relabel these partial observations as M2 verification.",
+  "global": {
+    "champion": "DESF 0.3.1-preprod",
+    "M1": "PARTIAL",
+    "M2": "PARTIAL",
+    "M3": "PARTIAL",
+    "M4": "PARTIAL",
+    "M5": "NOT_GIVEN",
+    "absolute": "NOT_DEMONSTRATED"
+  }
+}

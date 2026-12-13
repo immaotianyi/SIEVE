@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R33-F1 STOP_BLOCKED_PRIMARY_INVENTORY; partial source facts retained
+[Decision and source-bound observations](experiments/r33-external-research-transport/recurrence-decision.json): two of three fixed primary files bound; plugin.ts returned 404, no replacement. Four static claims mechanically bound to exact spans and one explicit UNKNOWN. Actual pinned types/config establish name/case/default patterns previously UNKNOWN to provider, but full task not accepted; gold/checklist text not revealed, no runtime or independent semantic judgement. 1 dataset + 3 file calls, 0 new provider calls. Close F1 under contract. Next seek genuinely different reference/task acceptance and comparable full-workflow budget, no repeated F1 or historical rewrite. M1–M4 PARTIAL; M5 NOT_GIVEN; R17 unsigned; Champion unchanged.
+
 ## Current continuation — R33-F1 BLOCKED
 [Question-only primary inventory](experiments/r33-external-research-transport/primary-inventory.json): 2/3 pinned source files bound; 4 logical reads, fixed source window digests preserved. Gold answer/checklist hashes checked but text not emitted. Stop at reference acquisition blocker. No semantic acceptance or promotion.
 
@@ -513,4 +516,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R33-F1 BLOCKED
 [Question-only primary inventory](experiments/r33-external-research-transport/primary-inventory.json): 2/3 pinned source files bound; 4 logical reads, fixed source window digests preserved. Gold answer/checklist hashes checked but text not emitted. Stop at reference acquisition blocker. No semantic acceptance or promotion.
+
+
+## Current continuation — R33-F1 STOP_BLOCKED_PRIMARY_INVENTORY; partial source facts retained
+[Decision and source-bound observations](experiments/r33-external-research-transport/recurrence-decision.json): two of three fixed primary files bound; plugin.ts returned 404, no replacement. Four static claims mechanically bound to exact spans and one explicit UNKNOWN. Actual pinned types/config establish name/case/default patterns previously UNKNOWN to provider, but full task not accepted; gold/checklist text not revealed, no runtime or independent semantic judgement. 1 dataset + 3 file calls, 0 new provider calls. Close F1 under contract. Next seek genuinely different reference/task acceptance and comparable full-workflow budget, no repeated F1 or historical rewrite. M1–M4 PARTIAL; M5 NOT_GIVEN; R17 unsigned; Champion unchanged.
 
