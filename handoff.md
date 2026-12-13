@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R32-F0 STOP_BLOCKED_INCOMPLETE_REFERENCE
+[Actual ingestion](experiments/r32-real-research-reference/results.json): 0/6 fixed rows with bound structure and upstream commit; 6/6 external logical reads. Preserve every fixed slot; do not replace or change gate. No competition. No third-party question/answer text redistributed. No global promotion. Next qualify independent task evaluator and bounded executable research model/tool transport on separate contract, or preserve exact blocker. No R17 scope amendment, no M5 approval.
+
 ## Current continuation — R32-F0 ingestion implementation frozen, NOT RUN
 [Runner](experiments/r32-real-research-reference/ingest.cjs): exact UTF-8 Git blob and size binding; quoted CSV parser; fixed first two data rows, repo/unique row/discussion checks; only hashes, lengths, checklist structure and safe IDs archived. No model call, no source execution, no task prose redistributed. Next execute 3 fixed dataset reads and 3 upstream commit checks. No replacements or gate change.
 
@@ -436,4 +439,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R32-F0 ingestion implementation frozen, NOT RUN
 [Runner](experiments/r32-real-research-reference/ingest.cjs): exact UTF-8 Git blob and size binding; quoted CSV parser; fixed first two data rows, repo/unique row/discussion checks; only hashes, lengths, checklist structure and safe IDs archived. No model call, no source execution, no task prose redistributed. Next execute 3 fixed dataset reads and 3 upstream commit checks. No replacements or gate change.
+
+
+## Current continuation — R32-F0 STOP_BLOCKED_INCOMPLETE_REFERENCE
+[Actual ingestion](experiments/r32-real-research-reference/results.json): 0/6 fixed rows with bound structure and upstream commit; 6/6 external logical reads. Preserve every fixed slot; do not replace or change gate. No competition. No third-party question/answer text redistributed. No global promotion. Next qualify independent task evaluator and bounded executable research model/tool transport on separate contract, or preserve exact blocker. No R17 scope amendment, no M5 approval.
 
