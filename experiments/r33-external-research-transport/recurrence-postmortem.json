@@ -1,0 +1,49 @@
+{
+  "id": "R33-F1-POSTMORTEM",
+  "status": "DIAGNOSTIC_ONLY",
+  "based_on": "9528ebf0ac06dadbbb97190fa1c6f63af06f871d",
+  "original_task_status": "STOP_BLOCKED_PRIMARY_INVENTORY",
+  "new_external_calls": 1,
+  "diagnostic": {
+    "status": "DIRECTORY_LIST_RETRIEVED",
+    "endpoint": "https://api.github.com/repos/hey-api/hey-api/contents/packages/openapi-ts/src/plugins/%40tanstack/react-query?ref=2bfc2d0790576be6b47640b88f723e9d24c46c99",
+    "entries": [
+      {
+        "name": "config.ts",
+        "type": "file",
+        "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/config.ts",
+        "sha": "41ee1f1fa45d57b78b0aadb531bbc87e3051692c"
+      },
+      {
+        "name": "index.ts",
+        "type": "file",
+        "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/index.ts",
+        "sha": "93387d0f752705fb04e8832a01dab1bfc86e26c5"
+      },
+      {
+        "name": "types.ts",
+        "type": "file",
+        "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts",
+        "sha": "7022351dc2e1e773cc31ee55c3e924e17342b29d"
+      }
+    ],
+    "plugin_ts_present": false,
+    "error": null,
+    "limitation": "Pinned directory API response; separate one-call postmortem, not F1 retry or alternative file read. Exact directory tree SHA not independently reconstructed."
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "observation": "Provider open-page actions are not proof of source existence or successful extraction.",
+      "status": "SUPPORTED_BY_PINNED_DIRECTORY_LIST_AND_PRIOR_404"
+    },
+    {
+      "id": "F2",
+      "observation": "The required three-file inventory gate conflates a proposed acquisition path with the actual question's acceptance criteria. Four useful static claims were bound from two files, but the full task correctly remained unaccepted under the frozen contract.",
+      "status": "GATE_DESIGN_LIMITATION",
+      "alternative": "A future prospectively frozen contract should bind required atomic claims and explicitly missing evidence, not require every candidate path to exist. Count failed reads in budget. Never reinterpret F1 as PASS."
+    }
+  ],
+  "decision": "Close F1. No further attempts on this row. Retain exact-source binding as a mandatory check; test future acquisition with task-required outcome, independent reference and a real end-to-end comparison, not number of fetched files.",
+  "global": "No promotion; M1–M4 PARTIAL; M5 NOT_GIVEN; R17 unsigned; DESF Champion unchanged."
+}
