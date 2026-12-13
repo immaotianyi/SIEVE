@@ -1,0 +1,37 @@
+{
+  "id": "R30-F0-RESULT-01",
+  "status": "BLOCKED_REFERENCE_TRANSPORT",
+  "contract_commit": "4818e97e4aab8d8da1f280021194babea986f980",
+  "attempts": [
+    {
+      "ordinal": 1,
+      "kind": "metadata",
+      "url": "https://huggingface.co/api/datasets/nvidia/TechQA-RAG-Eval",
+      "transport": "web open",
+      "outcome": "INACCESSIBLE_VIA_TOOL",
+      "error": "URL https://huggingface.co/api/datasets/nvidia/TechQA-RAG-Eval is not accessible via this tool.",
+      "http_status": "UNKNOWN",
+      "raw_digest": "UNKNOWN"
+    }
+  ],
+  "reference_attempts": 1,
+  "cap": 2,
+  "rows_request": "NOT_RUN: frozen stop on extraction/transport failure",
+  "sample_rows": 0,
+  "answerable": "UNKNOWN",
+  "impossible": "UNKNOWN",
+  "primary_source_binding": "NOT_TESTED",
+  "reference_revision": "UNKNOWN",
+  "competition": "NOT_RUN",
+  "decision": "BLOCKED; preserve failed transport. No inference that dataset or URL itself is unavailable to other clients. No alternate dataset, endpoint or transport under F0. Need separate bounded feasibility with accessible pinned independently authored task/reference and primary evidence before F1. No threshold/scope change.",
+  "global": {
+    "champion": "DESF 0.3.1-preprod",
+    "M0": "VERIFIED_HISTORICAL_NATIVE",
+    "M1": "PARTIAL",
+    "M2": "PARTIAL",
+    "M3": "PARTIAL",
+    "M4": "PARTIAL",
+    "M5": "NOT_GIVEN",
+    "absolute": "NOT_DEMONSTRATED"
+  }
+}

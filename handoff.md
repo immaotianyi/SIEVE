@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R30-F0 BLOCKED_REFERENCE_TRANSPORT
+[Recorded feasibility](experiments/r30-task-acceptance/feasibility-results.json): first frozen Hugging Face metadata endpoint read returned inaccessible via the web tool; HTTP status and dataset revision UNKNOWN. Stop per frozen contract; rows endpoint NOT_RUN, zero reference rows, no competition. This is transport failure, not a conclusion about TechQA availability or usefulness. Next: independently inspect executable incumbent capability and seek a separately bounded, accessible pinned reference path with actual accepted task evidence; do not silently swap endpoints or pretend F0 passed. R29 closed, R17 unsigned, Champion and axes unchanged.
+
 ## Current continuation — R30-F0 real task acceptance feasibility frozen, NOT RUN
 [Contract](experiments/r30-task-acceptance/feasibility-contract.json). R29 is closed. Before any full-version competition, test independent real developer support task references using TechQA (IBM accepted answers from Technotes; NVIDIA reduced mirror), six fixed historical rows, no substitutions. Require actual source locator/applicability and judge isolation; impossible labels only relative to supplied contexts. Public dataset metadata and row read only; no upstream execution. Champion remains DESF 0.3.1-preprod; complete executable matched incumbent/strong comparator still must be demonstrated, not assumed. R17 unsigned, original goal and 70% gate unchanged. Next run bounded reference feasibility and archive blockers or qualified scope; no competition or promotion in F0.
 
@@ -289,4 +292,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R30-F0 real task acceptance feasibility frozen, NOT RUN
 [Contract](experiments/r30-task-acceptance/feasibility-contract.json). R29 is closed. Before any full-version competition, test independent real developer support task references using TechQA (IBM accepted answers from Technotes; NVIDIA reduced mirror), six fixed historical rows, no substitutions. Require actual source locator/applicability and judge isolation; impossible labels only relative to supplied contexts. Public dataset metadata and row read only; no upstream execution. Champion remains DESF 0.3.1-preprod; complete executable matched incumbent/strong comparator still must be demonstrated, not assumed. R17 unsigned, original goal and 70% gate unchanged. Next run bounded reference feasibility and archive blockers or qualified scope; no competition or promotion in F0.
+
+
+## Current continuation — R30-F0 BLOCKED_REFERENCE_TRANSPORT
+[Recorded feasibility](experiments/r30-task-acceptance/feasibility-results.json): first frozen Hugging Face metadata endpoint read returned inaccessible via the web tool; HTTP status and dataset revision UNKNOWN. Stop per frozen contract; rows endpoint NOT_RUN, zero reference rows, no competition. This is transport failure, not a conclusion about TechQA availability or usefulness. Next: independently inspect executable incumbent capability and seek a separately bounded, accessible pinned reference path with actual accepted task evidence; do not silently swap endpoints or pretend F0 passed. R29 closed, R17 unsigned, Champion and axes unchanged.
 
