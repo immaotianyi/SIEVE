@@ -103,15 +103,18 @@ function reviewerKey(value){
  if(key.asymmetricKeyType!=="ed25519"||key.export({format:"der",type:"spki"}).toString("base64")!==value)throw Error("reviewer must be canonical Ed25519 SPKI");
  return key;
 }
-async function init(path,sessionLimit=MAX_SESSION_CALLS,reviewer=null){
- if(!Number.isSafeInteger(sessionLimit)||sessionLimit<1||sessionLimit>MAX_SESSION_CALLS)throw Error("invalid session request limit");
- reviewerKey(reviewer);
+async function createLedger(path,genesis){
  const dir=resolve(path);await mkdir(dir,{mode:0o700});const actual=await root(dir);
  return withLock(actual,async()=>{
   const s={dir:actual,events:[],head:ZERO,total:0};
-  await append(s,"GENESIS",{schema:"SIEVE-OPS-JOURNAL-2",scope:"R12_INFRA_PILOT",policy:"BASELINE_ONLY",promotion:"NONE",human_approval:"NOT_GIVEN",ledger_id:randomUUID(),session_external_cap:sessionLimit,reviewer_public_key:reviewer});
+  await append(s,"GENESIS",genesis);
   return s.head;
  });
+}
+async function init(path,sessionLimit=MAX_SESSION_CALLS,reviewer=null){
+ if(!Number.isSafeInteger(sessionLimit)||sessionLimit<1||sessionLimit>MAX_SESSION_CALLS)throw Error("invalid session request limit");
+ reviewerKey(reviewer);
+ return createLedger(path,{schema:"SIEVE-OPS-JOURNAL-2",scope:"R12_INFRA_PILOT",policy:"BASELINE_ONLY",promotion:"NONE",human_approval:"NOT_GIVEN",ledger_id:randomUUID(),session_external_cap:sessionLimit,reviewer_public_key:reviewer});
 }
 async function staleSeal(path,expectedHead,sealFn){
  const dir=await root(path),lock=JSON.parse((await readPrivate(join(dir,".lock"),4096)).toString("utf8"));
@@ -125,4 +128,4 @@ async function staleSeal(path,expectedHead,sealFn){
  if(after.head!==expectedHead)throw Error("head changed during recovery; quarantine retained");
  return sealFn(after,lock);
 }
-export {init,readJournal,append,withLock,staleSeal,canon,same,digest,hex,keys,privateStat,reviewerKey,MAX_SESSION_CALLS};
+export {init,createLedger,readJournal,append,withLock,staleSeal,canon,same,digest,hex,keys,privateStat,reviewerKey,MAX_SESSION_CALLS};

@@ -1,0 +1,35 @@
+{
+  "id": "OPS-INFRA-007-R13-RESEARCH-ADAPTER-REPLAY",
+  "based_on": "010af66775f77d437fc564b2880f57f63f5de89a",
+  "status": "FROZEN_NOT_RUN",
+  "scope": "Existing R13 v2 open-package research workflow, synthetic fixture bytes only. Shared local journal primitives; independent schema deliberately incompatible with R12 task ledger. No live internet, business tasks, model, external code, or adoption.",
+  "hypotheses": [
+    "R12-specific guarded task schema is not suitable for multi-source R13; use existing R13 executable workflow and common durable journal instead of creating a new research ranker.",
+    "Persist raw response bytes with both SHA-256 and Git blob, manifest identity, and request reservations; reexecute R13 on exact ordered receipts to detect fabricated reports or evidence.",
+    "Separate source/lexical evidence from capability/semantic acceptance; retain counterevidence, UNKNOWN and critical halt. No unreviewed feedback is automatically reused."
+  ],
+  "criteria": [
+    "42 inherited operational controls plus 7 new adapter controls, original DESF verification/tests preserved on exact native checkout.",
+    "Synthetic two-route same task runs actual R13 v2 functions; expected github 8 and npm 7 fixture invocations, 15 aggregate, source-only/unknown semantic and blocked adoption. Verify exact report via offline byte replay. Do not claim real independent channels or matched benefit.",
+    "Missing lexical terms and contradictory release license remain HOLD_UNKNOWN; tampered source bytes trigger critical halt; modified receipt and report rehashed chains rejected under external expected head or replay/manifest cross-binding.",
+    "Reject unapproved URL, invalid raw receipt, invalid context and malformed discovery locator; no production transport available. Historical R12 and new research ledger scopes cannot be mixed.",
+    "Incomplete reservation charged, no resumption, explicit seal. Repeated task identity independent of ID, same route denied. 64 distinct no-hit fixture tasks, 257 events, 64 charged, 32 per route, remaining 14 under cap78 and conservative full-task cap15 blocks next call. Record duration without throughput extrapolation."
+  ],
+  "budget": {
+    "external_task_acquisitions": 0,
+    "third_party_execution": 0,
+    "paid_calls": 0,
+    "native_ci_attempts": 1,
+    "fixture_session_cap_max": 128,
+    "per_task_cap": 15,
+    "response_byte_cap": 16384,
+    "long_sequence_tasks": 64
+  },
+  "stop": "One exact native CI attempt; preserve all failures. If successful, only fixture adapter qualification; business gate stays closed. No actual provider calls or reusing old failures. No automatic admission, global M-axis change or Champion promotion.",
+  "limits": [
+    "Synthetic fixtures authored by developers; both routes use same synthetic candidate and source, not independent real retrieval/evaluator. No general semantic verifier; R13 lexical anchors only.",
+    "Offline adapter library only; no production CLI/transport. Local trusted same UID and external expected head, distinct ledger scope. No proof against fully coherent same-user forgery or hostile OS.",
+    "R13 fixed source and data receipts; replay ignores elapsed_ms only, not substantive report. No runtime execution of packages. Fixture byte cap is below live R13 transport cap and may exclude real artifacts.",
+    "64 tasks finite no-hit workload, no long-duration load or hardware/ENOSPC proof. Future generalized signed evidence admission and live independent acceptance separate."
+  ]
+}
