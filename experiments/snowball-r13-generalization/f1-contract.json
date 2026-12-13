@@ -1,0 +1,59 @@
+{
+  "id": "R13-F1-REFERENCE-CORRECTION-01",
+  "parent": "8227562272a16bbea9023ea6ce6a28bd5211d19a",
+  "derived_from": "R13-F0-REFERENCE-FEASIBILITY-01",
+  "scope": "Development-only reference correction and native applicability. Preserve F0 denominator and failures; not untouched evaluation or complete competition.",
+  "hypotheses": [
+    "F02 failure reflects incorrect branch/path selection or upstream reorganization rather than absent standard vectors.",
+    "F03 runtime parameter support can be established with exact positive/negative vectors rather than inferred from docs."
+  ],
+  "alternatives": [
+    "Inspect repository metadata and pinned branch tree for authoritative draft-2020-12 vector provenance; if unresolved, independently locate a versioned historical branch/tag of the same authoritative test suite; do not substitute another schema version.",
+    "Use installed runtime built-ins with self-authored adapters; if exact Unicode or crypto parameters are unsupported, report UNKNOWN for those groups; no external dependency installation or external code execution."
+  ],
+  "schema_discovery": {
+    "repo": "json-schema-org/JSON-Schema-Test-Suite",
+    "max_attempts": 8,
+    "required": "An immutable commit with explicit draft-2020-12 provenance (path and/or version metadata), exact required.json bytes and matching Git blob digest, parsed positive/negative expected labels. If source path is absent, preserve as blocked, no unrelated corpus.",
+    "order": [
+      "repo metadata",
+      "default branch commit or master if different from failed main",
+      "pinned tree",
+      "target data and relevant version marker",
+      "only then bounded historic release/ref discovery if needed"
+    ]
+  },
+  "native_applicability": {
+    "max_data_requests": 3,
+    "unicode": {
+      "commit": "8eca245c7484ac6cc179e3e5f7c1ea7680810f39",
+      "repo": "unicode-org/icu",
+      "path": "icu4c/source/data/unidata/NormalizationTest.txt",
+      "blob": "12104284d5d34aadd83ee3b466eda2a3e13b1381",
+      "bytes": 1046666,
+      "rows": 19965,
+      "version": "16.0",
+      "required": "All five input columns and four prescribed normalization forms; exact expected column relations; all applicable listed vectors; not full standard conformance beyond listed rows."
+    },
+    "gcm": {
+      "commit": "c0cfeee0654850a5f407628a00381e6e685227cd",
+      "repo": "C2SP/wycheproof",
+      "path": "testvectors_v1/aes_gcm_test.json",
+      "blob": "223f53cad33d78013ed635d94889836c036e1d58",
+      "bytes": 213177,
+      "rows": 316,
+      "required": "All 45 groups and 316 vectors; valid must decrypt exact plaintext, invalid must not release plaintext; exact lengths, group support, explicit UNKNOWN on unsupported valid vector or unknown label; no claiming authenticated origin or key provenance."
+    },
+    "schema": "Use verified reference only, check every actual labelled case including non-object instances, absent vs null/false/zero; narrow keyword not full validator.",
+    "environment": "Native installed Node, no installs, read-only bounded data, no upstream code execution, no secrets, own-code test only. CI or local native run; if no data access or CI cannot run report blocked.",
+    "limits": "15 minutes CI, one attempt per artifact, 3.5MB per artifact, zero retries. Actual attempts, failures, environment and per-group outcomes archived; repo operations separately counted; provider internal retries/time/token/money unknown unless observed."
+  },
+  "critical_gates": [
+    "No retroactive replacement of F0 or label changes",
+    "No blind-selector claim using these known development references",
+    "No promotion from F1",
+    "No scope expansion or M1-M4 status change without complete matched comparison and recurrence"
+  ],
+  "stop": "At budget, record failure; proceed only with separately frozen next stage. User requests continuation across parts but not waiver of evidence gates.",
+  "decision": "DEVELOPMENT_ONLY"
+}
