@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R33-F0 actual external research transport frozen, NOT RUN
+[R33 contract](experiments/r33-external-research-transport/contract.json): one fixed RepoProbe real development question (openapi-ts-0) at repaired canonical repo/commit, question-only input with answer/checklist isolated. Single low-effort Parallel external research invocation plus <=2 exact cited source reads, no retry or paid purchase. Archive actual provider status/actions and independent blob checks; no semantic correctness or matched budget assumed. R32 F1 bound 6/6 syntactic rows/3 commits, original Discussion resolution still UNKNOWN. Next execute frozen input and transport; stop on auth/rate limit. Global axes unchanged.
+
 ## Current continuation — R32-F1 QUALIFIED_REFERENCE_INGESTION_REPAIR_ONLY
 [Repair recurrence](experiments/r32-real-research-reference/repair-results.json): 6/6 same fixed rows with syntactic publisher identity and upstream pin; 8/8 external calls. Opaque original Discussion object resolution remains UNKNOWN. Same-row adapter recurrence passed. Next separately qualify original-source resolution, independent evaluator and bounded executable model/tool workflow. No semantic truth or general superiority claim. F0 immutable, no resampling, no promotion or M-axis change; R17 unsigned/M5 NOT_GIVEN.
 
@@ -471,4 +474,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R32-F1 QUALIFIED_REFERENCE_INGESTION_REPAIR_ONLY
 [Repair recurrence](experiments/r32-real-research-reference/repair-results.json): 6/6 same fixed rows with syntactic publisher identity and upstream pin; 8/8 external calls. Opaque original Discussion object resolution remains UNKNOWN. Same-row adapter recurrence passed. Next separately qualify original-source resolution, independent evaluator and bounded executable model/tool workflow. No semantic truth or general superiority claim. F0 immutable, no resampling, no promotion or M-axis change; R17 unsigned/M5 NOT_GIVEN.
+
+
+## Current continuation — R33-F0 actual external research transport frozen, NOT RUN
+[R33 contract](experiments/r33-external-research-transport/contract.json): one fixed RepoProbe real development question (openapi-ts-0) at repaired canonical repo/commit, question-only input with answer/checklist isolated. Single low-effort Parallel external research invocation plus <=2 exact cited source reads, no retry or paid purchase. Archive actual provider status/actions and independent blob checks; no semantic correctness or matched budget assumed. R32 F1 bound 6/6 syntactic rows/3 commits, original Discussion resolution still UNKNOWN. Next execute frozen input and transport; stop on auth/rate limit. Global axes unchanged.
 
