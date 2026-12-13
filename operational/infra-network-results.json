@@ -1,0 +1,220 @@
+{
+  "schema": "SIEVE-OPS-INFRA-NETWORK-RESULT-1",
+  "contract": "OPS-INFRA-008-NETWORK-BOUNDARIES-AND-PUBLIC-CONNECTIVITY",
+  "contract_revision": "d88f3ec3b76da9478541b569e164c5185ba87b8d",
+  "contract_blob": "c480f931e9e41b95ac341be04a80997a1a8d71b1",
+  "source_blobs": {
+    "operational/research-adapter.mjs": "b8383c28e5d003c54bac8aa31a944a9270f70790",
+    "operational/research-transport.mjs": "83d66d7214486576fd7113fe70422b4720fe99b7",
+    "operational/research-probe.mjs": "40954dda80a37a18787977998f495239d59e9031",
+    "operational/journal.mjs": "99320be3863fa71817f7bb7dc8d777e0fdcfe0a3",
+    "operational/research-network.test.mjs": "a2111ba5c96e0353dbd2ee5ea75ba1894fd1268f"
+  },
+  "run": {
+    "id": 49135098932,
+    "job_id": 151146915489,
+    "attempt": 1,
+    "head_sha": "d88f3ec3b76da9478541b569e164c5185ba87b8d",
+    "conclusion": "failure",
+    "node_version": "v24.22.3",
+    "url": "https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49135098932",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1
+      },
+      {
+        "name": "Checkout exact own-code and historical verification",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 2
+      },
+      {
+        "name": "Native inherited and loopback fault controls",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3
+      },
+      {
+        "name": "First-attempt only two frozen public connectivity probes",
+        "status": "completed",
+        "conclusion": "failure",
+        "number": 4
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 5
+      }
+    ],
+    "log_evidence": [
+      "2026-12-13T16:36:22.6314439Z v24.22.3",
+      "2026-12-13T16:36:22.7862570Z Ran 28 tests in 0.004s",
+      "2026-12-13T16:36:22.7863223Z OK",
+      "2026-12-13T16:36:23.2890033Z ✔ unknown produces bounded hypothesis; no promotion (6.170446ms)",
+      "2026-12-13T16:36:23.2891464Z ✔ same exact runtime and target not retried (6.634925ms)",
+      "2026-12-13T16:36:23.2892426Z ✔ new task remains eligible (0.17978ms)",
+      "2026-12-13T16:36:23.2893494Z ✔ integrity and budget take priority (0.189645ms)",
+      "2026-12-13T16:36:23.2924638Z ✔ authorization cannot be inferred (0.165148ms)",
+      "2026-12-13T16:36:23.2926151Z ✔ success is observation not an accepted lesson (0.188033ms)",
+      "2026-12-13T16:36:23.2927680Z ✔ tampered and duplicate queue entries rejected (0.334664ms)",
+      "2026-12-13T16:36:23.2929081Z ✔ real execution wrapper emits feedback (0.221163ms)",
+      "2026-12-13T16:36:25.2100352Z ✔ actual CLI subprocess init, offline run, stale head, opt-in/rollback and legacy rejection (1887.471837ms)",
+      "2026-12-13T16:36:25.4583934Z ✔ actual CLI refuses symlink ledger and FIFO event without blocking (250.1566ms)",
+      "2026-12-13T16:36:25.4992530Z ✔ ordinary exception unlocks but leaves durable incomplete run; quarantine consumes no calls (41.142996ms)",
+      "2026-12-13T16:36:25.5212801Z ✔ operator task and adapter request snapshots cannot mutate the committed journal (21.694273ms)",
+      "2026-12-13T16:36:27.0064329Z ✔ 32 distinct offline tasks replay with exact accounting and no repeat dispatch (1485.475507ms)",
+      "2026-12-13T16:36:27.0186417Z ✔ immutable cumulative cap across distinct tasks and modes; no recredit or partial admission (402.653488ms)",
+      "2026-12-13T16:36:27.0187525Z ✔ v1 historical ledger audit works but acquisition/config cannot reset unknown cumulative budget (25.954289ms)",
+      "2026-12-13T16:36:27.0190174Z ✔ signed local review bound to ledger, exact head and policy; permanent revoke cannot be reversed (120.514175ms)",
+      "2026-12-13T16:36:27.0191440Z ✔ unsigned pilot explicitly marked; terminal revocation distinct from reversible disable (36.155296ms)",
+      "2026-12-13T16:36:27.0192508Z ✔ real CLI accepts external public key and signed policy file, refuses unsigned changes and replays (916.911408ms)",
+      "2026-12-13T16:36:27.0196326Z ✔ actual OS file-size limit failure before dispatch and after reservation fails closed (166.497476ms)",
+      "2026-12-13T16:36:27.0198489Z ✔ baseline falsification: legacy queue accepts changed observed task identity, and critical gap is target-local (1.928432ms)",
+      "2026-12-13T16:36:27.0199574Z ✔ actual loopback socket sees persisted reservation before dispatch; audit replays request and feedback (239.32305ms)",
+      "2026-12-13T16:36:27.0200336Z ✔ expected head prevents stale writer, duplicate ID and rollback (34.132253ms)",
+      "2026-12-13T16:36:27.0200867Z ✔ bad scope and multi-symbol ambiguity stop before transport (12.361792ms)",
+      "2026-12-13T16:36:27.0201541Z ✔ explicit opt-in then rollback; old policy head cannot re-enable or execute (84.711156ms)",
+      "2026-12-13T16:36:27.0202074Z ✔ integrity mismatch stops subsequent unrelated tasks globally (39.290856ms)",
+      "2026-12-13T16:36:27.0202751Z ✔ mutated event, symlink, missing event and unsafe permissions fail closed (99.968433ms)",
+      "2026-12-13T16:36:27.0203485Z ✔ rehashed forged finish still fails replay cross-binding (not authentication) (44.337624ms)",
+      "2026-12-13T16:36:27.0204864Z ✔ two processes contend, real SIGKILL leaves reservation charged; stale quarantine forbids resumption (98.545474ms)",
+      "2026-12-13T16:36:27.0205654Z ✔ unexpected partial journal is never ignored (15.437853ms)",
+      "2026-12-13T16:36:27.0206189Z ✔ actual feedback yields only a scoped proposal (1.528461ms)",
+      "2026-12-13T16:36:27.0206612Z ✔ mismatched independent source identity is rejected (0.861301ms)",
+      "2026-12-13T16:36:27.0207163Z ✔ unrelated task never acquires (0.619889ms)",
+      "2026-12-13T16:36:27.0207516Z ✔ mismatched bytes fail closed and do not retry (1.20097ms)",
+      "2026-12-13T16:36:27.0207919Z ✔ transport failure cannot trigger external fallback (0.534942ms)",
+      "2026-12-13T16:36:28.3334725Z ✔ existing R13 workflow runs both offline discovery routes under one budget and exact byte replay (239.628823ms)",
+      "2026-12-13T16:36:28.3336427Z ✔ missing terms and release conflict remain explicit UNKNOWN, not accepted experience (154.86329ms)",
+      "2026-12-13T16:36:28.3336927Z ✔ wrong source bytes halt subsequent unrelated fixture tasks (69.080515ms)",
+      "2026-12-13T16:36:28.3337403Z ✔ transport receipt and report mutation fail exact replay even after rehash (189.837931ms)",
+      "2026-12-13T16:36:28.3337977Z ✔ unapproved URL fixture, malformed receipt, unsafe repo and scope cannot trigger arbitrary fetch (28.846262ms)",
+      "2026-12-13T16:36:28.3338586Z ✔ unfinished research reservation is charged and cannot be resumed; explicit quarantine (36.07757ms)",
+      "2026-12-13T16:36:28.3546035Z ✔ 64 distinct no-hit tasks and mixed routes replay with cumulative budget; no reset by rename (3375.54549ms)",
+      "2026-12-13T16:36:28.3696493Z SIEVE_NETWORK_LOOPBACK {\"server_requests\":15,\"github\":8,\"npm\":7,\"reservations_before_server\":15,\"raw_receipts\":15,\"replay_additional_requests\":0,\"scope\":\"LOOPBACK_ONLY\"}",
+      "2026-12-13T16:36:28.3698057Z ✔ actual socket R13 both routes, reservations visible at server, bytes retained and replay makes no sockets (341.810687ms)",
+      "2026-12-13T16:36:28.3699046Z SIEVE_NETWORK_REDIRECT {\"server_requests\":2,\"redirect_followed\":false,\"subsequent_denied\":1,\"error_body_retained\":false}",
+      "2026-12-13T16:36:28.3699949Z ✔ redirect not followed, subsequent candidate stopped, no secret response body retained (51.705227ms)",
+      "2026-12-13T16:36:28.3702182Z SIEVE_NETWORK_BODY_FAULTS [{\"variant\":\"chunked\",\"reason\":\"BODY_LIMIT\",\"requests\":1,\"body_retained\":false},{\"variant\":\"declared\",\"reason\":\"BODY_LIMIT\",\"requests\":1,\"body_retained\":false},{\"variant\":\"compressed\",\"reason\":\"CONTENT_ENCODING\",\"requests\":1,\"body_retained\":false},{\"variant\":\"rate\",\"reason\":\"HTTP_STATUS\",\"requests\":1,\"body_retained\":false}]",
+      "2026-12-13T16:36:28.3704567Z ✔ real chunked oversize, declared oversize, compressed response and HTTP failure are bounded (101.056013ms)",
+      "2026-12-13T16:36:28.3705532Z SIEVE_NETWORK_TIMEOUT {\"reason\":\"TIMEOUT\",\"server_requests\":1,\"expired_request_started\":false,\"elapsed_ms\":110}",
+      "2026-12-13T16:36:28.3706560Z ✔ absolute timeout despite trickling bytes; expired deadline never starts request; no external fallback (122.593481ms)",
+      "2026-12-13T16:36:28.3707602Z ✔ malformed JSON body retained, missing allowlist stops before reservation, cross-scope calls rejected (69.481556ms)",
+      "2026-12-13T16:36:28.3708535Z ✔ loopback connection refusal recorded once as unknown and replay stays offline (22.156552ms)",
+      "2026-12-13T16:36:28.3711542Z ✔ preserve actual mismatch and correct both first and post-success advisory caps (1.959657ms)",
+      "2026-12-13T16:36:28.3712396Z ✔ separate allowed external calls from underlying logical attempts and denial (9.971694ms)",
+      "2026-12-13T16:36:28.3713136Z ✔ actual historical artifacts bind experience only (6.340993ms)",
+      "2026-12-13T16:36:28.3713897Z ✔ changed bytes or swapped artifacts rejected (3.530031ms)",
+      "2026-12-13T16:36:28.3714489Z ✔ exact declaration does not accept mention or prefix (0.331577ms)",
+      "2026-12-13T16:36:28.3715064Z ✔ wrong target or runtime calls nothing (1.650323ms)",
+      "2026-12-13T16:36:28.3715603Z ✔ failed source produces feedback and next-use hold (2.436742ms)",
+      "2026-12-13T16:36:28.3716099Z ✔ wrong source bytes fail closed (1.107289ms)",
+      "2026-12-13T16:36:28.3716489Z ℹ tests 55",
+      "2026-12-13T16:36:28.3717013Z ℹ pass 55",
+      "2026-12-13T16:36:28.3717263Z ℹ fail 0",
+      "2026-12-13T16:36:28.3717515Z ℹ cancelled 0",
+      "2026-12-13T16:36:28.3717780Z ℹ skipped 0",
+      "2026-12-13T16:36:28.3718044Z ℹ todo 0",
+      "2026-12-13T16:36:28.3718326Z ℹ duration_ms 5220.021001",
+      "2026-12-13T16:36:28.4406818Z Error: EEXIST: file already exists, mkdir '/tmp/sieve-probe-qIRJxH'",
+      "2026-12-13T16:36:28.4408407Z     at async createLedger (file:///home/runner/work/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/pilot/operational/journal.mjs:107:26)",
+      "2026-12-13T16:36:28.4410223Z     at async file:///home/runner/work/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/pilot/operational/research-probe.mjs:9:10 {",
+      "2026-12-13T16:36:28.4411425Z   code: 'EEXIST',",
+      "2026-12-13T16:36:28.4462000Z ##[error]Process completed with exit code 1."
+    ]
+  },
+  "observed": {
+    "loopback": {
+      "server_requests": 15,
+      "github": 8,
+      "npm": 7,
+      "reservations_before_server": 15,
+      "raw_receipts": 15,
+      "replay_additional_requests": 0,
+      "scope": "LOOPBACK_ONLY"
+    },
+    "redirect": {
+      "server_requests": 2,
+      "redirect_followed": false,
+      "subsequent_denied": 1,
+      "error_body_retained": false
+    },
+    "body_faults": [
+      {
+        "variant": "chunked",
+        "reason": "BODY_LIMIT",
+        "requests": 1,
+        "body_retained": false
+      },
+      {
+        "variant": "declared",
+        "reason": "BODY_LIMIT",
+        "requests": 1,
+        "body_retained": false
+      },
+      {
+        "variant": "compressed",
+        "reason": "CONTENT_ENCODING",
+        "requests": 1,
+        "body_retained": false
+      },
+      {
+        "variant": "rate",
+        "reason": "HTTP_STATUS",
+        "requests": 1,
+        "body_retained": false
+      }
+    ],
+    "timeout": {
+      "reason": "TIMEOUT",
+      "server_requests": 1,
+      "expired_request_started": false,
+      "elapsed_ms": 110
+    }
+  },
+  "checks": {
+    "contract": true,
+    "run_identity": true,
+    "native_55": true,
+    "baseline_28": true,
+    "loopback": true,
+    "redirect": true,
+    "body_faults": true,
+    "timeout": true,
+    "probe_failed_before_dispatch": true
+  },
+  "verdict": "LOOPBACK_CONTROLS_PASSED_PUBLIC_PROBE_PREFLIGHT_FAILED",
+  "inflection": {
+    "id": "OPS-INFRA-008-F1-PROBE-INIT",
+    "expectation": "Create a fresh private probe ledger before any public request.",
+    "observation": "mkdtemp creates the directory, then initPublicProbe calls createLedger which requires an absent path and fails EEXIST.",
+    "actual_public_reservations": 0,
+    "actual_public_request_starts": 0,
+    "evidence_basis": "Exact probe entry and journal source plus native stack trace at initial creation before route loop; no probe completion marker. No remote receipt claimed.",
+    "alternatives": [
+      "Allow createLedger to accept existing directory (reject: weakens exclusive initialization).",
+      "Create a private temporary parent, then initialize a new child path (chosen; preserves exclusive semantics)."
+    ],
+    "remaining_original_public_request_budget": 2,
+    "promotion": "NONE"
+  },
+  "cost": {
+    "public_task_acquisitions": 0,
+    "third_party_execution": 0,
+    "paid_calls": 0,
+    "ci_test_duration_ms": 5220.021001,
+    "token_cost": "UNKNOWN",
+    "dollar_cost": "UNKNOWN"
+  },
+  "limits": [
+    "Actual loopback network with synthetic bodies, not actual public connectivity or business research.",
+    "Entire CI failed due to pre-acquisition startup defect; public probe never dispatched, no evidence of provider status.",
+    "No general public egress, independent task acceptance, production readiness or M-axis change."
+  ],
+  "promotion": "NONE",
+  "human_approval": "NOT_GIVEN"
+}

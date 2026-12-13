@@ -1,0 +1,25 @@
+{
+  "id": "OPS-INFRA-008-F1-PROBE-INIT",
+  "family": "OPS-INFRA-008-NETWORK-BOUNDARIES-AND-PUBLIC-CONNECTIVITY",
+  "based_on": "d88f3ec3b76da9478541b569e164c5185ba87b8d",
+  "status": "FROZEN_NOT_RUN",
+  "original_result": "operational/infra-network-results.json",
+  "observed_failure": "Native workflow 49135098932 failed EEXIST at initial createLedger, before any route loop or reservation. 55 controls and 28 baseline tests passed.",
+  "correction": "Create private temporary parent and new child ledger; retain exclusive createLedger; add actual subprocess --init-only test.",
+  "criteria": [
+    "Preserve initial failed run and evidence. 55 inherited controls and 1 new actual entrypoint regression; baseline verification and 28 tests.",
+    "Actual subprocess init-only marker: genesis 1, charge/start 0, public-only scope.",
+    "Only if native regression passes, use remaining two original frozen probe requests, one per identical exact URL, no new budget, alternate transport or retry. Preserve partial or unknown connectivity. No generalized egress or business task."
+  ],
+  "budget": {
+    "original_total_public_limit": 2,
+    "original_consumed_public_requests": 0,
+    "remaining_public_requests_max": 2,
+    "additional_public_budget": 0,
+    "retries_of_external_requests": 0,
+    "ci_attempts_for_distinct_fix": 1,
+    "paid_calls": 0,
+    "third_party_execution": 0
+  },
+  "stop": "No additional correction/attempt if this corrected preflight or connectivity fails; preserve exact failure. No business gate opening even if both endpoints respond."
+}

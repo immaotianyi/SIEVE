@@ -5,8 +5,16 @@ import {join} from "node:path";
 import {initPublicProbe,runResearchPublicProbe,auditResearch} from "./research-adapter.mjs";
 import {readJournal} from "./journal.mjs";
 import {PROBE_URLS} from "./research-transport.mjs";
-const dir=await mkdtemp(join(tmpdir(),"sieve-probe-")),rows=[];
+const args=process.argv.slice(2);
+if(args.length>1||args.length===1&&args[0]!=="--init-only")throw Error("invalid probe arguments");
+const parent=await mkdtemp(join(tmpdir(),"sieve-probe-")),dir=join(parent,"ledger"),rows=[];
 let head=await initPublicProbe(dir);
+if(args[0]==="--init-only"){
+ const a=await auditResearch(dir,head);
+ if(a.scope!=="FIXED_PUBLIC_CONNECTIVITY_ONLY"||a.events!==1||a.spent!==0||a.request_starts!==0||a.completed!==0)throw Error("probe initialization invariant");
+ console.log("SIEVE_PROBE_INIT_ONLY "+JSON.stringify({events:a.events,charged:a.spent,request_starts:a.request_starts,scope:a.scope}));
+ process.exit(0);
+}
 for(const route of ["github","npm"]){
  const out=await runResearchPublicProbe(dir,head,route);head=out.head;
  const j=await readJournal(dir),start=j.events.find(e=>e.type==="RESEARCH_START"&&e.payload.route===route);
