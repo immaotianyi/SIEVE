@@ -1,0 +1,54 @@
+{
+  "id": "R14-A3-SOURCE-DIAGNOSIS",
+  "contract_commit": "38978a3768487fe61ca3aeb111f4bfb90488abbe",
+  "connector_requests": 8,
+  "cap": 8,
+  "observations": [
+    {
+      "id": "H1",
+      "evidence": "A2 native request hash equal and 2827429 bytes >2000000 bound",
+      "decision": "new run with frozen 3000000 cap; do not alter A2"
+    },
+    {
+      "id": "H2",
+      "refs": [
+        {
+          "repo": "toml-lang/toml-test",
+          "commit": "96fd088448ec0f4d9f061c730ed7854399c46faf",
+          "path": "tests/valid/array/array.json",
+          "sha": "382c03fb30d1d3179c2c616269bc07d8137affba"
+        },
+        {
+          "repo": "toml-lang/toml-test",
+          "commit": "96fd088448ec0f4d9f061c730ed7854399c46faf",
+          "path": "README.md",
+          "sha": "52b06b6565cff2c310cd08ba0553273d3f72ea0f"
+        }
+      ],
+      "finding": "Expected offset datetime ends Z; actual offset +00:00. README specifies RFC3339 offset datetimes, typed values, semantic identity and millisecond precision. Correct only datetime leaf comparison by parsing timezone-aware temporal values, retain type equality and all 16 fixtures.",
+      "decision": "CORRECTION_SUPPORTED_FOR_SCOPE"
+    },
+    {
+      "id": "H3",
+      "refs": [
+        {
+          "repo": "max-mapper/csv-spectrum",
+          "commit": "d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec",
+          "path": ".gitattributes",
+          "sha": "4772f3d10d241f09e3134d5d7738619aa3d44644",
+          "size": 24
+        },
+        {
+          "repo": "max-mapper/csv-spectrum",
+          "commit": "d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec",
+          "path": "readme.md",
+          "sha": "98af14edbbdd56a7863ade6342788faf6064572d",
+          "size": 1824
+        }
+      ],
+      "finding": "Pinned .gitattributes explicitly declares csvs/*_crlf.csv eol=crlf; raw blob conflict reflects checkout representation, not necessarily incompatible intended labels. Re-test newline pair with documented Git checkout EOL conversion, hash input derivation. Location_coordinates input has phone value different from expected JSON; expected is an object not array. No documented transform resolves this; preserve FAIL/invalid reference. README.md uppercase lookup 404; tree confirmed lower-case readme.md.",
+      "decision": "CRLF_DERIVATION_SUPPORTED_LOCATION_UNRESOLVED"
+    }
+  ],
+  "next": "Execute separate A3 16 TOML + 3 CSV rows + 20034 Unicode; 35 raw requests maximum, exact hashes, controls on date type/timezone and byte derivation. No M1-M4 promotion."
+}

@@ -84,3 +84,6 @@ Read the R12 final records and [goal](experiments/goal-m1-m4-001.json). Freeze a
 
 ### R14 A3 freeze A2 failure hypotheses
 - Separate corrective feasibility only: Unicode oversize (3MB new bound), TOML temporal typed semantics and CSV reference conflicts. A2 preserved. 40 raw and 8 connector reference request caps; no invented input repairs or excluded cases. See `a3-inflection-contract.json`.
+
+### R14 A3 source diagnosis
+- 8/8 connector calls. TOML expected `Z` vs Python `+00:00`; upstream README RFC3339/semantic equivalence supports typed temporal comparison, no type coercion. CSV pinned `.gitattributes` declares `csvs/*_crlf.csv eol=crlf`, supporting explicit checkout derivation; location_coordinates expected object and differing field value remain unresolved. README case-sensitive lookup recovered through pinned tree. Native corrective run separately frozen, preserve all A2 failures.
