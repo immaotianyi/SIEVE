@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R29-A1 implementation frozen; NOT RUN
+[Runner](experiments/r29-a1-behavioral-claims/run.py) · [exact subject span](experiments/r29-a1-behavioral-claims/subject_promote.py) · [binding](experiments/r29-a1-behavioral-claims/source-binding.json). Deterministic group order and inclusive evenly spaced positions (single midpoint), same per-claim budget. The runner persists both arm predictions before exhaustive replay; verdicts only use observed cases, never infer all members from a feature group. Source is a builtins-only exact span, not a full DESF runtime replay. Next verify local archived Git blobs and run native Python without network. No result yet; global axes unchanged.
+
 ## Current continuation — R29-A1 frozen, NOT RUN
 [Contract](experiments/r29-a1-behavioral-claims/contract.json). Test claim-directed counterexample selection vs systematic stratified probing on the actual historical DESF promote() function, with finite exhaustive behavioral reference and separate old-contract mathematical predicate; 12 claims, up to 8 probes per arm per claim. A0 remains closed. No source-only universal acceptance; no conflation of historical DESF and later Snowball 70% contract. Native container GitHub DNS failed; bind exact source span via connector and verify before execution. Next: freeze executable runner, verify pinned source, run arms before exhaustive reference, archive all results. No promotion, global axes unchanged.
 
@@ -240,4 +243,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R29-A1 frozen, NOT RUN
 [Contract](experiments/r29-a1-behavioral-claims/contract.json). Test claim-directed counterexample selection vs systematic stratified probing on the actual historical DESF promote() function, with finite exhaustive behavioral reference and separate old-contract mathematical predicate; 12 claims, up to 8 probes per arm per claim. A0 remains closed. No source-only universal acceptance; no conflation of historical DESF and later Snowball 70% contract. Native container GitHub DNS failed; bind exact source span via connector and verify before execution. Next: freeze executable runner, verify pinned source, run arms before exhaustive reference, archive all results. No promotion, global axes unchanged.
+
+
+## Current continuation — R29-A1 implementation frozen; NOT RUN
+[Runner](experiments/r29-a1-behavioral-claims/run.py) · [exact subject span](experiments/r29-a1-behavioral-claims/subject_promote.py) · [binding](experiments/r29-a1-behavioral-claims/source-binding.json). Deterministic group order and inclusive evenly spaced positions (single midpoint), same per-claim budget. The runner persists both arm predictions before exhaustive replay; verdicts only use observed cases, never infer all members from a feature group. Source is a builtins-only exact span, not a full DESF runtime replay. Next verify local archived Git blobs and run native Python without network. No result yet; global axes unchanged.
 

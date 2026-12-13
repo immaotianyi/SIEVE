@@ -1,0 +1,9 @@
+{
+  "parent": "506dd123d47368e86a3d28ad011110264640aeb1",
+  "path": "desf-preprod/desf/core.py",
+  "source_blob": "597ce760b7e7eeba01dbdf7b41ee4c4b7e3a5f23",
+  "start_line": 83,
+  "end_line": 92,
+  "extraction": "Exact promote function span, excluding trailing blank lines; one terminal LF. Builtins only. Archived as subject_promote.py. Verify Git blob before native run.",
+  "note": "No independent full original core.py byte hash in this acquisition; exact function span copied from pinned connector content and bound to archived blob."
+}
