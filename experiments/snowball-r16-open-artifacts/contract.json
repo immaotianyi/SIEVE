@@ -1,0 +1,473 @@
+{
+  "id": "R16-A0-OPEN-ARTIFACT-RESEARCH",
+  "parent": "9d9f2a26b3ba7a2b081544d1a32f0e100b692017",
+  "scope": "Open candidate discovery for offline reusable published npm distribution data artifacts across network, license and code registries, no preselected package/repository/file answer catalog. Strong direct registry search and cached source verification are legitimate. Exact released artifact bytes (registry dist integrity and member digest) constitute the data source; repository-code provenance separately UNKNOWN unless bound. This is a declared generalizable data research slice, not unrestricted all-domain release or production readiness.",
+  "motivation": "R13 showed lexical false positives, root-only and shorthand defects, duplicate repository rather than exact package identity; R15 showed curated direct catalog strongest and adaptive routes identical. Hypothesis: open artifact discovery with typed data evidence and independent lookup acceptance can reveal whether contextual provider/selection strategy improves true useful candidates.",
+  "tasks": [
+    {
+      "id": "C01",
+      "split": "calibration",
+      "context": "network-registry",
+      "request": "Find a published npm package containing an inert machine-readable HTTP status code to reason phrase mapping. Exact numeric code and phrase data, without running package code.",
+      "query": "http status code reason phrase data json",
+      "standard_terms": [
+        "http",
+        "status"
+      ],
+      "key": {
+        "aliases": [
+          "code",
+          "status",
+          "statuscode",
+          "status_code",
+          "httpcode",
+          "id"
+        ],
+        "pattern": "^[1-5][0-9]{2}$",
+        "normalization": "numeric"
+      },
+      "value": {
+        "aliases": [
+          "reason",
+          "phrase",
+          "message",
+          "description",
+          "name",
+          "status",
+          "title"
+        ],
+        "kind": "text",
+        "normalization": "textfold"
+      },
+      "min_rows": 35
+    },
+    {
+      "id": "C02",
+      "split": "calibration",
+      "context": "license-registry",
+      "request": "Find a published npm package with an inert list of current SPDX license identifiers (not deprecated identifiers). Verify membership.",
+      "query": "spdx license identifiers data json",
+      "standard_terms": [
+        "spdx",
+        "license"
+      ],
+      "key": {
+        "aliases": [
+          "licenseid",
+          "license_id",
+          "spdxid",
+          "spdx_id",
+          "id",
+          "identifier",
+          "license"
+        ],
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9.+-]{1,100}$",
+        "normalization": "exact"
+      },
+      "value": {
+        "kind": "membership"
+      },
+      "min_rows": 100
+    },
+    {
+      "id": "C03",
+      "split": "calibration",
+      "context": "code-registry",
+      "request": "Find a published npm package containing an inert country/area code table mapping ISO alpha-2 to ISO alpha-3 codes.",
+      "query": "iso 3166 country alpha2 alpha3 codes data json",
+      "standard_terms": [
+        "iso",
+        "country"
+      ],
+      "key": {
+        "aliases": [
+          "alpha2",
+          "alpha_2",
+          "alpha2code",
+          "alpha_2_code",
+          "iso2",
+          "iso_2",
+          "isoalpha2",
+          "cca2",
+          "code2",
+          "code",
+          "twolettercode"
+        ],
+        "pattern": "^[A-Z]{2}$",
+        "normalization": "upper"
+      },
+      "value": {
+        "aliases": [
+          "alpha3",
+          "alpha_3",
+          "alpha3code",
+          "alpha_3_code",
+          "iso3",
+          "iso_3",
+          "isoalpha3",
+          "cca3",
+          "code3",
+          "threelettercode"
+        ],
+        "kind": "text",
+        "pattern": "^[A-Z]{3}$",
+        "normalization": "upper"
+      },
+      "min_rows": 180
+    },
+    {
+      "id": "E01",
+      "split": "evaluation",
+      "context": "network-registry",
+      "request": "Find a published npm package containing an inert MIME media type registry suitable for lookup of registered image media-type names. Verify exact membership for reference names; no package execution.",
+      "query": "mime media type database image registry json",
+      "standard_terms": [
+        "mime",
+        "media type"
+      ],
+      "key": {
+        "aliases": [
+          "type",
+          "mime",
+          "mimetype",
+          "mime_type",
+          "mediatype",
+          "media_type",
+          "name",
+          "id"
+        ],
+        "pattern": "^image/[a-z0-9][a-z0-9.+_-]*$",
+        "normalization": "lower"
+      },
+      "value": {
+        "kind": "membership"
+      },
+      "min_rows": 35
+    },
+    {
+      "id": "E02",
+      "split": "evaluation",
+      "context": "network-registry",
+      "request": "Find a published npm package containing an inert mapping from DNS resource record type numbers to their standard mnemonic.",
+      "query": "dns resource record type numbers mnemonic data json",
+      "standard_terms": [
+        "dns",
+        "record"
+      ],
+      "key": {
+        "aliases": [
+          "code",
+          "number",
+          "value",
+          "typecode",
+          "type_code",
+          "id",
+          "rrtype",
+          "type"
+        ],
+        "pattern": "^[0-9]{1,5}$",
+        "normalization": "numeric"
+      },
+      "value": {
+        "aliases": [
+          "type",
+          "name",
+          "mnemonic",
+          "rrtype",
+          "recordtype",
+          "record_type",
+          "keyword"
+        ],
+        "kind": "text",
+        "normalization": "upper"
+      },
+      "min_rows": 25
+    },
+    {
+      "id": "E03",
+      "split": "evaluation",
+      "context": "network-registry",
+      "request": "Find a published npm package containing an inert IP protocol number to IANA protocol keyword mapping. Return exact keywords, not service ports.",
+      "query": "ip protocol numbers iana keyword data json",
+      "standard_terms": [
+        "ip",
+        "protocol"
+      ],
+      "key": {
+        "aliases": [
+          "number",
+          "protocolnumber",
+          "protocol_number",
+          "code",
+          "id",
+          "value",
+          "protocol"
+        ],
+        "pattern": "^[0-9]{1,3}$",
+        "normalization": "numeric"
+      },
+      "value": {
+        "aliases": [
+          "keyword",
+          "name",
+          "protocol",
+          "abbreviation",
+          "mnemonic"
+        ],
+        "kind": "text",
+        "normalization": "upper"
+      },
+      "min_rows": 25
+    },
+    {
+      "id": "E04",
+      "split": "evaluation",
+      "context": "license-registry",
+      "request": "Find a published npm package with inert SPDX license metadata mapping license ID to OSI-approved boolean. Do not infer OSI approval from popularity or license name.",
+      "query": "spdx license list osi approved metadata json",
+      "standard_terms": [
+        "spdx",
+        "license"
+      ],
+      "key": {
+        "aliases": [
+          "licenseid",
+          "license_id",
+          "spdxid",
+          "id",
+          "identifier",
+          "license"
+        ],
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9.+-]{1,100}$",
+        "normalization": "exact"
+      },
+      "value": {
+        "aliases": [
+          "isosiapproved",
+          "osiapproved",
+          "osi_approved",
+          "osi",
+          "is_osi_approved"
+        ],
+        "kind": "boolean"
+      },
+      "min_rows": 100
+    },
+    {
+      "id": "E05",
+      "split": "evaluation",
+      "context": "license-registry",
+      "request": "Find a published npm package containing inert SPDX license exception identifiers (not ordinary license identifiers). Verify membership for current exceptions.",
+      "query": "spdx license exception identifiers list json",
+      "standard_terms": [
+        "spdx",
+        "exception"
+      ],
+      "key": {
+        "aliases": [
+          "licenseexceptionid",
+          "license_exception_id",
+          "exceptionid",
+          "exception_id",
+          "id",
+          "identifier"
+        ],
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9.+-]{1,100}$",
+        "normalization": "exact"
+      },
+      "value": {
+        "kind": "membership"
+      },
+      "min_rows": 25
+    },
+    {
+      "id": "E06",
+      "split": "evaluation",
+      "context": "code-registry",
+      "request": "Find a published npm package containing inert ISO country/area alpha-3 to three-digit numeric country code mapping. Preserve leading zeroes.",
+      "query": "iso 3166 country alpha3 numeric m49 code data json",
+      "standard_terms": [
+        "iso",
+        "country"
+      ],
+      "key": {
+        "aliases": [
+          "alpha3",
+          "alpha_3",
+          "alpha3code",
+          "alpha_3_code",
+          "iso3",
+          "iso_3",
+          "isoalpha3",
+          "cca3",
+          "code3",
+          "threelettercode"
+        ],
+        "pattern": "^[A-Z]{3}$",
+        "normalization": "upper"
+      },
+      "value": {
+        "aliases": [
+          "numeric",
+          "numericcode",
+          "numeric_code",
+          "m49",
+          "m49code",
+          "ccn3",
+          "countrycode",
+          "iso_numeric",
+          "number",
+          "numeric3"
+        ],
+        "kind": "text",
+        "normalization": "numeric3",
+        "pattern": "^[0-9]{3}$"
+      },
+      "min_rows": 180
+    },
+    {
+      "id": "E07",
+      "split": "evaluation",
+      "context": "code-registry",
+      "request": "Find a published npm package containing an inert mapping from ISO 639-2 bibliographic three-letter language codes to ISO 639-1 two-letter codes where both exist.",
+      "query": "iso 639 language bibliographic alpha3 alpha2 code data json",
+      "standard_terms": [
+        "iso",
+        "language"
+      ],
+      "key": {
+        "aliases": [
+          "iso6392b",
+          "iso_639_2b",
+          "bibliographic",
+          "alpha3b",
+          "alpha3",
+          "iso6392",
+          "code3",
+          "part2b",
+          "639-2",
+          "code"
+        ],
+        "pattern": "^[a-z]{3}$",
+        "normalization": "lower"
+      },
+      "value": {
+        "aliases": [
+          "iso6391",
+          "iso_639_1",
+          "alpha2",
+          "part1",
+          "code2",
+          "639-1",
+          "iso1",
+          "twolettercode"
+        ],
+        "kind": "text",
+        "normalization": "lower",
+        "pattern": "^[a-z]{2}$"
+      },
+      "min_rows": 75
+    }
+  ],
+  "judge_only_references": [
+    {
+      "id": "C01",
+      "ref": "HTTP"
+    },
+    {
+      "id": "C02",
+      "ref": "SPDX"
+    },
+    {
+      "id": "C03",
+      "ref": "UN"
+    },
+    {
+      "id": "E01",
+      "ref": "MIME"
+    },
+    {
+      "id": "E02",
+      "ref": "DNS"
+    },
+    {
+      "id": "E03",
+      "ref": "PROTOCOL"
+    },
+    {
+      "id": "E04",
+      "ref": "SPDX"
+    },
+    {
+      "id": "E05",
+      "ref": "EXCEPTIONS"
+    },
+    {
+      "id": "E06",
+      "ref": "UN"
+    },
+    {
+      "id": "E07",
+      "ref": "LANG"
+    }
+  ],
+  "sources": [
+    {
+      "id": "HTTP",
+      "url": "https://www.iana.org/assignments/http-status-codes/http-status-codes-1.csv",
+      "format": "csv"
+    },
+    {
+      "id": "MIME",
+      "url": "https://www.iana.org/assignments/media-types/image.csv",
+      "format": "csv"
+    },
+    {
+      "id": "DNS",
+      "url": "https://www.iana.org/assignments/dns-parameters/dns-parameters-4.csv",
+      "format": "csv"
+    },
+    {
+      "id": "PROTOCOL",
+      "url": "https://www.iana.org/assignments/protocol-numbers/protocol-numbers-1.csv",
+      "format": "csv"
+    },
+    {
+      "id": "SPDX",
+      "url": "https://spdx.org/licenses/licenses.json",
+      "format": "json"
+    },
+    {
+      "id": "EXCEPTIONS",
+      "url": "https://spdx.org/licenses/exceptions.json",
+      "format": "json"
+    },
+    {
+      "id": "UN",
+      "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+      "format": "html"
+    },
+    {
+      "id": "LANG",
+      "url": "https://www.loc.gov/standards/iso639-2/ISO-639-2_utf-8.txt",
+      "format": "text"
+    }
+  ],
+  "reference_plan": {
+    "attempts": 8,
+    "retries": 0,
+    "per_response_bytes": 3500000,
+    "selection": "For each task, extract eligible official source records with deterministic valid field criteria. Sort by normalized key; choose 12 evenly spaced rows including endpoints, unique keys. For membership add 3 clearly synthetic absent keys checked absent in full official reference, flagged controls. For shared source SPDX and UN calibration vs evaluation, partition by sorted index parity first; calibration even, evaluation odd. For lookup, compare normalized explicit fields only; preserve ambiguity and invalid records. No later sample replacement. Actual source bytes SHA256, extraction field names, candidate-independent labels and row counts frozen before discovery. If official reference unavailable or ambiguous, keep task UNKNOWN/invalid."
+  },
+  "workflow": {
+    "channels": [
+      "public npm text search",
+      "public GitHub repository search"
+    ],
+    "incumbent": "Strong npm-first with source/typed table proof, early stopping, same candidate budget, exact package/version dedup and cache, GitHub fallback, reserve same exploration rule.",
+    "challenger": "Same complete evidence and behavior gates; use independently graded contextual calibration credit and data-authority relevance signal to select/order channels/candidates, reserve exploration and recover. No forced redundant baseline search; if same outcomes/cost, tie.",
+    "behavior": "Native own code interprets verified inert JSON/CSV/plain lists or strict JSON literals; never execute third-party package or lifecycle. Inspect bounded tar archive in memory, no extraction. Select declarative table mapping using public task field semantics, not expected labels. Judge separately executes lookup on selected exact data bytes with hidden reference keys and checks actual outputs. Atomic licence/security/integration and repo-source unknowns gate adoption."
+  },
+  "promotion": "Freeze complete execution contract before discovery. Same independent references and budgets, >=70% strict paired wins including ties, meaningful overall gain, no invalid pairs or critical regression. Cost-only win equal PASS and >=1/20% lower actual attempts. No global promotion from narrow scope or source-only evidence. No third-party execution/install/secrets, no bypass of provider limits.",
+  "next": "Acquire exact independent reference bytes and extract labels, preserve blockers. Then implement full open artifact workflow and freeze calibration/evaluation, no retroactive task substitution."
+}
