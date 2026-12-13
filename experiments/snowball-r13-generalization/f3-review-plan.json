@@ -1,0 +1,693 @@
+{
+  "id": "R13-F3-INDEPENDENT-REVIEW-01",
+  "parent": "d77c7489abbf2448a335d571c076119bc268515b",
+  "candidates": [
+    {
+      "repo": "Redocly/ajv",
+      "commit": "8338bdafdc3f3f77f66120927343cdc4395988c7",
+      "manifest": {
+        "path": "package.json",
+        "sha": "02b88210ec2933c14d2dc94de4c62b0f085e8c61",
+        "size": 4530,
+        "name": "@redocly/ajv",
+        "version": "8.18.3",
+        "license": "MIT",
+        "repository": "Redocly/ajv",
+        "main": "dist/ajv.js",
+        "exports": null,
+        "types": "dist/ajv.d.ts"
+      },
+      "readme": {
+        "path": "README.md",
+        "sha": "d8ee276cefbea36c9816c7b8dc35b556eed262d3",
+        "size": 13781,
+        "groups": [
+          {
+            "terms": [
+              "json schema",
+              "json-schema"
+            ],
+            "anchors": [
+              {
+                "line": 5,
+                "term": "json schema",
+                "excerpt": "# Ajv JSON schema validator",
+                "excerpt_start_column": 1
+              },
+              {
+                "line": 9,
+                "term": "json schema",
+                "excerpt": "Supports JSON Schema draft-04/06/07/2019-09/2020-12 ([draft-04 support](https://ajv.js.org/json-schema.html#draft-04) requires ajv-draft-04 package) and JSON Type Definition [RFC8927](https://datatracker.ietf.org/doc/rfc",
+                "excerpt_start_column": 1
+              },
+              {
+                "line": 40,
+                "term": "json schema",
+                "excerpt": "- [JSON Schema vs JSON Type Definition](https://ajv.js.org/guide/schema-language.html)",
+                "excerpt_start_column": 1
+              }
+            ]
+          },
+          {
+            "terms": [
+              "2020-12",
+              "2020 12"
+            ],
+            "anchors": [
+              {
+                "line": 9,
+                "term": "2020-12",
+                "excerpt": "Supports JSON Schema draft-04/06/07/2019-09/2020-12 ([draft-04 support](https://ajv.js.org/json-schema.html#draft-04) requires ajv-draft-04 package) and JSON Type Definition [RFC8927](https://datatracker.ietf.org/doc/rfc",
+                "excerpt_start_column": 1
+              },
+              {
+                "line": 108,
+                "term": "2020-12",
+                "excerpt": "- Ajv implements JSON Schema [draft-06/07/2019-09/2020-12](http://json-schema.org/) standards (draft-04 is supported in v6):",
+                "excerpt_start_column": 1
+              }
+            ]
+          }
+        ]
+      },
+      "occurrences": [
+        {
+          "task": "D01",
+          "version": "incumbent",
+          "route": "npm"
+        },
+        {
+          "task": "D01",
+          "version": "challenger",
+          "route": "npm"
+        }
+      ]
+    },
+    {
+      "repo": "ajv-validator/ajv",
+      "commit": "0fba0b8e649909613cfce0999b149cd08f4a4987",
+      "manifest": {
+        "path": "package.json",
+        "sha": "50fa6a639c704492f0a6c0c28a3c86d20321a395",
+        "size": 4405,
+        "name": "ajv",
+        "version": "8.20.0",
+        "license": "MIT",
+        "repository": "ajv-validator/ajv",
+        "directory": "",
+        "main": "dist/ajv.js",
+        "exports": null,
+        "types": "dist/ajv.d.ts"
+      },
+      "readme": {
+        "path": "README.md",
+        "sha": "d0c4c08a5bd5ac198a84298da09d3e76a7684322",
+        "size": 13781,
+        "groups": [
+          {
+            "terms": [
+              "json schema",
+              "json-schema"
+            ],
+            "anchors": [
+              {
+                "line": 5,
+                "term": "json schema",
+                "excerpt": "# Ajv JSON schema validator",
+                "excerpt_start_column": 1
+              },
+              {
+                "line": 9,
+                "term": "json schema",
+                "excerpt": "Supports JSON Schema draft-04/06/07/2019-09/2020-12 ([draft-04 support](https://ajv.js.org/json-schema.html#draft-04) requires ajv-draft-04 package) and JSON Type Definition [RFC8927](https://datatracker.ietf.org/doc/rfc",
+                "excerpt_start_column": 1
+              },
+              {
+                "line": 40,
+                "term": "json schema",
+                "excerpt": "- [JSON Schema vs JSON Type Definition](https://ajv.js.org/guide/schema-language.html)",
+                "excerpt_start_column": 1
+              }
+            ]
+          },
+          {
+            "terms": [
+              "2020-12",
+              "2020 12"
+            ],
+            "anchors": [
+              {
+                "line": 9,
+                "term": "2020-12",
+                "excerpt": "Supports JSON Schema draft-04/06/07/2019-09/2020-12 ([draft-04 support](https://ajv.js.org/json-schema.html#draft-04) requires ajv-draft-04 package) and JSON Type Definition [RFC8927](https://datatracker.ietf.org/doc/rfc",
+                "excerpt_start_column": 1
+              },
+              {
+                "line": 108,
+                "term": "2020-12",
+                "excerpt": "- Ajv implements JSON Schema [draft-06/07/2019-09/2020-12](http://json-schema.org/) standards (draft-04 is supported in v6):",
+                "excerpt_start_column": 1
+              }
+            ]
+          }
+        ]
+      },
+      "occurrences": [
+        {
+          "task": "D01",
+          "version": "challenger",
+          "route": "github"
+        },
+        {
+          "task": "D01",
+          "version": "challenger",
+          "route": "npm"
+        }
+      ]
+    },
+    {
+      "repo": "iuccio/csvToJson",
+      "commit": "52eda69de245fb9984ac8c8f88c413bf04e2373c",
+      "manifest": {
+        "path": "package.json",
+        "sha": "ea2e745a56109fe580e5731fa985944d74c3a9e3",
+        "size": 1635,
+        "name": "convert-csv-to-json",
+        "version": "4.106.0",
+        "license": "MIT",
+        "repository": "iuccio/CSVtoJSON",
+        "main": "index.js",
+        "exports": null,
+        "types": "index.d.ts"
+      },
+      "readme": {
+        "path": "README.md",
+        "sha": "de4e1b1a94abb7561230bb10818794caa82d9aaa",
+        "size": 12545,
+        "groups": [
+          {
+            "terms": [
+              "csv"
+            ],
+            "anchors": [
+              {
+                "line": 1,
+                "term": "csv",
+                "excerpt": "# CSVtoJSON",
+                "excerpt_start_column": 1
+              },
+              {
+                "line": 3,
+                "term": "csv",
+                "excerpt": "[![Node CI](https://github.com/iuccio/csvToJson/actions/workflows/ci-cd.yml/badge.svg?branch=master)](https://github.com/iuccio/csvToJson/actions/workflows/ci-cd.yml)",
+                "excerpt_start_column": 1
+              },
+              {
+                "line": 4,
+                "term": "csv",
+                "excerpt": "![CodeQL](https://github.com/iuccio/csvToJson/actions/workflows/codeql-analysis.yml/badge.svg)",
+                "excerpt_start_column": 1
+              }
+            ]
+          },
+          {
+            "terms": [
+              "quote",
+              "quoted",
+              "quoting"
+            ],
+            "anchors": [
+              {
+                "line": 38,
+                "term": "quote",
+                "excerpt": "✅ **RFC 4180 Compliant** - Proper handling of quoted fields, delimiters, newlines, and escape sequences  ",
+                "excerpt_start_column": 1
+              },
+              {
+                "line": 54,
+                "term": "quote",
+                "excerpt": "| **Quote Character** | Double-quote (`\"`) |",
+                "excerpt_start_column": 1
+              },
+              {
+                "line": 55,
+                "term": "quote",
+                "excerpt": "| **Quote Escaping** | Double quotes (`\"\"`) |",
+                "excerpt_start_column": 1
+              }
+            ]
+          },
+          {
+            "terms": [
+              "newline",
+              "newlines",
+              "line break",
+              "line breaks",
+              "multiline"
+            ],
+            "anchors": [
+              {
+                "line": 38,
+                "term": "newline",
+                "excerpt": "✅ **RFC 4180 Compliant** - Proper handling of quoted fields, delimiters, newlines, and escape sequences  ",
+                "excerpt_start_column": 1
+              }
+            ]
+          }
+        ]
+      },
+      "occurrences": [
+        {
+          "task": "D03",
+          "version": "incumbent",
+          "route": "github"
+        },
+        {
+          "task": "D03",
+          "version": "challenger",
+          "route": "github"
+        }
+      ]
+    },
+    {
+      "repo": "donatj/CsvToMarkdownTable",
+      "commit": "dfa6eed1325061c69ab64c46bab53a14d98174e1",
+      "manifest": {
+        "path": "package.json",
+        "sha": "bfe6221be0673099d2a73df5e6a9b2f832ccdfc1",
+        "size": 2165,
+        "name": "csv-to-markdown-table",
+        "version": "2.1.0",
+        "license": "MIT",
+        "repository": "donatj/CsvToMarkdownTable",
+        "main": "./lib/CsvToMarkdown.cjs",
+        "exports": {
+          ".": {
+            "import": {
+              "types": "./lib/CsvToMarkdown.d.ts",
+              "default": "./lib/CsvToMarkdown.mjs"
+            },
+            "require": {
+              "types": "./lib/CsvToMarkdown.d.cts",
+              "default": "./lib/CsvToMarkdown.cjs"
+            },
+            "default": "./lib/CsvToMarkdown.mjs"
+          }
+        },
+        "types": "./lib/CsvToMarkdown.d.ts"
+      },
+      "readme": {
+        "path": "README.md",
+        "sha": "fb43720cf2e8e31f0448bef7939c6ca0a4c42cdf",
+        "size": 7959,
+        "groups": [
+          {
+            "terms": [
+              "csv"
+            ],
+            "anchors": [
+              {
+                "line": 1,
+                "term": "csv",
+                "excerpt": "# CSV To Markdown Table",
+                "excerpt_start_column": 1
+              },
+              {
+                "line": 3,
+                "term": "csv",
+                "excerpt": "[![npm version](https://badge.fury.io/js/csv-to-markdown-table.svg)](https://badge.fury.io/js/csv-to-markdown-table)",
+                "excerpt_start_column": 1
+              },
+              {
+                "line": 4,
+                "term": "csv",
+                "excerpt": "![npm](https://img.shields.io/npm/dt/csv-to-markdown-table.svg?color=blue)",
+                "excerpt_start_column": 1
+              }
+            ]
+          },
+          {
+            "terms": [
+              "quote",
+              "quoted",
+              "quoting"
+            ],
+            "anchors": [
+              {
+                "line": 114,
+                "term": "quote",
+                "excerpt": "csvToMarkdown('name,quote\\nAda,\"line one\\nline two\"', \",\", true, {",
+                "excerpt_start_column": 1
+              }
+            ]
+          },
+          {
+            "terms": [
+              "newline",
+              "newlines",
+              "line break",
+              "line breaks",
+              "multiline"
+            ],
+            "anchors": [
+              {
+                "line": 115,
+                "term": "newline",
+                "excerpt": "  newlineReplacement: \"<br />\",",
+                "excerpt_start_column": 1
+              },
+              {
+                "line": 132,
+                "term": "newline",
+                "excerpt": "`newlineReplacement` sets the string used for newlines within CSV fields",
+                "excerpt_start_column": 1
+              },
+              {
+                "line": 134,
+                "term": "newline",
+                "excerpt": "to skip newline replacement and preserve the original newline characters.",
+                "excerpt_start_column": 1
+              }
+            ]
+          }
+        ]
+      },
+      "occurrences": [
+        {
+          "task": "D03",
+          "version": "incumbent",
+          "route": "github"
+        },
+        {
+          "task": "D03",
+          "version": "challenger",
+          "route": "github"
+        }
+      ]
+    },
+    {
+      "repo": "adaltas/node-csv",
+      "commit": "594c6469c4a7376c1048d13c47859c2f91674206",
+      "manifest": {
+        "path": "packages/csv-parse/package.json",
+        "sha": "7232e89f1e24e9fa436369c953b4f951b91d5a1a",
+        "size": 4414,
+        "name": "csv-parse",
+        "version": "7.0.3",
+        "license": "MIT",
+        "repository": "adaltas/node-csv",
+        "directory": "packages/csv-parse",
+        "main": "./dist/cjs/index.cjs",
+        "exports": {
+          ".": {
+            "import": {
+              "types": "./lib/index.d.ts",
+              "default": "./lib/index.js"
+            },
+            "require": {
+              "types": "./dist/cjs/index.d.cts",
+              "default": "./dist/cjs/index.cjs"
+            }
+          },
+          "./sync": {
+            "import": {
+              "types": "./lib/sync.d.ts",
+              "default": "./lib/sync.js"
+            },
+            "require": {
+              "types": "./dist/cjs/sync.d.cts",
+              "default": "./dist/cjs/sync.cjs"
+            }
+          },
+          "./stream": {
+            "import": {
+              "types": "./lib/stream.d.ts",
+              "default": "./lib/stream.js"
+            },
+            "require": {
+              "types": "./dist/cjs/stream.d.cts",
+              "default": "./dist/cjs/stream.cjs"
+            }
+          },
+          "./browser/esm": {
+            "types": "./dist/esm/index.d.ts",
+            "default": "./dist/esm/index.js"
+          },
+          "./browser/esm/sync": {
+            "types": "./dist/esm/sync.d.ts",
+            "default": "./dist/esm/sync.js"
+          }
+        },
+        "types": "dist/esm/index.d.ts"
+      },
+      "readme": {
+        "path": "packages/csv-parse/README.md",
+        "sha": "180e320dfc7c07ad4dcfd04fac133409d0356787",
+        "size": 3266,
+        "groups": [
+          {
+            "terms": [
+              "csv"
+            ],
+            "anchors": [
+              {
+                "line": 1,
+                "term": "csv",
+                "excerpt": "# CSV parser for Node.js and the web",
+                "excerpt_start_column": 1
+              },
+              {
+                "line": 3,
+                "term": "csv",
+                "excerpt": "uild Status](https://img.shields.io/github/actions/workflow/status/adaltas/node-csv/nodejs.yml?branch=master)](https://github.com/adaltas/node-csv/actions)",
+                "excerpt_start_column": 5
+              },
+              {
+                "line": 4,
+                "term": "csv",
+                "excerpt": "[![NPM](https://img.shields.io/npm/dm/csv-parse)](https://www.npmjs.com/package/csv-parse)",
+                "excerpt_start_column": 1
+              }
+            ]
+          },
+          {
+            "terms": [
+              "quote",
+              "quoted",
+              "quoting"
+            ],
+            "anchors": [
+              {
+                "line": 26,
+                "term": "quote",
+                "excerpt": "- Support delimiters, quotes, escape characters and comments",
+                "excerpt_start_column": 1
+              }
+            ]
+          },
+          {
+            "terms": [
+              "newline",
+              "newlines",
+              "line break",
+              "line breaks",
+              "multiline"
+            ],
+            "anchors": [
+              {
+                "line": 27,
+                "term": "line break",
+                "excerpt": "- Line breaks discovery",
+                "excerpt_start_column": 1
+              }
+            ]
+          }
+        ]
+      },
+      "occurrences": [
+        {
+          "task": "D03",
+          "version": "challenger",
+          "route": "npm"
+        }
+      ]
+    },
+    {
+      "repo": "commonmark/commonmark.js",
+      "commit": "cb2c2303d3550ec6ef28ceb2841f148e8761eebf",
+      "manifest": {
+        "path": "package.json",
+        "sha": "20f6c93a3bd7c86d6e1ebe371252b9204da7d2b6",
+        "size": 1605,
+        "name": "commonmark",
+        "version": "0.31.2",
+        "license": "BSD-2-Clause",
+        "repository": "commonmark/commonmark.js",
+        "directory": "",
+        "main": "./dist/commonmark.js",
+        "exports": {
+          ".": {
+            "require": "./dist/commonmark.js",
+            "default": "./lib/index.js"
+          }
+        },
+        "types": null
+      },
+      "readme": {
+        "path": "README.md",
+        "sha": "c956d40ea326e11f47c10f1c249a39363f166401",
+        "size": 13783,
+        "groups": [
+          {
+            "terms": [
+              "commonmark"
+            ],
+            "anchors": [
+              {
+                "line": 1,
+                "term": "commonmark",
+                "excerpt": "commonmark.js",
+                "excerpt_start_column": 1
+              },
+              {
+                "line": 4,
+                "term": "commonmark",
+                "excerpt": "[![Build Status](https://github.com/commonmark/commonmark.js/workflows/CI%20tests/badge.svg)](https://github.com/commonmark/commonmark.js/actions)",
+                "excerpt_start_column": 1
+              },
+              {
+                "line": 5,
+                "term": "commonmark",
+                "excerpt": "[![NPM version](https://img.shields.io/npm/v/commonmark.svg?style=flat)](https://www.npmjs.org/package/commonmark)",
+                "excerpt_start_column": 1
+              }
+            ]
+          },
+          {
+            "terms": [
+              "parse",
+              "parser"
+            ],
+            "anchors": [
+              {
+                "line": 77,
+                "term": "parse",
+                "excerpt": "do, `commonmark.js` parses Markdown to an AST (abstract syntax tree),",
+                "excerpt_start_column": 1
+              },
+              {
+                "line": 85,
+                "term": "parse",
+                "excerpt": "var reader = new commonmark.Parser();",
+                "excerpt_start_column": 1
+              },
+              {
+                "line": 87,
+                "term": "parse",
+                "excerpt": "var parsed = reader.parse(\"Hello *world*\"); // parsed is a 'Node' tree",
+                "excerpt_start_column": 1
+              }
+            ]
+          }
+        ]
+      },
+      "occurrences": [
+        {
+          "task": "N02",
+          "version": "challenger",
+          "route": "npm"
+        }
+      ]
+    },
+    {
+      "repo": "stoplightio/yaml-ast-parser",
+      "commit": "09bc40b16e128657b379ba73af4a840ecbe6942a",
+      "manifest": {
+        "path": "package.json",
+        "sha": "01d2d80ea28fe35873678833106b0d99b9a25ae4",
+        "size": 999,
+        "name": "@stoplight/yaml-ast-parser",
+        "version": "0.0.50",
+        "license": "Apache-2.0",
+        "repository": "stoplightio/yaml-ast-parser",
+        "main": "dist/src/index.js",
+        "exports": null,
+        "types": null
+      },
+      "readme": {
+        "path": "README.md",
+        "sha": "3decaeb29c44223c55be1ac01cf11ff63d78d104",
+        "size": 2192,
+        "groups": [
+          {
+            "terms": [
+              "yaml 1.2",
+              "yaml v1.2",
+              "1.2"
+            ],
+            "anchors": [
+              {
+                "line": 36,
+                "term": "1.2",
+                "excerpt": "are [one of the three main node types defined by YAML](http://www.yaml.org/spec/1.2/spec.html#scalar//) and are effectively leaf nodes.",
+                "excerpt_start_column": 9
+              },
+              {
+                "line": 40,
+                "term": "1.2",
+                "excerpt": "ne its datatype when a document uses the [Core Schema](http://www.yaml.org/spec/1.2/spec.html#id2804923), you can pass the `YAMLScalar` to the `determineScalarType` function.  It will return an enum value indicating `nul",
+                "excerpt_start_column": 48
+              }
+            ]
+          },
+          {
+            "terms": [
+              "schema"
+            ],
+            "anchors": [
+              {
+                "line": 38,
+                "term": "schema",
+                "excerpt": "factors that can influence the type of datum represent in scalar node (context, schema, tag, etc.).",
+                "excerpt_start_column": 16
+              },
+              {
+                "line": 40,
+                "term": "schema",
+                "excerpt": "tion of a `YAMLScalar` to determine its datatype when a document uses the [Core Schema](http://www.yaml.org/spec/1.2/spec.html#id2804923), you can pass the `YAMLScalar` to the `determineScalarType` function.  It will ret",
+                "excerpt_start_column": 15
+              }
+            ]
+          }
+        ]
+      },
+      "occurrences": [
+        {
+          "task": "N03",
+          "version": "incumbent",
+          "route": "npm"
+        },
+        {
+          "task": "N03",
+          "version": "challenger",
+          "route": "npm"
+        }
+      ]
+    }
+  ],
+  "limits": {
+    "external_file_reads": 28,
+    "tree_reads": 7,
+    "upstream_execution": false,
+    "reuse_previous_pinned_review": "Redocly manifest/readme exact previous record; verify any new source declaration via actual code"
+  },
+  "criteria": {
+    "D01": "Exact package version/identity, explicit draft 2020-12 support and actual code path of draft-specific validator. No full behavior inference.",
+    "D03": "Exact package release, general CSV parsing interface, source/readme positive evidence of quoted fields AND embedded newline support. An output converter or generic lexical term alone is insufficient. If source contradicts capability, FAIL; if unclear, UNKNOWN.",
+    "N01": "No candidate due to HTTP 403; pair INVALID/UNKNOWN, not tie or win.",
+    "N02": "Exact package release and explicit CommonMark parsing interface plus source export or parser implementation.",
+    "N03": "Exact package release, explicit YAML 1.2 and schema selection plus source/interface evidence; security remains unknown."
+  },
+  "outcomes": "Per candidate SOURCE_DECLARATION_VERIFIED, COUNTEREVIDENCE, UNKNOWN. Per version per task at least one verified candidate needed for source-level only; any provider censoring that prevents fair comparison is invalid, not a quality win. No runtime claims, general promotion or channel-credit. Independently compare exact recorded excerpts and blob identifiers. All unique candidates retained.",
+  "stop": "At cap or terminal candidate dispositions; preserve unresolved rows; no further tuning same tasks for promotion."
+}
