@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R32-F1 frozen repair recurrence, NOT RUN
+[F0 Inflection](experiments/r32-real-research-reference/inflection-f0.json): opaque Discussion node IDs demonstrated on crawl4ai, redirect response demonstrated on openapi-ts; original 0/6 unchanged. [F1 contract](experiments/r32-real-research-reference/repair-contract.json): same fixed six rows, no resampling; preserve opaque IDs and UNKNOWN original Discussion object resolution, bounded validated same-commit redirect recovery only for openapi-ts. Max 8 external calls; freeze code and controls before execution. Reference ingestion is not semantic truth or independent task acceptance. All global axes unchanged; no R17 amendment/M5.
+
 ## Current continuation — R32-F0 STOP_BLOCKED_INCOMPLETE_REFERENCE
 [Actual ingestion](experiments/r32-real-research-reference/results.json): 0/6 fixed rows with bound structure and upstream commit; 6/6 external logical reads. Preserve every fixed slot; do not replace or change gate. No competition. No third-party question/answer text redistributed. No global promotion. Next qualify independent task evaluator and bounded executable research model/tool transport on separate contract, or preserve exact blocker. No R17 scope amendment, no M5 approval.
 
@@ -443,4 +446,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R32-F0 STOP_BLOCKED_INCOMPLETE_REFERENCE
 [Actual ingestion](experiments/r32-real-research-reference/results.json): 0/6 fixed rows with bound structure and upstream commit; 6/6 external logical reads. Preserve every fixed slot; do not replace or change gate. No competition. No third-party question/answer text redistributed. No global promotion. Next qualify independent task evaluator and bounded executable research model/tool transport on separate contract, or preserve exact blocker. No R17 scope amendment, no M5 approval.
+
+
+## Current continuation — R32-F1 frozen repair recurrence, NOT RUN
+[F0 Inflection](experiments/r32-real-research-reference/inflection-f0.json): opaque Discussion node IDs demonstrated on crawl4ai, redirect response demonstrated on openapi-ts; original 0/6 unchanged. [F1 contract](experiments/r32-real-research-reference/repair-contract.json): same fixed six rows, no resampling; preserve opaque IDs and UNKNOWN original Discussion object resolution, bounded validated same-commit redirect recovery only for openapi-ts. Max 8 external calls; freeze code and controls before execution. Reference ingestion is not semantic truth or independent task acceptance. All global axes unchanged; no R17 amendment/M5.
 

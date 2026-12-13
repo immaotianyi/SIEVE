@@ -1,0 +1,17 @@
+{
+  "id": "R32-F0-INFLECTION-01",
+  "status": "DIAGNOSED",
+  "failure_commit": "9602ddf3e75b5da5c7e43cbe24fb744a4313928c",
+  "observed": {
+    "dataset_blobs_bound": 3,
+    "source_commits_bound": 2,
+    "rows_bound": 0,
+    "rows": 6
+  },
+  "diagnosis": {
+    "discussion": "Separate post-F0 diagnostic read of exact crawl4ai CSV returned opaque global node IDs D_kwDOL5OWW84AgKpY and D_kwDOL5OWW84Af_QG, not numeric discussion numbers. F0's numeric-only adapter rejected all six. The other four exact field values not inspected in diagnostic; no presumption that they share the format.",
+    "redirect": "Separate post-F0 diagnostic GET of the same pinned openapi-ts commit returned JSON keys message/url/documentation_url, message Moved Permanently. Target URL was not archived; do not assume its value or canonical repository name."
+  },
+  "post_F0_diagnostic_calls": 2,
+  "decision": "F0 remains immutable STOP_BLOCKED. Freeze F1 as a repair recurrence on the exact same rows, not fresh task competition. Distinguish syntactic dataset identity from original Discussion object resolution. Do not create fake discussion URLs from opaque IDs. Follow only tightly validated GitHub redirects retaining exact requested commit, verify canonical public repository binding. No broad semantic acceptance."
+}

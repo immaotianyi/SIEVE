@@ -1,0 +1,38 @@
+{
+  "id": "R32-F1-REFERENCE-ADAPTER-REPAIR",
+  "status": "FROZEN_NOT_RUN",
+  "parent": "9602ddf3e75b5da5c7e43cbe24fb744a4313928c",
+  "goal": "GOAL-M1-M4-001",
+  "source": "Tencent-Hunyuan/RepoProbe",
+  "source_commit": "5ac4212c5e26f9d0104d16f379cff727d9c35a1e",
+  "selection": [
+    {
+      "repo": "unclecode/crawl4ai",
+      "commit": "aa7b05072d5b6deb9d1b85f9bb8b8561b936ac5e",
+      "dataset": "dataset/crawl4ai.csv",
+      "blob": "1ed6ff7bc107ed8ac2602df13a715dd1d2037840",
+      "size": 70723
+    },
+    {
+      "repo": "sgl-project/sglang",
+      "commit": "7cf0551014953c89738504803efb0b30f491f4ed",
+      "dataset": "dataset/sglang.csv",
+      "blob": "3474d687b5abd83dba5f5c213b0d0153967bb961",
+      "size": 26598
+    },
+    {
+      "repo": "hey-api/openapi-ts",
+      "commit": "2bfc2d0790576be6b47640b88f723e9d24c46c99",
+      "dataset": "dataset/openapi-ts.csv",
+      "blob": "dd245f3c91bd8b8d570d19c9f3c85c84e0321be0",
+      "size": 57153
+    }
+  ],
+  "scope": "Second bounded attempt of R32 ingestion family; exact same six rows for recurrence, not a holdout or fresh competition. Only correct demonstrated identity/redirect adapter assumptions. F0 remains failed. No answer/judge execution.",
+  "discussion": "Preserve ID as opaque string; accept syntactically valid numeric positive safe integer or GitHub-style D_ followed by 8-120 ASCII base64url characters, no whitespace/decoding/coercion. Require distinct question IDs and discussion identifiers in fixed rows, keep exact repo name check and all original required fields/digest/security checks. Numeric IDs may produce exact same-repo discussion locator; for opaque IDs do not invent URL, mark original Discussion resolution UNKNOWN. Dataset row identity is bound to publisher CSV only, NOT independently verified Discussion identity. Store hashes/lengths and safe identifiers even if ID validation fails; no original prose.",
+  "redirect": "Only openapi-ts known failure eligible for one redirect recovery (other redirects UNKNOWN). Original read must return Moved Permanently with exact HTTPS api.github.com target, no query/fragment/userinfo, path /repositories/<positive safe integer>/git/commits/<original 40-hex sha> OR /repos/<owner>/<name>/git/commits/<same sha>. No arbitrary URL follow; for numeric target resolve public metadata using get_repo(repository_id), require returned stable id and canonical owner/name; for named target resolve public metadata by canonical name and require exact name and stable id. Then read canonical commit URL once and require exact requested sha, 40-hex tree, canonical public metadata. No second redirects/retries. Evidence is corroborated provider alias continuity, not independently verified historical repo ID. Preserve safe redirect response shape/target and metadata identity fields on failure.",
+  "budget": "3 exact CSV reads + 3 original upstream commit reads + max 2 recovery reads (public repository metadata and canonical commit), total 8 external logical calls, no replacements. Internal repository bookkeeping not counted.",
+  "controls": "Before external execution, freeze and run deterministic checks for numeric ID, opaque ID, malformed/URL/whitespace, duplicate identities; valid numeric/named redirects, wrong host/commit, unsafe ID, query and fragment, public identity mismatch. Require all pass; no live reads if fail.",
+  "acceptance": "All 3 CSV bytes independently match, all 6 same fixed rows structurally bound under revised documented parser, all 3 source commit pins bound. This qualifies repair recurrence of reference ingestion only. For opaque IDs original Discussion resolution remains UNKNOWN absent a supported read; no claim of original-source identity or task semantic truth. Independently qualified evaluator and complete matched workflows still required. If any fail stop F1, preserve exact failure. Do not alter original global gate, R17 unsigned or M5.",
+  "next": "If ingestion repair passes, investigate independent judge/model transport feasibility and clean external tasks. If unavailable, explicitly preserve blocker; do not fake judge/model output. If F1 fails, no resampling or relabeling; one remaining bounded family attempt only with new evidence."
+}
