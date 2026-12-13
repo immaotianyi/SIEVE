@@ -1,0 +1,14 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {capture,queue,prepare,use} from "./feedback.mjs";
+const task={id:"T",context:"known-official-runtime-document",doc_hint:"doc/api/globals.md",allowed_apis:["AbortSignal.timeout"]};
+const meta={run_id:"A",revision:"a".repeat(40),engine:"r12:"+["b","c","d"].map(x=>x.repeat(40)).join(":")};
+const report={id:"T",decision:"HOLD_UNKNOWN",default_policy:"SEARCH_FIRST_NO_KNOWN_LOCATOR",attempts:1,limit:3,trace:[{kind:"search_code",args:{query:"q"},status:"FETCHED"}],selected:null,claims:{source_binding:"UNKNOWN"},adoption:"BLOCKED",human_approval:"NOT_GIVEN",integrity_failure:false};
+test("unknown produces bounded hypothesis; no promotion",()=>{const e=capture(task,report,meta);assert.equal(e.diagnosis.code,"UNRECOGNIZED_LOCATOR");assert.equal(e.promotion,"NONE");assert.equal(queue([e])[0].count,1);});
+test("same exact runtime and target not retried",async()=>{const e=capture(task,report,meta);let calls=0;const r=await use({...task,id:"T2"},[e],{...meta,run_id:"B",revision:"e".repeat(40)},async()=>{calls++;return report;});assert.equal(calls,0);assert.equal(r.preflight.decision,"HOLD_REPEAT_REQUIRES_REVIEW");});
+test("new task remains eligible",()=>{const e=capture(task,report,meta);assert.equal(prepare({...task,allowed_apis:["URL.canParse"]},[e],{...meta,run_id:"B"}).decision,"RUN_BOUNDED");});
+test("integrity and budget take priority",()=>{assert.equal(capture(task,{...report,integrity_failure:true},meta).diagnosis.severity,"CRITICAL");assert.equal(capture(task,{...report,attempts:2},meta).diagnosis.code,"TRACE_GATE_VIOLATION");});
+test("authorization cannot be inferred",()=>{assert.equal(capture(task,{...report,human_approval:"GIVEN"},meta).diagnosis.code,"AUTHORIZATION_GATE_VIOLATION");});
+test("success is observation not an accepted lesson",()=>{const e=capture(task,{...report,selected:{api:"AbortSignal.timeout"},decision:"PENDING_INDEPENDENT_BEHAVIOR",claims:{source_binding:"VERIFIED",declared_interface:"VERIFIED"}},meta);assert.equal(e.disposition,"OBSERVED_NOT_ACCEPTED");assert.equal(queue([e]).length,0);});
+test("tampered and duplicate queue entries rejected",()=>{const e=capture(task,report,meta);assert.throws(()=>queue([e,e]));assert.throws(()=>queue([{...e,diagnosis:{...e.diagnosis,severity:"OBSERVATION"}}]));});
+test("real execution wrapper emits feedback",async()=>{let calls=0;const r=await use(task,[],meta,async()=>{calls++;return report;});assert.equal(calls,1);assert.equal(r.feedback.diagnosis.code,"UNRECOGNIZED_LOCATOR");});

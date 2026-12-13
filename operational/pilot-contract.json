@@ -1,0 +1,48 @@
+{
+  "id": "OPS-FLYWHEEL-001",
+  "based_on": "068662ecb3e5da2540a6521aa6d1348371ecde09",
+  "status": "FROZEN_OPERATIONAL_PILOT_NOT_RUN",
+  "goal": "GOAL-M1-M4-001 unchanged; user-requested practical usage and fast Inflection, not release acceptance",
+  "hypothesis": "An actual R12 run can automatically produce structured scoped discrepancy hypotheses, persist them in a local ledger, and use them before the next same-engine task to avoid blind recurrence. Scope gaps are not proof of defects; no learning gain assumed.",
+  "task": {
+    "id": "OPS-ABORT-TIMEOUT-01",
+    "split": "evaluation",
+    "context": "known-official-runtime-document",
+    "doc_hint": "doc/api/globals.md",
+    "allowed_apis": [
+      "AbortSignal.timeout"
+    ]
+  },
+  "why_real": "R12 nativeTransport itself uses AbortSignal.timeout(20000). Operator needs to locate its exact official declaration for the version the active R12 registry pins. No answer or new source pin assumed.",
+  "budget": {
+    "runtime_external_calls": 3,
+    "independent_read_only_locator_check": 1,
+    "retries": 0,
+    "third_party_execution": 0,
+    "paid_calls": 0
+  },
+  "checks": [
+    "Capture actual trace, actual task and exact engine blobs; code and error evidence rather than imagined success.",
+    "After run, optionally independently fetch the operator-provided path at the existing fixed Node commit once; do not replace or reinterpret original result.",
+    "Repeat same target with a new run ID and same engine code through operational preflight only; expected zero external calls if unresolved gap.",
+    "No actual runtime capability, independent judge, improvement or M-axis claim from this smoke. No registry expansion, automatic change, or R17/M5 amendment."
+  ],
+  "research": [
+    {
+      "paper": "Reflexion",
+      "source": "https://proceedings.neurips.cc/paper/2023/hash/1b44b878bb782e6954cd888628510e90-Abstract-Conference.html",
+      "adaptation": "Task trajectory to reflection; candidate cause, not trusted memory."
+    },
+    {
+      "paper": "ExpeL",
+      "source": "https://yongjinliu.github.io/publication/2024-ExpeL_LLM_Agents_Are_Experiential_Learners",
+      "adaptation": "Cross-task retrieval of prior experience, constrained by scope; do not generalize unverified hypotheses."
+    },
+    {
+      "paper": "GEPA",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/0e9e708b6f48e14fd0ac29e167413f76-Abstract-Conference.html",
+      "adaptation": "Propose corrections from actual traces; compare candidates under unchanged Snowball gates before activation."
+    }
+  ],
+  "limits": "Local single-writer pilot. No authenticated review, model reflection, automatic candidate code generation, or independent improvement evidence yet. Raw real-use records local by default; only this public documentation smoke may be committed."
+}

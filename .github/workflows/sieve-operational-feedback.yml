@@ -1,0 +1,26 @@
+name: SIEVE operational feedback pilot controls
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'operational/feedback.mjs'
+      - 'operational/feedback.test.mjs'
+      - '.github/workflows/sieve-operational-feedback.yml'
+permissions:
+  contents: read
+jobs:
+  controls:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout exact own-code and test
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init pilot
+          cd pilot
+          git fetch --depth=1 https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded.git "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          node --test operational/feedback.test.mjs
+          node --check operational/cli.mjs
