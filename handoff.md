@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R32-F1 controls PASS
+[Control results](experiments/r32-real-research-reference/repair-controls.json): 28/28 actual controls, exact runner/hash-helper Git blobs verified. Next perform same-six-row recurrence and validated openapi-ts redirect recovery (max eight external calls). No promotion or M-axis change.
+
 ## Current continuation — R32-F1 repair implementation frozen, NOT RUN
 [Repair runner](experiments/r32-real-research-reference/repair-ingest.cjs): exact original CSV parser with opaque discussion IDs, diagnostic hashes on rejected rows, duplicate identity checks, safe same-commit canonical redirect validation, frozen deterministic controls. No invented original Discussion URL. Next verify exact source, run controls, then fixed six-slot recurrence only if controls pass.
 
@@ -457,4 +460,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R32-F1 repair implementation frozen, NOT RUN
 [Repair runner](experiments/r32-real-research-reference/repair-ingest.cjs): exact original CSV parser with opaque discussion IDs, diagnostic hashes on rejected rows, duplicate identity checks, safe same-commit canonical redirect validation, frozen deterministic controls. No invented original Discussion URL. Next verify exact source, run controls, then fixed six-slot recurrence only if controls pass.
+
+
+## Current continuation — R32-F1 controls PASS
+[Control results](experiments/r32-real-research-reference/repair-controls.json): 28/28 actual controls, exact runner/hash-helper Git blobs verified. Next perform same-six-row recurrence and validated openapi-ts redirect recovery (max eight external calls). No promotion or M-axis change.
 

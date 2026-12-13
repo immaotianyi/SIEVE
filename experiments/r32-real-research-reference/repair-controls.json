@@ -1,0 +1,124 @@
+{
+  "id": "R32-F1-CONTROLS",
+  "execution_commit": "62d58afffd6cb6a2f915d02323dede8440ee2c49",
+  "runner_blob": "e866b50e54db99c6037489ea0f99a1a924263770",
+  "hash_helper_blob": "095ab54a72313006924517600fdb094f6d1378a7",
+  "environment": "Code Mode JavaScript isolate, exact own-code Git blob verification",
+  "tests": [
+    {
+      "id": "numeric",
+      "pass": true
+    },
+    {
+      "id": "opaque",
+      "pass": true
+    },
+    {
+      "id": "reject_blank",
+      "pass": true
+    },
+    {
+      "id": "reject_whitespace",
+      "pass": true
+    },
+    {
+      "id": "reject_url",
+      "pass": true
+    },
+    {
+      "id": "reject_oversized_numeric",
+      "pass": true
+    },
+    {
+      "id": "reject_wrong_prefix",
+      "pass": true
+    },
+    {
+      "id": "reject_zero",
+      "pass": true
+    },
+    {
+      "id": "reject_dot",
+      "pass": true
+    },
+    {
+      "id": "numeric_redirect",
+      "pass": true
+    },
+    {
+      "id": "named_redirect",
+      "pass": true
+    },
+    {
+      "id": "redirect_reject_wrong_host",
+      "pass": true
+    },
+    {
+      "id": "redirect_reject_wrong_sha",
+      "pass": true
+    },
+    {
+      "id": "redirect_reject_unsafe_id",
+      "pass": true
+    },
+    {
+      "id": "redirect_reject_query",
+      "pass": true
+    },
+    {
+      "id": "redirect_reject_fragment",
+      "pass": true
+    },
+    {
+      "id": "redirect_reject_userinfo",
+      "pass": true
+    },
+    {
+      "id": "redirect_reject_traversal",
+      "pass": true
+    },
+    {
+      "id": "canonical_identity",
+      "pass": true
+    },
+    {
+      "id": "reject_mismatched_id",
+      "pass": true
+    },
+    {
+      "id": "reject_private",
+      "pass": true
+    },
+    {
+      "id": "reject_mismatched_name",
+      "pass": true
+    },
+    {
+      "id": "commit_bound",
+      "pass": true
+    },
+    {
+      "id": "commit_mismatch",
+      "pass": true
+    },
+    {
+      "id": "two_formats",
+      "pass": true
+    },
+    {
+      "id": "duplicate_discussion",
+      "pass": true
+    },
+    {
+      "id": "duplicate_question",
+      "pass": true
+    },
+    {
+      "id": "invalid_id_diagnostics",
+      "pass": true
+    }
+  ],
+  "total": 28,
+  "passed": 28,
+  "status": "PASS"
+}
