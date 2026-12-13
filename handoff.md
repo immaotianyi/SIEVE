@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R31-U1 controls PASS
+[Results](experiments/r31-u1-temporal/controls.json): U0 14/14, U1 28/28 frozen controls. Next live recurrence REG1/REG2 and six fixed independent reference slots. Native CI status not yet claimed. No promotion or global state change.
+
 ## Current continuation — R31-U1 candidate frozen, NOT RUN
 [Candidate](experiments/r31-u1-temporal/run.cjs) derived directly from the exact U0 blob. Final lifecycle state checks, 28 frozen candidate controls (adapted old fixtures with explicit state timestamps; missing timeline now HOLD). [Native replay workflow](.github/workflows/sieve-r31-u1-native.yml) is read-only, own-code only, push-path limited, 7-minute job cap; native status pending actual check. Container GitHub DNS failed, so this workflow provides an alternate native test path, not an assumed PASS. Next execute both frozen control suites in JS and check actual CI; run original-task recurrence and independent PR-first reference slots only after local controls pass.
 
@@ -366,4 +369,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R31-U1 candidate frozen, NOT RUN
 [Candidate](experiments/r31-u1-temporal/run.cjs) derived directly from the exact U0 blob. Final lifecycle state checks, 28 frozen candidate controls (adapted old fixtures with explicit state timestamps; missing timeline now HOLD). [Native replay workflow](.github/workflows/sieve-r31-u1-native.yml) is read-only, own-code only, push-path limited, 7-minute job cap; native status pending actual check. Container GitHub DNS failed, so this workflow provides an alternate native test path, not an assumed PASS. Next execute both frozen control suites in JS and check actual CI; run original-task recurrence and independent PR-first reference slots only after local controls pass.
+
+
+## Current continuation — R31-U1 controls PASS
+[Results](experiments/r31-u1-temporal/controls.json): U0 14/14, U1 28/28 frozen controls. Next live recurrence REG1/REG2 and six fixed independent reference slots. Native CI status not yet claimed. No promotion or global state change.
 

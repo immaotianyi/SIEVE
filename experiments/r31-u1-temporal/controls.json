@@ -1,0 +1,312 @@
+{
+  "id": "R31-U1-CONTROLS",
+  "execution_commit": "3ea3d812525328aa50ec5e4f246cebc8f1811c53",
+  "environment": "Code Mode JavaScript isolate; exact Git blob checked for own code; no external calls in tests. Native CI separate.",
+  "status": "PASS",
+  "arms": [
+    {
+      "arm": "U0",
+      "source_blob": "095ab54a72313006924517600fdb094f6d1378a7",
+      "tests": [
+        {
+          "id": "explicit_closer",
+          "pass": true,
+          "actual": "COMPLETE_NARROW_DOSSIER",
+          "calls": 5,
+          "decision": "REVIEW_SOURCE_ONLY"
+        },
+        {
+          "id": "commit_match",
+          "pass": true,
+          "actual": "COMPLETE_NARROW_DOSSIER",
+          "calls": 5,
+          "decision": "REVIEW_SOURCE_ONLY"
+        },
+        {
+          "id": "issue_identity",
+          "pass": true,
+          "actual": "ISSUE_IDENTITY_OR_STATE_UNBOUND",
+          "calls": 1,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "wrong_repo",
+          "pass": true,
+          "actual": "PR_IDENTITY_OR_MERGE_UNBOUND",
+          "calls": 3,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "ambiguous",
+          "pass": true,
+          "actual": "AMBIGUOUS_CROSS_REFERENCES",
+          "calls": 2,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "file_unavailable",
+          "pass": true,
+          "actual": "PINNED_FILE_UNAVAILABLE",
+          "calls": 5,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "transport_failure",
+          "pass": true,
+          "actual": "ISSUE_IDENTITY_OR_STATE_UNBOUND",
+          "calls": 1,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "unsupported",
+          "pass": true,
+          "actual": "INVALID_OR_UNSUPPORTED_TASK",
+          "calls": 0,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "malformed",
+          "pass": true,
+          "actual": "INVALID_OR_UNSUPPORTED_TASK",
+          "calls": 0,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "budget",
+          "pass": true,
+          "actual": "BUDGET_EXHAUSTED",
+          "calls": 1,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "hash_mismatch",
+          "pass": true,
+          "actual": "PINNED_FILE_HASH_MISMATCH",
+          "calls": 5,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "search_recovery",
+          "pass": true,
+          "actual": "COMPLETE_NARROW_DOSSIER",
+          "calls": 6,
+          "decision": "REVIEW_SOURCE_ONLY"
+        },
+        {
+          "id": "sensitive",
+          "pass": true,
+          "actual": "SENSITIVE_RECORD_NOT_PROCESSED",
+          "calls": 1,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "known_empty_git_blob",
+          "pass": true
+        }
+      ],
+      "total": 14,
+      "passed": 14
+    },
+    {
+      "arm": "U1",
+      "source_blob": "38fbc2268368936ae05bb19002bcf533f93412aa",
+      "tests": [
+        {
+          "id": "explicit_closer",
+          "pass": true,
+          "actual": "COMPLETE_NARROW_DOSSIER",
+          "calls": 5,
+          "decision": "REVIEW_SOURCE_ONLY"
+        },
+        {
+          "id": "commit_match",
+          "pass": true,
+          "actual": "COMPLETE_NARROW_DOSSIER",
+          "calls": 5,
+          "decision": "REVIEW_SOURCE_ONLY"
+        },
+        {
+          "id": "issue_identity",
+          "pass": true,
+          "actual": "ISSUE_IDENTITY_OR_STATE_UNBOUND",
+          "calls": 1,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "wrong_repo",
+          "pass": true,
+          "actual": "PR_IDENTITY_OR_MERGE_UNBOUND",
+          "calls": 3,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "ambiguous",
+          "pass": true,
+          "actual": "AMBIGUOUS_CROSS_REFERENCES",
+          "calls": 2,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "file_unavailable",
+          "pass": true,
+          "actual": "PINNED_FILE_UNAVAILABLE",
+          "calls": 5,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "transport_failure",
+          "pass": true,
+          "actual": "ISSUE_IDENTITY_OR_STATE_UNBOUND",
+          "calls": 1,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "unsupported",
+          "pass": true,
+          "actual": "INVALID_OR_UNSUPPORTED_TASK",
+          "calls": 0,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "malformed",
+          "pass": true,
+          "actual": "INVALID_OR_UNSUPPORTED_TASK",
+          "calls": 0,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "budget",
+          "pass": true,
+          "actual": "BUDGET_EXHAUSTED",
+          "calls": 1,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "hash_mismatch",
+          "pass": true,
+          "actual": "PINNED_FILE_HASH_MISMATCH",
+          "calls": 5,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "search_recovery",
+          "pass": true,
+          "actual": "COMPLETE_NARROW_DOSSIER",
+          "calls": 6,
+          "decision": "REVIEW_SOURCE_ONLY"
+        },
+        {
+          "id": "sensitive",
+          "pass": true,
+          "actual": "SENSITIVE_RECORD_NOT_PROCESSED",
+          "calls": 1,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "known_empty_git_blob",
+          "pass": true
+        },
+        {
+          "id": "multiple_lifecycle_final_explicit",
+          "pass": true,
+          "actual": "COMPLETE_NARROW_DOSSIER",
+          "calls": 5,
+          "decision": "REVIEW_SOURCE_ONLY"
+        },
+        {
+          "id": "old_cross_excluded",
+          "pass": true,
+          "actual": "NO_UNIQUE_CLOSING_PR",
+          "calls": 3,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "pre_reopen_merge_refused",
+          "pass": true,
+          "actual": "PR_OUTSIDE_FINAL_LIFECYCLE",
+          "calls": 3,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "sorted_lifecycle",
+          "pass": true,
+          "actual": "COMPLETE_NARROW_DOSSIER",
+          "calls": 5,
+          "decision": "REVIEW_SOURCE_ONLY"
+        },
+        {
+          "id": "same_time_ambiguous",
+          "pass": true,
+          "actual": "STATE_ORDER_AMBIGUOUS",
+          "calls": 2,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "close_time_mismatch",
+          "pass": true,
+          "actual": "FINAL_CLOSE_TIME_MISMATCH",
+          "calls": 2,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "pagination_boundary",
+          "pass": true,
+          "actual": "TIMELINE_PAGINATION_UNRESOLVED",
+          "calls": 2,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "reopened_no_final",
+          "pass": true,
+          "actual": "FINAL_CLOSURE_UNBOUND",
+          "calls": 2,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "missing_state_timestamp",
+          "pass": true,
+          "actual": "STATE_TIMESTAMPS_UNBOUND",
+          "calls": 2,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "old_explicit_final_commit_distinct",
+          "pass": true,
+          "actual": "COMPLETE_NARROW_DOSSIER",
+          "calls": 5,
+          "decision": "REVIEW_SOURCE_ONLY"
+        },
+        {
+          "id": "no_closing_ref",
+          "pass": true,
+          "actual": "NO_UNIQUE_CLOSING_PR",
+          "calls": 3,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "one_second_timestamp_offset",
+          "pass": true,
+          "actual": "COMPLETE_NARROW_DOSSIER",
+          "calls": 5,
+          "decision": "REVIEW_SOURCE_ONLY"
+        },
+        {
+          "id": "missing_cross_time_after_reopen",
+          "pass": true,
+          "actual": "CROSS_REFERENCE_TIME_UNBOUND",
+          "calls": 2,
+          "decision": "HOLD_UNKNOWN"
+        },
+        {
+          "id": "no_timeline_state",
+          "pass": true,
+          "actual": "STATE_TIMESTAMPS_UNBOUND",
+          "calls": 2,
+          "decision": "HOLD_UNKNOWN"
+        }
+      ],
+      "total": 28,
+      "passed": 28
+    }
+  ]
+}
