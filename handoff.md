@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R31-U1 REG2 recorded; independent reference PENDING
+[Recurrence REG2](experiments/r31-u1-temporal/recurrence-reg2.json): HOLD_UNKNOWN NO_UNIQUE_CLOSING_PR, 3/9 calls. Old U0 reason MULTIPLE_CLOSE_EVENTS_UNRESOLVED. Candidate lifecycle is recorded; no claim of independent task correctness. REG1 retained exact binding. Next execute the six preregistered PR-first slots with frozen selection, preserve every invalid reference, preflight before competition. All axes unchanged.
+
 ## Current continuation — R31-U1 REG1 recorded; REG2 PENDING
 [Recurrence REG1](experiments/r31-u1-temporal/recurrence-reg1.json): REVIEW_SOURCE_ONLY COMPLETE_NARROW_DOSSIER, 6/9 calls, exact historical Click PR/merge/file binding retained=true. This is recurrence, not fresh matched competition. Next execute REG2 once, then frozen PR-first reference slots. All axes unchanged.
 
@@ -380,4 +383,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R31-U1 REG1 recorded; REG2 PENDING
 [Recurrence REG1](experiments/r31-u1-temporal/recurrence-reg1.json): REVIEW_SOURCE_ONLY COMPLETE_NARROW_DOSSIER, 6/9 calls, exact historical Click PR/merge/file binding retained=true. This is recurrence, not fresh matched competition. Next execute REG2 once, then frozen PR-first reference slots. All axes unchanged.
+
+
+## Current continuation — R31-U1 REG2 recorded; independent reference PENDING
+[Recurrence REG2](experiments/r31-u1-temporal/recurrence-reg2.json): HOLD_UNKNOWN NO_UNIQUE_CLOSING_PR, 3/9 calls. Old U0 reason MULTIPLE_CLOSE_EVENTS_UNRESOLVED. Candidate lifecycle is recorded; no claim of independent task correctness. REG1 retained exact binding. Next execute the six preregistered PR-first slots with frozen selection, preserve every invalid reference, preflight before competition. All axes unchanged.
 
