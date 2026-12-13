@@ -1,0 +1,1488 @@
+{
+  "run_id": 49047898334,
+  "job_id": 150869646739,
+  "head": "b488cad6c67440b410fe0fd7e6dd839c689acaa8",
+  "workflow_conclusion": "success means execution, not acceptance",
+  "native": {
+    "id": "R14-A2-NATIVE-BEHAVIOR-FEASIBILITY-01",
+    "mode": "known-candidate independent behavior feasibility, NOT open selector competition or channel credit",
+    "node": "v24.22.3",
+    "unicodeRuntime": "17.0",
+    "python": "Python 3.14.4",
+    "requests": [
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/csvs/comma_in_quotes.csv",
+        "expected": "2aed6c15fb43a016cb83b914f235f712d1d18e68",
+        "http": 200,
+        "bytes": 68,
+        "sha": "2aed6c15fb43a016cb83b914f235f712d1d18e68",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/json/comma_in_quotes.json",
+        "expected": "91f3297e5ec209dd0ff22c3878a817a34fadbf80",
+        "http": 200,
+        "bytes": 127,
+        "sha": "91f3297e5ec209dd0ff22c3878a817a34fadbf80",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/csvs/empty.csv",
+        "expected": "7fc5cfa29858f8bb49e02bc239cdfa520b2a6f82",
+        "http": 200,
+        "bytes": 19,
+        "sha": "7fc5cfa29858f8bb49e02bc239cdfa520b2a6f82",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/json/empty.json",
+        "expected": "c9a079d4e236839e2570df3e20367e23c85dbc8b",
+        "http": 200,
+        "bytes": 72,
+        "sha": "c9a079d4e236839e2570df3e20367e23c85dbc8b",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/csvs/empty_crlf.csv",
+        "expected": "7fc5cfa29858f8bb49e02bc239cdfa520b2a6f82",
+        "http": 200,
+        "bytes": 19,
+        "sha": "7fc5cfa29858f8bb49e02bc239cdfa520b2a6f82",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/json/empty_crlf.json",
+        "expected": "c9a079d4e236839e2570df3e20367e23c85dbc8b",
+        "http": 200,
+        "bytes": 72,
+        "sha": "c9a079d4e236839e2570df3e20367e23c85dbc8b",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/csvs/escaped_quotes.csv",
+        "expected": "d4a05cbf045506be50de6271986960513dc4090c",
+        "http": 200,
+        "bytes": 25,
+        "sha": "d4a05cbf045506be50de6271986960513dc4090c",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/json/escaped_quotes.json",
+        "expected": "bfc19b2eebabd1fbeeefba36831b863f5789865a",
+        "http": 200,
+        "bytes": 85,
+        "sha": "bfc19b2eebabd1fbeeefba36831b863f5789865a",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/csvs/json.csv",
+        "expected": "f2c2812b9d18ce0be62e04c7cf5f3fbc740fc8e6",
+        "http": 200,
+        "bytes": 65,
+        "sha": "f2c2812b9d18ce0be62e04c7cf5f3fbc740fc8e6",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/json/json.json",
+        "expected": "72f21d23759d2decfcc2829ac808abed32dd129c",
+        "http": 200,
+        "bytes": 93,
+        "sha": "72f21d23759d2decfcc2829ac808abed32dd129c",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/csvs/location_coordinates.csv",
+        "expected": "3846c396a2d4ce9b8a74659d7b630805af6d06b7",
+        "http": 200,
+        "bytes": 117,
+        "sha": "3846c396a2d4ce9b8a74659d7b630805af6d06b7",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/json/location_coordinates.json",
+        "expected": "2a15d9a6d62743c7c75d9a8fcb3208c93d587795",
+        "http": 200,
+        "bytes": 155,
+        "sha": "2a15d9a6d62743c7c75d9a8fcb3208c93d587795",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/csvs/newlines.csv",
+        "expected": "e034f33f496a2a46304c1823e6aec0742edaf913",
+        "http": 200,
+        "bytes": 42,
+        "sha": "e034f33f496a2a46304c1823e6aec0742edaf913",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/json/newlines.json",
+        "expected": "cb71f1a37a5be6567944ddd5161547a5670596fe",
+        "http": 200,
+        "bytes": 170,
+        "sha": "cb71f1a37a5be6567944ddd5161547a5670596fe",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/csvs/newlines_crlf.csv",
+        "expected": "e034f33f496a2a46304c1823e6aec0742edaf913",
+        "http": 200,
+        "bytes": 42,
+        "sha": "e034f33f496a2a46304c1823e6aec0742edaf913",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/json/newlines_crlf.json",
+        "expected": "bf1311367c2b1eb57985c842959feaa1b683d1f7",
+        "http": 200,
+        "bytes": 172,
+        "sha": "bf1311367c2b1eb57985c842959feaa1b683d1f7",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/csvs/quotes_and_newlines.csv",
+        "expected": "0d911b8880e23e0b5e8e8e3c0d17c36de45530b1",
+        "http": 200,
+        "bytes": 27,
+        "sha": "0d911b8880e23e0b5e8e8e3c0d17c36de45530b1",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/json/quotes_and_newlines.json",
+        "expected": "160bd3a3b4186689d926729b1ef6fa6fa542d8cd",
+        "http": 200,
+        "bytes": 89,
+        "sha": "160bd3a3b4186689d926729b1ef6fa6fa542d8cd",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/csvs/simple.csv",
+        "expected": "bfde6bfa0b87d3c089263d782faeab07f298ab14",
+        "http": 200,
+        "bytes": 12,
+        "sha": "bfde6bfa0b87d3c089263d782faeab07f298ab14",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/json/simple.json",
+        "expected": "e44a0f72c94758c6dd3adef666864892ee17334f",
+        "http": 200,
+        "bytes": 53,
+        "sha": "e44a0f72c94758c6dd3adef666864892ee17334f",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/csvs/simple_crlf.csv",
+        "expected": "bfde6bfa0b87d3c089263d782faeab07f298ab14",
+        "http": 200,
+        "bytes": 12,
+        "sha": "bfde6bfa0b87d3c089263d782faeab07f298ab14",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/json/simple_crlf.json",
+        "expected": "1381377ef667ecf8aed73184d36778011bb99f72",
+        "http": 200,
+        "bytes": 52,
+        "sha": "1381377ef667ecf8aed73184d36778011bb99f72",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/csvs/utf8.csv",
+        "expected": "45049640d76d6aa1df51b34f47fadd064c6cba5d",
+        "http": 200,
+        "bytes": 18,
+        "sha": "45049640d76d6aa1df51b34f47fadd064c6cba5d",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/max-mapper/csv-spectrum/d30e80f8b99d2eecb3778f1d7b9ed1cb425502ec/json/utf8.json",
+        "expected": "8ced204d3ebde3373980f15e1b9f7fdc3492af28",
+        "http": 200,
+        "bytes": 103,
+        "sha": "8ced204d3ebde3373980f15e1b9f7fdc3492af28",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/files-toml-1.0.0",
+        "expected": "b12adf41ed902c31dea790819bf7e54d352bc034",
+        "http": 200,
+        "bytes": 30797,
+        "sha": "b12adf41ed902c31dea790819bf7e54d352bc034",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/array-subtables.toml",
+        "expected": "7075307841176177e69db71f34ffd3d1e5a5659d",
+        "http": 200,
+        "bytes": 55,
+        "sha": "7075307841176177e69db71f34ffd3d1e5a5659d",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/array-subtables.json",
+        "expected": "3e034d0a71be7012e649ff69bc6f984ddb5a2eee",
+        "http": 200,
+        "bytes": 254,
+        "sha": "3e034d0a71be7012e649ff69bc6f984ddb5a2eee",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/array.toml",
+        "expected": "6ba440275528c46ff7cda508fd3c6d104646ed5f",
+        "http": 200,
+        "bytes": 202,
+        "sha": "6ba440275528c46ff7cda508fd3c6d104646ed5f",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/array.json",
+        "expected": "382c03fb30d1d3179c2c616269bc07d8137affba",
+        "http": 200,
+        "bytes": 822,
+        "sha": "382c03fb30d1d3179c2c616269bc07d8137affba",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/bool.toml",
+        "expected": "d2010c5870335b867fd042e43e36c37cc58003eb",
+        "http": 200,
+        "bytes": 18,
+        "sha": "d2010c5870335b867fd042e43e36c37cc58003eb",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/bool.json",
+        "expected": "3d156c9de3e2ce07fbf9a0f5c462d0bcacc24cb0",
+        "http": 200,
+        "bytes": 107,
+        "sha": "3d156c9de3e2ce07fbf9a0f5c462d0bcacc24cb0",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/empty.toml",
+        "expected": "fa58dc63d48803656e188ede9452726f79e6f5c2",
+        "http": 200,
+        "bytes": 21,
+        "sha": "fa58dc63d48803656e188ede9452726f79e6f5c2",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/empty.json",
+        "expected": "1d03d0be133e0460d24cbde920a3f6b8cdd52bbd",
+        "http": 200,
+        "bytes": 30,
+        "sha": "1d03d0be133e0460d24cbde920a3f6b8cdd52bbd",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/hetergeneous.toml",
+        "expected": "a246fcf1deb371f8f4452eea08503b23a987fb25",
+        "http": 200,
+        "bytes": 41,
+        "sha": "a246fcf1deb371f8f4452eea08503b23a987fb25",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/hetergeneous.json",
+        "expected": "b7327822fb2abf4c6c020a819689f2c85c9f0f6f",
+        "http": 200,
+        "bytes": 364,
+        "sha": "b7327822fb2abf4c6c020a819689f2c85c9f0f6f",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/mixed-int-array.toml",
+        "expected": "051ec73136b2b6c2f933a5a380253aa42bb0b848",
+        "http": 200,
+        "bytes": 53,
+        "sha": "051ec73136b2b6c2f933a5a380253aa42bb0b848",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/mixed-int-array.json",
+        "expected": "f8d36c33a1ac34e19c835f67b367755212fd0d9c",
+        "http": 200,
+        "bytes": 144,
+        "sha": "f8d36c33a1ac34e19c835f67b367755212fd0d9c",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/mixed-int-float.toml",
+        "expected": "a5aa9b7a03375a0d7971260daa1aee51b518951f",
+        "http": 200,
+        "bytes": 27,
+        "sha": "a5aa9b7a03375a0d7971260daa1aee51b518951f",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/mixed-int-float.json",
+        "expected": "98f355542529bf37580c0625484e1928b75bb08e",
+        "http": 200,
+        "bytes": 120,
+        "sha": "98f355542529bf37580c0625484e1928b75bb08e",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/mixed-int-string.toml",
+        "expected": "f3483080532f395b58b60fb58a3c80ef564d1a91",
+        "http": 200,
+        "bytes": 30,
+        "sha": "f3483080532f395b58b60fb58a3c80ef564d1a91",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/valid/array/mixed-int-string.json",
+        "expected": "2b35093ef5573086319251b92c614c1df938c265",
+        "http": 200,
+        "bytes": 122,
+        "sha": "2b35093ef5573086319251b92c614c1df938c265",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/invalid/array/double-comma-01.toml",
+        "expected": "581710a512be15ed8f7eb77dae2f49b9f94a82d6",
+        "http": 200,
+        "bytes": 25,
+        "sha": "581710a512be15ed8f7eb77dae2f49b9f94a82d6",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/invalid/array/double-comma-02.toml",
+        "expected": "2fccf269cd88cd7422108034ab024fd252128532",
+        "http": 200,
+        "bytes": 26,
+        "sha": "2fccf269cd88cd7422108034ab024fd252128532",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/invalid/array/extend-defined-aot.toml",
+        "expected": "1c3c34b8571fa58ca31d741440b9921b7c7c8eb6",
+        "http": 200,
+        "bytes": 29,
+        "sha": "1c3c34b8571fa58ca31d741440b9921b7c7c8eb6",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/invalid/array/extending-table.toml",
+        "expected": "a6b7ce4b05b77609e7c4fb1ceca8b9d176a4284c",
+        "http": 200,
+        "bytes": 122,
+        "sha": "a6b7ce4b05b77609e7c4fb1ceca8b9d176a4284c",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/invalid/array/missing-separator-01.toml",
+        "expected": "9431d907995706cecb64f74e5a94bea8156d5a41",
+        "http": 200,
+        "bytes": 20,
+        "sha": "9431d907995706cecb64f74e5a94bea8156d5a41",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/invalid/array/missing-separator-02.toml",
+        "expected": "ab3791afa638ab52feedbfaeb7f621b014b6cf35",
+        "http": 200,
+        "bytes": 18,
+        "sha": "ab3791afa638ab52feedbfaeb7f621b014b6cf35",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/invalid/array/no-close-01.toml",
+        "expected": "151607371298457f1d6c06758b9259da9e4f7c43",
+        "http": 200,
+        "bytes": 24,
+        "sha": "151607371298457f1d6c06758b9259da9e4f7c43",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/toml-lang/toml-test/96fd088448ec0f4d9f061c730ed7854399c46faf/tests/invalid/array/no-close-02.toml",
+        "expected": "d971094ceacc923f72b16bece69ffc89c6e1f81a",
+        "http": 200,
+        "bytes": 18,
+        "sha": "d971094ceacc923f72b16bece69ffc89c6e1f81a",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/json-schema-org/JSON-Schema-Test-Suite/0650027c1a2ecf16f52676564ceaa290fdb25b26/tests/draft2020-12/minLength.json",
+        "expected": "5076c5a928f71ac0bab733130c1edc49a39561ac",
+        "http": 200,
+        "bytes": 1473,
+        "sha": "5076c5a928f71ac0bab733130c1edc49a39561ac",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/json-schema-org/JSON-Schema-Test-Suite/0650027c1a2ecf16f52676564ceaa290fdb25b26/tests/draft2020-12/maxLength.json",
+        "expected": "7462726d7608de83cd3d9b3533a17cd756d0be65",
+        "http": 200,
+        "bytes": 1483,
+        "sha": "7462726d7608de83cd3d9b3533a17cd756d0be65",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/json-schema-org/JSON-Schema-Test-Suite/0650027c1a2ecf16f52676564ceaa290fdb25b26/tests/draft2020-12/uniqueItems.json",
+        "expected": "4ea3bf985153a90a287e88e0239f328b5879418b",
+        "http": 200,
+        "bytes": 14490,
+        "sha": "4ea3bf985153a90a287e88e0239f328b5879418b",
+        "status": "PASS"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/unicode-org/unicodetools/dab2709cbea876ec702b6cb150921e8e611e4891/unicodetools/data/ucd/17.0.0/NormalizationTest.txt",
+        "expected": "97b4e4e6202e595f88f07e3a94e8e71b180f66be",
+        "http": 200,
+        "bytes": 2827429,
+        "sha": "97b4e4e6202e595f88f07e3a94e8e71b180f66be",
+        "status": "UNKNOWN",
+        "reason": "Error: byte binding mismatch"
+      }
+    ],
+    "summary": {
+      "C01": {
+        "expected": 12,
+        "pass": 10,
+        "fail": 2,
+        "unknown": 0
+      },
+      "T01": {
+        "expected": 8,
+        "pass": 7,
+        "fail": 1,
+        "unknown": 0
+      },
+      "T02": {
+        "expected": 8,
+        "pass": 8,
+        "fail": 0,
+        "unknown": 0
+      },
+      "S01": {
+        "expected": 7,
+        "pass": 7,
+        "fail": 0,
+        "unknown": 0
+      },
+      "S02": {
+        "expected": 7,
+        "pass": 7,
+        "fail": 0,
+        "unknown": 0
+      },
+      "S03": {
+        "expected": 69,
+        "pass": 69,
+        "fail": 0,
+        "unknown": 0
+      },
+      "U01": {
+        "id": "U01",
+        "records": 20034,
+        "pass": 0,
+        "fail": 0,
+        "unknown": 20034,
+        "checks": 0,
+        "runtime": "17.0",
+        "failures": [],
+        "reason": "Error: byte binding mismatch"
+      }
+    },
+    "rows": [
+      {
+        "id": "C01",
+        "name": "csvs/comma_in_quotes.csv",
+        "match": true,
+        "actual": null,
+        "status": "PASS"
+      },
+      {
+        "id": "C01",
+        "name": "csvs/empty.csv",
+        "match": true,
+        "actual": null,
+        "status": "PASS"
+      },
+      {
+        "id": "C01",
+        "name": "csvs/empty_crlf.csv",
+        "match": true,
+        "actual": null,
+        "status": "PASS"
+      },
+      {
+        "id": "C01",
+        "name": "csvs/escaped_quotes.csv",
+        "match": true,
+        "actual": null,
+        "status": "PASS"
+      },
+      {
+        "id": "C01",
+        "name": "csvs/json.csv",
+        "match": true,
+        "actual": null,
+        "status": "PASS"
+      },
+      {
+        "id": "C01",
+        "name": "csvs/location_coordinates.csv",
+        "match": false,
+        "actual": [
+          {
+            "Contact Phone Number": "2095257564",
+            "Location Coordinates": "37�36'37.8\"N 121�2'17.9\"W",
+            "Cities": "Modesto",
+            "Counties": "Stanislaus"
+          }
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "C01",
+        "name": "csvs/newlines.csv",
+        "match": true,
+        "actual": null,
+        "status": "PASS"
+      },
+      {
+        "id": "C01",
+        "name": "csvs/newlines_crlf.csv",
+        "match": false,
+        "actual": [
+          {
+            "a": "1",
+            "b": "2",
+            "c": "3"
+          },
+          {
+            "a": "Once upon \na time",
+            "b": "5",
+            "c": "6"
+          },
+          {
+            "a": "7",
+            "b": "8",
+            "c": "9"
+          }
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "C01",
+        "name": "csvs/quotes_and_newlines.csv",
+        "match": true,
+        "actual": null,
+        "status": "PASS"
+      },
+      {
+        "id": "C01",
+        "name": "csvs/simple.csv",
+        "match": true,
+        "actual": null,
+        "status": "PASS"
+      },
+      {
+        "id": "C01",
+        "name": "csvs/simple_crlf.csv",
+        "match": true,
+        "actual": null,
+        "status": "PASS"
+      },
+      {
+        "id": "C01",
+        "name": "csvs/utf8.csv",
+        "match": true,
+        "actual": null,
+        "status": "PASS"
+      },
+      {
+        "id": "T01",
+        "name": "tests/valid/array/array-subtables.toml",
+        "match": true,
+        "actual": null,
+        "status": "PASS"
+      },
+      {
+        "id": "T01",
+        "name": "tests/valid/array/array.toml",
+        "match": false,
+        "actual": {
+          "ints": [
+            {
+              "type": "integer",
+              "value": "1"
+            },
+            {
+              "type": "integer",
+              "value": "2"
+            },
+            {
+              "type": "integer",
+              "value": "3"
+            }
+          ],
+          "floats": [
+            {
+              "type": "float",
+              "value": "1.1"
+            },
+            {
+              "type": "float",
+              "value": "2.1"
+            },
+            {
+              "type": "float",
+              "value": "3.1"
+            }
+          ],
+          "strings": [
+            {
+              "type": "string",
+              "value": "a"
+            },
+            {
+              "type": "string",
+              "value": "b"
+            },
+            {
+              "type": "string",
+              "value": "c"
+            }
+          ],
+          "dates": [
+            {
+              "type": "datetime",
+              "value": "1987-07-05T17:45:00+00:00"
+            },
+            {
+              "type": "datetime-local",
+              "value": "1979-05-27T07:32:00"
+            },
+            {
+              "type": "date-local",
+              "value": "2006-06-01"
+            },
+            {
+              "type": "time-local",
+              "value": "11:00:00"
+            }
+          ],
+          "comments": [
+            {
+              "type": "integer",
+              "value": "1"
+            },
+            {
+              "type": "integer",
+              "value": "2"
+            }
+          ]
+        },
+        "status": "FAIL"
+      },
+      {
+        "id": "T01",
+        "name": "tests/valid/array/bool.toml",
+        "match": true,
+        "actual": null,
+        "status": "PASS"
+      },
+      {
+        "id": "T01",
+        "name": "tests/valid/array/empty.toml",
+        "match": true,
+        "actual": null,
+        "status": "PASS"
+      },
+      {
+        "id": "T01",
+        "name": "tests/valid/array/hetergeneous.toml",
+        "match": true,
+        "actual": null,
+        "status": "PASS"
+      },
+      {
+        "id": "T01",
+        "name": "tests/valid/array/mixed-int-array.toml",
+        "match": true,
+        "actual": null,
+        "status": "PASS"
+      },
+      {
+        "id": "T01",
+        "name": "tests/valid/array/mixed-int-float.toml",
+        "match": true,
+        "actual": null,
+        "status": "PASS"
+      },
+      {
+        "id": "T01",
+        "name": "tests/valid/array/mixed-int-string.toml",
+        "match": true,
+        "actual": null,
+        "status": "PASS"
+      },
+      {
+        "id": "T02",
+        "name": "tests/invalid/array/double-comma-01.toml",
+        "match": true,
+        "status": "PASS"
+      },
+      {
+        "id": "T02",
+        "name": "tests/invalid/array/double-comma-02.toml",
+        "match": true,
+        "status": "PASS"
+      },
+      {
+        "id": "T02",
+        "name": "tests/invalid/array/extend-defined-aot.toml",
+        "match": true,
+        "status": "PASS"
+      },
+      {
+        "id": "T02",
+        "name": "tests/invalid/array/extending-table.toml",
+        "match": true,
+        "status": "PASS"
+      },
+      {
+        "id": "T02",
+        "name": "tests/invalid/array/missing-separator-01.toml",
+        "match": true,
+        "status": "PASS"
+      },
+      {
+        "id": "T02",
+        "name": "tests/invalid/array/missing-separator-02.toml",
+        "match": true,
+        "status": "PASS"
+      },
+      {
+        "id": "T02",
+        "name": "tests/invalid/array/no-close-01.toml",
+        "match": true,
+        "status": "PASS"
+      },
+      {
+        "id": "T02",
+        "name": "tests/invalid/array/no-close-02.toml",
+        "match": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S01",
+        "name": "0:0",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S01",
+        "name": "0:1",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S01",
+        "name": "0:2",
+        "match": true,
+        "actual": false,
+        "expected": false,
+        "status": "PASS"
+      },
+      {
+        "id": "S01",
+        "name": "0:3",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S01",
+        "name": "0:4",
+        "match": true,
+        "actual": false,
+        "expected": false,
+        "status": "PASS"
+      },
+      {
+        "id": "S01",
+        "name": "1:0",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S01",
+        "name": "1:1",
+        "match": true,
+        "actual": false,
+        "expected": false,
+        "status": "PASS"
+      },
+      {
+        "id": "S02",
+        "name": "0:0",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S02",
+        "name": "0:1",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S02",
+        "name": "0:2",
+        "match": true,
+        "actual": false,
+        "expected": false,
+        "status": "PASS"
+      },
+      {
+        "id": "S02",
+        "name": "0:3",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S02",
+        "name": "0:4",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S02",
+        "name": "1:0",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S02",
+        "name": "1:1",
+        "match": true,
+        "actual": false,
+        "expected": false,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "0:0",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "0:1",
+        "match": true,
+        "actual": false,
+        "expected": false,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "0:2",
+        "match": true,
+        "actual": false,
+        "expected": false,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "0:3",
+        "match": true,
+        "actual": false,
+        "expected": false,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "0:4",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "0:5",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "0:6",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "0:7",
+        "match": true,
+        "actual": false,
+        "expected": false,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "0:8",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "0:9",
+        "match": true,
+        "actual": false,
+        "expected": false,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "0:10",
+        "match": true,
+        "actual": false,
+        "expected": false,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "0:11",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "0:12",
+        "match": true,
+        "actual": false,
+        "expected": false,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "0:13",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "0:14",
+        "match": true,
+        "actual": false,
+        "expected": false,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "0:15",
+        "match": true,
+        "actual": false,
+        "expected": false,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "0:16",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "0:17",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "0:18",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "0:19",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "0:20",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "0:21",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "0:22",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "0:23",
+        "match": true,
+        "actual": false,
+        "expected": false,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "0:24",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "0:25",
+        "match": true,
+        "actual": false,
+        "expected": false,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "0:26",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "0:27",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "1:0",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "1:1",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "1:2",
+        "match": true,
+        "actual": false,
+        "expected": false,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "1:3",
+        "match": true,
+        "actual": false,
+        "expected": false,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "1:4",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "1:5",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "1:6",
+        "match": true,
+        "actual": false,
+        "expected": false,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "1:7",
+        "match": true,
+        "actual": false,
+        "expected": false,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "2:0",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "2:1",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "2:2",
+        "match": true,
+        "actual": false,
+        "expected": false,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "2:3",
+        "match": true,
+        "actual": false,
+        "expected": false,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "2:4",
+        "match": true,
+        "actual": false,
+        "expected": false,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "3:0",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "3:1",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "3:2",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "3:3",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "3:4",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "3:5",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "3:6",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "3:7",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "3:8",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "3:9",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "3:10",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "3:11",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "3:12",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "3:13",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "3:14",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "4:0",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "4:1",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "4:2",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "4:3",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "4:4",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "4:5",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "4:6",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "4:7",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "5:0",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "5:1",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "5:2",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "5:3",
+        "match": true,
+        "actual": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S03",
+        "name": "5:4",
+        "match": true,
+        "actual": false,
+        "expected": false,
+        "status": "PASS"
+      }
+    ],
+    "conflicts": [
+      {
+        "a": "newlines",
+        "b": "newlines_crlf",
+        "input": "e034f33f496a2a46304c1823e6aec0742edaf913",
+        "reason": "identical bytes, incompatible decoded expected values"
+      }
+    ],
+    "manifestOK": true,
+    "denominatorPreserved": true,
+    "promotion": false
+  },
+  "recomputed": {
+    "C01": {
+      "pass": 10,
+      "fail": 2,
+      "unknown": 0
+    },
+    "T01": {
+      "pass": 7,
+      "fail": 1,
+      "unknown": 0
+    },
+    "T02": {
+      "pass": 8,
+      "fail": 0,
+      "unknown": 0
+    },
+    "S01": {
+      "pass": 7,
+      "fail": 0,
+      "unknown": 0
+    },
+    "S02": {
+      "pass": 7,
+      "fail": 0,
+      "unknown": 0
+    },
+    "S03": {
+      "pass": 69,
+      "fail": 0,
+      "unknown": 0
+    }
+  },
+  "decision": "FAIL_AND_UNKNOWN_NO_PROMOTION",
+  "findings": [
+    "52/53 pinned byte/size checks accepted; Unicode 2827429 bytes exceeded 2000000 cap despite SHA match; all 20034 cases UNKNOWN; do not change A2 cap retrospectively.",
+    "CSV location_coordinates mismatch and identical-input newlines/newlines_crlf expectation conflict independently observed; preserve raw FAIL.",
+    "TOML array fixture mismatch; exact typed expected values need separate examination, no retrospective scoring.",
+    "All 83 schema cases and all 8 invalid TOML cases pass; scoped behavior only, not complete competitor."
+  ],
+  "next": "Freeze a separate bounded corrective run for oversize Unicode retrieval and typed date comparison after independently verifying expected values, retaining original outcomes; reference conflicts require authoritative reconciliation, not arbitrary normalization. No promotion."
+}
