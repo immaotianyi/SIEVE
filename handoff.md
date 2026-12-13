@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R31-U0 frozen, NOT RUN
+[Contract](experiments/r31-unified-workflow/contract.json): implement a single executable vertical slice (issue locator -> live bounded acquisition -> explicit closure relationship -> pinned changed file -> dossier -> audit). New experimental control, not global Champion. Freeze runner and controls before two live smoke slots from Click/HTTPX raw search; no old R30 sample retry, no substitutions. Every failure keeps safe response shape/identity and call ledger. Scope limited to documented maintainer actions, not capability/security/integration or adoption. Next freeze implementation, run controls and live smoke, archive decisions. No M-axis or scope change.
+
 ## R30-F0B Inflection — precise adapter/diagnostic gap; STOP_R30_F0
 [Inflection](experiments/r30-task-acceptance/issue-reference-inflection.json). Two searches returned two records each; extraction of the assumed integer item.number field failed for all four. Connector response schema exposes optional display_url/display_title, not guaranteed number. Original response fields were not preserved, so exact alternate mapping remains UNKNOWN. Do not mistake this for no issues, missing actual source, or confirmed connector fault. No timeline/PR/file reads and no retry under F0B. Future separately frozen adapter contract should retain sanitized identity/schema evidence before reduction, validate same-repo locator and reference identity; common executable task interface/strong comparator and independent acceptance are still required. No promotion, no R17 scope amendment, no M5 approval.
 
@@ -317,4 +320,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## R30-F0B Inflection — precise adapter/diagnostic gap; STOP_R30_F0
 [Inflection](experiments/r30-task-acceptance/issue-reference-inflection.json). Two searches returned two records each; extraction of the assumed integer item.number field failed for all four. Connector response schema exposes optional display_url/display_title, not guaranteed number. Original response fields were not preserved, so exact alternate mapping remains UNKNOWN. Do not mistake this for no issues, missing actual source, or confirmed connector fault. No timeline/PR/file reads and no retry under F0B. Future separately frozen adapter contract should retain sanitized identity/schema evidence before reduction, validate same-repo locator and reference identity; common executable task interface/strong comparator and independent acceptance are still required. No promotion, no R17 scope amendment, no M5 approval.
+
+
+## Current continuation — R31-U0 frozen, NOT RUN
+[Contract](experiments/r31-unified-workflow/contract.json): implement a single executable vertical slice (issue locator -> live bounded acquisition -> explicit closure relationship -> pinned changed file -> dossier -> audit). New experimental control, not global Champion. Freeze runner and controls before two live smoke slots from Click/HTTPX raw search; no old R30 sample retry, no substitutions. Every failure keeps safe response shape/identity and call ledger. Scope limited to documented maintainer actions, not capability/security/integration or adoption. Next freeze implementation, run controls and live smoke, archive decisions. No M-axis or scope change.
 

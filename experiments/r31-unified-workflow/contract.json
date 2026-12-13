@@ -1,0 +1,69 @@
+{
+  "id": "R31-U0-UNIFIED-RESEARCH-WORKFLOW",
+  "status": "FROZEN_NOT_RUN",
+  "parent": "7fe4b4b900608ec95f32ba27122846efd1ce3e59",
+  "goal": "GOAL-M1-M4-001",
+  "purpose": "Build one executable experimental task->acquisition->evidence->decision->review->audit workflow with observable live behavior. Distinct from R30 reference feasibility; does not reopen R30 slots or R17. No comparison against out-of-scope offline Champion. A narrow vertical slice, not general research or production.",
+  "task_contract": {
+    "id": "opaque nonempty identifier",
+    "kind": "issue-closure-provenance",
+    "repo": "exact public owner/name",
+    "issue": "positive integer user-given locator",
+    "budget": "max 9 logical transport calls per task including failure",
+    "required_claims": [
+      "issue_identity",
+      "documented_closure_relationship",
+      "merged_change",
+      "pinned_changed_file",
+      "capability",
+      "licence",
+      "security",
+      "integration"
+    ],
+    "output": "One complete JSON dossier including all claims with status/evidence/reason, trace of each call and normalized response shape, decision HOLD_UNKNOWN or REVIEW_SOURCE_ONLY; adoption BLOCKED, human_approval NOT_GIVEN; deterministic audit/Inflection for errors. No fabricated runtime/license/security/integration evidence. Unsupported kinds or malformed inputs reject before external calls."
+  },
+  "acquisition": {
+    "routes": [
+      "issue timeline, same-repo PR identities",
+      "PR search by issue reference if no unique timeline candidate"
+    ],
+    "policy": "Reserve before every call, deduplicate, no retry, explicit cap. Read issue identity first. Use exact same-repo URLs and integer IDs; cross-check PR identity/merge SHA, exact timeline closed commit or explicit same-repo closer; alternatively corroborated explicit closing keyword plus merge/close time within 300s, labeled not runtime proof. No candidate if multiple/conflicting relationship or security-sensitive record. Fetch merge commit and lexicographically first eligible changed text file, verify Git blob from actual UTF8 bytes. No upstream code execution. Raw trace metadata only: keys, type, counts, safe identity fields, request locator, status/error. Do not archive private data or issue/PR prose.",
+    "limits": "Two live smoke tasks only. 2 sampling searches plus 18 task calls. No replacement; unresolved sampling slot remains recorded. Logical call counts, not actual HTTP/tokens/cost."
+  },
+  "smoke": {
+    "queries": [
+      "repo:pallets/click is:issue is:closed reason:completed linked:pr closed:2024-01-01..2024-12-31",
+      "repo:encode/httpx is:issue is:closed reason:completed linked:pr closed:2024-01-01..2024-12-31"
+    ],
+    "selection": "First item returned by raw REST search (sort=created&order=asc&per_page=1); different projects from R30, fresh diagnostic only. Validate raw schema; if no safe identity, stop slot. Do not access old R30 issue results. No independent outcome judge or complete competition. Preserve exact search attempt shape before reduction.",
+    "success": "Workflow execution qualification only if all live slots have valid schema, complete dossier, budgets, evidence/no false promotion, and at least one actual bound closure/file. Failures preserved. If no bound live case, BLOCKED_LIVE_PROOF, even if all controlled tests pass."
+  },
+  "controlled_tests": {
+    "required": [
+      "explicit closing PR and verified blob",
+      "closed commit matches merge",
+      "missing issue identity",
+      "wrong repository PR identity",
+      "ambiguous candidates",
+      "unbound changed file",
+      "transport failure and audit trail",
+      "unsupported task and malformed input no calls",
+      "budget exhaustion",
+      "hash mismatch"
+    ],
+    "note": "Synthetic controls qualify deterministic gates only, no accuracy or independent evidence."
+  },
+  "execution": "Freeze implementation and tests before external smoke; actual source readback exact, execute tests in JS isolate; implement runnable Node CLI with explicit read-only public GitHub transport, report native Node replay separately if not run. No access to credentials in trace. No installations. Log actual attempts and all failures; check source/trace files after commit.",
+  "stop": "One bounded round. No tuning on live slots. If live blocks, identify exact blocker from recorded response, do not resample. If narrow proof succeeds, still need external task acceptance, strong complete comparator, genuine independent retrieval channels and fresh competition before promotion. Inherited M0 native replay not claimed without execution.",
+  "global": {
+    "champion": "DESF 0.3.1-preprod",
+    "M0": "VERIFIED_HISTORICAL_NATIVE",
+    "M1": "PARTIAL",
+    "M2": "PARTIAL",
+    "M3": "PARTIAL",
+    "M4": "PARTIAL",
+    "M5": "NOT_GIVEN",
+    "absolute": "NOT_DEMONSTRATED",
+    "scope_amendment": "DRAFT_AWAITING_COUNTERSIGN"
+  }
+}
