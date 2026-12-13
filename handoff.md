@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R31-U0 executable frozen, NOT RUN
+[Runner](experiments/r31-unified-workflow/run.cjs) has task validation, bounded read-only transport, explicit timeline/search routing, source identity/merge/file binding, 8-claim ledger, HOLD/REVIEW decision and failure audit, with 14 frozen controls. Native Node CLI is available but not yet executed. Next verify exact code and run controls before the two fixed fresh smoke slots. No activation or promotion.
+
 ## Current continuation — R31-U0 frozen, NOT RUN
 [Contract](experiments/r31-unified-workflow/contract.json): implement a single executable vertical slice (issue locator -> live bounded acquisition -> explicit closure relationship -> pinned changed file -> dossier -> audit). New experimental control, not global Champion. Freeze runner and controls before two live smoke slots from Click/HTTPX raw search; no old R30 sample retry, no substitutions. Every failure keeps safe response shape/identity and call ledger. Scope limited to documented maintainer actions, not capability/security/integration or adoption. Next freeze implementation, run controls and live smoke, archive decisions. No M-axis or scope change.
 
@@ -324,4 +327,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R31-U0 frozen, NOT RUN
 [Contract](experiments/r31-unified-workflow/contract.json): implement a single executable vertical slice (issue locator -> live bounded acquisition -> explicit closure relationship -> pinned changed file -> dossier -> audit). New experimental control, not global Champion. Freeze runner and controls before two live smoke slots from Click/HTTPX raw search; no old R30 sample retry, no substitutions. Every failure keeps safe response shape/identity and call ledger. Scope limited to documented maintainer actions, not capability/security/integration or adoption. Next freeze implementation, run controls and live smoke, archive decisions. No M-axis or scope change.
+
+
+## Current continuation — R31-U0 executable frozen, NOT RUN
+[Runner](experiments/r31-unified-workflow/run.cjs) has task validation, bounded read-only transport, explicit timeline/search routing, source identity/merge/file binding, 8-claim ledger, HOLD/REVIEW decision and failure audit, with 14 frozen controls. Native Node CLI is available but not yet executed. Next verify exact code and run controls before the two fixed fresh smoke slots. No activation or promotion.
 
