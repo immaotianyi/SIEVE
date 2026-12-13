@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R29-A2 runner frozen; NOT RUN
+[Runner](experiments/r29-a2-evidence-sufficiency/run.cjs). Arms audit only candidate graph/context IDs; independent gold annotations join after all arm decisions. Strict parser, exact Git blob SHA-1/UTF-8 size, 187-row alignment, exclude first two format samples, gold positive controls; malformed predictions retained. Next fetch four full pinned sources once, execute as frozen, preserve all rows. No status or default change.
+
 ## Current continuation — R29-A2 frozen, NOT RUN
 [Contract](experiments/r29-a2-evidence-sufficiency/contract.json). External reference: AllenAI EntailmentBank Task 2 dev annotated proofs and two published T5 prediction files, pinned commit daac2fdb. Exclude two exposed schema rows, 185 claims / 370 model predictions + gold controls. Compare B0 strict source/step binding vs B1 root-connected acyclic coverage; evaluate against externally annotated leaf-set coverage, NOT semantic truth. Four full reference fetches max, independent Git hash verification, no gold labels in arms, no new models or upstream execution. Freeze runner next before full reference acquisition. A2 closes R29 bounded family; no scope or status change, no promotion.
 
@@ -268,4 +271,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R29-A2 frozen, NOT RUN
 [Contract](experiments/r29-a2-evidence-sufficiency/contract.json). External reference: AllenAI EntailmentBank Task 2 dev annotated proofs and two published T5 prediction files, pinned commit daac2fdb. Exclude two exposed schema rows, 185 claims / 370 model predictions + gold controls. Compare B0 strict source/step binding vs B1 root-connected acyclic coverage; evaluate against externally annotated leaf-set coverage, NOT semantic truth. Four full reference fetches max, independent Git hash verification, no gold labels in arms, no new models or upstream execution. Freeze runner next before full reference acquisition. A2 closes R29 bounded family; no scope or status change, no promotion.
+
+
+## Current continuation — R29-A2 runner frozen; NOT RUN
+[Runner](experiments/r29-a2-evidence-sufficiency/run.cjs). Arms audit only candidate graph/context IDs; independent gold annotations join after all arm decisions. Strict parser, exact Git blob SHA-1/UTF-8 size, 187-row alignment, exclude first two format samples, gold positive controls; malformed predictions retained. Next fetch four full pinned sources once, execute as frozen, preserve all rows. No status or default change.
 
