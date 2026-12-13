@@ -1,0 +1,32 @@
+{
+  "id": "GOAL-M1-M4-001-checkpoint-R16",
+  "parent": "f3159f9cbf381b71c169546a55a5fe767c7f07dc",
+  "goal": "experiments/goal-m1-m4-001.json",
+  "champion": "DESF 0.3.1-preprod",
+  "axes": {
+    "M1": {
+      "status": "PARTIAL_SCOPED_ROUTE_CREDIT_VERIFIED",
+      "reason": "R15 contextual actual credit and R16 genuinely open retrieval, but sparse R16 calibration, two invalid pairs, no robust general recovery"
+    },
+    "M2": {
+      "status": "PARTIAL_WITH_SCOPED_E4_RUNTIME",
+      "reason": "R15 selected-method behavior and R16 independent archive lookup, including one real wrong-domain counterexample; semantic gate and general licence/security/integration unresolved"
+    },
+    "M3": {
+      "status": "PARTIAL_SCOPED_COMPETITION_PASSED",
+      "reason": "R12 scoped result remains; R15 seven ties, R16 five valid ties and two invalid pairs, no promotion"
+    },
+    "M4": {
+      "status": "PARTIAL_SCOPED_DEFAULT_INTERNALIZED",
+      "reason": "R12 scoped default remains; R15/R16 challengers not promoted or activated"
+    },
+    "M0": {
+      "status": "VERIFIED_HISTORICAL_NATIVE",
+      "reason": "63 native inherited checks passed in R15 and R16 calibration"
+    }
+  },
+  "M5": "NOT_GIVEN",
+  "absolute_preproduction": "NOT_DEMONSTRATED",
+  "completion": "NOT_COMPLETE",
+  "next": "Do not tune on these heldout seven tasks or make an easier promotion claim. Freeze next full research experiment where tasks permit multiple evidence modalities (official inert sources, published artifacts, authorized runtime and source claims), with exact semantic relevance criteria, independent behavior and counterevidence, bounded provider feasibility and strong direct/cached comparator. Retain original R12 active scoped default and historical Champion. All M1–M4 must still share one accepted general-scope executable version."
+}
