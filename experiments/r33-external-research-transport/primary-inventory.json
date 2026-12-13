@@ -1,0 +1,252 @@
+{
+  "id": "R33-F1-PRIMARY-INVENTORY",
+  "contract_commit": "832c31baec75658117426bb06db3a065547149a1",
+  "execution_commit": "8661c8927e7505a33339c71609e1cba13f8512f4",
+  "runner_blob": "13265382fb69c3b9b49550c0b1fb466a1a85a992",
+  "trace": [
+    {
+      "kind": "dataset",
+      "stage": "question_only",
+      "status": "FETCHED",
+      "checks": {
+        "dataset": true,
+        "row_id": true,
+        "question": true,
+        "answer": true,
+        "checklist": true
+      },
+      "blob": "dd245f3c91bd8b8d570d19c9f3c85c84e0321be0",
+      "size": 57153
+    },
+    {
+      "kind": "primary_file",
+      "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts",
+      "status": "BOUND",
+      "blob": "7022351dc2e1e773cc31ee55c3e924e17342b29d",
+      "line_count": 528,
+      "spans": 12
+    },
+    {
+      "kind": "primary_file",
+      "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/config.ts",
+      "status": "BOUND",
+      "blob": "41ee1f1fa45d57b78b0aadb531bbc87e3051692c",
+      "line_count": 119,
+      "spans": 4
+    },
+    {
+      "kind": "primary_file",
+      "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/plugin.ts",
+      "status": "UNKNOWN",
+      "error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+    }
+  ],
+  "inventory": [
+    {
+      "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts",
+      "repo": "hey-api/hey-api",
+      "commit": "2bfc2d0790576be6b47640b88f723e9d24c46c99",
+      "blob": "7022351dc2e1e773cc31ee55c3e924e17342b29d",
+      "byte_size": 16935,
+      "line_count": 528,
+      "spans": [
+        {
+          "id": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts#L13-L25",
+          "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts",
+          "start": 13,
+          "end": 25,
+          "blob": "7022351dc2e1e773cc31ee55c3e924e17342b29d",
+          "span_blob": "df8cde2e1ee339d513afd6748d7678c2e2012916",
+          "line_count": 13,
+          "anchor_count": 1,
+          "option_count": 2
+        },
+        {
+          "id": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts#L41-L53",
+          "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts",
+          "start": 41,
+          "end": 53,
+          "blob": "7022351dc2e1e773cc31ee55c3e924e17342b29d",
+          "span_blob": "e24e36f64590c6a3764b807c4e2e0da4d9e1497c",
+          "line_count": 13,
+          "anchor_count": 1,
+          "option_count": 1
+        },
+        {
+          "id": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts#L57-L78",
+          "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts",
+          "start": 57,
+          "end": 78,
+          "blob": "7022351dc2e1e773cc31ee55c3e924e17342b29d",
+          "span_blob": "ac3bbc51d3108d1f745f898ee1f59864c2074c65",
+          "line_count": 22,
+          "anchor_count": 2,
+          "option_count": 1
+        },
+        {
+          "id": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts#L108-L120",
+          "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts",
+          "start": 108,
+          "end": 120,
+          "blob": "7022351dc2e1e773cc31ee55c3e924e17342b29d",
+          "span_blob": "ec00ce1479dc9c21b7732125c317bcc6deb1d894",
+          "line_count": 13,
+          "anchor_count": 1,
+          "option_count": 2
+        },
+        {
+          "id": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts#L126-L138",
+          "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts",
+          "start": 126,
+          "end": 138,
+          "blob": "7022351dc2e1e773cc31ee55c3e924e17342b29d",
+          "span_blob": "cdad15f9e119e8be81a78342c6c84e32b5092437",
+          "line_count": 13,
+          "anchor_count": 1,
+          "option_count": 1
+        },
+        {
+          "id": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts#L183-L195",
+          "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts",
+          "start": 183,
+          "end": 195,
+          "blob": "7022351dc2e1e773cc31ee55c3e924e17342b29d",
+          "span_blob": "94065123cc13ba1232838aec5fe61fd7be96926e",
+          "line_count": 13,
+          "anchor_count": 1,
+          "option_count": 2
+        },
+        {
+          "id": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts#L227-L248",
+          "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts",
+          "start": 227,
+          "end": 248,
+          "blob": "7022351dc2e1e773cc31ee55c3e924e17342b29d",
+          "span_blob": "510c1adea9a1123fa41d5c517e4faa0fff79aa2c",
+          "line_count": 22,
+          "anchor_count": 2,
+          "option_count": 1
+        },
+        {
+          "id": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts#L284-L296",
+          "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts",
+          "start": 284,
+          "end": 296,
+          "blob": "7022351dc2e1e773cc31ee55c3e924e17342b29d",
+          "span_blob": "84e581893ad172e21f74e74ed940b07f2b2cf434",
+          "line_count": 13,
+          "anchor_count": 1,
+          "option_count": 2
+        },
+        {
+          "id": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts#L377-L389",
+          "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts",
+          "start": 377,
+          "end": 389,
+          "blob": "7022351dc2e1e773cc31ee55c3e924e17342b29d",
+          "span_blob": "dcd74665bab02f16a018301fe001472f427aa95f",
+          "line_count": 13,
+          "anchor_count": 1,
+          "option_count": 1
+        },
+        {
+          "id": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts#L392-L406",
+          "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts",
+          "start": 392,
+          "end": 406,
+          "blob": "7022351dc2e1e773cc31ee55c3e924e17342b29d",
+          "span_blob": "0d8b94efe9ba81b5e2baa49367423d83faa7b478",
+          "line_count": 15,
+          "anchor_count": 2,
+          "option_count": 0
+        },
+        {
+          "id": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts#L425-L437",
+          "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts",
+          "start": 425,
+          "end": 437,
+          "blob": "7022351dc2e1e773cc31ee55c3e924e17342b29d",
+          "span_blob": "4e2dccd52fe3746ffdfa44a47f4d6d8666290d5c",
+          "line_count": 13,
+          "anchor_count": 1,
+          "option_count": 0
+        },
+        {
+          "id": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts#L475-L489",
+          "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/types.ts",
+          "start": 475,
+          "end": 489,
+          "blob": "7022351dc2e1e773cc31ee55c3e924e17342b29d",
+          "span_blob": "dac63bb2aec2a0d39020705c95e05a62ae5c3658",
+          "line_count": 15,
+          "anchor_count": 2,
+          "option_count": 0
+        }
+      ],
+      "coverage": "Identifier matches with fixed context windows; not exhaustive semantic analysis."
+    },
+    {
+      "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/config.ts",
+      "repo": "hey-api/hey-api",
+      "commit": "2bfc2d0790576be6b47640b88f723e9d24c46c99",
+      "blob": "41ee1f1fa45d57b78b0aadb531bbc87e3051692c",
+      "byte_size": 3522,
+      "line_count": 119,
+      "spans": [
+        {
+          "id": "packages/openapi-ts/src/plugins/@tanstack/react-query/config.ts#L22-L44",
+          "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/config.ts",
+          "start": 22,
+          "end": 44,
+          "blob": "41ee1f1fa45d57b78b0aadb531bbc87e3051692c",
+          "span_blob": "977dbd62bcead7b6036c83d9e8f0dfa7412332e3",
+          "line_count": 23,
+          "anchor_count": 3,
+          "option_count": 4
+        },
+        {
+          "id": "packages/openapi-ts/src/plugins/@tanstack/react-query/config.ts#L40-L52",
+          "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/config.ts",
+          "start": 40,
+          "end": 52,
+          "blob": "41ee1f1fa45d57b78b0aadb531bbc87e3051692c",
+          "span_blob": "6be235fdb9b9b03bea87f29306fc859f93631052",
+          "line_count": 13,
+          "anchor_count": 1,
+          "option_count": 3
+        },
+        {
+          "id": "packages/openapi-ts/src/plugins/@tanstack/react-query/config.ts#L54-L74",
+          "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/config.ts",
+          "start": 54,
+          "end": 74,
+          "blob": "41ee1f1fa45d57b78b0aadb531bbc87e3051692c",
+          "span_blob": "f7884eb1a2be4a74ccc84644a86bccc4e51c8177",
+          "line_count": 21,
+          "anchor_count": 2,
+          "option_count": 4
+        },
+        {
+          "id": "packages/openapi-ts/src/plugins/@tanstack/react-query/config.ts#L96-L117",
+          "path": "packages/openapi-ts/src/plugins/@tanstack/react-query/config.ts",
+          "start": 96,
+          "end": 117,
+          "blob": "41ee1f1fa45d57b78b0aadb531bbc87e3051692c",
+          "span_blob": "9ba404ad1d03f07ed5d390c2b2355bc5bdba4079",
+          "line_count": 22,
+          "anchor_count": 6,
+          "option_count": 0
+        }
+      ],
+      "coverage": "Identifier matches with fixed context windows; not exhaustive semantic analysis."
+    }
+  ],
+  "status": "BLOCKED",
+  "reference": {
+    "question_id": "openapi-ts-0",
+    "question_blob": "aed7c40f31753fd3168556747abd5bbca2edfa01",
+    "answer_blob": "1608a08291f7cfcb07db05f0e323795d4c895698",
+    "checklist_blob": "8624b536d2ae66064a9b1933075e4cb53bbb6bc0",
+    "answer_checklist_text_emitted": false
+  }
+}

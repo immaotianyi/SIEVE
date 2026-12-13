@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R33-F1 BLOCKED
+[Question-only primary inventory](experiments/r33-external-research-transport/primary-inventory.json): 2/3 pinned source files bound; 4 logical reads, fixed source window digests preserved. Gold answer/checklist hashes checked but text not emitted. Stop at reference acquisition blocker. No semantic acceptance or promotion.
+
 ## Current continuation — R33-F1 controls PASS
 [Actual controls](experiments/r33-external-research-transport/span-controls.json): 16/16; exact frozen own-code blobs verified. Proceed to fixed question-only and three primary file reads. No semantic acceptance or promotion.
 
@@ -506,4 +509,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R33-F1 controls PASS
 [Actual controls](experiments/r33-external-research-transport/span-controls.json): 16/16; exact frozen own-code blobs verified. Proceed to fixed question-only and three primary file reads. No semantic acceptance or promotion.
+
+
+## Current continuation — R33-F1 BLOCKED
+[Question-only primary inventory](experiments/r33-external-research-transport/primary-inventory.json): 2/3 pinned source files bound; 4 logical reads, fixed source window digests preserved. Gold answer/checklist hashes checked but text not emitted. Stop at reference acquisition blocker. No semantic acceptance or promotion.
 
