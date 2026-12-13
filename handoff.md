@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R33-F1 controls PASS
+[Actual controls](experiments/r33-external-research-transport/span-controls.json): 16/16; exact frozen own-code blobs verified. Proceed to fixed question-only and three primary file reads. No semantic acceptance or promotion.
+
 ## Current continuation — R33-F1 span binder frozen, NOT RUN
 [Runner](experiments/r33-external-research-transport/span-binder.cjs) provides exact repo/commit/file/line-range/span Git-hash binding, fixed identifier context windows selected without gold, bounded claim count and conservative UNKNOWN/adoption gates; deterministic controls only, no semantic truth inferred. Next verify exact runner and hash helper, execute controls, then question-only dataset read and three fixed primary files. Preserve source-derived span hashes before answer and external checklist review.
 
@@ -499,4 +502,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R33-F1 span binder frozen, NOT RUN
 [Runner](experiments/r33-external-research-transport/span-binder.cjs) provides exact repo/commit/file/line-range/span Git-hash binding, fixed identifier context windows selected without gold, bounded claim count and conservative UNKNOWN/adoption gates; deterministic controls only, no semantic truth inferred. Next verify exact runner and hash helper, execute controls, then question-only dataset read and three fixed primary files. Preserve source-derived span hashes before answer and external checklist review.
+
+
+## Current continuation — R33-F1 controls PASS
+[Actual controls](experiments/r33-external-research-transport/span-controls.json): 16/16; exact frozen own-code blobs verified. Proceed to fixed question-only and three primary file reads. No semantic acceptance or promotion.
 

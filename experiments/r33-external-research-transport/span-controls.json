@@ -1,0 +1,128 @@
+{
+  "id": "R33-F1-CONTROLS",
+  "execution_commit": "ccf0fb15c7821a6a895a5dba72ca2d96fd15976d",
+  "runner_blob": "13265382fb69c3b9b49550c0b1fb466a1a85a992",
+  "hash_helper_blob": "095ab54a72313006924517600fdb094f6d1378a7",
+  "environment": "Code Mode JS exact own-code source; no native runtime or semantic judge",
+  "status": "PASS",
+  "passed": 16,
+  "total": 16,
+  "tests": [
+    {
+      "id": "exact_range",
+      "pass": true,
+      "actual": true,
+      "errors": []
+    },
+    {
+      "id": "wrong_commit",
+      "pass": true,
+      "actual": false,
+      "errors": [
+        "C1:SPAN_UNBOUND"
+      ]
+    },
+    {
+      "id": "wrong_repo",
+      "pass": true,
+      "actual": false,
+      "errors": [
+        "C1:SPAN_UNBOUND"
+      ]
+    },
+    {
+      "id": "wrong_blob",
+      "pass": true,
+      "actual": false,
+      "errors": [
+        "C1:SPAN_UNBOUND"
+      ]
+    },
+    {
+      "id": "wrong_span_digest",
+      "pass": true,
+      "actual": false,
+      "errors": [
+        "C1:SPAN_UNBOUND"
+      ]
+    },
+    {
+      "id": "invented_line",
+      "pass": true,
+      "actual": false,
+      "errors": [
+        "C1:SPAN_UNBOUND"
+      ]
+    },
+    {
+      "id": "traversal_path",
+      "pass": true,
+      "actual": false,
+      "errors": [
+        "C1:SPAN_UNBOUND"
+      ]
+    },
+    {
+      "id": "wrong_end",
+      "pass": true,
+      "actual": false,
+      "errors": [
+        "C1:SPAN_UNBOUND"
+      ]
+    },
+    {
+      "id": "empty_claim_evidence",
+      "pass": true,
+      "actual": false,
+      "errors": [
+        "C1:INVALID_EVIDENCE_CLAIM"
+      ]
+    },
+    {
+      "id": "unknown_without_span",
+      "pass": true,
+      "actual": true,
+      "errors": []
+    },
+    {
+      "id": "unknown_with_span",
+      "pass": true,
+      "actual": false,
+      "errors": [
+        "C1:UNKNOWN_MUST_NOT_ASSERT_EVIDENCE"
+      ]
+    },
+    {
+      "id": "duplicate_claim",
+      "pass": true,
+      "actual": false,
+      "errors": [
+        "INVALID_OR_DUPLICATE_CLAIM"
+      ]
+    },
+    {
+      "id": "adoption_block",
+      "pass": true,
+      "actual": false,
+      "errors": [
+        "ADOPTION_OR_UNKNOWN_GATE"
+      ]
+    },
+    {
+      "id": "runtime_unproven",
+      "pass": true,
+      "actual": false,
+      "errors": [
+        "ADOPTION_OR_UNKNOWN_GATE"
+      ]
+    },
+    {
+      "id": "unapproved_path",
+      "pass": true
+    },
+    {
+      "id": "unbound_file",
+      "pass": true
+    }
+  ]
+}
