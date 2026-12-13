@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R31-U1 reference gate BLOCKED_INCOMPLETE_REFERENCE
+[Reference P3](experiments/r31-u1-temporal/reference-p3.json) · [decision](experiments/r31-u1-temporal/reference-decision.json). Six frozen slots across three projects: 2/6 bound; 13/21 logical reference calls. Frozen all-six gate failed. No dropping or replacing cases, no competition and no promotion. Missing standalone closing evidence is a reference acquisition limitation, not proof that the source issue lacks a closing PR. U0/U1 controls and original-task recurrence/native replay retained as limited evidence. Candidate remains experimental. No M-axis status change. Next: diagnose whether reference acquisition can be made independently reliable without cherry-picking; no retry inside U1 and no scope amendment.
+
 ## Current continuation — R31-U1 reference P2 recorded; P3 pending
 [Reference P2](experiments/r31-u1-temporal/reference-p2.json): pydantic/pydantic, 5/7 calls, Q03 UNKNOWN NO_UNIQUE_STANDALONE_CLOSING_LINE; Q04 BOUND EXTERNAL_MAINTAINER_RECORD_MATCH. P1 contains unresolved reference, so no full comparison can proceed under frozen six-slot gate; finish P3 to preserve the full prespecified denominator. No replacement or global promotion.
 
@@ -415,4 +418,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R31-U1 reference P2 recorded; P3 pending
 [Reference P2](experiments/r31-u1-temporal/reference-p2.json): pydantic/pydantic, 5/7 calls, Q03 UNKNOWN NO_UNIQUE_STANDALONE_CLOSING_LINE; Q04 BOUND EXTERNAL_MAINTAINER_RECORD_MATCH. P1 contains unresolved reference, so no full comparison can proceed under frozen six-slot gate; finish P3 to preserve the full prespecified denominator. No replacement or global promotion.
+
+
+## Current continuation — R31-U1 reference gate BLOCKED_INCOMPLETE_REFERENCE
+[Reference P3](experiments/r31-u1-temporal/reference-p3.json) · [decision](experiments/r31-u1-temporal/reference-decision.json). Six frozen slots across three projects: 2/6 bound; 13/21 logical reference calls. Frozen all-six gate failed. No dropping or replacing cases, no competition and no promotion. Missing standalone closing evidence is a reference acquisition limitation, not proof that the source issue lacks a closing PR. U0/U1 controls and original-task recurrence/native replay retained as limited evidence. Candidate remains experimental. No M-axis status change. Next: diagnose whether reference acquisition can be made independently reliable without cherry-picking; no retry inside U1 and no scope amendment.
 

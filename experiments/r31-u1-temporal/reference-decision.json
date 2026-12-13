@@ -1,0 +1,128 @@
+{
+  "id": "R31-U1-REFERENCE-DECISION",
+  "contract_commit": "7a5ad515addc5cf7b8276412f64be8d4bd5afe75",
+  "reference_runner_commit": "bc37efaf39a50e4034d4147143e5fc2f04975434",
+  "status": "BLOCKED_INCOMPLETE_REFERENCE",
+  "required": 6,
+  "bound": 2,
+  "attempts": 13,
+  "cap": 21,
+  "slots": [
+    {
+      "id": "Q01",
+      "repo": "pytest-dev/pytest",
+      "status": "UNKNOWN",
+      "sample_pr": 12241,
+      "closing_issue_ids": [],
+      "merge_sha": "7be95f9b30ffd418483bdb57112f9339465d4695",
+      "merged_at": "2024-06-03T12:11:41Z",
+      "reason": "NO_UNIQUE_STANDALONE_CLOSING_LINE"
+    },
+    {
+      "id": "Q02",
+      "repo": "pytest-dev/pytest",
+      "status": "BOUND",
+      "sample_pr": 12408,
+      "closing_issue_ids": [
+        12381
+      ],
+      "merge_sha": "177f2ae6c4d60d3ca4a8be8f302f9241254e857e",
+      "merged_at": "2024-06-03T09:44:00Z",
+      "issue": 12381,
+      "final_close": {
+        "event_id": 13018108665,
+        "created_at": "2024-06-03T09:44:01Z",
+        "commit_id": null,
+        "state_event_count": 1,
+        "previous_reopen_at": null,
+        "issue_closed_at": "2024-06-03T09:44:00Z",
+        "merge_close_delta_ms": 1000,
+        "commit_match": false
+      },
+      "reason": "EXTERNAL_MAINTAINER_RECORD_MATCH",
+      "selector_task": {
+        "id": "Q02",
+        "kind": "issue-closure-provenance",
+        "repo": "pytest-dev/pytest",
+        "issue": 12381,
+        "budget": 9
+      },
+      "evaluator_reference": {
+        "pr": 12408,
+        "merge_sha": "177f2ae6c4d60d3ca4a8be8f302f9241254e857e",
+        "final_close_event_id": 13018108665,
+        "relationship": "STANDALONE_KEYWORD_AND_FINAL_CLOSE_TIME"
+      }
+    },
+    {
+      "id": "Q03",
+      "repo": "pydantic/pydantic",
+      "status": "UNKNOWN",
+      "sample_pr": 9162,
+      "closing_issue_ids": [],
+      "merge_sha": "5adc3815da35a8efeb7ff74418d7c0fb00b0fef7",
+      "merged_at": "2024-06-05T12:25:42Z",
+      "reason": "NO_UNIQUE_STANDALONE_CLOSING_LINE"
+    },
+    {
+      "id": "Q04",
+      "repo": "pydantic/pydantic",
+      "status": "BOUND",
+      "sample_pr": 9478,
+      "closing_issue_ids": [
+        9463
+      ],
+      "merge_sha": "28ab4f3caea9d91625db0fd894d6cada0bfeafd0",
+      "merged_at": "2024-06-06T13:43:30Z",
+      "issue": 9463,
+      "final_close": {
+        "event_id": 13067035978,
+        "created_at": "2024-06-06T13:43:32Z",
+        "commit_id": null,
+        "state_event_count": 1,
+        "previous_reopen_at": null,
+        "issue_closed_at": "2024-06-06T13:43:31Z",
+        "merge_close_delta_ms": 2000,
+        "commit_match": false
+      },
+      "reason": "EXTERNAL_MAINTAINER_RECORD_MATCH",
+      "selector_task": {
+        "id": "Q04",
+        "kind": "issue-closure-provenance",
+        "repo": "pydantic/pydantic",
+        "issue": 9463,
+        "budget": 9
+      },
+      "evaluator_reference": {
+        "pr": 9478,
+        "merge_sha": "28ab4f3caea9d91625db0fd894d6cada0bfeafd0",
+        "final_close_event_id": 13067035978,
+        "relationship": "STANDALONE_KEYWORD_AND_FINAL_CLOSE_TIME"
+      }
+    },
+    {
+      "id": "Q05",
+      "repo": "astral-sh/ruff",
+      "status": "UNKNOWN",
+      "sample_pr": 9814,
+      "closing_issue_ids": [],
+      "merge_sha": "ab9b050ecd9f794f4e94db1f76d84358d64604d5",
+      "merged_at": "2024-06-24T08:52:17Z",
+      "reason": "NO_UNIQUE_STANDALONE_CLOSING_LINE"
+    },
+    {
+      "id": "Q06",
+      "repo": "astral-sh/ruff",
+      "status": "UNKNOWN",
+      "sample_pr": 10497,
+      "closing_issue_ids": [],
+      "merge_sha": "8e3db7c239fa9b2a4e69ff8a663f77ea865f0d9d",
+      "merged_at": "2024-06-25T10:38:40Z",
+      "reason": "NO_UNIQUE_STANDALONE_CLOSING_LINE"
+    }
+  ],
+  "paired_competition": "NOT_RUN",
+  "headroom": "NOT_EVALUABLE_WITH_INCOMPLETE_REFERENCE",
+  "global_promotion": false,
+  "conclusion": "Frozen all-six gate failed. No dropping or replacing cases, no competition and no promotion. Missing standalone closing evidence is a reference acquisition limitation, not proof that the source issue lacks a closing PR."
+}
