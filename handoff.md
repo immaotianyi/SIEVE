@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R33-F1 span binder frozen, NOT RUN
+[Runner](experiments/r33-external-research-transport/span-binder.cjs) provides exact repo/commit/file/line-range/span Git-hash binding, fixed identifier context windows selected without gold, bounded claim count and conservative UNKNOWN/adoption gates; deterministic controls only, no semantic truth inferred. Next verify exact runner and hash helper, execute controls, then question-only dataset read and three fixed primary files. Preserve source-derived span hashes before answer and external checklist review.
+
 ## Current continuation — R33-F1 pinned-answer recurrence frozen, NOT RUN
 [Inflection](experiments/r33-external-research-transport/inflection-f0.json) · [F1 contract](experiments/r33-external-research-transport/recurrence-contract.json). Same real openapi-ts-0 task; previous provider mixed revisions and missing line spans. Primary-source-first recurrence with three previously observed exact pinned paths; question-only input; freeze concise claim/evidence packet before external checklist review. Two dataset reads/three file reads/zero new provider calls. Same-author semantic review explicitly not independent evaluation, no paired competition or promotion. Next freeze span runner/controls and execute. F0 immutable; M1–M4 PARTIAL, R17 unsigned/M5 NOT_GIVEN.
 
@@ -492,4 +495,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R33-F1 pinned-answer recurrence frozen, NOT RUN
 [Inflection](experiments/r33-external-research-transport/inflection-f0.json) · [F1 contract](experiments/r33-external-research-transport/recurrence-contract.json). Same real openapi-ts-0 task; previous provider mixed revisions and missing line spans. Primary-source-first recurrence with three previously observed exact pinned paths; question-only input; freeze concise claim/evidence packet before external checklist review. Two dataset reads/three file reads/zero new provider calls. Same-author semantic review explicitly not independent evaluation, no paired competition or promotion. Next freeze span runner/controls and execute. F0 immutable; M1–M4 PARTIAL, R17 unsigned/M5 NOT_GIVEN.
+
+
+## Current continuation — R33-F1 span binder frozen, NOT RUN
+[Runner](experiments/r33-external-research-transport/span-binder.cjs) provides exact repo/commit/file/line-range/span Git-hash binding, fixed identifier context windows selected without gold, bounded claim count and conservative UNKNOWN/adoption gates; deterministic controls only, no semantic truth inferred. Next verify exact runner and hash helper, execute controls, then question-only dataset read and three fixed primary files. Preserve source-derived span hashes before answer and external checklist review.
 
