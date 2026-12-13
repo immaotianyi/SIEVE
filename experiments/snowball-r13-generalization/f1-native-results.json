@@ -1,0 +1,849 @@
+{
+  "id": "R13-F1-NATIVE-APPLICABILITY-01",
+  "run": {
+    "id": 49046378604,
+    "head_sha": "006f87d1c76bc195ee0dafbacb1bd52a14f8a5d5",
+    "status": "completed",
+    "conclusion": "failure",
+    "job": 150864674898,
+    "url": "https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49046378604"
+  },
+  "raw_native_report": {
+    "id": "R13-F1-NATIVE-APPLICABILITY-01",
+    "environment": {
+      "node": "24.22.3",
+      "acorn": "8.18.0",
+      "ada": "4.0.0",
+      "amaro": "1.1.11",
+      "ares": "1.34.9",
+      "brotli": "1.2.1",
+      "cldr": "48.0",
+      "icu": "78.3",
+      "llhttp": "9.4.4",
+      "merve": "1.2.2",
+      "modules": "137",
+      "napi": "10",
+      "nbytes": "0.1.4",
+      "ncrypto": "0.0.1",
+      "nghttp2": "1.70.0",
+      "nghttp3": "",
+      "ngtcp2": "",
+      "openssl": "3.5.9",
+      "simdjson": "4.6.11",
+      "simdutf": "6.4.0",
+      "sqlite": "3.54.1",
+      "tz": "2026e",
+      "undici": "7.30.2",
+      "unicode": "17.0",
+      "uv": "1.52.1",
+      "uvwasi": "0.0.23",
+      "v8": "13.6.233.17-node.63",
+      "zlib": "1.3.2.1-motley-285e94b",
+      "zstd": "1.5.7"
+    },
+    "trace": [
+      {
+        "id": "F01",
+        "url": "https://raw.githubusercontent.com/unicode-org/icu/8eca245c7484ac6cc179e3e5f7c1ea7680810f39/icu4c/source/data/unidata/NormalizationTest.txt",
+        "status": "BOUND",
+        "http": 200,
+        "bytes": 1046666,
+        "blob": "12104284d5d34aadd83ee3b466eda2a3e13b1381"
+      },
+      {
+        "id": "F02",
+        "url": "https://raw.githubusercontent.com/json-schema-org/JSON-Schema-Test-Suite/0650027c1a2ecf16f52676564ceaa290fdb25b26/tests/draft2020-12/required.json",
+        "status": "BOUND",
+        "http": 200,
+        "bytes": 4902,
+        "blob": "17db8939e75837bc0c7b913300fbe9c8f357961c"
+      },
+      {
+        "id": "F03",
+        "url": "https://raw.githubusercontent.com/C2SP/wycheproof/c0cfeee0654850a5f407628a00381e6e685227cd/testvectors_v1/aes_gcm_test.json",
+        "status": "BOUND",
+        "http": 200,
+        "bytes": 213177,
+        "blob": "223f53cad33d78013ed635d94889836c036e1d58"
+      }
+    ],
+    "attempts": 3,
+    "rows": [
+      {
+        "id": "F01",
+        "status": "UNKNOWN",
+        "records": 19965,
+        "pass": 0,
+        "fail": 0,
+        "unknown": 19965,
+        "assertions": 0,
+        "header": "# NormalizationTest-16.0.0.txt",
+        "examples": [],
+        "scope": "Listed five-column equivalence relations only; not excluded/unlisted code point checks."
+      },
+      {
+        "id": "F02",
+        "status": "PASS",
+        "records": 18,
+        "pass": 18,
+        "fail": 0,
+        "unknown": 0,
+        "positive": 12,
+        "negative": 6,
+        "groups": 5,
+        "controls": [
+          {
+            "expected": true,
+            "actual": true
+          },
+          {
+            "expected": true,
+            "actual": true
+          },
+          {
+            "expected": true,
+            "actual": true
+          },
+          {
+            "expected": false,
+            "actual": false
+          }
+        ],
+        "control_pass": 4,
+        "examples": [],
+        "scope": "Only required keyword with unconstrained properties; not full JSON Schema."
+      },
+      {
+        "id": "F03",
+        "status": "UNKNOWN",
+        "records": 316,
+        "pass": 313,
+        "fail": 0,
+        "unknown": 3,
+        "valid": 229,
+        "invalid": 87,
+        "groups": [
+          {
+            "keySize": 128,
+            "ivSize": 96,
+            "tagSize": 128,
+            "records": 67,
+            "pass": 67,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 40,
+              "authenticate": 27
+            },
+            "valid": 40,
+            "invalid": 27
+          },
+          {
+            "keySize": 128,
+            "ivSize": 64,
+            "tagSize": 128,
+            "records": 3,
+            "pass": 3,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 3
+            },
+            "valid": 3,
+            "invalid": 0
+          },
+          {
+            "keySize": 128,
+            "ivSize": 128,
+            "tagSize": 128,
+            "records": 20,
+            "pass": 20,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 20
+            },
+            "valid": 20,
+            "invalid": 0
+          },
+          {
+            "keySize": 256,
+            "ivSize": 96,
+            "tagSize": 128,
+            "records": 66,
+            "pass": 66,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 39,
+              "authenticate": 27
+            },
+            "valid": 39,
+            "invalid": 27
+          },
+          {
+            "keySize": 192,
+            "ivSize": 128,
+            "tagSize": 128,
+            "records": 19,
+            "pass": 19,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 19
+            },
+            "valid": 19,
+            "invalid": 0
+          },
+          {
+            "keySize": 192,
+            "ivSize": 96,
+            "tagSize": 128,
+            "records": 64,
+            "pass": 64,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 37,
+              "authenticate": 27
+            },
+            "valid": 37,
+            "invalid": 27
+          },
+          {
+            "keySize": 256,
+            "ivSize": 128,
+            "tagSize": 128,
+            "records": 19,
+            "pass": 19,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 19
+            },
+            "valid": 19,
+            "invalid": 0
+          },
+          {
+            "keySize": 128,
+            "ivSize": 120,
+            "tagSize": 128,
+            "records": 1,
+            "pass": 1,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 1
+            },
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "keySize": 128,
+            "ivSize": 160,
+            "tagSize": 128,
+            "records": 1,
+            "pass": 1,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 1
+            },
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "keySize": 192,
+            "ivSize": 120,
+            "tagSize": 128,
+            "records": 1,
+            "pass": 1,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 1
+            },
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "keySize": 192,
+            "ivSize": 160,
+            "tagSize": 128,
+            "records": 1,
+            "pass": 1,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 1
+            },
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "keySize": 256,
+            "ivSize": 120,
+            "tagSize": 128,
+            "records": 1,
+            "pass": 1,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 1
+            },
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "keySize": 256,
+            "ivSize": 160,
+            "tagSize": 128,
+            "records": 1,
+            "pass": 1,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 1
+            },
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "keySize": 128,
+            "ivSize": 256,
+            "tagSize": 128,
+            "records": 1,
+            "pass": 1,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 1
+            },
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "keySize": 128,
+            "ivSize": 512,
+            "tagSize": 128,
+            "records": 1,
+            "pass": 1,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 1
+            },
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "keySize": 128,
+            "ivSize": 1024,
+            "tagSize": 128,
+            "records": 1,
+            "pass": 1,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 1
+            },
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "keySize": 128,
+            "ivSize": 2056,
+            "tagSize": 128,
+            "records": 1,
+            "pass": 0,
+            "fail": 0,
+            "unknown": 1,
+            "stages": {
+              "initialize": 1
+            },
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "keySize": 192,
+            "ivSize": 256,
+            "tagSize": 128,
+            "records": 1,
+            "pass": 1,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 1
+            },
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "keySize": 192,
+            "ivSize": 512,
+            "tagSize": 128,
+            "records": 1,
+            "pass": 1,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 1
+            },
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "keySize": 192,
+            "ivSize": 1024,
+            "tagSize": 128,
+            "records": 1,
+            "pass": 1,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 1
+            },
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "keySize": 192,
+            "ivSize": 2056,
+            "tagSize": 128,
+            "records": 1,
+            "pass": 0,
+            "fail": 0,
+            "unknown": 1,
+            "stages": {
+              "initialize": 1
+            },
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "keySize": 256,
+            "ivSize": 256,
+            "tagSize": 128,
+            "records": 1,
+            "pass": 1,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 1
+            },
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "keySize": 256,
+            "ivSize": 512,
+            "tagSize": 128,
+            "records": 1,
+            "pass": 1,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 1
+            },
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "keySize": 256,
+            "ivSize": 1024,
+            "tagSize": 128,
+            "records": 1,
+            "pass": 1,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 1
+            },
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "keySize": 256,
+            "ivSize": 2056,
+            "tagSize": 128,
+            "records": 1,
+            "pass": 0,
+            "fail": 0,
+            "unknown": 1,
+            "stages": {
+              "initialize": 1
+            },
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "keySize": 128,
+            "ivSize": 8,
+            "tagSize": 128,
+            "records": 2,
+            "pass": 2,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 2
+            },
+            "valid": 2,
+            "invalid": 0
+          },
+          {
+            "keySize": 128,
+            "ivSize": 16,
+            "tagSize": 128,
+            "records": 2,
+            "pass": 2,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 2
+            },
+            "valid": 2,
+            "invalid": 0
+          },
+          {
+            "keySize": 128,
+            "ivSize": 32,
+            "tagSize": 128,
+            "records": 2,
+            "pass": 2,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 2
+            },
+            "valid": 2,
+            "invalid": 0
+          },
+          {
+            "keySize": 128,
+            "ivSize": 48,
+            "tagSize": 128,
+            "records": 2,
+            "pass": 2,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 2
+            },
+            "valid": 2,
+            "invalid": 0
+          },
+          {
+            "keySize": 128,
+            "ivSize": 80,
+            "tagSize": 128,
+            "records": 2,
+            "pass": 2,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 2
+            },
+            "valid": 2,
+            "invalid": 0
+          },
+          {
+            "keySize": 192,
+            "ivSize": 8,
+            "tagSize": 128,
+            "records": 2,
+            "pass": 2,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 2
+            },
+            "valid": 2,
+            "invalid": 0
+          },
+          {
+            "keySize": 192,
+            "ivSize": 16,
+            "tagSize": 128,
+            "records": 2,
+            "pass": 2,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 2
+            },
+            "valid": 2,
+            "invalid": 0
+          },
+          {
+            "keySize": 192,
+            "ivSize": 32,
+            "tagSize": 128,
+            "records": 2,
+            "pass": 2,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 2
+            },
+            "valid": 2,
+            "invalid": 0
+          },
+          {
+            "keySize": 192,
+            "ivSize": 48,
+            "tagSize": 128,
+            "records": 2,
+            "pass": 2,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 2
+            },
+            "valid": 2,
+            "invalid": 0
+          },
+          {
+            "keySize": 192,
+            "ivSize": 64,
+            "tagSize": 128,
+            "records": 2,
+            "pass": 2,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 2
+            },
+            "valid": 2,
+            "invalid": 0
+          },
+          {
+            "keySize": 192,
+            "ivSize": 80,
+            "tagSize": 128,
+            "records": 2,
+            "pass": 2,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 2
+            },
+            "valid": 2,
+            "invalid": 0
+          },
+          {
+            "keySize": 256,
+            "ivSize": 8,
+            "tagSize": 128,
+            "records": 2,
+            "pass": 2,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 2
+            },
+            "valid": 2,
+            "invalid": 0
+          },
+          {
+            "keySize": 256,
+            "ivSize": 16,
+            "tagSize": 128,
+            "records": 2,
+            "pass": 2,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 2
+            },
+            "valid": 2,
+            "invalid": 0
+          },
+          {
+            "keySize": 256,
+            "ivSize": 32,
+            "tagSize": 128,
+            "records": 2,
+            "pass": 2,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 2
+            },
+            "valid": 2,
+            "invalid": 0
+          },
+          {
+            "keySize": 256,
+            "ivSize": 48,
+            "tagSize": 128,
+            "records": 2,
+            "pass": 2,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 2
+            },
+            "valid": 2,
+            "invalid": 0
+          },
+          {
+            "keySize": 256,
+            "ivSize": 64,
+            "tagSize": 128,
+            "records": 2,
+            "pass": 2,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 2
+            },
+            "valid": 2,
+            "invalid": 0
+          },
+          {
+            "keySize": 256,
+            "ivSize": 80,
+            "tagSize": 128,
+            "records": 2,
+            "pass": 2,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "released": 2
+            },
+            "valid": 2,
+            "invalid": 0
+          },
+          {
+            "keySize": 128,
+            "ivSize": 0,
+            "tagSize": 128,
+            "records": 2,
+            "pass": 2,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "empty_iv_rejected": 2
+            },
+            "valid": 0,
+            "invalid": 2
+          },
+          {
+            "keySize": 192,
+            "ivSize": 0,
+            "tagSize": 128,
+            "records": 2,
+            "pass": 2,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "empty_iv_rejected": 2
+            },
+            "valid": 0,
+            "invalid": 2
+          },
+          {
+            "keySize": 256,
+            "ivSize": 0,
+            "tagSize": 128,
+            "records": 2,
+            "pass": 2,
+            "fail": 0,
+            "unknown": 0,
+            "stages": {
+              "empty_iv_rejected": 2
+            },
+            "valid": 0,
+            "invalid": 2
+          }
+        ],
+        "examples": [
+          {
+            "tcId": 268,
+            "result": "valid",
+            "stage": "initialize",
+            "status": "UNKNOWN",
+            "error": "TypeError: Invalid initialization vector"
+          },
+          {
+            "tcId": 272,
+            "result": "valid",
+            "stage": "initialize",
+            "status": "UNKNOWN",
+            "error": "TypeError: Invalid initialization vector"
+          },
+          {
+            "tcId": 276,
+            "result": "valid",
+            "stage": "initialize",
+            "status": "UNKNOWN",
+            "error": "TypeError: Invalid initialization vector"
+          }
+        ],
+        "scope": "Runtime decryption plus explicit empty-IV input gate; plaintext returned only after final(); no origin, key provenance or implementation adoption claim."
+      }
+    ],
+    "decision": "PARTIAL_OR_BLOCKED",
+    "scope": "F1 development judge only, not blind research, comparison or promotion"
+  },
+  "independent_recompute": {
+    "method": "Parsed exact marker-delimited JSON from native job logs; summed all raw group counters and checked task denominators. Not a separate rerun.",
+    "totals": {
+      "records": 20299,
+      "pass": 331,
+      "fail": 0,
+      "unknown": 19968
+    },
+    "groups": {
+      "records": 316,
+      "pass": 313,
+      "fail": 0,
+      "unknown": 3,
+      "valid": 229,
+      "invalid": 87,
+      "auth_reject": 81,
+      "input_reject": 6
+    },
+    "inherited_tests": [
+      28,
+      20,
+      15
+    ],
+    "total_inherited": 63,
+    "all_source_hashes_bound": true
+  },
+  "cost": {
+    "native_data_attempts": 3,
+    "schema_discovery_attempts": 5,
+    "local_preflight_attempts": 1,
+    "measurement_and_administration": "separate",
+    "provider_internal_retries": "UNKNOWN"
+  },
+  "decision": "RETAIN_F0_AND_F1_BLOCKERS",
+  "inflection": {
+    "observations": [
+      "All three exact source byte hashes matched in native CI; historical schema correction 18/18 plus 4/4 own controls.",
+      "No preinstalled matching Unicode16 runtime found in CI; actual Unicode17; all 19965 rows UNKNOWN by frozen gate.",
+      "Three valid AES-GCM vectors with 2056-bit IV rejected at initialization (tcId 268,272,276); 313/316 passes include 6 empty-IV input rejects, not authentication tests. 81 genuine authentication rejects."
+    ],
+    "hypotheses": [
+      "Runtime/version matching must occur before acquisition; a valid external standard vector need not be supported by installed runtime.",
+      "Provider/host search and behavior capability are different; reference coverage alone does not validate a candidate."
+    ],
+    "alternatives": [
+      "Version-matched Unicode17 data in a separately frozen development round; retain Unicode16 unknown.",
+      "For long nonces prefer alternative already authorized runtime only if capability is evidenced; otherwise explicitly unsupported, never silently drop three vectors.",
+      "Build general workflow that rejects mismatched runtime or unsupported input before claiming proof; independent strong baseline required, do not keep tuning same known data."
+    ],
+    "promotion": "NONE"
+  },
+  "axes": {
+    "M0": "63 inherited native tests passed; original verification step succeeded",
+    "M1": "unchanged",
+    "M2": "new scoped development evidence, global unchanged",
+    "M3": "not run",
+    "M4": "not run",
+    "M5": "NOT_GIVEN"
+  },
+  "next": "Freeze fresh development open-acquisition workflow; channel feasibility, source provenance and executable selector separation; use F1 failure as regression constraints. Separately resolve Unicode version/long IV only if needed for declared actual task, preserving F1. No adoption or global promotion."
+}
