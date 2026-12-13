@@ -126,3 +126,6 @@ Run 49050594615, job 150878485183: all 8/8 public GETs HTTP 200 and byte hashes 
 
 ### R16 executable open publication workflow frozen
 `execution-contract.json`, `sieve_live/open_artifact_r16.py`, independent `artifact_judge.py`, and runner freeze two real discovery channels, strong npm-first/cache/early-stop incumbent, contextual and metadata-ranked challenger, equal bounded acquisition, exact registry SHA512 archive/member proofs and independent typed lookup adjudication. No package code executed or archive extracted; source repo and adoption gates UNKNOWN/BLOCKED. 6 calibration arms on own isolated caches, 63 inherited tests. Next archive actual arms and freeze ledger, no evaluation before calibration result. No global promotion from this slice.
+
+### R16 actual open calibration frozen
+Run 49050818160, job 150879207814: 6 arms, 28 requests, 1 PASS / 5 UNKNOWN, no invalid or critical arms; 63 historical native tests pass. Only npm C02 selected spdx-license-ids@3.0.24 package/index.json (708 rows), 15/15 frozen lookup cases. HTTP/country no qualifying inert table, GitHub root discovery often failed. Every unknown and actual scan retained. Independent ledger frozen from actual calibration; sparse, no general provider ban. Evaluation starts with all seven predeclared pairs and separate caches; no retuning. Global axes unchanged.

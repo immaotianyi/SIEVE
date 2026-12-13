@@ -1,0 +1,69 @@
+{
+  "id": "R16-CALIBRATION-LEDGER",
+  "status": "FROZEN_ACTUAL_CALIBRATION",
+  "contract": "R16-COMPLETE-OPEN-ARTIFACT-EXECUTION-01",
+  "source_commit": "4bde8d99f4a988ec8228e2475f08826315b53133",
+  "contexts": {
+    "network-registry": {
+      "npm": {
+        "good": 0,
+        "bad": 0,
+        "unknown": 1,
+        "attempts": 5,
+        "invalid": false,
+        "task": "C01",
+        "selected": null
+      },
+      "github": {
+        "good": 0,
+        "bad": 0,
+        "unknown": 1,
+        "attempts": 3,
+        "invalid": false,
+        "task": "C01",
+        "selected": null
+      }
+    },
+    "license-registry": {
+      "npm": {
+        "good": 1,
+        "bad": 0,
+        "unknown": 0,
+        "attempts": 5,
+        "invalid": false,
+        "task": "C02",
+        "selected": "spdx-license-ids@3.0.24"
+      },
+      "github": {
+        "good": 0,
+        "bad": 0,
+        "unknown": 1,
+        "attempts": 5,
+        "invalid": false,
+        "task": "C02",
+        "selected": null
+      }
+    },
+    "code-registry": {
+      "npm": {
+        "good": 0,
+        "bad": 0,
+        "unknown": 1,
+        "attempts": 5,
+        "invalid": false,
+        "task": "C03",
+        "selected": null
+      },
+      "github": {
+        "good": 0,
+        "bad": 0,
+        "unknown": 1,
+        "attempts": 5,
+        "invalid": false,
+        "task": "C03",
+        "selected": null
+      }
+    }
+  },
+  "scope": "One task per context/route. Only npm license route produced an independently qualified artifact. No credit for UNKNOWN, no permanent blacklist; sparse and not a general channel-quality estimate. No calibration cache reused."
+}

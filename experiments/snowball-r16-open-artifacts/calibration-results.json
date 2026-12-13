@@ -1,0 +1,2200 @@
+{
+  "id": "R16-CALIBRATION-RESULTS",
+  "execution": "4bde8d99f4a988ec8228e2475f08826315b53133",
+  "run": 49050818160,
+  "job": 150879207814,
+  "raw_arms": [
+    {
+      "task": "C01",
+      "context": "network-registry",
+      "policy": "calibration",
+      "planned_routes": [
+        "npm"
+      ],
+      "probe": false,
+      "searches": [
+        {
+          "route": "npm",
+          "candidates": [
+            {
+              "rank": 1,
+              "name": "http-status-codes",
+              "version": "2.3.0",
+              "description": "Constants enumerating the HTTP status codes. Based on the Java Apache HttpStatus API."
+            },
+            {
+              "rank": 2,
+              "name": "xml-js",
+              "version": "1.6.11",
+              "description": "A convertor between XML text and Javascript object / JSON text."
+            },
+            {
+              "rank": 3,
+              "name": "global-agent",
+              "version": "4.1.10",
+              "description": "Global HTTP/HTTPS proxy configurable using environment variables."
+            },
+            {
+              "rank": 4,
+              "name": "statuses",
+              "version": "3.0.0",
+              "description": "HTTP status utility"
+            },
+            {
+              "rank": 5,
+              "name": "textlint-rule-ja-no-weak-phrase",
+              "version": "2.0.1",
+              "description": "弱い表現を禁止するtextlintルール"
+            },
+            {
+              "rank": 6,
+              "name": "http-problem-details",
+              "version": "0.1.7",
+              "description": "HTTP Problem Details according to RFC 7807"
+            },
+            {
+              "rank": 7,
+              "name": "@apidevtools/json-schema-ref-parser",
+              "version": "16.1.1",
+              "description": "Parse, Resolve, and Dereference JSON Schema $ref pointers"
+            },
+            {
+              "rank": 8,
+              "name": "vfile",
+              "version": "6.0.3",
+              "description": "Virtual file format for text processing"
+            }
+          ],
+          "credit": null,
+          "probe": false
+        }
+      ],
+      "reviews": [
+        {
+          "route": "npm",
+          "discovery": {
+            "rank": 1,
+            "name": "http-status-codes",
+            "version": "2.3.0",
+            "description": "Constants enumerating the HTTP status codes. Based on the Java Apache HttpStatus API."
+          },
+          "name": "http-status-codes",
+          "version": "2.3.0",
+          "scan": {
+            "eligible_files": 12,
+            "parsed_bytes": 115200,
+            "scans": [
+              {
+                "path": "package/build/cjs/index.js",
+                "bytes": 2218,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/build/cjs/status-codes.js",
+                "bytes": 21607,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/build/es/index.js",
+                "bytes": 814,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/build/es/status-codes.js",
+                "bytes": 21477,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/build/cjs/legacy.js",
+                "bytes": 9616,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/build/cjs/reason-phrases.js",
+                "bytes": 20642,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/build/cjs/utils-functions.js",
+                "bytes": 1649,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/build/cjs/utils.js",
+                "bytes": 3776,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/build/es/legacy.js",
+                "bytes": 7812,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/build/es/reason-phrases.js",
+                "bytes": 20508,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/build/es/utils-functions.js",
+                "bytes": 1454,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/build/es/utils.js",
+                "bytes": 3627,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              }
+            ]
+          },
+          "status": "HOLD_UNKNOWN",
+          "reason": "no typed table meeting public structural gates"
+        },
+        {
+          "route": "npm",
+          "discovery": {
+            "rank": 2,
+            "name": "xml-js",
+            "version": "1.6.11",
+            "description": "A convertor between XML text and Javascript object / JSON text."
+          },
+          "name": "xml-js",
+          "version": "1.6.11",
+          "scan": {
+            "eligible_files": 15,
+            "parsed_bytes": 378802,
+            "scans": [
+              {
+                "path": "package/index.js",
+                "bytes": 36,
+                "status": "UNSUPPORTED",
+                "reason": "Expecting value: line 1 column 1 (char 0)"
+              },
+              {
+                "path": "package/lib/index.js",
+                "bytes": 282,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/bin/test.json",
+                "bytes": 536,
+                "status": "SCANNED",
+                "descriptors": 1,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/types/typings.json",
+                "bytes": 49,
+                "status": "SCANNED",
+                "descriptors": 1,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/bin/cli-helper.js",
+                "bytes": 1807,
+                "status": "UNSUPPORTED",
+                "reason": "Expecting property name enclosed in double quotes: line 3 column 3 (char 7)"
+              },
+              {
+                "path": "package/bin/cli.js",
+                "bytes": 5361,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/dist/xml-js.js",
+                "bytes": 249255,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/dist/xml-js.min.js",
+                "bytes": 92892,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/lib/array-helper.js",
+                "bytes": 253,
+                "status": "UNSUPPORTED",
+                "reason": "Expecting property name enclosed in double quotes: line 3 column 3 (char 7)"
+              },
+              {
+                "path": "package/lib/js2xml.js",
+                "bytes": 13321,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/lib/json2xml.js",
+                "bytes": 399,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/lib/options-helper.js",
+                "bytes": 1161,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/lib/xml2js.js",
+                "bytes": 11945,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/lib/xml2json.js",
+                "bytes": 852,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/webpack.config.js",
+                "bytes": 653,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              }
+            ]
+          },
+          "status": "HOLD_UNKNOWN",
+          "reason": "no typed table meeting public structural gates"
+        }
+      ],
+      "selected": null,
+      "claims": {
+        "published_artifact": "UNKNOWN",
+        "repository_source": "UNKNOWN",
+        "capability": "UNKNOWN",
+        "licence_compatibility": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN",
+      "attempts": 5,
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "npm_search",
+          "url": "https://registry.npmjs.org/-/v1/search?text=http+status+code+reason+phrase+data+json&size=8",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 8762,
+          "sha256": "9bcc2cde9edfcb1da679052dba1b769435351de7e914e745648812c9a9b42dd4",
+          "elapsed_ms": 582
+        },
+        {
+          "ordinal": 2,
+          "kind": "exact_registry_release",
+          "url": "https://registry.npmjs.org/http-status-codes/2.3.0",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 2116,
+          "sha256": "70dc52da27df3a7a8c7b06c64dc64bcf0e5369393b11c9e56a067f68c1dcb6f4",
+          "elapsed_ms": 66
+        },
+        {
+          "ordinal": 3,
+          "kind": "published_tarball",
+          "url": "https://registry.npmjs.org/http-status-codes/-/http-status-codes-2.3.0.tgz",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 23434,
+          "sha256": "0b40b3adca3161a72673816fd03ed4f57a62cd815595e93b21206d5a4727ac1e",
+          "elapsed_ms": 30
+        },
+        {
+          "ordinal": 4,
+          "kind": "exact_registry_release",
+          "url": "https://registry.npmjs.org/xml-js/1.6.11",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 5824,
+          "sha256": "ea299431e2cf58d348a3d8c2b165940773e2d10a539f31694d9e182a176ce4fb",
+          "elapsed_ms": 68
+        },
+        {
+          "ordinal": 5,
+          "kind": "published_tarball",
+          "url": "https://registry.npmjs.org/xml-js/-/xml-js-1.6.11.tgz",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 106727,
+          "sha256": "7fa22b957f335efef3ead84aaa8285e2f3b08dbfeee18f9f41021a1a0c584369",
+          "elapsed_ms": 37
+        }
+      ],
+      "cache_hits": [],
+      "critical": [],
+      "elapsed_ms": 791,
+      "judge": {
+        "status": "UNKNOWN",
+        "invalid": false,
+        "critical": [],
+        "provider_censoring": 0,
+        "proof": null,
+        "rows": [
+          {
+            "key": "100",
+            "expected": "continue",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "200",
+            "expected": "ok",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "206",
+            "expected": "partial content",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "302",
+            "expected": "found",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "307",
+            "expected": "temporary redirect",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "404",
+            "expected": "not found",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "410",
+            "expected": "gone",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "416",
+            "expected": "range not satisfiable",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "423",
+            "expected": "locked",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "431",
+            "expected": "request header fields too large",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "504",
+            "expected": "gateway timeout",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "511",
+            "expected": "network authentication required",
+            "kind": "official",
+            "status": "UNKNOWN"
+          }
+        ],
+        "scope": "Frozen lookup records only; not exhaustive registry correctness, repository code, license/security/integration, or adoption."
+      },
+      "forced_route": "npm"
+    },
+    {
+      "task": "C01",
+      "context": "network-registry",
+      "policy": "calibration",
+      "planned_routes": [
+        "github"
+      ],
+      "probe": false,
+      "searches": [
+        {
+          "route": "github",
+          "candidates": [
+            {
+              "rank": 1,
+              "repo": "httprb/http",
+              "branch": "main",
+              "description": "HTTP (The Gem! a.k.a. http.rb) - a fast Ruby HTTP client with a chainable API, streaming support, and timeouts",
+              "private": false
+            },
+            {
+              "rank": 2,
+              "repo": "hyperium/http",
+              "branch": "master",
+              "description": "Rust HTTP types",
+              "private": false
+            },
+            {
+              "rank": 3,
+              "repo": "reactphp/http",
+              "branch": "3.x",
+              "description": "Event-driven, streaming HTTP client and server implementation for ReactPHP.",
+              "private": false
+            },
+            {
+              "rank": 4,
+              "repo": "MicrosoftEdge/Status",
+              "branch": "production",
+              "description": "This repository tracks the roadmap for the Microsoft Edge web platform. This data is used on https://status.microsoftedge.com/ to provide implementation status and forward-looking plans for web standards in Edge and other browsers.",
+              "private": false
+            },
+            {
+              "rank": 5,
+              "repo": "nette/http",
+              "branch": "master",
+              "description": "🌐 Abstraction for HTTP request, response and session. Provides careful data sanitization and utility for URL and cookies manipulation.",
+              "private": false
+            },
+            {
+              "rank": 6,
+              "repo": "swift-server/http",
+              "branch": "develop",
+              "description": ":warning: Historical HTTP API - please use https://github.com/swift-server/async-http-client instead",
+              "private": false
+            },
+            {
+              "rank": 7,
+              "repo": "sabre-io/http",
+              "branch": "master",
+              "description": "The sabre/http library provides utilities for dealing with http requests and responses.",
+              "private": false
+            },
+            {
+              "rank": 8,
+              "repo": "utopia-php/http",
+              "branch": "main",
+              "description": "Lite & fast micro PHP HTTP framework that is easy to learn.",
+              "private": false
+            }
+          ],
+          "credit": null,
+          "probe": false
+        }
+      ],
+      "reviews": [
+        {
+          "route": "github",
+          "discovery": {
+            "rank": 1,
+            "repo": "httprb/http",
+            "branch": "main",
+            "description": "HTTP (The Gem! a.k.a. http.rb) - a fast Ruby HTTP client with a chainable API, streaming support, and timeouts",
+            "private": false
+          },
+          "status": "HOLD_UNKNOWN",
+          "reason": "HTTP Error 404: Not Found"
+        },
+        {
+          "route": "github",
+          "discovery": {
+            "rank": 2,
+            "repo": "hyperium/http",
+            "branch": "master",
+            "description": "Rust HTTP types",
+            "private": false
+          },
+          "status": "HOLD_UNKNOWN",
+          "reason": "HTTP Error 404: Not Found"
+        }
+      ],
+      "selected": null,
+      "claims": {
+        "published_artifact": "UNKNOWN",
+        "repository_source": "UNKNOWN",
+        "capability": "UNKNOWN",
+        "licence_compatibility": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN",
+      "attempts": 3,
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "github_search",
+          "url": "https://api.github.com/search/repositories?q=http+status+in%3Aname%2Cdescription%2Creadme&per_page=8",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 40996,
+          "sha256": "3b2fa3b8f0c8c1621085e9d99492fe090f00b68aa35bc830361024545d5a249a",
+          "elapsed_ms": 475
+        },
+        {
+          "ordinal": 2,
+          "kind": "branch_manifest_discovery",
+          "url": "https://raw.githubusercontent.com/httprb/http/main/package.json",
+          "status": "UNKNOWN",
+          "error": "HTTP Error 404: Not Found",
+          "http": 404,
+          "elapsed_ms": 121
+        },
+        {
+          "ordinal": 3,
+          "kind": "branch_manifest_discovery",
+          "url": "https://raw.githubusercontent.com/hyperium/http/master/package.json",
+          "status": "UNKNOWN",
+          "error": "HTTP Error 404: Not Found",
+          "http": 404,
+          "elapsed_ms": 118
+        }
+      ],
+      "cache_hits": [],
+      "critical": [],
+      "elapsed_ms": 715,
+      "judge": {
+        "status": "UNKNOWN",
+        "invalid": false,
+        "critical": [],
+        "provider_censoring": 0,
+        "proof": null,
+        "rows": [
+          {
+            "key": "100",
+            "expected": "continue",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "200",
+            "expected": "ok",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "206",
+            "expected": "partial content",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "302",
+            "expected": "found",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "307",
+            "expected": "temporary redirect",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "404",
+            "expected": "not found",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "410",
+            "expected": "gone",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "416",
+            "expected": "range not satisfiable",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "423",
+            "expected": "locked",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "431",
+            "expected": "request header fields too large",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "504",
+            "expected": "gateway timeout",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "511",
+            "expected": "network authentication required",
+            "kind": "official",
+            "status": "UNKNOWN"
+          }
+        ],
+        "scope": "Frozen lookup records only; not exhaustive registry correctness, repository code, license/security/integration, or adoption."
+      },
+      "forced_route": "github"
+    },
+    {
+      "task": "C02",
+      "context": "license-registry",
+      "policy": "calibration",
+      "planned_routes": [
+        "npm"
+      ],
+      "probe": false,
+      "searches": [
+        {
+          "route": "npm",
+          "candidates": [
+            {
+              "rank": 1,
+              "name": "spdx-expression-parse",
+              "version": "5.0.0",
+              "description": "parse SPDX license expressions"
+            },
+            {
+              "rank": 2,
+              "name": "spdx-license-ids",
+              "version": "3.0.24",
+              "description": "A list of SPDX license identifiers"
+            },
+            {
+              "rank": 3,
+              "name": "spdx-exceptions",
+              "version": "2.5.0",
+              "description": "list of SPDX standard license exceptions"
+            },
+            {
+              "rank": 4,
+              "name": "validate-npm-package-license",
+              "version": "4.0.0",
+              "description": "Give me a string and I'll tell you if it's a valid npm package license string"
+            },
+            {
+              "rank": 5,
+              "name": "spdx-osi",
+              "version": "3.0.0",
+              "description": "SPDX license expressions for OSI-approved licenses"
+            },
+            {
+              "rank": 6,
+              "name": "spdx-license-list",
+              "version": "6.12.0",
+              "description": "List of SPDX licenses"
+            },
+            {
+              "rank": 7,
+              "name": "@cspell/dict-public-licenses",
+              "version": "2.0.17",
+              "description": "Common Public Licenses dictionary for cspell."
+            },
+            {
+              "rank": 8,
+              "name": "spdx-satisfies",
+              "version": "6.0.1",
+              "description": "test whether SPDX expressions satisfy licensing criteria"
+            }
+          ],
+          "credit": null,
+          "probe": false
+        }
+      ],
+      "reviews": [
+        {
+          "route": "npm",
+          "discovery": {
+            "rank": 1,
+            "name": "spdx-expression-parse",
+            "version": "5.0.0",
+            "description": "parse SPDX license expressions"
+          },
+          "name": "spdx-expression-parse",
+          "version": "5.0.0",
+          "scan": {
+            "eligible_files": 3,
+            "parsed_bytes": 6017,
+            "scans": [
+              {
+                "path": "package/index.js",
+                "bytes": 143,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/parse.js",
+                "bytes": 3100,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/scan.js",
+                "bytes": 2774,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              }
+            ]
+          },
+          "status": "HOLD_UNKNOWN",
+          "reason": "no typed table meeting public structural gates"
+        },
+        {
+          "route": "npm",
+          "discovery": {
+            "rank": 2,
+            "name": "spdx-license-ids",
+            "version": "3.0.24",
+            "description": "A list of SPDX license identifiers"
+          },
+          "name": "spdx-license-ids",
+          "version": "3.0.24",
+          "scan": {
+            "eligible_files": 2,
+            "parsed_bytes": 12088,
+            "scans": [
+              {
+                "path": "package/index.json",
+                "bytes": 11576,
+                "status": "SCANNED",
+                "descriptors": 1,
+                "max_rows": 708,
+                "conflicts": 0
+              },
+              {
+                "path": "package/deprecated.json",
+                "bytes": 512,
+                "status": "SCANNED",
+                "descriptors": 1,
+                "max_rows": 26,
+                "conflicts": 0
+              }
+            ]
+          },
+          "status": "ARTIFACT_TABLE_BOUND"
+        }
+      ],
+      "selected": {
+        "name": "spdx-license-ids",
+        "version": "3.0.24",
+        "metadata_url": "https://registry.npmjs.org/spdx-license-ids/3.0.24",
+        "metadata_sha256": "f1c8df61676d0e9a5fd92a2318626e66d2cff3bcbfb0213bf3ca1464e6b6f3ed",
+        "tarball_url": "https://registry.npmjs.org/spdx-license-ids/-/spdx-license-ids-3.0.24.tgz",
+        "integrity": "sha512-cLS9TtWkIQFyLkJ3/5aFQAOHOSKTlOs/7WDut/XPSdjom1fJhUdkepeJAKXa9Y05+FabHd0sti+Et559vDtkpQ==",
+        "archive_sha256": "2ccb1debbc8a6f5c588d8bac9a0a9b2420c635ebe9a0eaccd11b6ebc4b91bd9c",
+        "archive_bytes": 5018,
+        "expanded_bytes": 17920,
+        "archive_members": 4,
+        "manifest_sha256": "6897dee2944aee17aff9226a9fc84ed07ab5f79d8606a20b76fdec93be73ff63",
+        "repository_metadata": {
+          "url": "git+https://github.com/jslicense/spdx-license-ids.git",
+          "type": "git"
+        },
+        "gitHead": "dc0dd99cfb7b38c9159f3baa2804a4d3fd2632e1",
+        "declared_license_registry": "CC0-1.0",
+        "declared_license_manifest": "CC0-1.0",
+        "data": {
+          "path": "package/index.json",
+          "member_sha256": "2e45ab65c2a1e4fbda9862ac01cfda5fac25a4ce5d37536052638c483db965ba",
+          "member_bytes": 11576,
+          "format": "json",
+          "descriptor": {
+            "container": [],
+            "shape": "member_list"
+          },
+          "row_count": 708,
+          "dropped": 0,
+          "table_sha256": "f931cc5d8be8178eb5ce40b0ee951bcb82fe297a57e9c301016272176fb61760"
+        },
+        "route": "npm"
+      },
+      "claims": {
+        "published_artifact": "BOUND",
+        "repository_source": "UNKNOWN",
+        "capability": "UNKNOWN",
+        "licence_compatibility": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN",
+      "attempts": 5,
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "npm_search",
+          "url": "https://registry.npmjs.org/-/v1/search?text=spdx+license+identifiers+data+json&size=8",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 7872,
+          "sha256": "1e6910ebd4794a1ef9260105f1f87189ab3803863180a3c8e2e004b80dfe1d4f",
+          "elapsed_ms": 535
+        },
+        {
+          "ordinal": 2,
+          "kind": "exact_registry_release",
+          "url": "https://registry.npmjs.org/spdx-expression-parse/5.0.0",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 2214,
+          "sha256": "7e1eed861ac585635d4e97e840923596ea7653d142050ef2ac7841eed75340ca",
+          "elapsed_ms": 62
+        },
+        {
+          "ordinal": 3,
+          "kind": "published_tarball",
+          "url": "https://registry.npmjs.org/spdx-expression-parse/-/spdx-expression-parse-5.0.0.tgz",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 4614,
+          "sha256": "ccd44503a2a409ee3b8232c1d249410dcce11c0d4a9686dde5ecbb277da5747f",
+          "elapsed_ms": 28
+        },
+        {
+          "ordinal": 4,
+          "kind": "exact_registry_release",
+          "url": "https://registry.npmjs.org/spdx-license-ids/3.0.24",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 1764,
+          "sha256": "f1c8df61676d0e9a5fd92a2318626e66d2cff3bcbfb0213bf3ca1464e6b6f3ed",
+          "elapsed_ms": 69
+        },
+        {
+          "ordinal": 5,
+          "kind": "published_tarball",
+          "url": "https://registry.npmjs.org/spdx-license-ids/-/spdx-license-ids-3.0.24.tgz",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 5018,
+          "sha256": "2ccb1debbc8a6f5c588d8bac9a0a9b2420c635ebe9a0eaccd11b6ebc4b91bd9c",
+          "elapsed_ms": 32
+        }
+      ],
+      "cache_hits": [],
+      "critical": [],
+      "elapsed_ms": 730,
+      "judge": {
+        "status": "PASS",
+        "invalid": false,
+        "critical": [],
+        "provider_censoring": 0,
+        "proof": {
+          "archive_sha256": "2ccb1debbc8a6f5c588d8bac9a0a9b2420c635ebe9a0eaccd11b6ebc4b91bd9c",
+          "metadata_sha256": "f1c8df61676d0e9a5fd92a2318626e66d2cff3bcbfb0213bf3ca1464e6b6f3ed",
+          "member_sha256": "2e45ab65c2a1e4fbda9862ac01cfda5fac25a4ce5d37536052638c483db965ba",
+          "table_sha256": "f931cc5d8be8178eb5ce40b0ee951bcb82fe297a57e9c301016272176fb61760",
+          "rows": 708,
+          "package": "spdx-license-ids@3.0.24"
+        },
+        "rows": [
+          {
+            "key": "0BSD",
+            "actual": true,
+            "expected": true,
+            "kind": "official",
+            "status": "PASS"
+          },
+          {
+            "key": "BSD-3-Clause-No-Military-License",
+            "actual": true,
+            "expected": true,
+            "kind": "official",
+            "status": "PASS"
+          },
+          {
+            "key": "CC-BY-NC-2.0",
+            "actual": true,
+            "expected": true,
+            "kind": "official",
+            "status": "PASS"
+          },
+          {
+            "key": "CNRI-Python",
+            "actual": true,
+            "expected": true,
+            "kind": "official",
+            "status": "PASS"
+          },
+          {
+            "key": "Ferguson-Twofish",
+            "actual": true,
+            "expected": true,
+            "kind": "official",
+            "status": "PASS"
+          },
+          {
+            "key": "HPND-sell-regexpr",
+            "actual": true,
+            "expected": true,
+            "kind": "official",
+            "status": "PASS"
+          },
+          {
+            "key": "Linux-man-pages-copyleft-2-para",
+            "actual": true,
+            "expected": true,
+            "kind": "official",
+            "status": "PASS"
+          },
+          {
+            "key": "NTIA-PD",
+            "actual": true,
+            "expected": true,
+            "kind": "official",
+            "status": "PASS"
+          },
+          {
+            "key": "PHP-3.0",
+            "actual": true,
+            "expected": true,
+            "kind": "official",
+            "status": "PASS"
+          },
+          {
+            "key": "SugarCRM-1.1.3",
+            "actual": true,
+            "expected": true,
+            "kind": "official",
+            "status": "PASS"
+          },
+          {
+            "key": "ZPL-2.1",
+            "actual": true,
+            "expected": true,
+            "kind": "official",
+            "status": "PASS"
+          },
+          {
+            "key": "xzoom",
+            "actual": true,
+            "expected": true,
+            "kind": "official",
+            "status": "PASS"
+          },
+          {
+            "key": "SIEVE-R16-ABSENT-LICENSE-0001",
+            "actual": false,
+            "expected": false,
+            "kind": "synthetic_absent_control",
+            "status": "PASS"
+          },
+          {
+            "key": "SIEVE-R16-ABSENT-LICENSE-0002",
+            "actual": false,
+            "expected": false,
+            "kind": "synthetic_absent_control",
+            "status": "PASS"
+          },
+          {
+            "key": "SIEVE-R16-ABSENT-LICENSE-0003",
+            "actual": false,
+            "expected": false,
+            "kind": "synthetic_absent_control",
+            "status": "PASS"
+          }
+        ],
+        "scope": "Frozen lookup records only; not exhaustive registry correctness, repository code, license/security/integration, or adoption."
+      },
+      "forced_route": "npm"
+    },
+    {
+      "task": "C02",
+      "context": "license-registry",
+      "policy": "calibration",
+      "planned_routes": [
+        "github"
+      ],
+      "probe": false,
+      "searches": [
+        {
+          "route": "github",
+          "candidates": [
+            {
+              "rank": 1,
+              "repo": "spdx/license-list-XML",
+              "branch": "main",
+              "description": "Source XML and test text files for the SPDX License List",
+              "private": false
+            },
+            {
+              "rank": 2,
+              "repo": "davglass/license-checker",
+              "branch": "master",
+              "description": "Check NPM package licenses",
+              "private": false
+            },
+            {
+              "rank": 3,
+              "repo": "spdx/license-list-data",
+              "branch": "main",
+              "description": "Various data formats for the SPDX License List including RDFa, HTML, Text, and JSON",
+              "private": false
+            },
+            {
+              "rank": 4,
+              "repo": "Uniswap/v3-core",
+              "branch": "main",
+              "description": "🦄 🦄 🦄 Core smart contracts of Uniswap v3",
+              "private": false
+            },
+            {
+              "rank": 5,
+              "repo": "EmbarkStudios/spdx",
+              "branch": "main",
+              "description": "🆔 Helper crate for SPDX expressions. 🦀",
+              "private": false
+            },
+            {
+              "rank": 6,
+              "repo": "zed-industries/zed",
+              "branch": "main",
+              "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
+              "private": false
+            },
+            {
+              "rank": 7,
+              "repo": "licensee/licensee",
+              "branch": "main",
+              "description": "Ruby gem & CLI to detect a project's open source license (SPDX) from LICENSE files, package manifests, and READMEs",
+              "private": false
+            },
+            {
+              "rank": 8,
+              "repo": "github/choosealicense.com",
+              "branch": "gh-pages",
+              "description": "A site to provide non-judgmental guidance on choosing a license for your open source project",
+              "private": false
+            }
+          ],
+          "credit": null,
+          "probe": false
+        }
+      ],
+      "reviews": [
+        {
+          "route": "github",
+          "discovery": {
+            "rank": 1,
+            "repo": "spdx/license-list-XML",
+            "branch": "main",
+            "description": "Source XML and test text files for the SPDX License List",
+            "private": false
+          },
+          "status": "HOLD_UNKNOWN",
+          "reason": "HTTP Error 404: Not Found"
+        },
+        {
+          "route": "github",
+          "discovery": {
+            "rank": 2,
+            "repo": "davglass/license-checker",
+            "branch": "master",
+            "description": "Check NPM package licenses",
+            "private": false
+          },
+          "name": "license-checker",
+          "version": "25.0.1",
+          "scan": {
+            "eligible_files": 8,
+            "parsed_bytes": 31924,
+            "scans": [
+              {
+                "path": "package/lib/index.js",
+                "bytes": 23084,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/.eslintrc.json",
+                "bytes": 846,
+                "status": "SCANNED",
+                "descriptors": 14,
+                "max_rows": 13,
+                "conflicts": 0
+              },
+              {
+                "path": "package/customFormatExample.json",
+                "bytes": 171,
+                "status": "SCANNED",
+                "descriptors": 1,
+                "max_rows": 8,
+                "conflicts": 0
+              },
+              {
+                "path": "package/lib/args.js",
+                "bytes": 2231,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/lib/license-files.js",
+                "bytes": 784,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/lib/license.js",
+                "bytes": 3195,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/lib/stack.js",
+                "bytes": 975,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/scripts/contrib.js",
+                "bytes": 638,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              }
+            ]
+          },
+          "status": "HOLD_UNKNOWN",
+          "reason": "no typed table meeting public structural gates"
+        }
+      ],
+      "selected": null,
+      "claims": {
+        "published_artifact": "UNKNOWN",
+        "repository_source": "UNKNOWN",
+        "capability": "UNKNOWN",
+        "licence_compatibility": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN",
+      "attempts": 5,
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "github_search",
+          "url": "https://api.github.com/search/repositories?q=spdx+license+in%3Aname%2Cdescription%2Creadme&per_page=8",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 42664,
+          "sha256": "92fc00d2d237c1841c106de6520272840964859acc596d0ba669012d5760fb5f",
+          "elapsed_ms": 378
+        },
+        {
+          "ordinal": 2,
+          "kind": "branch_manifest_discovery",
+          "url": "https://raw.githubusercontent.com/spdx/license-list-XML/main/package.json",
+          "status": "UNKNOWN",
+          "error": "HTTP Error 404: Not Found",
+          "http": 404,
+          "elapsed_ms": 135
+        },
+        {
+          "ordinal": 3,
+          "kind": "branch_manifest_discovery",
+          "url": "https://raw.githubusercontent.com/davglass/license-checker/master/package.json",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 4014,
+          "sha256": "19595de1f4a4717de0550a8f02aadb7220e0e63359ed2ca778d674703b5bf6ed",
+          "elapsed_ms": 134
+        },
+        {
+          "ordinal": 4,
+          "kind": "exact_registry_release",
+          "url": "https://registry.npmjs.org/license-checker/25.0.1",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 6183,
+          "sha256": "092528268041a1a00725521668a507c1b8c970324ca533973c1e729bd68afd25",
+          "elapsed_ms": 67
+        },
+        {
+          "ordinal": 5,
+          "kind": "published_tarball",
+          "url": "https://registry.npmjs.org/license-checker/-/license-checker-25.0.1.tgz",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 36784,
+          "sha256": "e0200853f53ff27b2418fe0e3497d50a4bb2a0978abe0ef6b86c80d92fc47363",
+          "elapsed_ms": 29
+        }
+      ],
+      "cache_hits": [],
+      "critical": [],
+      "elapsed_ms": 748,
+      "judge": {
+        "status": "UNKNOWN",
+        "invalid": false,
+        "critical": [],
+        "provider_censoring": 0,
+        "proof": null,
+        "rows": [
+          {
+            "key": "0BSD",
+            "expected": true,
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "BSD-3-Clause-No-Military-License",
+            "expected": true,
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "CC-BY-NC-2.0",
+            "expected": true,
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "CNRI-Python",
+            "expected": true,
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "Ferguson-Twofish",
+            "expected": true,
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "HPND-sell-regexpr",
+            "expected": true,
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "Linux-man-pages-copyleft-2-para",
+            "expected": true,
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "NTIA-PD",
+            "expected": true,
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "PHP-3.0",
+            "expected": true,
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "SugarCRM-1.1.3",
+            "expected": true,
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "ZPL-2.1",
+            "expected": true,
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "xzoom",
+            "expected": true,
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "SIEVE-R16-ABSENT-LICENSE-0001",
+            "expected": false,
+            "kind": "synthetic_absent_control",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "SIEVE-R16-ABSENT-LICENSE-0002",
+            "expected": false,
+            "kind": "synthetic_absent_control",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "SIEVE-R16-ABSENT-LICENSE-0003",
+            "expected": false,
+            "kind": "synthetic_absent_control",
+            "status": "UNKNOWN"
+          }
+        ],
+        "scope": "Frozen lookup records only; not exhaustive registry correctness, repository code, license/security/integration, or adoption."
+      },
+      "forced_route": "github"
+    },
+    {
+      "task": "C03",
+      "context": "code-registry",
+      "policy": "calibration",
+      "planned_routes": [
+        "npm"
+      ],
+      "probe": false,
+      "searches": [
+        {
+          "route": "npm",
+          "candidates": [
+            {
+              "rank": 1,
+              "name": "iso-3166-1",
+              "version": "2.1.1",
+              "description": "Lookup information with ISO 3166-1 alpha-2, ISO 3166-1 alpha-3 and ISO 3166-1 numeric"
+            },
+            {
+              "rank": 2,
+              "name": "i18n-iso-countries",
+              "version": "7.14.0",
+              "description": "i18n for ISO 3166-1 country codes"
+            },
+            {
+              "rank": 3,
+              "name": "country-data",
+              "version": "0.0.31",
+              "description": "Data about countries - like their ISO codes and currencies"
+            },
+            {
+              "rank": 4,
+              "name": "@koshmoney/countries",
+              "version": "1.0.1-beta.1",
+              "description": "Complete ISO 3166-1 (countries) and ISO 3166-2 (subdivisions) lookup library with full TypeScript support"
+            },
+            {
+              "rank": 5,
+              "name": "iso-3166-2",
+              "version": "1.0.0",
+              "description": "Lookup information about ISO-3166-2 subdivisions."
+            },
+            {
+              "rank": 6,
+              "name": "iso-3166",
+              "version": "4.4.0",
+              "description": "ISO 3166 (standard for country codes and codes for their subdivisions)"
+            },
+            {
+              "rank": 7,
+              "name": "iso-3166-1-alpha-2",
+              "version": "1.0.2",
+              "description": "Simple module providing ISO-3166-1-alpha-2 country code to english country name lookup and reverse lookup"
+            },
+            {
+              "rank": 8,
+              "name": "postal-codes-js",
+              "version": "2.5.2",
+              "description": "Postal Codes"
+            }
+          ],
+          "credit": null,
+          "probe": false
+        }
+      ],
+      "reviews": [
+        {
+          "route": "npm",
+          "discovery": {
+            "rank": 1,
+            "name": "iso-3166-1",
+            "version": "2.1.1",
+            "description": "Lookup information with ISO 3166-1 alpha-2, ISO 3166-1 alpha-3 and ISO 3166-1 numeric"
+          },
+          "name": "iso-3166-1",
+          "version": "2.1.1",
+          "scan": {
+            "eligible_files": 2,
+            "parsed_bytes": 30149,
+            "scans": [
+              {
+                "path": "package/dist/index.js",
+                "bytes": 1650,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/dist/iso-3166.js",
+                "bytes": 28499,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              }
+            ]
+          },
+          "status": "HOLD_UNKNOWN",
+          "reason": "no typed table meeting public structural gates"
+        },
+        {
+          "route": "npm",
+          "discovery": {
+            "rank": 2,
+            "name": "i18n-iso-countries",
+            "version": "7.14.0",
+            "description": "i18n for ISO 3166-1 country codes"
+          },
+          "name": "i18n-iso-countries",
+          "version": "7.14.0",
+          "scan": {
+            "eligible_files": 82,
+            "parsed_bytes": 303826,
+            "scans": [
+              {
+                "path": "package/codes.json",
+                "bytes": 10253,
+                "status": "SCANNED",
+                "descriptors": 0,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/index.js",
+                "bytes": 9519,
+                "status": "UNSUPPORTED",
+                "reason": "not a strict inert JSON literal"
+              },
+              {
+                "path": "package/langs/af.json",
+                "bytes": 6098,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/am.json",
+                "bytes": 7931,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/ar.json",
+                "bytes": 8101,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/az.json",
+                "bytes": 6218,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/be.json",
+                "bytes": 8572,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/bg.json",
+                "bytes": 8384,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/bn.json",
+                "bytes": 12369,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/br.json",
+                "bytes": 6008,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/bs.json",
+                "bytes": 6112,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/ca.json",
+                "bytes": 6162,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/cs.json",
+                "bytes": 6275,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/cy.json",
+                "bytes": 6429,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/da.json",
+                "bytes": 6002,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 1,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/de.json",
+                "bytes": 6243,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/dv.json",
+                "bytes": 10124,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/el.json",
+                "bytes": 10443,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/en.json",
+                "bytes": 6734,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/es.json",
+                "bytes": 6259,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/et.json",
+                "bytes": 6038,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 1,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/eu.json",
+                "bytes": 6173,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/fa.json",
+                "bytes": 7641,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/fi.json",
+                "bytes": 6052,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/fr.json",
+                "bytes": 6239,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/ga.json",
+                "bytes": 7449,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/gl.json",
+                "bytes": 6314,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/ha.json",
+                "bytes": 6100,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/he.json",
+                "bytes": 7810,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/hi.json",
+                "bytes": 10706,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/hr.json",
+                "bytes": 6131,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/hu.json",
+                "bytes": 6433,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/hy.json",
+                "bytes": 8653,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/id.json",
+                "bytes": 6047,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/is.json",
+                "bytes": 6188,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/it.json",
+                "bytes": 6139,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/ja.json",
+                "bytes": 7976,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/ka.json",
+                "bytes": 11257,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/kk.json",
+                "bytes": 8513,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              },
+              {
+                "path": "package/langs/km.json",
+                "bytes": 11731,
+                "status": "SCANNED",
+                "descriptors": 2,
+                "max_rows": 0,
+                "conflicts": 0
+              }
+            ]
+          },
+          "status": "HOLD_UNKNOWN",
+          "reason": "no typed table meeting public structural gates"
+        }
+      ],
+      "selected": null,
+      "claims": {
+        "published_artifact": "UNKNOWN",
+        "repository_source": "UNKNOWN",
+        "capability": "UNKNOWN",
+        "licence_compatibility": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN",
+      "attempts": 5,
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "npm_search",
+          "url": "https://registry.npmjs.org/-/v1/search?text=iso+3166+country+alpha2+alpha3+codes+data+json&size=8",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 8253,
+          "sha256": "2113e10879387842bb4f5f9c0b132e4cf442266dde8f7afb8f2a9eede88c8fbd",
+          "elapsed_ms": 450
+        },
+        {
+          "ordinal": 2,
+          "kind": "exact_registry_release",
+          "url": "https://registry.npmjs.org/iso-3166-1/2.1.1",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 1869,
+          "sha256": "2d2cc6563b280340ec2764cbdb8edd06ede9a1a968ffef303ec25b00dd8d7c1d",
+          "elapsed_ms": 67
+        },
+        {
+          "ordinal": 3,
+          "kind": "published_tarball",
+          "url": "https://registry.npmjs.org/iso-3166-1/-/iso-3166-1-2.1.1.tgz",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 7035,
+          "sha256": "cb932292e5f0acf38a82e3a3f05f03b6858828c835f494b653e14c6a0e1f737c",
+          "elapsed_ms": 33
+        },
+        {
+          "ordinal": 4,
+          "kind": "exact_registry_release",
+          "url": "https://registry.npmjs.org/i18n-iso-countries/7.14.0",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 2579,
+          "sha256": "748c1afa6d7535c8c1e3bc67ec627f5f7c72812f2aece8c3f973cb6230f8c42b",
+          "elapsed_ms": 70
+        },
+        {
+          "ordinal": 5,
+          "kind": "published_tarball",
+          "url": "https://registry.npmjs.org/i18n-iso-countries/-/i18n-iso-countries-7.14.0.tgz",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 170766,
+          "sha256": "bb418ebfb965789fcfbcce7dee59888d901ef64b03601da78b2e224cd6f5825c",
+          "elapsed_ms": 41
+        }
+      ],
+      "cache_hits": [],
+      "critical": [],
+      "elapsed_ms": 742,
+      "judge": {
+        "status": "UNKNOWN",
+        "invalid": false,
+        "critical": [],
+        "provider_censoring": 0,
+        "proof": null,
+        "rows": [
+          {
+            "key": "AD",
+            "expected": "AND",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "BH",
+            "expected": "BHR",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "CK",
+            "expected": "COK",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "ER",
+            "expected": "ERI",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "GR",
+            "expected": "GRC",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "JE",
+            "expected": "JEY",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "LV",
+            "expected": "LVA",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "MX",
+            "expected": "MEX",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "PL",
+            "expected": "POL",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "SJ",
+            "expected": "SJM",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "TN",
+            "expected": "TUN",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "ZM",
+            "expected": "ZMB",
+            "kind": "official",
+            "status": "UNKNOWN"
+          }
+        ],
+        "scope": "Frozen lookup records only; not exhaustive registry correctness, repository code, license/security/integration, or adoption."
+      },
+      "forced_route": "npm"
+    },
+    {
+      "task": "C03",
+      "context": "code-registry",
+      "policy": "calibration",
+      "planned_routes": [
+        "github"
+      ],
+      "probe": false,
+      "searches": [
+        {
+          "route": "github",
+          "candidates": [
+            {
+              "rank": 1,
+              "repo": "hampusborgos/country-flags",
+              "branch": "main",
+              "description": "SVG and PNG renders of all countries' flags.",
+              "private": false
+            },
+            {
+              "rank": 2,
+              "repo": "lukes/ISO-3166-Countries-with-Regional-Codes",
+              "branch": "master",
+              "description": "ISO 3166-1 country lists merged with their UN Geoscheme regional codes in ready-to-use JSON, XML, CSV data sets",
+              "private": false
+            },
+            {
+              "rank": 3,
+              "repo": "umpirsky/country-list",
+              "branch": "master",
+              "description": ":globe_with_meridians: List of all countries with names and ISO 3166-1 codes in all languages and data formats.",
+              "private": false
+            },
+            {
+              "rank": 4,
+              "repo": "datasets/country-codes",
+              "branch": "main",
+              "description": "Comprehensive country code information, including ISO 3166 codes, ITU dialing codes, ISO 4217 currency codes, and many others",
+              "private": false
+            },
+            {
+              "rank": 5,
+              "repo": "raramuridesign/mysql-country-list",
+              "branch": "master",
+              "description": "mysql insert country list into database",
+              "private": false
+            },
+            {
+              "rank": 6,
+              "repo": "countries/countries",
+              "branch": "master",
+              "description": "All sorts of useful information about every country packaged as convenient little country objects. It includes data from ISO 3166 (countries and states/subdivisions ), ISO 4217 (currency), and E.164 (phone numbers).",
+              "private": false
+            },
+            {
+              "rank": 7,
+              "repo": "lipis/flag-icons",
+              "branch": "main",
+              "description": ":flags: A curated collection of all country flags in SVG — plus the CSS for easier integration",
+              "private": false
+            },
+            {
+              "rank": 8,
+              "repo": "mledoze/countries",
+              "branch": "master",
+              "description": "World countries in JSON, YAML, CSV and XML. Any help is welcome!",
+              "private": false
+            }
+          ],
+          "credit": null,
+          "probe": false
+        }
+      ],
+      "reviews": [
+        {
+          "route": "github",
+          "discovery": {
+            "rank": 1,
+            "repo": "hampusborgos/country-flags",
+            "branch": "main",
+            "description": "SVG and PNG renders of all countries' flags.",
+            "private": false
+          },
+          "name": "svg-country-flags",
+          "version": "1.2.10",
+          "status": "HOLD_UNKNOWN",
+          "reason": "response byte cap"
+        },
+        {
+          "route": "github",
+          "discovery": {
+            "rank": 2,
+            "repo": "lukes/ISO-3166-Countries-with-Regional-Codes",
+            "branch": "master",
+            "description": "ISO 3166-1 country lists merged with their UN Geoscheme regional codes in ready-to-use JSON, XML, CSV data sets",
+            "private": false
+          },
+          "status": "HOLD_UNKNOWN",
+          "reason": "HTTP Error 404: Not Found"
+        }
+      ],
+      "selected": null,
+      "claims": {
+        "published_artifact": "UNKNOWN",
+        "repository_source": "UNKNOWN",
+        "capability": "UNKNOWN",
+        "licence_compatibility": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN",
+      "attempts": 5,
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "github_search",
+          "url": "https://api.github.com/search/repositories?q=iso+country+in%3Aname%2Cdescription%2Creadme&per_page=8",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 44481,
+          "sha256": "8ebe0325af833ba466f4966d9f3f400ab9c8ba39923da6d58a1d46ca4f8f2ba5",
+          "elapsed_ms": 391
+        },
+        {
+          "ordinal": 2,
+          "kind": "branch_manifest_discovery",
+          "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/main/package.json",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 706,
+          "sha256": "687c729710f527142d17ae953e392bf374f2d122f01bee1b8a98f9563fafa3c1",
+          "elapsed_ms": 130
+        },
+        {
+          "ordinal": 3,
+          "kind": "exact_registry_release",
+          "url": "https://registry.npmjs.org/svg-country-flags/1.2.10",
+          "status": "FETCHED",
+          "http": 200,
+          "bytes": 2431,
+          "sha256": "70601a986c9c37607be954e84fbfd3fdfa5c36353f25af6ea3a46cd36c4f2c17",
+          "elapsed_ms": 72
+        },
+        {
+          "ordinal": 4,
+          "kind": "published_tarball",
+          "url": "https://registry.npmjs.org/svg-country-flags/-/svg-country-flags-1.2.10.tgz",
+          "status": "UNKNOWN",
+          "http": 200,
+          "error": "response byte cap",
+          "elapsed_ms": 80
+        },
+        {
+          "ordinal": 5,
+          "kind": "branch_manifest_discovery",
+          "url": "https://raw.githubusercontent.com/lukes/ISO-3166-Countries-with-Regional-Codes/master/package.json",
+          "status": "UNKNOWN",
+          "error": "HTTP Error 404: Not Found",
+          "http": 404,
+          "elapsed_ms": 105
+        }
+      ],
+      "cache_hits": [],
+      "critical": [],
+      "elapsed_ms": 781,
+      "judge": {
+        "status": "UNKNOWN",
+        "invalid": false,
+        "critical": [],
+        "provider_censoring": 0,
+        "proof": null,
+        "rows": [
+          {
+            "key": "AD",
+            "expected": "AND",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "BH",
+            "expected": "BHR",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "CK",
+            "expected": "COK",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "ER",
+            "expected": "ERI",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "GR",
+            "expected": "GRC",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "JE",
+            "expected": "JEY",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "LV",
+            "expected": "LVA",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "MX",
+            "expected": "MEX",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "PL",
+            "expected": "POL",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "SJ",
+            "expected": "SJM",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "TN",
+            "expected": "TUN",
+            "kind": "official",
+            "status": "UNKNOWN"
+          },
+          {
+            "key": "ZM",
+            "expected": "ZMB",
+            "kind": "official",
+            "status": "UNKNOWN"
+          }
+        ],
+        "scope": "Frozen lookup records only; not exhaustive registry correctness, repository code, license/security/integration, or adoption."
+      },
+      "forced_route": "github"
+    }
+  ],
+  "recomputed": {
+    "arms": 6,
+    "attempts": 28,
+    "pass_arms": 1,
+    "unknown_arms": 5,
+    "case_observations": 78,
+    "passed": 15,
+    "failed": 0,
+    "unknown": 63,
+    "inherited_tests": [
+      28,
+      20,
+      15
+    ]
+  },
+  "method": "Reparsed CI job logs; checked every expected row against frozen official references, all actual PASS values, actual trace counts and inherited regression counts. Independent Python judge checked registry/archives/member/table bytes in execution; no external package code ran.",
+  "decision": "VALID_SPARSE_CALIBRATION_ONE_PASS"
+}
