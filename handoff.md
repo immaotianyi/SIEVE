@@ -1,5 +1,8 @@
 # SIEVE — live agent handoff
 
+## Current continuation — R32-F1 QUALIFIED_REFERENCE_INGESTION_REPAIR_ONLY
+[Repair recurrence](experiments/r32-real-research-reference/repair-results.json): 6/6 same fixed rows with syntactic publisher identity and upstream pin; 8/8 external calls. Opaque original Discussion object resolution remains UNKNOWN. Same-row adapter recurrence passed. Next separately qualify original-source resolution, independent evaluator and bounded executable model/tool workflow. No semantic truth or general superiority claim. F0 immutable, no resampling, no promotion or M-axis change; R17 unsigned/M5 NOT_GIVEN.
+
 ## Current continuation — R32-F1 controls PASS
 [Control results](experiments/r32-real-research-reference/repair-controls.json): 28/28 actual controls, exact runner/hash-helper Git blobs verified. Next perform same-six-row recurrence and validated openapi-ts redirect recovery (max eight external calls). No promotion or M-axis change.
 
@@ -464,4 +467,8 @@ The user authorized starting R29 and updating GitHub and this handoff at materia
 
 ## Current continuation — R32-F1 controls PASS
 [Control results](experiments/r32-real-research-reference/repair-controls.json): 28/28 actual controls, exact runner/hash-helper Git blobs verified. Next perform same-six-row recurrence and validated openapi-ts redirect recovery (max eight external calls). No promotion or M-axis change.
+
+
+## Current continuation — R32-F1 QUALIFIED_REFERENCE_INGESTION_REPAIR_ONLY
+[Repair recurrence](experiments/r32-real-research-reference/repair-results.json): 6/6 same fixed rows with syntactic publisher identity and upstream pin; 8/8 external calls. Opaque original Discussion object resolution remains UNKNOWN. Same-row adapter recurrence passed. Next separately qualify original-source resolution, independent evaluator and bounded executable model/tool workflow. No semantic truth or general superiority claim. F0 immutable, no resampling, no promotion or M-axis change; R17 unsigned/M5 NOT_GIVEN.
 

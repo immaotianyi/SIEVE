@@ -1,0 +1,475 @@
+{
+  "id": "R32-F1-REPAIR-RECURRENCE-01",
+  "status": "QUALIFIED_REFERENCE_INGESTION_REPAIR_ONLY",
+  "contract_commit": "a93fc9470e03e0dc05bce7b93ff2dccbd03b8d45",
+  "implementation_commit": "62d58afffd6cb6a2f915d02323dede8440ee2c49",
+  "control_commit": "fc0b902c0053541f98898c53dce941185558af23",
+  "runner_blob": "e866b50e54db99c6037489ea0f99a1a924263770",
+  "attempts": 8,
+  "cap": 8,
+  "slots_total": 6,
+  "slots_bound": 6,
+  "records": [
+    {
+      "repo": "unclecode/crawl4ai",
+      "dataset": "dataset/crawl4ai.csv",
+      "commit": "aa7b05072d5b6deb9d1b85f9bb8b8561b936ac5e",
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "dataset",
+          "locator": "Tencent-Hunyuan/RepoProbe@5ac4212c5e26f9d0104d16f379cff727d9c35a1e:dataset/crawl4ai.csv",
+          "status": "FETCHED",
+          "blob": "1ed6ff7bc107ed8ac2602df13a715dd1d2037840"
+        },
+        {
+          "ordinal": 2,
+          "kind": "upstream_commit",
+          "locator": "https://api.github.com/repos/unclecode/crawl4ai/git/commits/aa7b05072d5b6deb9d1b85f9bb8b8561b936ac5e",
+          "status": "FETCHED",
+          "shape": {
+            "keys": [
+              "author",
+              "committer",
+              "html_url",
+              "message",
+              "node_id",
+              "parents",
+              "sha",
+              "tree",
+              "url",
+              "verification"
+            ],
+            "message": "Change security contact email and update date\n\nUpdated contact email for security reports and revised last updated date.",
+            "sha": "aa7b05072d5b6deb9d1b85f9bb8b8561b936ac5e",
+            "url": "https://api.github.com/repos/unclecode/crawl4ai/git/commits/aa7b05072d5b6deb9d1b85f9bb8b8561b936ac5e",
+            "tree": "fda41fc337d9de67ace441e25eb50f0ca5118502"
+          }
+        }
+      ],
+      "ingestion": {
+        "repo": "unclecode/crawl4ai",
+        "commit": "aa7b05072d5b6deb9d1b85f9bb8b8561b936ac5e",
+        "dataset": "dataset/crawl4ai.csv",
+        "digest": {
+          "expected_blob": "1ed6ff7bc107ed8ac2602df13a715dd1d2037840",
+          "expected_size": 70723,
+          "provider_blob": "1ed6ff7bc107ed8ac2602df13a715dd1d2037840",
+          "recomputed_blob": "1ed6ff7bc107ed8ac2602df13a715dd1d2037840",
+          "recomputed_size": 70723
+        },
+        "slots": [
+          {
+            "record": 1,
+            "status": "BOUND_STRUCTURE_ONLY",
+            "row_blob": "c1f4416cb72b2fb7a92417d9c633bd0a69abf5cb",
+            "question_blob": "849199de1b644caaa5e2ccfd91c04f566e5e7ce4",
+            "answer_blob": "50444909a68d3abe7498ae4ab265905c14e77c77",
+            "checklist_blob": "3536838d40a9a229fcff5166821d1428c8a1b957",
+            "discussion_field": {
+              "blob": "ba7233945fc5212622b087a55ca65e508bbdd17a",
+              "length": 18,
+              "syntax": "GRAPHQL_OPAQUE_NODE_ID"
+            },
+            "question_id": "crawl4ai-0",
+            "discussion_id": "D_kwDOL5OWW84AgKpY",
+            "discussion_kind": "GRAPHQL_OPAQUE_NODE_ID",
+            "original_discussion_resolution": "UNKNOWN",
+            "lengths": {
+              "question": 8610,
+              "answer": 815,
+              "checklist": 1806
+            },
+            "taxonomy_length": 22,
+            "difficulty_length": 6,
+            "checklist_shape": {
+              "format": "TEXT",
+              "nonempty": true
+            },
+            "reason": "EXTERNAL_ROW_IDENTITY_AND_BYTES_BOUND"
+          },
+          {
+            "record": 2,
+            "status": "BOUND_STRUCTURE_ONLY",
+            "row_blob": "853bf5798f5ba72fb187b1d45f6053619df1963f",
+            "question_blob": "bc6a536c921eac7c52479a4e6461e33ef6f65db6",
+            "answer_blob": "efed57f12687bc445a85802b2a3ff4202fe1cb08",
+            "checklist_blob": "f7014fd3bc3751dce7009e988952e919bd6e7435",
+            "discussion_field": {
+              "blob": "adbbe7251c799161781732dbcec91fcabfdc9155",
+              "length": 18,
+              "syntax": "GRAPHQL_OPAQUE_NODE_ID"
+            },
+            "question_id": "crawl4ai-1",
+            "discussion_id": "D_kwDOL5OWW84Af_QG",
+            "discussion_kind": "GRAPHQL_OPAQUE_NODE_ID",
+            "original_discussion_resolution": "UNKNOWN",
+            "lengths": {
+              "question": 2211,
+              "answer": 276,
+              "checklist": 1150
+            },
+            "taxonomy_length": 22,
+            "difficulty_length": 6,
+            "checklist_shape": {
+              "format": "TEXT",
+              "nonempty": true
+            },
+            "reason": "EXTERNAL_ROW_IDENTITY_AND_BYTES_BOUND"
+          }
+        ],
+        "status": "BOUND_STRUCTURE_ONLY",
+        "row_count": 18,
+        "header": [
+          "repo_name",
+          "question_id",
+          "discussion_id",
+          "taxonomy",
+          "difficulty",
+          "question",
+          "answer",
+          "checklist"
+        ],
+        "invalid_row_count": 0
+      },
+      "upstream": {
+        "status": "BOUND_COMMIT",
+        "commit": "aa7b05072d5b6deb9d1b85f9bb8b8561b936ac5e",
+        "tree": "fda41fc337d9de67ace441e25eb50f0ca5118502"
+      }
+    },
+    {
+      "repo": "sgl-project/sglang",
+      "dataset": "dataset/sglang.csv",
+      "commit": "7cf0551014953c89738504803efb0b30f491f4ed",
+      "trace": [
+        {
+          "ordinal": 3,
+          "kind": "dataset",
+          "locator": "Tencent-Hunyuan/RepoProbe@5ac4212c5e26f9d0104d16f379cff727d9c35a1e:dataset/sglang.csv",
+          "status": "FETCHED",
+          "blob": "3474d687b5abd83dba5f5c213b0d0153967bb961"
+        },
+        {
+          "ordinal": 4,
+          "kind": "upstream_commit",
+          "locator": "https://api.github.com/repos/sgl-project/sglang/git/commits/7cf0551014953c89738504803efb0b30f491f4ed",
+          "status": "FETCHED",
+          "shape": {
+            "keys": [
+              "author",
+              "committer",
+              "html_url",
+              "message",
+              "node_id",
+              "parents",
+              "sha",
+              "tree",
+              "url",
+              "verification"
+            ],
+            "message": "Migrate norm kernels to FlashInfer JIT implementation (#18871)",
+            "sha": "7cf0551014953c89738504803efb0b30f491f4ed",
+            "url": "https://api.github.com/repos/sgl-project/sglang/git/commits/7cf0551014953c89738504803efb0b30f491f4ed",
+            "tree": "007ff13ab24a9e7ab9fd05d1b255d86549161ad2"
+          }
+        }
+      ],
+      "ingestion": {
+        "repo": "sgl-project/sglang",
+        "commit": "7cf0551014953c89738504803efb0b30f491f4ed",
+        "dataset": "dataset/sglang.csv",
+        "digest": {
+          "expected_blob": "3474d687b5abd83dba5f5c213b0d0153967bb961",
+          "expected_size": 26598,
+          "provider_blob": "3474d687b5abd83dba5f5c213b0d0153967bb961",
+          "recomputed_blob": "3474d687b5abd83dba5f5c213b0d0153967bb961",
+          "recomputed_size": 26598
+        },
+        "slots": [
+          {
+            "record": 1,
+            "status": "BOUND_STRUCTURE_ONLY",
+            "row_blob": "c3b80b3b27107f050da4488eb6075dd3f6deefb9",
+            "question_blob": "bad824aa043a82f814ef1c6cac96da71cd25a7a3",
+            "answer_blob": "c756501510587424da4ac19747adc03a497f91f0",
+            "checklist_blob": "e7a652317751f3c743bac8483bc47a698fc76036",
+            "discussion_field": {
+              "blob": "8cf1cd4c581cdc53297c849f56cdc4e88e44ef92",
+              "length": 18,
+              "syntax": "GRAPHQL_OPAQUE_NODE_ID"
+            },
+            "question_id": "sglang-0",
+            "discussion_id": "D_kwDOLCAjRs4Ai8FV",
+            "discussion_kind": "GRAPHQL_OPAQUE_NODE_ID",
+            "original_discussion_resolution": "UNKNOWN",
+            "lengths": {
+              "question": 1466,
+              "answer": 388,
+              "checklist": 1637
+            },
+            "taxonomy_length": 22,
+            "difficulty_length": 6,
+            "checklist_shape": {
+              "format": "TEXT",
+              "nonempty": true
+            },
+            "reason": "EXTERNAL_ROW_IDENTITY_AND_BYTES_BOUND"
+          },
+          {
+            "record": 2,
+            "status": "BOUND_STRUCTURE_ONLY",
+            "row_blob": "9ed95cfedce145d8d9c5066c1fd0342a28cfeb35",
+            "question_blob": "8fa518220d3750207da054cb60444b485c0c3ebd",
+            "answer_blob": "0962e15a5a2c9f9fe5d08340645af8d2095e2d2d",
+            "checklist_blob": "f46d7d1b9edc065ba8bcb9947582d6c40cf89ee5",
+            "discussion_field": {
+              "blob": "ba197e27715077ca970ba7c3fdc889ddc0bd02fa",
+              "length": 18,
+              "syntax": "GRAPHQL_OPAQUE_NODE_ID"
+            },
+            "question_id": "sglang-1",
+            "discussion_id": "D_kwDOLCAjRs4Ai5rk",
+            "discussion_kind": "GRAPHQL_OPAQUE_NODE_ID",
+            "original_discussion_resolution": "UNKNOWN",
+            "lengths": {
+              "question": 444,
+              "answer": 288,
+              "checklist": 1268
+            },
+            "taxonomy_length": 22,
+            "difficulty_length": 6,
+            "checklist_shape": {
+              "format": "TEXT",
+              "nonempty": true
+            },
+            "reason": "EXTERNAL_ROW_IDENTITY_AND_BYTES_BOUND"
+          }
+        ],
+        "status": "BOUND_STRUCTURE_ONLY",
+        "row_count": 11,
+        "header": [
+          "repo_name",
+          "question_id",
+          "discussion_id",
+          "taxonomy",
+          "difficulty",
+          "question",
+          "answer",
+          "checklist"
+        ],
+        "invalid_row_count": 0
+      },
+      "upstream": {
+        "status": "BOUND_COMMIT",
+        "commit": "7cf0551014953c89738504803efb0b30f491f4ed",
+        "tree": "007ff13ab24a9e7ab9fd05d1b255d86549161ad2"
+      }
+    },
+    {
+      "repo": "hey-api/openapi-ts",
+      "dataset": "dataset/openapi-ts.csv",
+      "commit": "2bfc2d0790576be6b47640b88f723e9d24c46c99",
+      "trace": [
+        {
+          "ordinal": 5,
+          "kind": "dataset",
+          "locator": "Tencent-Hunyuan/RepoProbe@5ac4212c5e26f9d0104d16f379cff727d9c35a1e:dataset/openapi-ts.csv",
+          "status": "FETCHED",
+          "blob": "dd245f3c91bd8b8d570d19c9f3c85c84e0321be0"
+        },
+        {
+          "ordinal": 6,
+          "kind": "upstream_commit",
+          "locator": "https://api.github.com/repos/hey-api/openapi-ts/git/commits/2bfc2d0790576be6b47640b88f723e9d24c46c99",
+          "status": "FETCHED",
+          "shape": {
+            "keys": [
+              "documentation_url",
+              "message",
+              "url"
+            ],
+            "message": "Moved Permanently",
+            "url": "https://api.github.com/repositories/741524414/git/commits/2bfc2d0790576be6b47640b88f723e9d24c46c99"
+          }
+        },
+        {
+          "ordinal": 7,
+          "kind": "redirect_repository_metadata",
+          "locator": "repository_id:741524414",
+          "status": "FETCHED",
+          "shape": {
+            "keys": [
+              "allow_auto_merge",
+              "allow_merge_commit",
+              "allow_rebase_merge",
+              "allow_squash_merge",
+              "allow_update_branch",
+              "archived",
+              "clone_url",
+              "default_branch",
+              "git_commits_url",
+              "git_refs_url",
+              "git_url",
+              "id",
+              "is_code_search_indexed",
+              "master_branch",
+              "name",
+              "owner",
+              "permissions",
+              "repository_full_name",
+              "size",
+              "visibility"
+            ],
+            "id": "741524414",
+            "repository_full_name": "hey-api/hey-api",
+            "visibility": "public"
+          }
+        },
+        {
+          "ordinal": 8,
+          "kind": "canonical_commit",
+          "locator": "https://api.github.com/repos/hey-api/hey-api/git/commits/2bfc2d0790576be6b47640b88f723e9d24c46c99",
+          "status": "FETCHED",
+          "shape": {
+            "keys": [
+              "author",
+              "committer",
+              "html_url",
+              "message",
+              "node_id",
+              "parents",
+              "sha",
+              "tree",
+              "url",
+              "verification"
+            ],
+            "message": "Merge pull request #3540 from hey-api/fix/plugin-infer-warn\n\nfix: show warning when plugin infer fails",
+            "sha": "2bfc2d0790576be6b47640b88f723e9d24c46c99",
+            "url": "https://api.github.com/repos/hey-api/hey-api/git/commits/2bfc2d0790576be6b47640b88f723e9d24c46c99",
+            "tree": "3ded70022d3366911e1294ae8e9c5c10b880de88"
+          }
+        }
+      ],
+      "ingestion": {
+        "repo": "hey-api/openapi-ts",
+        "commit": "2bfc2d0790576be6b47640b88f723e9d24c46c99",
+        "dataset": "dataset/openapi-ts.csv",
+        "digest": {
+          "expected_blob": "dd245f3c91bd8b8d570d19c9f3c85c84e0321be0",
+          "expected_size": 57153,
+          "provider_blob": "dd245f3c91bd8b8d570d19c9f3c85c84e0321be0",
+          "recomputed_blob": "dd245f3c91bd8b8d570d19c9f3c85c84e0321be0",
+          "recomputed_size": 57153
+        },
+        "slots": [
+          {
+            "record": 1,
+            "status": "BOUND_STRUCTURE_ONLY",
+            "row_blob": "1ff3071496405dacb07df3c615f9179552fb12a2",
+            "question_blob": "aed7c40f31753fd3168556747abd5bbca2edfa01",
+            "answer_blob": "1608a08291f7cfcb07db05f0e323795d4c895698",
+            "checklist_blob": "8624b536d2ae66064a9b1933075e4cb53bbb6bc0",
+            "discussion_field": {
+              "blob": "2a4cf6c6da7cdc0de75d6187e37f12556b5a946b",
+              "length": 18,
+              "syntax": "GRAPHQL_OPAQUE_NODE_ID"
+            },
+            "question_id": "openapi-ts-0",
+            "discussion_id": "D_kwDOLDLDvs4Aiffp",
+            "discussion_kind": "GRAPHQL_OPAQUE_NODE_ID",
+            "original_discussion_resolution": "UNKNOWN",
+            "lengths": {
+              "question": 133,
+              "answer": 820,
+              "checklist": 1511
+            },
+            "taxonomy_length": 22,
+            "difficulty_length": 6,
+            "checklist_shape": {
+              "format": "TEXT",
+              "nonempty": true
+            },
+            "reason": "EXTERNAL_ROW_IDENTITY_AND_BYTES_BOUND"
+          },
+          {
+            "record": 2,
+            "status": "BOUND_STRUCTURE_ONLY",
+            "row_blob": "6e6e5c400b771f17a879bc5ee8a35e2655274b91",
+            "question_blob": "8ec2fb457117a144d758b77f72e7ff38ab3e3229",
+            "answer_blob": "59685c7e4fe79423310941c886fd2ca7bf289da1",
+            "checklist_blob": "72fce8959474a5e217b77a7bfb5fb38983c662c1",
+            "discussion_field": {
+              "blob": "b34225307f28332c0472eebc8aa23b4f1a934798",
+              "length": 18,
+              "syntax": "GRAPHQL_OPAQUE_NODE_ID"
+            },
+            "question_id": "openapi-ts-1",
+            "discussion_id": "D_kwDOLDLDvs4Ag5gE",
+            "discussion_kind": "GRAPHQL_OPAQUE_NODE_ID",
+            "original_discussion_resolution": "UNKNOWN",
+            "lengths": {
+              "question": 212,
+              "answer": 759,
+              "checklist": 1576
+            },
+            "taxonomy_length": 20,
+            "difficulty_length": 6,
+            "checklist_shape": {
+              "format": "TEXT",
+              "nonempty": true
+            },
+            "reason": "EXTERNAL_ROW_IDENTITY_AND_BYTES_BOUND"
+          }
+        ],
+        "status": "BOUND_STRUCTURE_ONLY",
+        "row_count": 13,
+        "header": [
+          "repo_name",
+          "question_id",
+          "discussion_id",
+          "taxonomy",
+          "difficulty",
+          "question",
+          "answer",
+          "checklist"
+        ],
+        "invalid_row_count": 0
+      },
+      "upstream": {
+        "status": "BOUND_COMMIT",
+        "commit": "2bfc2d0790576be6b47640b88f723e9d24c46c99",
+        "tree": "3ded70022d3366911e1294ae8e9c5c10b880de88",
+        "route": "VALIDATED_REDIRECT",
+        "canonical": {
+          "id": 741524414,
+          "name": "hey-api/hey-api",
+          "visibility": "public"
+        },
+        "limitation": "Provider-corroborated alias continuity; historical stable repo ID not independently established"
+      },
+      "redirect": {
+        "kind": "stable_repo_id",
+        "id": 741524414,
+        "url": "https://api.github.com/repositories/741524414/git/commits/2bfc2d0790576be6b47640b88f723e9d24c46c99"
+      },
+      "canonical": {
+        "id": 741524414,
+        "name": "hey-api/hey-api",
+        "visibility": "public"
+      }
+    }
+  ],
+  "original_discussion_resolution": "UNKNOWN unless separately resolved; no fake URL",
+  "paired_competition": "NOT_RUN",
+  "decision": "Same-row adapter recurrence passed. Next separately qualify original-source resolution, independent evaluator and bounded executable model/tool workflow. No semantic truth or general superiority claim.",
+  "global": {
+    "champion": "DESF 0.3.1-preprod",
+    "M1": "PARTIAL",
+    "M2": "PARTIAL",
+    "M3": "PARTIAL",
+    "M4": "PARTIAL",
+    "M5": "NOT_GIVEN",
+    "absolute": "NOT_DEMONSTRATED"
+  }
+}
