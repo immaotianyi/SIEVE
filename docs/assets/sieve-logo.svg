@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512" role="img" aria-labelledby="title">
+  <title id="title">SIEVE</title>
+  <rect width="64" height="64" rx="12" fill="#192B37"/>
+  <g transform="translate(8 8) scale(.75)" fill="#FFFFFF">
+    <circle cx="12" cy="12" r="3" opacity="0.300000"/>
+    <circle cx="25" cy="12" r="3" opacity="0.411111"/>
+    <circle cx="38" cy="12" r="3" opacity="0.522222"/>
+    <circle cx="51" cy="12" r="3" opacity="0.633333"/>
+    <circle cx="12" cy="25" r="3" opacity="0.411111"/>
+    <circle cx="25" cy="25" r="3" opacity="0.522222"/>
+    <circle cx="38" cy="25" r="3" opacity="0.633333"/>
+    <circle cx="51" cy="25" r="3" opacity="0.744444"/>
+    <circle cx="12" cy="38" r="3" opacity="0.522222"/>
+    <circle cx="25" cy="38" r="3" opacity="0.633333"/>
+    <circle cx="38" cy="38" r="3" opacity="0.744444"/>
+    <circle cx="51" cy="38" r="3" opacity="0.855556"/>
+    <circle cx="12" cy="51" r="3" opacity="0.633333"/>
+    <circle cx="25" cy="51" r="3" opacity="0.744444"/>
+    <circle cx="38" cy="51" r="3" opacity="0.855556"/>
+    <circle cx="51" cy="51" r="4" opacity="0.966667"/>
+    <path d="M12 12 L51 51 M12 38 L38 12 M25 51 L51 25" fill="none" stroke="#FFFFFF" stroke-width="2" opacity=".7"/>
+  </g>
+</svg>
