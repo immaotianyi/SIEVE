@@ -1,0 +1,16 @@
+{
+  "task_id": "demo-001",
+  "question": "Does a candidate provide a verifiable source-binding interface?",
+  "requirements": [
+    {
+      "id": "capability",
+      "statement": "Identify a concrete implementation or preserve UNKNOWN."
+    },
+    {
+      "id": "licence",
+      "statement": "Identify the licence at the same pinned revision."
+    }
+  ],
+  "max_actions": 4,
+  "review_note": null
+}

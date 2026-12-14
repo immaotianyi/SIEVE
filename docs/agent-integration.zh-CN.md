@@ -1,0 +1,52 @@
+# AI Agent 接入 SIEVE
+
+[返回主页](../README.md) · [英文调用指南](../agent/README.md) · [机器可读协议](../agent/protocol.json)
+
+## 这是什么
+
+Agent Exchange 是实验性的本地 JSON 调用入口。其他 AI Agent 不需要掌握 SIEVE 历史实验，也不需要更换自己的模型或搜索工具；只要能够执行 shell 命令，就能冻结任务、记录研究结果、自动生成待验证反馈。它不会联网、自动上传、自动执行第三方代码，也不会把 Agent 自报的结果变成已验证知识。
+
+```mermaid
+sequenceDiagram
+    participant U as 用户
+    participant A as 外部 AI Agent
+    participant S as SIEVE Exchange
+    participant L as 私有账本
+    U->>A: 研究问题
+    A->>S: describe / init
+    A->>S: start 冻结要求与预算
+    S->>L: 写入任务意图
+    S-->>A: head + 历史反馈 / HOLD
+    A->>A: 使用自身已授权工具研究
+    A->>S: finish 完整声明和实际行动
+    S->>L: 写入记录并自动诊断
+    S-->>A: 新 head + 结构化反馈
+    A-->>U: 结论 + 未知 + 反证
+```
+
+## 最短接入路径
+
+将下面这段话交给自己的 Agent：
+
+> 阅读 agent/protocol.json 与 agent/README.md，使用 SIEVE Agent Exchange。先冻结问题、逐条要求和有限行动预算，再使用你已有且获授权的检索工具。每次操作保留实际结果（包括失败），所有声明标记为自报支持、自报反证或 UNKNOWN。结束时调用 finish，自动接收反馈；遇到 HOLD 不要盲目重试。把账本保存在仓库外的私有目录，独立保留 head。不要把自报结果当成独立验证，不要上传隐私、自动修改默认策略或解除业务门禁。
+
+命令：`node agent/cli.mjs describe`。其余命令和可复制的零外部调用示例见 [快速开始](../agent/README.md#60-second-dry-run-no-research-calls)。支持 JSON 文件与 stdin（`-`），标准输出 JSON，错误写入 stderr 并返回非零退出码。
+
+## 数据与反馈
+
+| 阶段 | 输入 | 输出 |
+|---|---|---|
+| start | 问题、原子要求、预算、任务 ID | 账本 head、同一目标的历史诊断 |
+| finish | 每次行动、每条声明、证据与反证、停止原因 | 自动派生的反馈与新 head |
+| status | 账本路径、可选的独立 head | 完整性检查、待处理任务与诊断队列 |
+| abort | 已开始的任务、原因 | 中断记录，行动数 UNKNOWN |
+
+状态包括 SUPPORTED_REPORTED、CONTRADICTED_REPORTED、UNKNOWN；每条证据引用关联一次自报成功的行动。E0–E6 是调用者自报等级，不是 SIEVE 实际验证。缺失证据、失败行动、超预算、反证、低证据等级和未报告反证会生成类型化诊断。同一精确目标有既往诊断时，下一次 start 返回 HOLD_REVIEW_REQUIRED；只有新任务 ID 和明确复核理由才可记录新任务，这不代表授权或已验证经验。
+
+## 双模式边界
+
+- 外部 Agent 接入：适合通过现有研究工具采集观察，账本与自动诊断均本地运行。不能证明调用者真实执行了工具或遵守预算。
+- SIEVE 原生受限运行：使用 [operational/infra-cli.mjs](../operational/README.md)，独立账本，R12 已知官方运行时文档范围，须明确授权；不能扩展到任意实时研究。
+- 贡献反馈：人工脱敏审阅后提交公开的可复现问题；维护者复验、冻结候选与独立评测，只有通过门禁才能改变策略。没有自动上传。
+
+当前 Champion、M1–M4、M5 和业务门禁均不因此改变。

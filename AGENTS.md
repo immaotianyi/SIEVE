@@ -1,5 +1,9 @@
 # SIEVE — agent working agreement
 
+## External agent users: start here
+
+Read [agent/README.md](agent/README.md) and [agent/protocol.json](agent/protocol.json). Use the experimental local Agent Exchange for a frozen external-agent task and automatically derived feedback. Keep ledger private and outside the repo, preserve each returned head independently, and distinguish self-reported observations from verified evidence. Do not automatically submit private records, bypass guarded runtime, promote a policy, or infer permission. The remainder of this file governs maintainers and development work, not an instruction to access upstream data without authorization.
+
 Read [the complete handoff](desf-preprod/handoff.md), [the roadmap](ROADMAP.md), [the frozen contract](desf-preprod/contract.json) and [the actual code](desf-preprod/desf/core.py) before making changes. The historical PPT Infra link in the handoff now belongs to the [presentation-infra branch](https://github.com/immaotianyi/Cheap-ai-is-everything-free-is-better./tree/presentation-infra).
 
 ## Objective and boundaries

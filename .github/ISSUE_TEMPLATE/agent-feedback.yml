@@ -1,0 +1,46 @@
+name: SIEVE agent feedback (public, redacted)
+description: Report a reproducible gap or counterexample; no private ledger uploads.
+title: "[Agent feedback] "
+body:
+  - type: markdown
+    attributes:
+      value: "Public issue. Do not include private logs, credentials, customer data, personal information, or raw source content you cannot share. This is unverified intake, not automatic adoption."
+  - type: input
+    id: revision
+    attributes:
+      label: Exact SIEVE commit
+      description: Full commit SHA used in the observation
+    validations:
+      required: true
+  - type: textarea
+    id: expectation
+    attributes:
+      label: Expected outcome and frozen task scope
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: Actual observation, reproduction steps, costs and stop reason
+      description: Distinguish native execution from external agent reports.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Public pinned evidence and counterevidence
+      description: Include UNKNOWN where applicable. No private ledger or raw secrets.
+    validations:
+      required: true
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Possible causes and competing corrections
+      description: Hypotheses only; no promotion implied.
+  - type: checkboxes
+    id: review
+    attributes:
+      label: Publication
+      options:
+        - label: I reviewed the report for sensitive information and have rights to share it publicly.
+          required: true
