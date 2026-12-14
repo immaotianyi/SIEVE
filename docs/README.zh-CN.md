@@ -20,3 +20,7 @@ L0：外部候选。L1：研究行为、证据、成本、停止决策。L2：�
 ## 当前边界
 
 原始 Champion DESF 0.3.1-preprod 仍保留，历史原生回放与受限基础设施测试不能替代完整 M1–M4 验收。M5 NOT_GIVEN，绝对预生产 NOT_DEMONSTRATED，业务门禁 CLOSED。新增外部 Agent Exchange 是自报观察的本地接入与反馈接口，不等于自动进化已经实现。
+
+## 对外接入验收记录
+
+[原生 CI](https://github.com/immaotianyi/SIEVE/actions/runs/49228229008) 在固定提交 `5a41927c8fcb3b1e4939d4ee1bbf4a243a41317e` 执行：7/7 新增接入测试、65/65 原运行基础设施测试、28/28 DESF 测试，以及原始证据重放与合成档案校验通过。此为工程控制测试，不代表外部独立 Agent 已实战、通用研究能力通过或跨用户学习已证明。

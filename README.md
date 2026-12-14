@@ -74,7 +74,7 @@ The exchange does not verify the caller's claims or enforce its external calls. 
 | DESF 0.3.1-preprod | Historical offline dossier, 28 recorded unit controls, 20 frozen contract cases, 17 real-repository candidates; 8 scoped E2 cells, 60 unknown |
 | R12 | Scoped default for known official runtime documentation; not a general research release |
 | Operational infrastructure | Historical native 65/65 controls and signed fixture-only counterevidence reopening at exact [CI run](https://github.com/immaotianyi/SIEVE/actions/runs/49137732441); not business readiness |
-| Agent Exchange | Experimental, external-agent observations only; qualification recorded in handoff and CI |
+| Agent Exchange | Experimental; 7/7 local interface controls passed at [exact qualification CI](https://github.com/immaotianyi/SIEVE/actions/runs/49228229008); external-agent observations only; no independent semantic acceptance |
 | M1–M4 | PARTIAL / not jointly verified for one accepted general version |
 | M5 / absolute preproduction | NOT_GIVEN / NOT_DEMONSTRATED |
 | Production / business gate | CLOSED |
