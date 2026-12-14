@@ -1,7 +1,7 @@
 # SIEVE — live agent handoff
 
-## Brand illustrations and sharing kit — staged, asset upload pending
-Four user-approved generated PNGs are pinned in `assets/brand/manifest.json`. Draft documentation links and launch copy are prepared in a separate branch. The GitHub connector cannot transfer the local image bytes in the current environment; do not merge until all four original binaries pass `python3 assets/brand/verify.py` and image references have been checked. No external promotion sent; no runtime or global gate change.
+## Brand illustrations and sharing kit — original PNGs uploaded, exact-tree qualification pending
+All four user-approved PNGs are uploaded unchanged under `assets/brand/`. Each Git blob SHA matches the original local file. The manifest retains exact dimensions, byte counts and SHA-256. A dedicated CI control verifies all four assets and the Markdown image references before merge. No external promotion sent; no runtime or global gate change.
 
 ## Agent Exchange v1 native qualification — PASSED LOCAL INTERFACE CONTROLS; business gate CLOSED
 

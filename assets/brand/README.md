@@ -2,7 +2,7 @@
 
 Four approved AI-generated original illustrations. Expected filenames, exact byte counts, dimensions and SHA-256 checksums are pinned in [manifest.json](manifest.json).
 
-The images must be added unchanged to this directory before merging the branding PR. Do not replace the originals with screenshots, thumbnails, re-generated approximations or text placeholders.
+The four original images are stored unchanged in this directory. Do not replace the originals with screenshots, thumbnails, re-generated approximations or text placeholders.
 
 Validate from repository root:
 

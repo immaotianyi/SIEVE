@@ -1,0 +1,33 @@
+name: SIEVE brand asset integrity
+on:
+  push:
+    paths:
+      - 'assets/brand/**'
+      - '.github/workflows/sieve-brand-assets.yml'
+      - 'README.md'
+      - 'docs/**'
+      - 'agent/README.md'
+  pull_request:
+    paths:
+      - 'assets/brand/**'
+      - '.github/workflows/sieve-brand-assets.yml'
+      - 'README.md'
+      - 'docs/**'
+      - 'agent/README.md'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout exact revision and verify artwork
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init repo
+          cd repo
+          git fetch --depth=1 "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python3 -B assets/brand/verify.py
