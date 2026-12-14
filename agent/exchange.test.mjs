@@ -4,7 +4,7 @@ import {mkdtemp,rm,readFile,writeFile} from "node:fs/promises";
 import {tmpdir} from "node:os";
 import {join} from "node:path";
 import {execFileSync} from "node:child_process";
-import {init,inspect,start,finish,abort,taskKey} from "./exchange.mjs";
+import {init,inspect,start,finish,abort,taskKey,feedbackPacket} from "./exchange.mjs";
 const t=(id="t1",review_note=null)=>({task_id:id,question:"Which implementation?",requirements:[{id:"cap",statement:"Check capability."},{id:"lic",statement:"Check licence."}],max_actions:1,review_note});
 const unknown=id=>({id,state:"UNKNOWN",evidence:[],counterevidence:[]});
 const r=(task_id="t1")=>({task_id,actions:[],claims:[unknown("cap"),unknown("lic")],stop_reason:"BLOCKED"});
@@ -59,3 +59,19 @@ test("actual CLI JSON/stdin lifecycle; repo-local ledger rejected",async()=>{
   const c=cli(["finish",p,b.head,"-"],JSON.stringify(r()));assert.equal(cli(["status",p,c.head]).completed,1);
  }finally{await rm(dir,{recursive:true,force:true});}
 });
+
+test("public feedback packet omits all private values, requires exact head and finished task",()=>setup(async(p,h)=>{
+ const privateTask={...t("PRIVATE_ID"),question:"PRIVATE_QUESTION",review_note:"PRIVATE_REVIEW"};
+ const a=await start(p,h,privateTask);
+ await assert.rejects(feedbackPacket(p,a.head),/pending/);
+ const evidence={locator:"https://example.invalid/PRIVATE_LOCATOR",strength:"E2",action_index:0};
+ const b=await finish(p,a.head,{task_id:"PRIVATE_ID",actions:[{kind:"FETCH",outcome:"OK"}],claims:[{id:"cap",state:"SUPPORTED_REPORTED",evidence:[evidence],counterevidence:[]},unknown("lic")],stop_reason:"COMPLETED"});
+ await assert.rejects(feedbackPacket(p,a.head),/head mismatch/);
+ await assert.rejects(feedbackPacket(p),/expected head/);
+ const packet=await feedbackPacket(p,b.head),serialized=JSON.stringify(packet);
+ for(const secret of ["PRIVATE_ID","PRIVATE_QUESTION","PRIVATE_REVIEW","PRIVATE_LOCATOR",b.head,a.target])assert.equal(serialized.includes(secret),false);
+ assert.equal(packet.completed_observations,1);assert.equal(packet.diagnostic_counts.CLAIM_UNKNOWN,1);
+ assert.equal(packet.publication,"EXPLICIT_OPERATOR_CONSENT_REQUIRED");assert.equal(packet.promotion,"NONE");
+ const cli=JSON.parse(execFileSync(process.execPath,["agent/cli.mjs","feedback-packet",p,b.head],{encoding:"utf8"}));
+ assert.deepEqual(cli,packet);
+}));

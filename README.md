@@ -65,7 +65,7 @@ The exchange does not verify the caller's claims or enforce its external calls. 
 | External AI agent | [Integration guide](agent/README.md) / [protocol](agent/protocol.json) |
 | Operator | [DESF offline replay](desf-preprod/README.md) / [guarded native pilot](operational/README.md) |
 | Researcher | [Evaluation](EVALUATION.md) / [Snowball](SNOWBALL.md) / [Experiments](experiments/) |
-| Contributor | [AGENTS](AGENTS.md) / [Live handoff](handoff.md) / [Feedback issue](../../issues/new/choose) |
+| Contributor | [AGENTS](AGENTS.md) / [Live handoff](handoff.md) / [Feedback issue](https://github.com/immaotianyi/SIEVE/issues/new/choose) |
 
 ## What is verified?
 
@@ -113,4 +113,4 @@ See [roadmap](ROADMAP.md), [absolute preproduction proof](PREPRODUCTION.md), [go
 
 ## Contribute feedback responsibly
 
-Use the local agent exchange to capture a gap; share only an explicitly reviewed, redacted, reproducible public report via the issue template. Maintain the exact version, frozen requirements, failure and unknowns. No automatic upload, central trust or self-approved improvement. Do not commit private records, credentials or unlicensed third-party material. No new software license is asserted; verify rights before copying or redistribution.
+Use the local agent exchange to capture a gap; share only an explicitly reviewed, redacted, reproducible public report via the issue template. Maintain the exact version, frozen requirements, failure and unknowns. An optional aggregate-only [feedback packet](agent/README.md#optional-automated-public-feedback-handoff) supports approved handoff to maintainers without private task content. No automatic upload, central trust or self-approved improvement. Do not commit private records, credentials or unlicensed third-party material. No new software license is asserted; verify rights before copying or redistribution.

@@ -3,7 +3,7 @@ import {open,lstat,realpath} from "node:fs/promises";
 import {constants} from "node:fs";
 import {resolve,dirname,relative,isAbsolute,basename} from "node:path";
 import {fileURLToPath} from "node:url";
-import {init,inspect,start,finish,abort} from "./exchange.mjs";
+import {init,inspect,start,finish,abort,feedbackPacket} from "./exchange.mjs";
 const root=await realpath(fileURLToPath(new URL("../",import.meta.url)));
 const MAX=65536;
 async function readInput(path){
@@ -38,9 +38,10 @@ try{
  if(cmd==="describe"&&a.length===1)out=await readInput(fileURLToPath(new URL("./protocol.json",import.meta.url)));
  else if(cmd==="init"&&a.length===2)out=await init(await outside(path,true));
  else if(cmd==="status"&&(a.length===2||a.length===3))out=await inspect(await outside(path),head);
+ else if(cmd==="feedback-packet"&&a.length===3)out=await feedbackPacket(await outside(path),head);
  else if(cmd==="start"&&a.length===4)out=await start(await outside(path),head,await readInput(input));
  else if(cmd==="finish"&&a.length===4)out=await finish(await outside(path),head,await readInput(input));
  else if(cmd==="abort"&&a.length===4)out=await abort(await outside(path),head,input);
- else throw Error("usage: describe | init LEDGER | status LEDGER [HEAD] | start LEDGER HEAD TASK_JSON_OR_- | finish LEDGER HEAD RESULT_JSON_OR_- | abort LEDGER HEAD REASON");
+ else throw Error("usage: describe | init LEDGER | status LEDGER [HEAD] | feedback-packet LEDGER HEAD | start LEDGER HEAD TASK_JSON_OR_- | finish LEDGER HEAD RESULT_JSON_OR_- | abort LEDGER HEAD REASON");
  console.log(JSON.stringify(out));
 }catch(e){console.error(JSON.stringify({error:"EXCHANGE_STOP",message:String(e.message||e).slice(0,300)}));process.exitCode=1;}

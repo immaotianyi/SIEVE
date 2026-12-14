@@ -107,6 +107,17 @@ async function inspect(path,expected){
  const s=replay(j.events);
  return {head:j.head,pinned_head_checked:expected!==undefined,locked:j.locked||j.recovery_locked,pending_task_id:s.pending?.task.task_id??null,completed:s.history.length,feedback:summarize(s),...authority()};
 }
+// Deliberately lossy public packet: fixed vocabulary and aggregate counts only.
+// It does not include tasks, identifiers, locators, raw reports, or the ledger head.
+async function feedbackPacket(path,expected){
+ need(hex(expected),"external expected head required");
+ const j=await readJournal(path);need(j.head===expected,"expected head mismatch");
+ const s=replay(j.events);need(!j.locked&&!j.recovery_locked&&!s.pending,"busy or pending ledger; no public packet");
+ need(s.history.length>0,"no completed observations");
+ const counts=Object.fromEntries(Object.keys(tips).sort().map(code=>[code,0]));
+ for(const h of s.history)for(const code of h.feedback.codes)counts[code]++;
+ return {schema:"SIEVE-PUBLIC-FEEDBACK-SUMMARY-1",exchange_schema:SCHEMA,completed_observations:s.history.length,diagnostic_counts:counts,trust:"UNVERIFIED_AGENT_REPORT",semantic_credit:"NOT_MEASURED",promotion:"NONE",publication:"EXPLICIT_OPERATOR_CONSENT_REQUIRED"};
+}
 async function change(path,expected,fn){
  need(hex(expected),"external expected head required");
  return withLock(path,async dir=>{const j=await readJournal(dir);need(j.head===expected,"expected head mismatch");return fn(j,replay(j.events));});
@@ -134,4 +145,4 @@ async function abort(path,expected,reason){
   await append(j,"AGENT_ABORT",{task_id,reason,feedback});return {head:j.head,task_id,feedback,...authority()};
  });
 }
-export {SCHEMA,init,inspect,start,finish,abort,validateTask,validateResult,diagnose,taskKey};
+export {SCHEMA,init,inspect,start,finish,abort,feedbackPacket,validateTask,validateResult,diagnose,taskKey};

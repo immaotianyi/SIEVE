@@ -69,3 +69,21 @@ The exchange automates intake and typed diagnosis; it does not automate truth, i
 | Human authorization | Agreed permission, if authenticated | Factual correctness |
 
 The original DESF E0–E6 definitions and frozen contract remain authoritative. Exchange reports are unverified observations even when a caller labels them E4–E6.
+
+## External contribution boundary
+
+```mermaid
+flowchart TD
+    A["Private local exchange journal"] --> B["Automatic typed diagnosis"]
+    B --> C["Aggregate-only feedback packet"]
+    C --> D{"Operator permits public sharing?"}
+    D -->|No| E["Keep local"]
+    D -->|Yes| F["Reviewed public issue via caller tool"]
+    F --> G["Maintainer triage and reproduction"]
+    G --> H["Frozen independent test"]
+    H --> I{"Whole-version acceptance + authority"}
+    I -->|No| J["Keep incumbent"]
+    I -->|Yes| K["Versioned scoped change"]
+```
+
+The packet is designed to exclude raw reports, IDs, locators, private digests and ledger heads. It is not anonymization proof, an automatic uploader, an authenticated evaluator, or an accepted lesson.

@@ -9,7 +9,8 @@
     "status": "node agent/cli.mjs status LEDGER [HEAD]",
     "start": "node agent/cli.mjs start LEDGER HEAD TASK_JSON_OR_-",
     "finish": "node agent/cli.mjs finish LEDGER HEAD RESULT_JSON_OR_-",
-    "abort": "node agent/cli.mjs abort LEDGER HEAD REASON"
+    "abort": "node agent/cli.mjs abort LEDGER HEAD REASON",
+    "feedback_packet": "node agent/cli.mjs feedback-packet LEDGER HEAD"
   },
   "task_example": {
     "task_id": "demo-001",
@@ -103,5 +104,12 @@
   "privacy": "Private ledger outside repository. No telemetry, upload, network access, or secrets required. Externally reported action counts are not enforced or independently verified.",
   "native_scoped_entry": "operational/infra-cli.mjs (separate ledger; guarded R12 pilot only; explicit authorization required)",
   "business_gate": "CLOSED",
-  "champion": "DESF 0.3.1-preprod"
+  "champion": "DESF 0.3.1-preprod",
+  "public_feedback_packet": {
+    "schema": "SIEVE-PUBLIC-FEEDBACK-SUMMARY-1",
+    "contents": "fixed diagnostic vocabulary, counts and completed observation denominator only; no task text, IDs, links, hashes, raw results or ledger head",
+    "requires": "independently retained head; no pending tasks; explicit operator consent for publication",
+    "trust": "UNVERIFIED_AGENT_REPORT",
+    "network": "none; optional external GitHub issue submission by approved agent, never automatic by default"
+  }
 }

@@ -42,3 +42,23 @@ The existing [guarded native CLI](../operational/README.md) is a separate, narro
 ## Feedback to maintainers
 
 The local queue is the first half of the flywheel. To share a reproducible, public, redacted observation, use the repository's feedback issue template manually after inspecting all fields. The maintainers must reproduce the observation, freeze a candidate and independent acceptance contract, compare complete versions, and approve any accepted change. A report is not a training signal, authorized policy, or promotion.
+
+### Optional automated public-feedback handoff
+
+After a completed local task, the agent can automatically generate an aggregate-only packet:
+
+```sh
+node agent/cli.mjs feedback-packet "$LEDGER" "$HEAD"
+```
+
+The output contains only the schema, completed-observation count, fixed diagnostic-code counts and trust labels. No task text, task IDs, evidence locators, raw claims, private hashes or ledger head. It is deliberately insufficient for reproducing a factual claim. Even aggregate counts can be sensitive; explicit operator consent is required to publish. Use a new packet only for a materially new observation window, not each task or retry. Prefer one reviewed reproducible issue over many aggregate-only reports.
+
+If the operator explicitly authorizes publication to the public repository, an external agent may use its own GitHub issue connector or an already authenticated GitHub CLI to send a reviewed packet with an exact public SIEVE revision and a redacted reproduction description. Example, **only after approval**, from the repository root:
+
+```sh
+# BODY is an operator-reviewed Markdown file outside the checkout,
+# containing the summary, git rev-parse HEAD, and shareable reproduction.
+gh issue create --repo immaotianyi/SIEVE --title "[Agent feedback] Reviewed observation" --body-file "$BODY"
+```
+
+SIEVE itself never performs this network action, reads credentials or sends telemetry. Do not automatically send on finish; do not retry a submission with an uncertain outcome. Aggregate reports enter maintainer triage as untrusted observations, not verified evidence; independent reproduction is mandatory.
