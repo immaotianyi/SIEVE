@@ -1,3 +1,5 @@
+<img src="docs/assets/sieve-logo.svg" alt="SIEVE logo" width="96" height="96" />
+
 # SIEVE
 
 **Self-Improving Evidence-based Vetting Engine**

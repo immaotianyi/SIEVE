@@ -1,3 +1,5 @@
+<img src="assets/sieve-logo.svg" alt="SIEVE 标识" width="96" height="96" />
+
 # SIEVE：筛选、求证、进化
 
 **Self-Improving Evidence-based Vetting Engine**
