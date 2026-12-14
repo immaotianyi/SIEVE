@@ -1,0 +1,12 @@
+{
+ "task_id":"r38-contract-01",
+ "question":"Can SIEVE bind keyword support to independent observed behavior for eight fixed calls on the installed Linux CPython 3.12 runtime?",
+ "requirements":[
+  {"id":"docs","statement":"Acquire the four fixed CPython release manual files and independently verify each blob."},
+  {"id":"source","statement":"Extract the eight fixed declarations from the four local standard library modules without executing downloaded code."},
+  {"id":"oracle","statement":"Seal all answers before checking eight control and keyword call pairs in an isolated interpreter."},
+  {"id":"coverage","statement":"All eight predicted answers match the observed behavior with agreement across both channels."}
+ ],
+ "max_actions":16,
+ "review_note":null
+}

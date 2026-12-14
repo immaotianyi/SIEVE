@@ -1,5 +1,9 @@
 # SIEVE — live agent handoff
 
+## R37 hosted checks passed • R38 runtime reference frozen
+
+[R37 outcomes](experiments/r37-cross-platform/results.json), [run 49424332505](https://github.com/immaotianyi/SIEVE/actions/runs/49424332505), exact `b9824bf397bab56034cbeca930fb17450cd46a8c`. Hosted macOS 121/121 and Ubuntu 122/122, no skips. Local Linux 122/122. Original checks retained. [R38 contract](experiments/r38-runtime-reference/contract.json) and [Exchange task](experiments/r38-runtime-reference/exchange-task.json). Started through Linux SIEVE with a private ledger. Two GitHub tag reads pinned CPython v3.12.0. No task answers acquired. New deterministic runtime reference for a closed-form task, distinct from previous benchmark families. Next freeze the implementation, verify controls, capture all predictions and seal before any oracle. Historical M0 intact. M1–M4 partial, R17 unsigned, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED. DESF 0.3.1-preprod retained and business CLOSED.
+
 ## R37 launchers • Linux startup observed
 
 [Checks](experiments/r37-cross-platform/contract.json). Linux x86_64 Node 24.24.0, isolated XDG root, actual `./sieve --check`, open and doctor passed with zero completed tasks. Mac .command retains its R36 state location, both clients share the terminal and Exchange. No private ledgers included. Next run all checks and inspect hosted jobs independently. M0 initial historical verification passed. No M1–M5 changes, R17 unsigned, DESF 0.3.1-preprod retained, business CLOSED.

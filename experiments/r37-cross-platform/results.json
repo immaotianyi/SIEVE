@@ -1,0 +1,15 @@
+{
+  "contract": "R37-PLATFORM-1",
+  "code_commit": "b9824bf397bab56034cbeca930fb17450cd46a8c",
+  "git_tree": "cb1bf8595d42f44c9e7009cfe9b129864fe090f2",
+  "local_tree_matched": true,
+  "workflow": "https://github.com/immaotianyi/SIEVE/actions/runs/49424332505",
+  "evidence": "Both actual job logs inspected. The Linux suite exercises the original prlimit path and independently checks the inherited POSIX limit. The Mac suite uses the inherited path.",
+  "jobs": [
+    {"os":"macos-latest","id":152132616079,"node":"24.23.0","exchange":28,"desf":28,"operational":65,"passed":121,"failed":0,"skipped":0,"smoke":"OK","archive":"OK"},
+    {"os":"ubuntu-latest","id":152132615690,"node":"24.22.3","exchange":28,"desf":28,"operational":66,"passed":122,"failed":0,"skipped":0,"smoke":"OK","archive":"OK"}
+  ],
+  "local_linux":{"node":"24.24.0","python":"3.12.16","exchange":28,"desf":28,"operational":66,"passed":122,"failed":0,"skipped":0,"smoke":"OK","archive":"OK"},
+  "inflection": "The R35 macOS fault and child-process symptoms do not recur on this hosted macOS runner. The child path is decoded and real EFBIG is exercised without prlimit. Host-specific command availability and URL encoding were plausible causes. Skipping tests and restricting path names were rejected.",
+  "boundary":"Hosted command lines only. No claim of Finder, Gatekeeper or installation on a user's Mac. No promotion, policy or business change."
+}

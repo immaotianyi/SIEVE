@@ -1,0 +1,24 @@
+{
+  "id":"R38-RUNTIME-REFERENCE-1",
+  "based_on":"b9824bf397bab56034cbeca930fb17450cd46a8c",
+  "goal":"Resolve the R34 feasibility gap for an explicitly narrow, machine-checkable task, without reopening any closed dataset or using its labels. Can two acquisition routes and an outcome reference be observed separately with a fixed denominator?",
+  "scope":"Installed Linux CPython 3.12.16. Does the exact call accept the specified keyword without an exception? This does not test meaning or return-value correctness.",
+  "status":"FROZEN_BEFORE_ANSWER_ACQUISITION",
+  "reference":"Fresh isolated python3 -I -S -B process. First execute each control without the keyword. A successful control and successful keyword call yields YES. Only a TypeError explicitly identifying the queried unexpected keyword yields NO. Otherwise UNKNOWN. No dynamic evaluation of input code. No label material available to the predictor.",
+  "docs":{"repo":"python/cpython","tag":"v3.12.0","tag_object":"0fb6e700c2f94ae0717ee1be7d4e50b2dd480d14","commit":"0fb18b02c8ad56299d6a2910be0bab8ad601ef24","pattern":"Doc/library/{module}.rst","transport":"GitHub connector fetch_file at exact commit, base64, Git blob id and byte rehash. The manual is an earlier patch in the same minor release, not proof of local behavior."},
+  "source":"Read installed stdlib .py bytes, ast.parse only. Restrict to one top-level function. Report local source hash and line span. Do not import these files in the predictor.",
+  "tasks":[
+    ["K1","base64","b64decode","validate","b'YQ=='","True"],
+    ["K2","base64","urlsafe_b64decode","validate","b'YQ=='","True"],
+    ["K3","statistics","quantiles","method","[1,2,3,4]","'inclusive'"],
+    ["K4","statistics","median","method","[1,2,3]","'inclusive'"],
+    ["K5","textwrap","shorten","placeholder","'one two three',7","'...'"],
+    ["K6","textwrap","indent","predicate","'a',' '","None"],
+    ["K7","json","dumps","sort_keys","{'z':1}","True"],
+    ["K8","json","loads","sort_keys","'{\"z\":1}'","True"]
+  ],
+  "rule":"Manual: parse a unique reStructuredText function directive signature. Source: AST of the exact installed function. Explicit keyword parameter YES, absent with no variable keyword forwarding NO, ambiguous/forwarded UNKNOWN. Predict only on two matching definite declarations. Disagreement, missing or unparseable evidence stays UNKNOWN. No tuning on these rows. Keep contrary evidence and all hashes.",
+  "budget":{"units":"logical operations, one per named batch or per module as specified","limit":16,"pin_reads_already_used":2,"manual_reads":4,"source_reads":4,"control_suite":1,"seal_batch":1,"runtime_batch":1,"score_batch":1,"headroom":1,"retries":0,"paid_calls":0,"third_party_execution":0,"external_judges":0,"network_in_runtime":false},
+  "gates":["Seal all predictions on GitHub before running the oracle. Separately record both route costs, failures, unknowns, elapsed time and cache uncertainty. Never expose private ledger fields.","Require 4/4 manual hashes, 4/4 installed sources and 8/8 definitive control/keyword outcomes for reference feasibility. Otherwise stop incomplete. Count PASS only for exact definite agreement with the reference. Wrong definite answers FAIL. Other rows UNKNOWN. Zero FAIL and 8/8 PASS for full coverage.","Negative controls for bad hashes, absent and ambiguous signatures, positional-only parameters, keyword forwarding, contradictory channels, mutated prediction, duplicate or missing rows and wrong keyword errors. Test before acquisition.","Run the existing outcome headroom gate on the ordered eight scores. No challenger or promotion in this preflight. Keep 70% strict wins with ties counted, independent external acceptance and all critical vetoes for future promotion."],
+  "limits":"Authored tasks and policy. The runtime outcome is independent of predictions but shares implementation with local source. No independent semantic judge, retrieval-channel independence, token or full monetary cost, generalization, complete paired competition, adoption or production claim."
+}
