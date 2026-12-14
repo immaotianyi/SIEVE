@@ -1,0 +1,19 @@
+{
+  "task_id": "demo-001",
+  "actions": [],
+  "claims": [
+    {
+      "id": "capability",
+      "state": "UNKNOWN",
+      "evidence": [],
+      "counterevidence": []
+    },
+    {
+      "id": "licence",
+      "state": "UNKNOWN",
+      "evidence": [],
+      "counterevidence": []
+    }
+  ],
+  "stop_reason": "BLOCKED"
+}

@@ -1,0 +1,115 @@
+{
+  "schema": "SIEVE-AGENT-EXCHANGE-1",
+  "status": "EXPERIMENTAL_EXTERNAL_OBSERVATION_INTAKE",
+  "transport": "local CLI JSON stdout; input JSON file or stdin (-)",
+  "requirements": "Node.js 20+; trusted local POSIX filesystem; no dependencies",
+  "commands": {
+    "describe": "node agent/cli.mjs describe",
+    "init": "node agent/cli.mjs init LEDGER",
+    "status": "node agent/cli.mjs status LEDGER [HEAD]",
+    "start": "node agent/cli.mjs start LEDGER HEAD TASK_JSON_OR_-",
+    "finish": "node agent/cli.mjs finish LEDGER HEAD RESULT_JSON_OR_-",
+    "abort": "node agent/cli.mjs abort LEDGER HEAD REASON",
+    "feedback_packet": "node agent/cli.mjs feedback-packet LEDGER HEAD"
+  },
+  "task_example": {
+    "task_id": "demo-001",
+    "question": "Does a candidate provide a verifiable source-binding interface?",
+    "requirements": [
+      {
+        "id": "capability",
+        "statement": "Identify a concrete implementation or preserve UNKNOWN."
+      },
+      {
+        "id": "licence",
+        "statement": "Identify the licence at the same pinned revision."
+      }
+    ],
+    "max_actions": 4,
+    "review_note": null
+  },
+  "result_example": {
+    "task_id": "demo-001",
+    "actions": [],
+    "claims": [
+      {
+        "id": "capability",
+        "state": "UNKNOWN",
+        "evidence": [],
+        "counterevidence": []
+      },
+      {
+        "id": "licence",
+        "state": "UNKNOWN",
+        "evidence": [],
+        "counterevidence": []
+      }
+    ],
+    "stop_reason": "BLOCKED"
+  },
+  "limits": {
+    "input_bytes": 65536,
+    "max_requirements": 24,
+    "max_frozen_actions": 64,
+    "max_reported_actions": 128,
+    "max_evidence_per_list": 8
+  },
+  "enums": {
+    "action_kind": [
+      "SEARCH",
+      "FETCH",
+      "TEST",
+      "OTHER"
+    ],
+    "action_outcome": [
+      "OK",
+      "FAILED",
+      "UNKNOWN"
+    ],
+    "claim_state": [
+      "SUPPORTED_REPORTED",
+      "CONTRADICTED_REPORTED",
+      "UNKNOWN"
+    ],
+    "stop_reason": [
+      "COMPLETED",
+      "BUDGET",
+      "BLOCKED",
+      "FAILED"
+    ],
+    "evidence_strength": [
+      "E0",
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6"
+    ]
+  },
+  "evidence_example": {
+    "locator": "https://github.com/OWNER/REPO/blob/PINNED_COMMIT/path#L1-L5",
+    "strength": "E2",
+    "action_index": 0
+  },
+  "feedback": {
+    "source": "deterministic typed diagnosis of caller-reported observations; no raw text in advisory queue",
+    "repeat": "same exact question and requirements (including IDs) with any prior diagnostic requires a new task_id and nonempty review_note; this is not authenticated approval",
+    "authority": "UNVERIFIED_AGENT_REPORT",
+    "promotion": "NONE",
+    "adoption": "BLOCKED",
+    "human_approval": "NOT_GIVEN",
+    "external_calls_by_sieve": 0
+  },
+  "privacy": "Private ledger outside repository. No telemetry, upload, network access, or secrets required. Externally reported action counts are not enforced or independently verified.",
+  "native_scoped_entry": "operational/infra-cli.mjs (separate ledger; guarded R12 pilot only; explicit authorization required)",
+  "business_gate": "CLOSED",
+  "champion": "DESF 0.3.1-preprod",
+  "public_feedback_packet": {
+    "schema": "SIEVE-PUBLIC-FEEDBACK-SUMMARY-1",
+    "contents": "fixed diagnostic vocabulary, counts and completed observation denominator only; no task text, IDs, links, hashes, raw results or ledger head",
+    "requires": "independently retained head; no pending tasks; explicit operator consent for publication",
+    "trust": "UNVERIFIED_AGENT_REPORT",
+    "network": "none; optional external GitHub issue submission by approved agent, never automatic by default"
+  }
+}

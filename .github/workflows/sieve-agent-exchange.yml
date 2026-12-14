@@ -1,0 +1,38 @@
+name: SIEVE agent exchange and inherited regressions
+on:
+  push:
+    paths:
+      - 'agent/**'
+      - '.github/workflows/sieve-agent-exchange.yml'
+  pull_request:
+    paths:
+      - 'agent/**'
+      - '.github/workflows/sieve-agent-exchange.yml'
+permissions:
+  contents: read
+jobs:
+  controls:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout exact public own-code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init pilot
+          cd pilot
+          git fetch --depth=1 "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          node --version
+      - name: External agent interface controls, no external research
+        run: cd pilot && node --test agent/exchange.test.mjs
+      - name: Historical DESF and synthetic archive integrity
+        run: |
+          cd pilot
+          (cd desf-preprod && python3 -B -m desf verify --run results/run1 && python3 -B -m unittest discover -s tests -v)
+          python3 -B operational/verify-synthetic-archive.py
+      - name: Inherited native infrastructure controls
+        run: |
+          cd pilot
+          node --test operational/feedback.test.mjs operational/locator-challenger.test.mjs operational/transfer.test.mjs operational/transfer-reporting.test.mjs operational/infra.test.mjs operational/infra-boundary.test.mjs operational/infra-budget.test.mjs operational/research-adapter.test.mjs operational/research-network.test.mjs operational/research-probe-init.test.mjs operational/evidence-capsule.test.mjs operational/research-counterevidence.test.mjs
