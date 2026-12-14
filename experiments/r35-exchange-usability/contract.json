@@ -1,0 +1,122 @@
+{
+  "schema": "SIEVE-R35-EXCHANGE-USABILITY-CONTRACT-1",
+  "id": "r35-exchange-usability",
+  "date": "2026-12-14",
+  "status": "FROZEN_BEFORE_IMPLEMENTATION",
+  "baseline_commit": "eb0b44ccf54dffd01bc6b86e295dc57817c758d8",
+  "scope": "Local engineering usability/stability of the external Agent Exchange (agent/ CLI and its docs). Not a research result, not a Champion challenger, no promotion.",
+  "baseline_observations": [
+    {
+      "id": "B1",
+      "observation": "First cycle needs manual head parsing between init→start→finish→status; the README 60-second dry run is a multi-line shell chain that depends on node -pe.",
+      "evidence": "sieve_opt/baseline/friction-probe.mjs"
+    },
+    {
+      "id": "B2",
+      "observation": "Baseline ambiguous errors: extra task key -> \"invalid task contract\"; wrong claim denominator -> \"invalid result or claim denominator\"; evidence pointing at a FAILED action or invalid strength -> \"invalid claim or evidence binding\". They do not name the offending field/claim/index/value.",
+      "evidence": "sieve_opt/baseline/friction-probe.txt"
+    },
+    {
+      "id": "B3",
+      "observation": "No help command: node agent/cli.mjs help and --help exit 1 with the all-encompassing usage line.",
+      "evidence": "sieve_opt/baseline/friction-probe.txt"
+    },
+    {
+      "id": "B4",
+      "observation": "After a simulated dead .lock, status says locked=true only; start fails with \"ledger busy or interrupted; no acquisition\"; no doctor/recovery guidance. Old lock semantics are deliberate and must NOT be weakened by auto-unlocking.",
+      "evidence": "sieve_opt/baseline/friction-probe.txt"
+    },
+    {
+      "id": "B5",
+      "observation": "The baseline test file has 7 interface controls and passes 7/7 locally at eb0b44c. These are the historical qualification count; new work must not edit this claim or the old test file.",
+      "evidence": "sieve_opt/baseline/agent-tests.txt"
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "statement": "Naming the failing field, claim id, index or bound in validation errors reduces blind retries without changing any accepted/rejected payload."
+    },
+    {
+      "id": "H2",
+      "statement": "A read-only doctor plus help JSON make the failure state of a ledger inspectable without changing locking or authority semantics."
+    },
+    {
+      "id": "H3",
+      "statement": "A local session helper that persists an expected head outside the ledger cuts the manual head handoff to a single path without bypassing expected-head checks."
+    }
+  ],
+  "candidate_changes": [
+    "agent/exchange.mjs: specific validateTask/validateResult errors; read-only doctor(path). No limit/state/authority changes.",
+    "agent/cli.mjs: help/--help JSON, doctor LEDGER; usage line unchanged in spirit; exit codes remain nonzero on errors.",
+    "agent/session.mjs: new local-only convenience wrapper (init/start/finish/abort/status) that stores an independently retained head in a caller-chosen session.json; all calls still go through exchange.mjs expected-head checks.",
+    "agent/smoke.mjs: one-command zero-external-call smoke over the example task/result in a temp ledger.",
+    "agent/exchange-ux.test.mjs + agent/session.test.mjs: new controls. agent/exchange.test.mjs stays byte-identical (historical 7/7).",
+    "agent/README.md, docs/agent-integration.zh-CN.md, agent/protocol.json, llms.txt, README.md, .github/workflows/sieve-agent-exchange.yml: how to use help/doctor/session/smoke; local checks documented as local only.",
+    "experiments/r35-exchange-usability/{contract,results}.json + README.md; handoff.md top checkpoint."
+  ],
+  "acceptance": [
+    {
+      "id": "A1",
+      "text": "agent/exchange.test.mjs is byte-identical to baseline and passes 7/7 after the change."
+    },
+    {
+      "id": "A2",
+      "text": "Five baseline-ambiguous validation errors now name the offending field/id/index/value (or state the exact bound); acceptance is a new automated test."
+    },
+    {
+      "id": "A3",
+      "text": "node agent/cli.mjs help and --help exit 0 with a JSON usage/summary; baseline exited 1."
+    },
+    {
+      "id": "A4",
+      "text": "node agent/cli.mjs doctor on a healthy ledger returns ok=true, locked=false and leaves head/files unchanged."
+    },
+    {
+      "id": "A5",
+      "text": "doctor on a simulated dead .lock reports locked=true and lock.stale_suspected=true without deleting the lock; start still refuses (no semantic bypass)."
+    },
+    {
+      "id": "A6",
+      "text": "doctor on a leftover .pending-* entry returns JSON with the entry named instead of an uncaught exception; read-only."
+    },
+    {
+      "id": "A7",
+      "text": "agent/session.mjs runs init→start→finish→status using a session.json head; HOLD leaves head unchanged; a tampered session head is rejected."
+    },
+    {
+      "id": "A8",
+      "text": "node agent/smoke.mjs exits 0, prints SIEVE-AGENT-EXCHANGE-SMOKE_OK and leaves no temp ledger."
+    },
+    {
+      "id": "A9",
+      "text": "EN and zh-CN agent docs mention help/doctor/session/smoke; protocol.json adds help+doctor and a session_helper pointer."
+    },
+    {
+      "id": "A10",
+      "text": "Boundary unchanged: no new dependencies/network, authority literals unchanged, limits unchanged, validation of valid payloads unchanged, no upload/push/promotion."
+    }
+  ],
+  "negative_cases": [
+    "Invalid task extra key must still be rejected (message now names it).",
+    "Evidence action_index pointing at a FAILED action must still be rejected.",
+    "Tampered journal chain and stale expected head must still be rejected.",
+    "doctor must not delete locks or pending files; no auto-unlock.",
+    "session with a stale/wrong head must fail and must not rewrite state as if successful.",
+    "No existing valid payload becomes invalid and no invalid payload becomes valid."
+  ],
+  "non_goals": [
+    "No change to SIEVE Champion, business gate, M1–M5, SNOWBALL, policy, README status claims.",
+    "No change to the SIEVE-AGENT-EXCHANGE-1 schema, enums, limits, evidence semantics or authority labels.",
+    "No auto-unlock, no network, no upload, no maintainer promotion.",
+    "No claim that this is independent validation or general research capability."
+  ],
+  "budget": {
+    "session": "single local session",
+    "local_commands": "bounded",
+    "external_network_calls": 0,
+    "github_writes": 0,
+    "max_new_test_files": 2
+  },
+  "freeze_statement": "Frozen after baseline probe, before any repository file edit. Any result is a local self-report until independently checked."
+}

@@ -39,9 +39,11 @@ The loop is an architectural objective, not evidence that every stage is fully a
 git clone https://github.com/immaotianyi/SIEVE.git
 cd SIEVE
 node agent/cli.mjs describe
+node agent/smoke.mjs          # zero-external-call temp-ledger smoke
+node agent/cli.mjs help       # JSON usage summary
 ```
 
-Requires Node.js 20+ and a trusted local POSIX filesystem. Follow the [copy-and-paste agent instructions and executable dry run](agent/README.md). [Machine-readable protocol](agent/protocol.json) supports JSON files or stdin.
+Requires Node.js 20+ and a trusted local POSIX filesystem. Follow the [copy-and-paste agent instructions, fast path and troubleshooting](agent/README.md). `node agent/cli.mjs doctor LEDGER` inspects a ledger read-only (journal chain, pending task, lock); `node agent/session.mjs` is an optional head-tracking convenience wrapper with the same validators. [Machine-readable protocol](agent/protocol.json) supports JSON files or stdin.
 
 ```mermaid
 flowchart LR

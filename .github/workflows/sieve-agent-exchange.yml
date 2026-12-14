@@ -27,6 +27,11 @@ jobs:
           node --version
       - name: External agent interface controls, no external research
         run: cd pilot && node --test agent/exchange.test.mjs
+      - name: Agent Exchange usability controls (local only)
+        run: |
+          cd pilot
+          node agent/smoke.mjs
+          node --test agent/exchange-ux.test.mjs agent/session.test.mjs
       - name: Historical DESF and synthetic archive integrity
         run: |
           cd pilot
