@@ -1,5 +1,9 @@
 # SIEVE Agent Exchange — experimental, local only
 
+![Agent Exchange workflow](../assets/brand/agent-exchange.png)
+
+*Conceptual workflow. External actions and evidence are self-reported; public packets contain aggregate counts only and publication requires consent.*
+
 [Human overview](../README.md) · [中文接入指南](../docs/agent-integration.zh-CN.md) · [Machine-readable protocol](protocol.json)
 
 Use this interface from any coding agent or orchestration system with a shell and Node.js 20+ on a trusted local POSIX filesystem. It is a structured observation intake, not a general live research engine, a remote service, a Model Context Protocol server, or independent verification. It has no network calls or dependencies.
