@@ -1,0 +1,126 @@
+{
+  "schema": "SIEVE-R35-EXCHANGE-USABILITY-RESULTS-1",
+  "date": "2026-12-14",
+  "status": "LOCAL_CANDIDATE_CHECKS_PASSED; NOT INDEPENDENTLY ACCEPTED; NOT PUSHED",
+  "baseline_commit": "eb0b44ccf54dffd01bc6b86e295dc57817c758d8",
+  "branch": "r35-exchange-usability",
+  "acceptance": [
+    {
+      "id": "A1",
+      "verdict": "PASS",
+      "evidence": "agent/exchange.test.mjs byte-identical to baseline worktree; 7 tests, 7 pass, 0 fail in sieve_opt/after/agent-tests-after.txt (same output baseline agent-tests.txt)."
+    },
+    {
+      "id": "A2",
+      "verdict": "PASS",
+      "evidence": "exchange-ux.test.mjs validation-errors test; before→after probe in sieve_opt/after/friction-probe.txt names: extra; expected exactly 2 claims (got 1); claims[0]; claims[0].evidence[0].action_index 0 → FAILED; strength \"E9\"."
+    },
+    {
+      "id": "A3",
+      "verdict": "PASS",
+      "evidence": "node agent/cli.mjs help|--help|-h exits 0 with JSON kind=HELP, usage, flow, all 8 old + help + doctor command entries; sieve_opt/after/help.json."
+    },
+    {
+      "id": "A4",
+      "verdict": "PASS",
+      "evidence": "exchange-ux.test.mjs doctor healthy ledger: ok=true, locked=false, head matches, entries and genesis bytes unchanged; pending_task_id visible after start."
+    },
+    {
+      "id": "A5",
+      "verdict": "PASS",
+      "evidence": "exchange-ux.test.mjs dead-lock doctor: locked=true, lock.stale_suspected=true, alive=false, lock file intact, start still rejects \"ledger busy or interrupted\"."
+    },
+    {
+      "id": "A6",
+      "verdict": "PASS",
+      "evidence": "exchange-ux.test.mjs .pending-test: CLI doctor exit 0 with pending_files and unexpected_entries; journal_readable=false; no files changed."
+    },
+    {
+      "id": "A7",
+      "verdict": "PASS",
+      "evidence": "session.test.mjs 4 tests pass: init, lifecycle head auto-tracking, HOLD leaves state unchanged, review_note admits retry, abort INTERRUPTED, tampered head rejected, inside-repo rejected."
+    },
+    {
+      "id": "A8",
+      "verdict": "PASS",
+      "evidence": "node agent/smoke.mjs exit 0, last field result=SIEVE-AGENT-EXCHANGE-SMOKE_OK; sieve_opt/after/smoke.txt; temp ledger removed by finally."
+    },
+    {
+      "id": "A9",
+      "verdict": "PASS",
+      "evidence": "agent/README.md and docs/agent-integration.zh-CN.md mention help/doctor/session/smoke; agent/protocol.json has help+doctor in commands and convenience block; llms.txt + root README link updated."
+    },
+    {
+      "id": "A10",
+      "verdict": "PASS",
+      "evidence": "No new deps imports (node:fs/promises, node:os, node:path only); authority() literal unchanged; schema/enums/limits unchanged; agent/exchange.test.mjs unchanged; no network calls; no push; no promotion."
+    }
+  ],
+  "local_measurements": {
+    "interface_controls_original": {
+      "tests": 7,
+      "pass": 7,
+      "fail": 0
+    },
+    "usability_controls_new": {
+      "tests": 6,
+      "pass": 6,
+      "fail": 0
+    },
+    "session_controls_new": {
+      "tests": 4,
+      "pass": 4,
+      "fail": 0
+    },
+    "combined_agent_controls": {
+      "tests": 17,
+      "pass": 17,
+      "fail": 0
+    },
+    "smoke": "SIEVE-AGENT-EXCHANGE-SMOKE_OK",
+    "desf_verify": "verified true (HUMAN_REVIEW_PREPROD historical offline dossier; no change)",
+    "desf_unit_tests": {
+      "tests": 28,
+      "result": "OK"
+    },
+    "synthetic_archive_sha256": "6634679b07c20183eaaab62ce9f2364742adaccf99de805b0bf740a67cabc54f",
+    "operational_controls_local_macos": {
+      "tests": 65,
+      "pass": 63,
+      "fail": 2,
+      "baseline_same": true
+    },
+    "operational_failures": [
+      "actual OS file-size limit failure before dispatch and after reservation fails closed (child status 44 != 42)",
+      "two processes contend, real SIGKILL leaves reservation charged; stale quarantine forbids resumption (child exited before reservation)"
+    ],
+    "operational_note": "Untouched eb0b44c worktree (sieve_opt/baseline-repo) also 63/65 with the same two failures on this macOS host; CI qualification ran on Ubuntu. Pre-existing local platform behaviour, not a regression of this candidate.",
+    "previous_exchange_payloads_remain_valid": true,
+    "previous_exchange_payload_check": "t01/t02 task+result from sieve_exchange still validate; diagnose codes unchanged (4 then 2)."
+  },
+  "files_changed": [
+    ".github/workflows/sieve-agent-exchange.yml",
+    "README.md",
+    "agent/README.md",
+    "agent/cli.mjs",
+    "agent/exchange.mjs",
+    "agent/protocol.json",
+    "docs/agent-integration.zh-CN.md",
+    "llms.txt",
+    "agent/exchange-ux.test.mjs",
+    "agent/session.mjs",
+    "agent/session.test.mjs",
+    "agent/smoke.mjs",
+    "experiments/r35-exchange-usability/contract.json",
+    "experiments/r35-exchange-usability/results.json",
+    "experiments/r35-exchange-usability/README.md",
+    "handoff.md"
+  ],
+  "not_claimed": [
+    "No independent acceptance; all checks are local, self-run and not externally reviewed.",
+    "No GitHub Actions run for this candidate; no push.",
+    "No change to Champion, business gate, M1–M5, SNOWBALL, or existing qualification claims.",
+    "No change to SIEVE-AGENT-EXCHANGE-1 schema, enums, limits, evidence semantics or authority labels.",
+    "No automatic unlock or recovery action; doctor is read-only."
+  ]
+}

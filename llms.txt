@@ -7,6 +7,7 @@ Current global Champion: DESF 0.3.1-preprod. Business gate CLOSED; M1–M4 not j
 ## Agent entry
 - [Agent working agreement](AGENTS.md): read before developing SIEVE.
 - [External agent integration](agent/README.md): local JSON CLI and examples; no network.
+- [Agent Exchange fast path](agent/README.md#fastest-path-smoke-help-doctor-and-a-session-helper): smoke, help, doctor, session helper, error table.
 - [Machine-readable protocol](agent/protocol.json): exact command interface, limits, output trust.
 - [中文接入](docs/agent-integration.zh-CN.md): Chinese integration.
 - [Guarded native pilot](operational/README.md): separate explicitly authorized scoped entry, not a general engine.

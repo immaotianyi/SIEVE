@@ -5,12 +5,19 @@
   "requirements": "Node.js 20+; trusted local POSIX filesystem; no dependencies",
   "commands": {
     "describe": "node agent/cli.mjs describe",
+    "help": "node agent/cli.mjs help",
     "init": "node agent/cli.mjs init LEDGER",
     "status": "node agent/cli.mjs status LEDGER [HEAD]",
+    "doctor": "node agent/cli.mjs doctor LEDGER",
     "start": "node agent/cli.mjs start LEDGER HEAD TASK_JSON_OR_-",
     "finish": "node agent/cli.mjs finish LEDGER HEAD RESULT_JSON_OR_-",
     "abort": "node agent/cli.mjs abort LEDGER HEAD REASON",
     "feedback_packet": "node agent/cli.mjs feedback-packet LEDGER HEAD"
+  },
+  "convenience": {
+    "smoke": "node agent/smoke.mjs",
+    "session_helper": "node agent/session.mjs init SESSION_DIR | start SESSION_DIR TASK_JSON | finish SESSION_DIR RESULT_JSON | abort SESSION_DIR REASON | status SESSION_DIR",
+    "note": "Convenience wrappers only: same validators, same expected-head checks, same authority. The session helper keeps an independently retained head in SESSION_DIR/session.json."
   },
   "task_example": {
     "task_id": "demo-001",
