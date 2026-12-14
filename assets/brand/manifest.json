@@ -1,0 +1,30 @@
+[
+  {
+    "path": "assets/brand/hero.png",
+    "bytes": 1838940,
+    "width": 1672,
+    "height": 941,
+    "sha256": "60186f0afaaa5f97ff4665dfd90f33900ec3929f7402ce1379a4fedb326c3c51"
+  },
+  {
+    "path": "assets/brand/architecture.png",
+    "bytes": 1958809,
+    "width": 1672,
+    "height": 941,
+    "sha256": "66e86db04ba44efe40c6a4cb7c3936511a11f4d1ce2c73fd79a03d23b0b69771"
+  },
+  {
+    "path": "assets/brand/agent-exchange.png",
+    "bytes": 2002208,
+    "width": 1672,
+    "height": 941,
+    "sha256": "80b11d16c406e40ebbe4d26b8cf8247b5150af7005b1614d175a4e93936e8d41"
+  },
+  {
+    "path": "assets/brand/launch-poster.png",
+    "bytes": 1895934,
+    "width": 1254,
+    "height": 1254,
+    "sha256": "b7befa1dc938de79224db87d50a91a8d292580a95940c095883ac690df614540"
+  }
+]

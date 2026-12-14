@@ -1,5 +1,7 @@
 # SIEVE：筛选、求证、进化
 
+![SIEVE 项目封面](../assets/brand/hero.png)
+
 **Self-Improving Evidence-based Vetting Engine**
 
 SIEVE 面向 AI 辅助研究和技术选型，尝试让 Agent 不仅筛选外部答案，也审查自己的研究行动，并以反证与独立实验验证方法改进。它目前是实验性框架，不是成熟的自动化研究平台。

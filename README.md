@@ -1,5 +1,7 @@
 # SIEVE
 
+![SIEVE — Select. Verify. Evolve.](assets/brand/hero.png)
+
 **Self-Improving Evidence-based Vetting Engine**
 
 *Select. Verify. Evolve.* · 筛选、求证、进化。
@@ -13,6 +15,10 @@ An experimental evidence-driven research and technical decision framework that e
 **Status: research prototype. Global Champion DESF 0.3.1-preprod; business gate CLOSED. No autonomous adoption or demonstrated general self-improvement.**
 
 ## What is SIEVE?
+
+![Three levels of evidence-bound selection](assets/brand/architecture.png)
+
+*Conceptual architecture; the Mermaid diagrams and acceptance gates below define the actual workflow and its limits.*
 
 SIEVE treats AI-assisted research as an evidence-bound, finite decision process. It aims to select at three levels: external candidates (L0), internal research actions and evidence (L1), and the method itself (L2).
 
@@ -32,6 +38,10 @@ flowchart TD
 The loop is an architectural objective, not evidence that every stage is fully automated. Inflection turns a discrepancy into a falsifiable hypothesis; Snowball tests a complete challenger against the incumbent under a frozen evaluation. See [design and trust boundaries](docs/architecture.md) and [Snowball protocol](SNOWBALL.md).
 
 ## Use SIEVE with your own AI agent
+
+![Bring your own AI agent: Agent Exchange](assets/brand/agent-exchange.png)
+
+*External agents report their own actions; public feedback requires explicit consent. The CLI does not enforce external tool budgets or independently verify reported evidence.*
 
 **New: experimental Agent Exchange.** Bring your own model and authorized search tools. The local CLI accepts a frozen contract and complete reported outcomes, then automatically records typed feedback for future use. No network access, API key, dependencies, telemetry or automatic adoption.
 
@@ -114,3 +124,7 @@ See [roadmap](ROADMAP.md), [absolute preproduction proof](PREPRODUCTION.md), [go
 ## Contribute feedback responsibly
 
 Use the local agent exchange to capture a gap; share only an explicitly reviewed, redacted, reproducible public report via the issue template. Maintain the exact version, frozen requirements, failure and unknowns. An optional aggregate-only [feedback packet](agent/README.md#optional-automated-public-feedback-handoff) supports approved handoff to maintainers without private task content. No automatic upload, central trust or self-approved improvement. Do not commit private records, credentials or unlicensed third-party material. No new software license is asserted; verify rights before copying or redistribution.
+
+## Share SIEVE
+
+[Launch poster and sharing kit](docs/launch-kit.md)

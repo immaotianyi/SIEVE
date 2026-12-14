@@ -4,6 +4,10 @@
 
 ## Selection at three levels
 
+![SIEVE conceptual architecture](../assets/brand/architecture.png)
+
+*Conceptual illustration, not an unconditional acceptance path. Independent evaluation, vetoes and authorization remain mandatory.*
+
 ```mermaid
 flowchart TD
     Q["Frozen question and acceptance contract"] --> L0["L0: External selection"]

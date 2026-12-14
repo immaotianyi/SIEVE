@@ -4,6 +4,10 @@
 
 ## 这是什么
 
+![Agent Exchange 接入示意](../assets/brand/agent-exchange.png)
+
+示意图中的研究行动由外部 Agent 自行执行；实际预算并非由 Exchange 强制执行。公开摘要仅含聚合计数，且须经明确授权才可提交维护者。
+
 Agent Exchange 是实验性的本地 JSON 调用入口。其他 AI Agent 不需要掌握 SIEVE 历史实验，也不需要更换自己的模型或搜索工具；只要能够执行 shell 命令，就能冻结任务、记录研究结果、自动生成待验证反馈。它不会联网、自动上传、自动执行第三方代码，也不会把 Agent 自报的结果变成已验证知识。
 
 ```mermaid
