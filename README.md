@@ -14,6 +14,12 @@ An experimental evidence-driven research and technical decision framework that e
 
 **Status: research prototype. Global Champion DESF 0.3.1-preprod; business gate CLOSED. No autonomous adoption or demonstrated general self-improvement.**
 
+## Linux and macOS
+
+From a checkout, run `./sieve --check` for an isolated smoke test and `./sieve` to start or resume your local session. Linux stores state at `$XDG_STATE_HOME/sieve/session` when the variable is absolute, otherwise at `~/.local/state/sieve/session`. Use `./sieve --help` for file and stdin commands. Linux and Mac sessions are separate.
+
+Open **SIEVE.command** with Node.js 20+ for the Chinese terminal menu. Use `bash ./SIEVE.command --check` for a disposable smoke test. The default session stays outside the checkout. See [Linux and macOS quickstart](START-HERE.zh-CN.md) for setup, existing sessions and recovery limits.
+
 ## What is SIEVE?
 
 SIEVE treats AI-assisted research as an evidence-bound, finite decision process. It aims to select at three levels: external candidates (L0), internal research actions and evidence (L1), and the method itself (L2).
@@ -41,9 +47,11 @@ The loop is an architectural objective, not evidence that every stage is fully a
 git clone https://github.com/immaotianyi/SIEVE.git
 cd SIEVE
 node agent/cli.mjs describe
+node agent/smoke.mjs          # zero-external-call temp-ledger smoke
+node agent/cli.mjs help       # JSON usage summary
 ```
 
-Requires Node.js 20+ and a trusted local POSIX filesystem. Follow the [copy-and-paste agent instructions and executable dry run](agent/README.md). [Machine-readable protocol](agent/protocol.json) supports JSON files or stdin.
+Requires Node.js 20+ and a trusted local POSIX filesystem. Follow the [copy-and-paste agent instructions, fast path and troubleshooting](agent/README.md). `node agent/cli.mjs doctor LEDGER` inspects a ledger read-only (journal chain, pending task, lock); `node agent/session.mjs` is an optional head-tracking convenience wrapper with the same validators. [Machine-readable protocol](agent/protocol.json) supports JSON files or stdin.
 
 ```mermaid
 flowchart LR

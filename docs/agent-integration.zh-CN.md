@@ -2,6 +2,8 @@
 
 [返回主页](../README.md) · [英文调用指南](../agent/README.md) · [机器可读协议](../agent/protocol.json)
 
+Mac 用户可从 [本地工作台](../START-HERE.zh-CN.md) 开始。私有命令 `node agent/session.mjs pending SESSION_DIR` 可取回正在进行的任务。诊断只读，请检查 JSON 中的 `ok`。如发现 head、结束数量或待处理任务不一致，停止写入并保留现场。
+
 ## 这是什么
 
 Agent Exchange 是实验性的本地 JSON 调用入口。其他 AI Agent 不需要掌握 SIEVE 历史实验，也不需要更换自己的模型或搜索工具；只要能够执行 shell 命令，就能冻结任务、记录研究结果、自动生成待验证反馈。它不会联网、自动上传、自动执行第三方代码，也不会把 Agent 自报的结果变成已验证知识。
@@ -30,7 +32,35 @@ sequenceDiagram
 
 > 阅读 agent/protocol.json 与 agent/README.md，使用 SIEVE Agent Exchange。先冻结问题、逐条要求和有限行动预算，再使用你已有且获授权的检索工具。每次操作保留实际结果（包括失败），所有声明标记为自报支持、自报反证或 UNKNOWN。结束时调用 finish，自动接收反馈；遇到 HOLD 不要盲目重试。把账本保存在仓库外的私有目录，独立保留 head。不要把自报结果当成独立验证，不要上传隐私、自动修改默认策略或解除业务门禁。
 
-命令：`node agent/cli.mjs describe`。其余命令和可复制的零外部调用示例见 [快速开始](../agent/README.md#60-second-dry-run-no-research-calls)。支持 JSON 文件与 stdin（`-`），标准输出 JSON，错误写入 stderr 并返回非零退出码。
+命令：`node agent/cli.mjs describe`。其余命令和可复制的零外部调用示例见 [快速开始](../agent/README.md#60-second-raw-cli-dry-run-no-research-calls)。支持 JSON 文件与 stdin（`-`），标准输出 JSON，错误写入 stderr 并返回非零退出码。
+
+### 更快路径（同一套校验）
+
+```sh
+node agent/smoke.mjs         # 零外部调用：临时账本 + 示例任务，约 1 秒
+node agent/cli.mjs help      # JSON 用法摘要（--help / -h 也可以）
+node agent/cli.mjs doctor LEDGER   # 只读：账本链、head、pending、锁、异常文件
+```
+
+可选便捷封装：把外部保留的 head 存在 `SESSION_DIR/session.json`。
+
+```sh
+node agent/session.mjs init SESSION_DIR
+node agent/session.mjs start SESSION_DIR task.json
+node agent/session.mjs status SESSION_DIR
+node agent/session.mjs finish SESSION_DIR result.json
+node agent/session.mjs abort SESSION_DIR "原因"
+```
+
+它只是包装：同样的校验器、同样的 expected-head 检查、同样的 authority。被改过或过期的 session.json 会被 `expected head mismatch` 拒绝；`HOLD_REVIEW_REQUIRED` 不改变 head。原始 CLI 仍是规范接口。
+
+### 常见报错怎么读
+
+- `expected head mismatch`：用上一条成功写响应返回的 head；`status LEDGER`（不带 head）可看当前 head。
+- `HOLD_REVIEW_REQUIRED`（这是正常 JSON 响应，不是错误）：同目标已有诊断且 review_note 为空；读 advisories，若继续要用新 task_id + 非空 review_note（不代表授权）。
+- `ledger busy or interrupted; no acquisition`：存在 `.lock`；运行 `node agent/cli.mjs doctor LEDGER` 看 pid/host/alive/stale_suspected。不要盲删锁，没有自动解锁。
+- `journal unreadable: ... unexpected ledger entries`：有 `.pending-*` 等残留；保留为取证材料，doctor 会点名。
+- `invalid task contract: ...` / `invalid claim or evidence binding: ...`：消息点名字段/claim/index/边界；改输入，不降约束。
 
 ## 数据与反馈
 

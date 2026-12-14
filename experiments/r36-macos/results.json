@@ -1,0 +1,141 @@
+{
+  "id": "SIEVE-R36-MACOS-LOCAL-RESULTS-1",
+  "contract": "cf8e673720cd1032ecccfbeddc19080d0ddb87cb",
+  "baseline": "14e668be58acf14eaca373c38a7d33bc7026f04f",
+  "tested_code_commit": "c6ef891da5763ed468894644a24657b34df14b1f",
+  "tested_tree": "795b272d31487140c6b9e570b26cf2ff46819306",
+  "changed_paths_on_tested_commit_vs_parent_R35": [
+    ".github/workflows/sieve-agent-exchange.yml",
+    "README.md",
+    "SIEVE.command",
+    "START-HERE.zh-CN.md",
+    "agent/README.md",
+    "agent/cli.mjs",
+    "agent/exchange.mjs",
+    "agent/local-io.mjs",
+    "agent/mac.mjs",
+    "agent/macos.test.mjs",
+    "agent/protocol.json",
+    "agent/session-store.mjs",
+    "agent/session.mjs",
+    "docs/README.zh-CN.md",
+    "docs/agent-integration.zh-CN.md",
+    "experiments/r36-macos/contract.json",
+    "handoff.md",
+    "llms.txt",
+    "operational/infra-budget.test.mjs",
+    "operational/infra-rlimit-worker.mjs",
+    "operational/infra.test.mjs"
+  ],
+  "status": "LOCAL_LINUX_CHECKS_PASSED_MACOS_UNVERIFIED",
+  "environment": {
+    "platform": "Linux x86_64",
+    "node": "24.24.0",
+    "python": "3.12.16",
+    "git": "2.56.1",
+    "scratch": "private working directory with writable external TMPDIR and a fresh Git worktree containing spaces, CJK and #"
+  },
+  "retrieval": "Direct git clone failed TLS validation. Assembled the source at the R35 commit via GitHub file reads. Matched all 580 Git blobs, the tree and the commit. No public writes.",
+  "initial_failures": [
+    "The runner had no usable default /tmp. First smoke and dependent tests failed with ENOENT. Reran with an isolated external TMPDIR.",
+    "The first pseudo-terminal harness name shadowed Python tty. Renamed the scratch harness before executing it."
+  ],
+  "baseline_controls": {
+    "default_path_agent": [
+      17,
+      17
+    ],
+    "default_path_operational": [
+      65,
+      65
+    ],
+    "historical_DESF": [
+      28,
+      28
+    ],
+    "historical_verify": true,
+    "archive_verify": true
+  },
+  "discrepancies": [
+    {
+      "expected": "Worker reaches a durable reservation under any supported checkout path.",
+      "observed": "R35 SIGKILL control failed before reservation under an encoded path. Same control passed under plain path.",
+      "cause": "URL pathname was passed to Node as an OS path.",
+      "alternatives": [
+        "Constrain folder names",
+        "Decode file URL with fileURLToPath"
+      ],
+      "change": "Decode URL and retain bounded child diagnostics.",
+      "result": "A real child was stopped after exactly one reservation. No competing dispatch, uncertainty retained and ledger quarantined."
+    },
+    {
+      "expected": "Host kernel enforces an actual file-size fault in the child.",
+      "observed": "R35 missing prlimit reproduced status 44 and ENOENT. This reproduces a possible cause of the historical Mac symptom, not its exact host state.",
+      "alternatives": [
+        "Skip the control",
+        "Inherit POSIX resource limits in an isolated child and retain the Linux test"
+      ],
+      "change": "Python standard library sets child RLIMIT_FSIZE before exec. At 256 bytes RUN_START fails. At 1024 bytes earlier writes fit and RUN_FINISH fails. Linux additionally keeps the original 256/512 in-process prlimit test.",
+      "result": "Both methods raised EFBIG in Linux. Dispatches and charged reservations were 0 before and 1 after. Zero finishes, partial files preserved, no further dispatch."
+    },
+    {
+      "expected": "Pending work does not count as ended. A stale head must not display as healthy.",
+      "observed": "R35 status completed=0 but session.completed_logged=1 on start. Changing only the retained head to 64 zeroes returned doctor ok=true.",
+      "alternatives": [
+        "Print a warning only",
+        "Compare the private pin and progress to verified replay"
+      ],
+      "change": "Count only ended rows. Compare counts, pending identity and head, rejecting mismatches before append. Validate private paths and bound file reads. Keep a set of flagged targets during replay instead of rescanning history at every start.",
+      "result": "New regression checks passed. No time savings claimed. No authentication of the session history or automatic repair."
+    }
+  ],
+  "commands": [
+    [
+      "bash ./SIEVE.command --check",
+      "SIEVE-AGENT-EXCHANGE-SMOKE_OK"
+    ],
+    [
+      "node --test agent/*.test.mjs",
+      "25/25, including all 17 inherited controls and 8 new controls"
+    ],
+    [
+      "node --test operational/*.test.mjs",
+      "66/66 on Linux, original 65 plus inherited POSIX limit case"
+    ],
+    [
+      "(cd desf-preprod && python3 -B -m desf verify --run results/run1 && python3 -B -m unittest discover -s tests -v)",
+      "verified and 28/28"
+    ],
+    [
+      "python3 -B operational/verify-synthetic-archive.py",
+      "6634679b07c20183eaaab62ce9f2364742adaccf99de805b0bf740a67cabc54f, 17 events, 7 responses, 8 runtime files"
+    ],
+    [
+      "git diff --exit-code 14e668b -- desf-preprod operational/journal.mjs agent/exchange.test.mjs",
+      "unchanged"
+    ]
+  ],
+  "total": {
+    "tests": 119,
+    "passed": 119,
+    "skipped": 0,
+    "failed": 0
+  },
+  "package_checks": "Fresh extraction of tested implementation. Verified manifest, executable bit, smoke, 25/25 agent checks, historical verify and archive. A pseudo-terminal opened a two-requirement task, produced a private UNKNOWN template, reopened it, displayed its original requirements, cancelled submission without pin change, then finished and quit. Restored exact Git head in another worktree with an incremental bundle and compared every tracked file. Repeats excluded from totals.",
+  "boundary": {
+    "external_research_calls": 0,
+    "new_dependencies": 0,
+    "public_writes": 0,
+    "native_macos": "NOT_RUN",
+    "github_actions": "NOT_DISPATCHED",
+    "independent_acceptance": "NOT_GIVEN",
+    "M0": "historical regression passed",
+    "M1_M4": "unchanged, not jointly verified",
+    "M5": "NOT_GIVEN",
+    "absolute": "NOT_DEMONSTRATED",
+    "champion": "DESF 0.3.1-preprod",
+    "business_gate": "CLOSED",
+    "promotion": "NONE"
+  },
+  "stop": "Bounded local engineering candidate delivered. Validate Finder and native Apple filesystem behavior on macOS. Separate evidence required for any policy or promotion decision."
+}

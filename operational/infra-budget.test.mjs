@@ -88,11 +88,26 @@ test("real CLI accepts external public key and signed policy file, refuses unsig
  no(cli(["configure",d,head,"TRANSFER_OPT_IN",signed]),/authorization/);
  assert.equal(ok(cli(["verify",d,head])).policy,"TRANSFER_OPT_IN");
 });
-test("actual OS file-size limit failure before dispatch and after reservation fails closed",async t=>{
+// Keep the original in-process timing on Linux. On macOS resource.setrlimit
+// applies only to a disposable child, before exec. The 1024-byte cap allows
+// RUN_START (~812 bytes) and both request records but truncates RUN_FINISH.
+function faultChild(method, dir, head, phase) {
+ const worker=[process.execPath,"operational/infra-rlimit-worker.mjs",dir,head,phase];
+ const options={encoding:"utf8",timeout:12000};
+ if(method==="prlimit")return spawnSync(worker[0],worker.slice(1),options);
+ const launcher=`
+import os, resource, sys
+cap = 256 if sys.argv[-1] == "before" else 1024
+resource.setrlimit(resource.RLIMIT_FSIZE, (cap, cap))
+os.execv(sys.argv[1], sys.argv[1:] + ["inherited"])
+`;
+ return spawnSync("python3",["-I","-B","-c",launcher,...worker],options);
+}
+async function checkFileLimit(t,method){
  const p=await temp(t),results=[];
  for(const phase of ["before","after"]){
   const d=join(p,phase),head=await init(d,4);
-  const child=spawnSync(process.execPath,["operational/infra-rlimit-worker.mjs",d,head,phase],{encoding:"utf8",timeout:12000});
+  const child=faultChild(method,d,head,phase);
   assert.ifError(child.error);assert.equal(child.status,42,child.stdout+"\n"+child.stderr);
   const line=child.stdout.split("\n").find(x=>x.startsWith("SIEVE_RLIMIT "));assert.ok(line);const result=JSON.parse(line.slice("SIEVE_RLIMIT ".length));
   assert.equal(result.code,"EFBIG");assert.equal(result.calls,phase==="before"?0:1);
@@ -103,7 +118,14 @@ test("actual OS file-size limit failure before dispatch and after reservation fa
   assert.ok(names.some(x=>x.startsWith(".pending-")));
   await assert.rejects(audit(d),/unexpected or interrupted/);
   let additional=0;await assert.rejects(runJournaled(d,head,task("BudgetG"),meta("RETRY"),"default",async()=>{additional++;return empty();}),/unexpected or interrupted/);assert.equal(additional,0);
-  results.push({phase,os_error:result.code,dispatches:result.calls,persisted_reservations:charged,finished_runs:finishes,additional_dispatches:additional,partial_file_preserved:true});
+  results.push({method,phase,os_error:result.code,dispatches:result.calls,persisted_reservations:charged,finished_runs:finishes,additional_dispatches:additional,partial_file_preserved:true});
  }
  console.log("SIEVE_OS_WRITE_FAULTS "+JSON.stringify(results));
-});
+}
+
+test("actual OS file-size limit failure before dispatch and after reservation fails closed",
+ t=>checkFileLimit(t,process.platform==="linux"?"prlimit":"inherited"));
+if(process.platform==="linux"){
+ test("POSIX inherited size limit also fails closed before dispatch and after reservation",
+  t=>checkFileLimit(t,"inherited"));
+}

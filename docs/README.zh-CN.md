@@ -8,6 +8,7 @@ SIEVE 面向 AI 辅助研究和技术选型，尝试让 Agent 不仅筛选外部
 
 | 我想做什么 | 从这里开始 |
 |---|---|
+| 在 Linux 或 macOS 上启动 | [中文菜单与本地会话](../START-HERE.zh-CN.md) |
 | 理解项目与核心飞轮 | [架构与可视化](architecture.md) |
 | 给自己的 AI Agent 接入 | [中文 Agent 接入](agent-integration.zh-CN.md) |
 | 复现原始离线引擎 | [DESF 快速开始](../desf-preprod/README.md) |

@@ -1,0 +1,19 @@
+{
+  "id": "SIEVE-R36-MACOS-LOCAL-1",
+  "baseline": "14e668be58acf14eaca373c38a7d33bc7026f04f",
+  "baseline_tree": "6ca04dce79a870e261b4818ac4967eef7f1e4df2",
+  "scope": "Engineering candidate for local macOS onboarding, session consistency and cross-platform fault controls. No promotion competition.",
+  "observations_to_check": [
+    "R35 records two macOS operational failures. Test encoded checkout paths and missing Linux prlimit separately.",
+    "Check if a pending session counts as completed or a stale pin appears healthy. Check state and ledger path binding before mutation."
+  ],
+  "acceptance": [
+    "Historical DESF verify, all 28 tests, synthetic archive including all 8 code digests, original 17 agent controls, smoke, and all 65 inherited operational cases pass in a Git checkout. No skips or replacement of kernel faults by mocks.",
+    "Run crash and kernel write faults under a spaced, non-ASCII path. Keep Linux prlimit coverage and test the POSIX inherited limit independently. Expect real EFBIG, 0/1 dispatches and reservations, no finish, partial file retained and no retry.",
+    "Exercise fresh and repeat launcher startup, isolated check, paths with spaces, task start/finish, pending counts, abort, HOLD and mismatched head. Refuse insecure or redirected state, ledger and input files before mutation. Check doctor with a special-file lock and ensure no repair or deletion.",
+    "Keep exchange v1 payloads, authority, fixed aggregate feedback shape and historical records unchanged. No new third-party runtime dependency. Test distributed package from clean extraction.",
+    "Report macOS execution separately. Linux results cannot certify Finder, Apple hardware, APFS or native Darwin behavior."
+  ],
+  "budget": {"external_research_calls":0,"paid_calls":0,"new_dependencies":0,"upstream_execution":0,"publishing":0,"candidate_series":1,"local_test_runs_per_suite_max":20},
+  "stop": "Deliver the bounded local candidate and record failures or untested platforms. No automatic unlock, review approval, policy change, global promotion or business deployment."
+}

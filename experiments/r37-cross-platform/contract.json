@@ -1,0 +1,14 @@
+{
+  "id": "R37-PLATFORM-1",
+  "baseline_code": "13debd19ddee5c5ef289d6aea051d048fcb3a8d3",
+  "upstream_main": "9ef94f5e03c56bfc9c7e20c60ea05566f25d3365",
+  "r35_parent": "14e668be58acf14eaca373c38a7d33bc7026f04f",
+  "scope": "Carry R36 forward with a Linux entry and shared macOS session handling. Use Linux for the next experiment. Keep the current logo.",
+  "criteria": [
+    "Existing macOS entry selects its original session even on the Linux test host. Linux uses an absolute XDG_STATE_HOME or falls back to ~/.local/state. The two sessions stay separate. Do not write inside the checkout.",
+    "Check help, disposable smoke, first and repeat launch, stdin, pending task recovery, abort, stale state and read-only doctor. Never upload private ledger data.",
+    "Run 25 inherited agent controls, Linux controls, all applicable OS fault checks, historical verify, 28 DESF tests and the unchanged synthetic archive. Record CI separately by exact remote head."
+  ],
+  "budget": {"external_task_acquisitions":0,"paid_calls":0,"third_party_dependencies":0,"local_runs_per_suite_max":12,"ci_attempts_per_revision_max":1},
+  "stop": "Record native pass, failure or blocker per platform. No automatic merge or baseline promotion."
+}

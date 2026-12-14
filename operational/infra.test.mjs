@@ -4,6 +4,7 @@ import { mkdtemp, rm, readFile, writeFile, unlink, symlink, chmod, readdir } fro
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { spawn } from "node:child_process";
+import { fileURLToPath } from "node:url";
 import { once } from "node:events";
 import { createServer } from "node:http";
 import { capture,queue,prepare } from "./feedback.mjs";
@@ -77,10 +78,12 @@ test("rehashed forged finish still fails replay cross-binding (not authenticatio
 });
 test("two processes contend, real SIGKILL leaves reservation charged; stale quarantine forbids resumption",async t=>{
  const {dir,head}=await fixture(t);
- const child=spawn(process.execPath,[new URL("./infra-worker.mjs",import.meta.url).pathname,dir,head],{stdio:["ignore","pipe","pipe"]});
+ const child=spawn(process.execPath,[fileURLToPath(new URL("./infra-worker.mjs",import.meta.url)),dir,head],{stdio:["ignore","pipe","pipe"]});
  t.after(()=>{if(child.exitCode===null&&child.signalCode===null)child.kill("SIGKILL");});
+ let diagnostic="";
+ child.stderr.on("data",chunk=>{diagnostic=(diagnostic+chunk).slice(-1000);});
  const exited=once(child,"exit");
- await new Promise((resolve,reject)=>{let buf="";const timer=setTimeout(()=>reject(Error("child did not reserve")),5000);child.stdout.on("data",b=>{buf+=b;if(buf.includes("RESERVED_AND_WAITING")){clearTimeout(timer);resolve();}});child.once("error",e=>{clearTimeout(timer);reject(e);});child.once("exit",()=>{clearTimeout(timer);reject(Error("child exited before reservation"));});});
+ await new Promise((resolve,reject)=>{let buf="";const timer=setTimeout(()=>reject(Error("child did not reserve")),5000);child.stdout.on("data",b=>{buf+=b;if(buf.includes("RESERVED_AND_WAITING")){clearTimeout(timer);resolve();}});child.once("error",e=>{clearTimeout(timer);reject(e);});child.once("exit",()=>{clearTimeout(timer);reject(Error("child exited before reservation: "+diagnostic));});});
  const before=await audit(dir);assert.equal(before.pending.reservations.length,1);assert.equal(before.pending.reservations[0].status,null);assert.equal(before.charged_reservations,1);assert.equal(before.locked,true);
  let n=0;await assert.rejects(runJournaled(dir,before.head,task("fetch"),meta("RACE"),"default",async()=>{n++;return empty();}),/busy/);
  await assert.rejects(quarantine(dir,before.head),/alive/);
