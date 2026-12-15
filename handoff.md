@@ -1,5 +1,9 @@
 # SIEVE — live agent handoff
 
+## R38 runtime recorder frozen • controls pending
+
+Contract commit `1ddb15cfb61209e5d43254bc02d1fc3988e23ece`. [Recorder](experiments/r38-runtime-reference/run.py), [predictor](experiments/r38-runtime-reference/predictor.py), [separate oracle](experiments/r38-runtime-reference/oracle.py), [controls](experiments/r38-runtime-reference/test_reference.py). No predictor, runtime cases or answer retrieval run at this checkpoint. Next run the negative controls, read four pinned manual files and inspect four local sources. Commit the answer vector before the oracle. No global gate or Champion change.
+
 ## R37 hosted checks passed • R38 runtime reference frozen
 
 [R37 outcomes](experiments/r37-cross-platform/results.json), [run 49424332505](https://github.com/immaotianyi/SIEVE/actions/runs/49424332505), exact `b9824bf397bab56034cbeca930fb17450cd46a8c`. Hosted macOS 121/121 and Ubuntu 122/122, no skips. Local Linux 122/122. Original checks retained. [R38 contract](experiments/r38-runtime-reference/contract.json) and [Exchange task](experiments/r38-runtime-reference/exchange-task.json). Started through Linux SIEVE with a private ledger. Two GitHub tag reads pinned CPython v3.12.0. No task answers acquired. New deterministic runtime reference for a closed-form task, distinct from previous benchmark families. Next freeze the implementation, verify controls, capture all predictions and seal before any oracle. Historical M0 intact. M1–M4 partial, R17 unsigned, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED. DESF 0.3.1-preprod retained and business CLOSED.
