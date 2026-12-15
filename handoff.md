@@ -1,5 +1,9 @@
 # SIEVE — live agent handoff
 
+## 2026-12-15 · F02 Flash Low preregistration
+
+[Protocol and hashes](experiments/selection-20261215/flash-low/protocol.md) freeze the three-session diagnostic before generation. Baseline is archived Astra medium and the prior Flash Max budget stops. Retain 8 tasks, 64 routes, 40 held-back cases, 21k/46k/75k cumulative checkpoints and the 70% strict-win threshold. The local source revision d61af96 uses the same agent, core and preflight sources as public eb79984. Basic adapter smoke checks passed 64/64. No Low outcome yet. Next run A, freeze its vector and preflight, then B and C as diagnostics only. DESF 0.3.1-preprod retained. M1–M4 PARTIAL, M5 NOT_GIVEN, business CLOSED.
+
 ## Branding and open-source licensing — documentation only
 
 Replace the earlier mark with the user-approved V4 tangent-fillet design. Exact SVG (Git blob `26d6b03e6f54873ce3040f607518def69f22e2e3`) and 1024 × 1024 PNG (Git blob `23b8f181e036d0a10f9eea44359586eb9fe1a5ec`) are stored in `docs/assets/`; both blob identifiers match the local approved files. The original PNG SHA-256 is `a91be4ce95b1ec22c49594f2f691677f563a74cf77600acb1127a4905f741658`. A local deterministic CairoSVG render reproduced those PNG bytes. Simplify the bilingual README header, add the standard MIT License for original SIEVE software/documentation, retain third-party terms and clarify contributor rights. Base `9ef94f5e03c56bfc9c7e20c60ea05566f25d3365`. No external research, runtime changes, dependency installation, new research evidence, or production authorization. Runtime tests not rerun for this documentation-only change. The prior Champion, M1–M4, M5 and business gate remain unchanged. Verify the final main asset blobs and license; subsequent research work follows the previous handoff.
