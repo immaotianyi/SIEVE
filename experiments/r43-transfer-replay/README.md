@@ -1,5 +1,7 @@
 # R43 • Verifying a negative transfer result offline
 
+[Native test results](results.json) · [GitHub Actions](https://github.com/immaotianyi/SIEVE/actions/runs/49429047858)
+
 Run `./sieve --verify-evidence` from the checkout with Python 3. Exit code 0 means the archived records agree. The recorded result **transfer_passed = false** is required for this archive. A changed verdict fails the check.
 
 | Group | Calls | Baseline correct | Diagnostic correct | Diagnostic unknown |

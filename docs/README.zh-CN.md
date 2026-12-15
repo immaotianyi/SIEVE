@@ -34,6 +34,12 @@ L0：外部候选。L1：研究行为、证据、成本、停止决策。L2：�
 
 原始 Champion DESF 0.3.1-preprod 仍保留，历史原生回放与受限基础设施测试不能替代完整 M1–M4 验收。M5 NOT_GIVEN，绝对预生产 NOT_DEMONSTRATED，业务门禁 CLOSED。新增外部 Agent Exchange 是自报观察的本地接入与反馈接口，不等于自动进化已经实现。
 
+## R43 双平台验证
+
+[原生测试](https://github.com/immaotianyi/SIEVE/actions/runs/49429047858)在 Ubuntu 通过 169 项，在 macOS 通过 168 项。Linux 多测了一种文件写入失败的情况。运行 `./sieve --verify-evidence` 可离线核对三个实验组，详见[验证记录](../experiments/r43-transfer-replay/results.json)。
+
+跨模块实验未通过。新规则在 `pprint` 多答对 2 项，在 `heapq` 丢失了 2 项正确判断。两种方法都答对 4/8 项，因此保留原有策略。两个平台复核了同一批 Linux 记录。
+
 ## R41 双平台验证
 
 [双平台测试](https://github.com/immaotianyi/SIEVE/actions/runs/49427203838)在 Ubuntu 通过 155 项，在 macOS 通过 154 项。提交任务后运行 `./sieve review`，可按原顺序查看每条要求的证据、反证和未知项。[逐条复核测试](../experiments/r41-local-review/results.json)验证了本地读取和隐私边界，反馈对实际研究质量的影响仍待测量。

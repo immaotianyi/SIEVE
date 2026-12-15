@@ -1,5 +1,9 @@
 # SIEVE — live agent handoff
 
+## R43 • both native replay jobs passed, R42 failed transfer retained
+
+[Actions](https://github.com/immaotianyi/SIEVE/actions/runs/49429047858) on `834b473c83fc898a784a45aff76c59628348b1d7` and [test counts](experiments/r43-transfer-replay/results.json). Ubuntu and local Linux 169/169, macOS 168/168. Logs confirmed the exact revision, 22 calls and the failed transfer including T7 and T8 on both runners. A disposable copy with omitted losses was rejected. Three Linux tasks finished with no pending task. No personal Mac installation or independent replication of the Linux calls on another runtime. Next research step is a separately budgeted diagnosis of the T7–T8 source-binding abstentions with shadowing counterexamples. Do not relax the binding guard or reuse the 22 published calls as unseen tests. M0 historical checks retained, M1–M4 partial, R17 unsigned, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED, DESF 0.3.1-preprod retained, business CLOSED.
+
 ## R43 • local negative-result replay passed
 
 [Offline verifier](evaluation/verify_runtime.py) and [controls](evaluation/test_verify_runtime.py) independently checked 37 files, 22 calls and all three denominators. The two R42 lost answers remain visible and transfer_passed remains false. Linux passed 169/169 tests plus the smoke test, archived DESF and synthetic checks and interactive terminal flow. No new empirical outcomes. [Contract and digest list](experiments/r43-transfer-replay/) frozen at `4ec4da63dd42941f78f81aab099f7d965bf1279b`. Next check both hosted jobs on this exact revision. M0 historical checks retained, M1–M4 partial, R17 unsigned, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED, DESF 0.3.1-preprod retained, business CLOSED.

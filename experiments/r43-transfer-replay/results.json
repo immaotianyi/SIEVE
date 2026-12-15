@@ -1,0 +1,84 @@
+{
+  "id": "R43-TRANSFER-REPLAY",
+  "status": "REPLAY_PASSED_TRANSFER_FAILED",
+  "contract_commit": "4ec4da63dd42941f78f81aab099f7d965bf1279b",
+  "tested_commit": "834b473c83fc898a784a45aff76c59628348b1d7",
+  "run": "https://github.com/immaotianyi/SIEVE/actions/runs/49429047858",
+  "groups_in_order": [
+    "exchange",
+    "session and launchers",
+    "DESF",
+    "replay controls",
+    "R38 controls",
+    "R39 controls",
+    "R42 controls",
+    "operational"
+  ],
+  "local_linux": {
+    "passed": 169,
+    "failed": 0,
+    "skipped": 0,
+    "extra_checks": [
+      "Interactive pseudo-terminal review",
+      "Launchers and replay in exported tree with spaces and Chinese characters",
+      "An exported tree with the two regressions removed from scores.json failed the digest check and produced no success summary"
+    ]
+  },
+  "job_logs": [
+    {
+      "id": 152149052262,
+      "runner": "ubuntu-latest",
+      "passed": [
+        7,
+        26,
+        28,
+        15,
+        11,
+        8,
+        8,
+        66
+      ],
+      "total": 169,
+      "failed": 0,
+      "skipped": 0,
+      "checked_revision": true,
+      "checked_negative_transfer": true
+    },
+    {
+      "id": 152149052635,
+      "runner": "macos-latest",
+      "passed": [
+        7,
+        26,
+        28,
+        15,
+        11,
+        8,
+        8,
+        65
+      ],
+      "total": 168,
+      "failed": 0,
+      "skipped": 0,
+      "checked_revision": true,
+      "checked_negative_transfer": true
+    }
+  ],
+  "archived_files": 37,
+  "calls": 22,
+  "transfer": {
+    "passed": false,
+    "recovered": [
+      "T1",
+      "T2"
+    ],
+    "lost": [
+      "T7",
+      "T8"
+    ],
+    "modules_improved": 1
+  },
+  "reason_for_difference": "Linux exercised both prlimit and the inherited POSIX file-size limit. macOS exercised the inherited limit.",
+  "scope": "Archived observations only. No live repetition of Linux reference calls on macOS. No changes to the Champion or authority.",
+  "promotion": "NONE"
+}
