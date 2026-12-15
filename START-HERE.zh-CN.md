@@ -55,6 +55,10 @@ bash ./SIEVE.command feedback-packet
 | `ok: false`、锁文件、写入中断、校验值不一致 | 停止写入，保留现场。运行只读 `doctor`，核对独立保存的 head、会话文件和账本。不要删锁、重设 head 或重新初始化。 |
 | 仍有未完成任务 | 查看 `pending`，补齐结果或明确记录中断。退出菜单不会提交。 |
 
+## 在本机复核实验
+
+在根目录运行 `./sieve --verify-evidence`。需要 Python 3。命令只读，不联网、不启动研究任务、不写入会话。它校验 28 个文件，并独立按记录重新计算两组分数。原 8 项为 5 → 7，新增 6 项为 2 → 5，K8 与 N2 仍为未知。这个命令不会重新调用历史版本的 Python 接口。具体边界见 [实验复核说明](experiments/r40-replay/README.md)。
+
 ## 开发与验证
 
 本包提供完整源文件和离线示例。Agent Exchange 负责登记、检查绑定和诊断，不代替模型检索或独立核验。全局基线仍为 DESF 0.3.1-preprod，业务门禁关闭。见 [工程交接](handoff.md) 和 [本轮测试记录](experiments/r36-macos/results.json)。

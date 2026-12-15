@@ -20,6 +20,10 @@ From a checkout, run `./sieve --check` for an isolated smoke test and `./sieve` 
 
 Open **SIEVE.command** with Node.js 20+ for the Chinese terminal menu. Use `bash ./SIEVE.command --check` for a disposable smoke test. The default session stays outside the checkout. See [Linux and macOS quickstart](START-HERE.zh-CN.md) for setup, existing sessions and recovery limits.
 
+## Check the archived experiments
+
+Run `./sieve --verify-evidence` with Python 3 for an offline consistency check of 28 pinned files and 14 recorded calls. See the [original reference trial](experiments/r38-runtime-reference/README.md), [forwarding diagnostic](experiments/r39-forwarding/README.md) and [verification scope](experiments/r40-replay/README.md). The two cohorts are reported separately. The experimental extractor remains outside the active policy.
+
 ## What is SIEVE?
 
 SIEVE treats AI-assisted research as an evidence-bound, finite decision process. It aims to select at three levels: external candidates (L0), internal research actions and evidence (L1), and the method itself (L2).

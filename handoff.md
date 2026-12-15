@@ -1,5 +1,9 @@
 # SIEVE — live agent handoff
 
+## R40 offline verifier • local pass, hosted check pending
+
+[Verifier](evaluation/verify_runtime.py) and [9 control groups](evaluation/test_verify_runtime.py) independently recomputed 28 pinned files and two cohorts (8 + 6), including the original UNKNOWNs. No prediction code imported or measured target calls repeated by the verifier. New `./sieve --verify-evidence` is independent of the private ledger. R39 records do not separately store the runtime exception class, so a message is weaker than a fresh invocation. Next inspect actual CI for this exact implementation. All previous global decisions retained.
+
 ## R39 measured • R40 verification frozen
 
 [R39 results](experiments/r39-forwarding/README.md) at the sealed prediction revision `6715f31871e2803c79f3bf50a10ce8989d1d96c5`. Recovery 5→7/8 on disclosed rows, 2→5/6 on additional calls. Zero wrong definite decisions. K8/N2 remain UNKNOWN. No gain on the new module, no default or promotion, 15/16 logical units. Linux SIEVE doctor showed two completed tasks, no pending item, matching head. [R40](experiments/r40-replay/contract.json) pins the records for independent offline arithmetic and evidence checks on both hosts. M0 historical checks passed, M1–M4 partial, R17 unsigned, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED, DESF 0.3.1-preprod retained. Business CLOSED.

@@ -21,6 +21,11 @@ case "$platform" in
     label=Linux ;;
   *) printf '%s\n' '请在 Linux 或 macOS 上运行 SIEVE。' >&2; exit 2 ;;
 esac
+if [ "${1:-}" = "--verify-evidence" ]; then
+  [ "$#" = 1 ] || exit 2
+  command -v python3 >/dev/null || { echo '证据复核需要 Python 3。' >&2; exit 1; }
+  exec python3 -I -B "$base/evaluation/verify_runtime.py"
+fi
 if ! command -v node >/dev/null || ! node -e 'process.exit(Number(process.versions.node.split(".")[0]) >= 20 ? 0 : 1)' 2>/dev/null; then
   printf '%s\n' 'SIEVE 需要 Node.js 20 或更高版本。请运行 node -v 检查。' '若尚未安装，可从 https://nodejs.org/ 获取对应版本。' >&2
   if [ -t 0 ] && [ "$#" = 0 ]; then read -r -p '按回车退出。' _ || true; fi

@@ -16,6 +16,7 @@ const dir = join(parent, 'session');
 const help = `SIEVE · ${platform} 本地工作台
   ${entry}                   首次创建私有会话，之后继续使用
   ${entry} --check           在临时目录自检，结束即清理
+  ${entry} --verify-evidence  离线复核 R38 与 R39 记录（需要 Python 3）
   ${entry} status            查看会话和未完成任务
   ${entry} pending           查看进行中的任务原文（私有）
   ${entry} doctor            只读检查账本、锁和会话的一致性
