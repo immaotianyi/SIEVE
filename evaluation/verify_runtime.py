@@ -1,4 +1,4 @@
-"""Offline R38/R39 record verifier. Never imports a predictor or invokes a target."""
+"""Offline R38/R39 and R42 record verifier. Never imports a predictor or invokes a target."""
 from collections import Counter
 from hashlib import sha256
 import json
@@ -11,6 +11,9 @@ MANIFEST = 'experiments/r40-replay/manifest.json'
 PIN = '548a53b8efe03ad0e23178979418ef86ad080b04dab4ab24a8c11223b1053a47'
 A = 'experiments/r38-runtime-reference/'
 B = 'experiments/r39-forwarding/'
+C = 'experiments/r42-module-transfer/'
+TRANSFER_MANIFEST = 'experiments/r43-transfer-replay/manifest.json'
+TRANSFER_PIN = 'eeb9f3652b8acb14a5f465a61454f361cd753b7c9116979460b8d54cb97002c3'
 
 
 def check(ok, detail):
@@ -18,14 +21,14 @@ def check(ok, detail):
         raise ValueError(detail)
 
 
-def read_archive(root=ROOT):
+def read_archive(root=ROOT, index=MANIFEST, pin=PIN):
     def verified(relative, expected):
         file = root / relative
         check(file.is_file() and not file.is_symlink(), 'not an archived file: '+relative)
         data = file.read_bytes()
         check(sha256(data).hexdigest() == expected, 'digest mismatch: '+relative)
         return data
-    manifest = json.loads(verified(MANIFEST, PIN))
+    manifest = json.loads(verified(index, pin))
     data = {}
     for name, expected in manifest.items():
         raw = verified(name, expected)
@@ -168,5 +171,79 @@ def replay(manifest, data):
                 promotion='NONE',scope='ARCHIVED_RECORD_CONSISTENCY_ONLY')
 
 
+def replay_transfer(manifest, data, doc_commit):
+    """Reconstruct the failed transfer directly from the sealed evidence channels."""
+    p = data[C+'predictions.json']
+    obs = data[C+'observed.json']
+    decision = data[C+'decision.json']
+    cases = data[C+'contract.json']['cases']
+    check(obs['seal'] == manifest[C+'predictions.json'] ==
+          decision['remote_seal_checked_before_probes'], 'transfer seal')
+    check(p['binding'] == dict(contract=manifest[C+'contract.json'], runner=manifest[C+'transfer.py'])
+          and p['target_imports'] == 0 and p['python'] == '3.12.16', 'transfer binding')
+    ids = [f'T{i}' for i in range(1,9)]
+    modules = ['pprint','plistlib','calendar','heapq']
+    check([c[0] for c in cases] == ids and [c[1] for c in cases] == [m for m in modules for _ in range(2)]
+          and len(p['rows']) == len(obs['rows']) == len(ids), 'transfer denominator')
+    check([item['module'] for item in p['channels']] == modules, 'transfer receipt order')
+    for item in p['channels']:
+        doc = item['manual']
+        check(doc['commit'] == doc_commit and doc['repo'] == 'python/cpython' and
+              doc['path'] == 'Doc/library/'+item['module']+'.rst' and
+              0 < doc['bytes'] <= 262144 and 0 < item['source_bytes'] <= 262144 and
+              re.fullmatch('[a-f0-9]{40}', doc['blob']) and
+              re.fullmatch('[a-f0-9]{64}', item['source_sha256']), 'transfer receipt')
+    groups = {m:dict(baseline=0, diagnostic=0, new_pass=[], lost_pass=[]) for m in modules}
+    before, after, gained, lost, directions = [], [], [], [], set()
+    for case, row, result in zip(cases, p['rows'], obs['rows']):
+        uid, module, function, _, key, _ = case
+        check((row['id'],row['module'],row['function'],row['keyword']) == (uid,module,function,key)
+              and result['id'] == uid, 'transfer row substitution')
+        actual = observation(result,key,False)
+        group = groups[module]
+        for method, grades in [('baseline',before),('diagnostic',after)]:
+            evidence = row[method]
+            label = answer(evidence['manual'],evidence['source'])
+            check(label == evidence['answer'], 'unsupported transfer prediction')
+            if method == 'diagnostic':
+                directions.add(label)
+            grades.append(grade(label,actual))
+            group[method] += int(grades[-1] == 'PASS')
+        if after[-1] == 'PASS' and before[-1] != 'PASS':
+            group['new_pass'].append(uid)
+            gained.append(uid)
+        if before[-1] == 'PASS' and after[-1] != 'PASS':
+            group['lost_pass'].append(uid)
+            lost.append(uid)
+    check(before == data[C+'baseline.json'], 'transfer baseline drift')
+    check_headroom(before,data[C+'headroom.json'])
+    recovered = sum(bool(group['new_pass']) for group in groups.values())
+    gates = dict(references_complete=True, both_directions={'YES','NO'} <= directions,
+                 no_false_definite='FAIL' not in after, preserved=not lost,
+                 at_least_two_modules=recovered >= 2)
+    score = dict(baseline=before, diagnostic=after, modules=groups, gained=gained, lost=lost,
+                 changed_modules=recovered, ties=sum(a == b for a,b in zip(before,after)),
+                 gates=gates, transfer_passed=all(gates.values()), promotion='NONE')
+    check(score == data[C+'scores.json'] and not score['transfer_passed'], 'transfer verdict')
+    check(decision['status'] == 'TRANSFER_FAILED_RETAIN_BASELINE' and
+          decision['business'] == 'CLOSED' and decision['promotion'] == 'NONE' and
+          decision['M5'] == 'NOT_GIVEN', 'transfer scope')
+    return dict(baseline=before.count('PASS'), diagnostic=after.count('PASS'),
+                gained=gained, lost=lost, improved_modules=recovered,
+                transfer_passed=score['transfer_passed'],
+                unknown_ids=[i for i,g in zip(ids,after) if g == 'UNKNOWN'])
+
+
+def replay_all(root=ROOT):
+    original, records = read_archive(root)
+    summary = replay(original,records)
+    more, transfer = read_archive(root,TRANSFER_MANIFEST,TRANSFER_PIN)
+    check(not (original.keys() & more.keys()), 'overlapping archives')
+    summary['groups']['transfer'] = replay_transfer(more,transfer,records[A+'contract.json']['docs']['commit'])
+    summary['files'] += len(more)
+    summary['cases'] += len(transfer[C+'contract.json']['cases'])
+    return summary
+
+
 if __name__ == '__main__':
-    print(json.dumps(replay(*read_archive()),sort_keys=True))
+    print(json.dumps(replay_all(),sort_keys=True))

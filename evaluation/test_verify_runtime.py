@@ -4,7 +4,7 @@ from tempfile import TemporaryDirectory
 import unittest
 
 import verify_runtime as verify
-from verify_runtime import A,B
+from verify_runtime import A,B,C
 
 
 class Archive(unittest.TestCase):
@@ -66,6 +66,63 @@ class Archive(unittest.TestCase):
         self.reject(A+'scores.json','business','OPEN')
         self.reject(B+'scores.json','promotion','ALLOWED')
         self.reject(B+'headroom.json','required_wins',4)
+
+
+class Transfer(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.manifest, cls.records = verify.read_archive(
+            verify.ROOT, verify.TRANSFER_MANIFEST, verify.TRANSFER_PIN)
+        cls.commit = verify.read_archive()[1][A+'contract.json']['docs']['commit']
+
+    def reject(self, name, *parts):
+        records = deepcopy(self.records)
+        obj = records[C+name+'.json']
+        for k in parts[:-2]:
+            obj = obj[k]
+        obj[parts[-2]] = parts[-1]
+        with self.assertRaises(ValueError):
+            verify.replay_transfer(self.manifest, records, self.commit)
+
+    def test_all_cohorts(self):
+        summary = verify.replay_all()
+        self.assertEqual((summary['files'], summary['cases']), (37,22))
+        self.assertEqual(summary['groups']['transfer'], dict(
+            baseline=4, diagnostic=4, gained=['T1','T2'], lost=['T7','T8'],
+            unknown_ids=['T5','T6','T7','T8'], improved_modules=1, transfer_passed=False))
+
+    def test_transfer_manifest(self):
+        with TemporaryDirectory() as d:
+            path = Path(d)/verify.TRANSFER_MANIFEST
+            path.parent.mkdir(parents=True)
+            path.write_text('{}')
+            with self.assertRaisesRegex(ValueError, 'digest mismatch'):
+                verify.read_archive(Path(d),verify.TRANSFER_MANIFEST,verify.TRANSFER_PIN)
+
+    def test_receipts(self):
+        self.reject('predictions','channels',1,'manual','path','Doc/library/pprint.rst')
+        self.reject('predictions','channels',0,'manual','commit','0'*40)
+        self.reject('predictions','binding','runner','0'*64)
+        self.reject('observed','seal','0'*64)
+
+    def test_swapped_row_or_bad_control(self):
+        self.reject('predictions','rows',3,'keyword','sort_keys')
+        self.reject('observed','rows',4,'id','T6')
+        self.reject('observed','rows',5,'error',"unexpected keyword argument 'different'")
+        self.reject('observed','rows',6,'control',False)
+
+    def test_transfer_attribution(self):
+        self.reject('scores','changed_modules',2)
+        self.reject('scores','lost',[])
+        self.reject('scores','modules','heapq','lost_pass',[])
+        self.reject('predictions','rows',6,'diagnostic','answer','YES')
+
+    def test_transfer_verdict(self):
+        self.reject('scores','transfer_passed',True)
+        self.reject('scores','gates','preserved',True)
+        self.reject('headroom','required_wins',4)
+        self.reject('decision','promotion','ALLOWED')
+        self.reject('decision','business','OPEN')
 
 
 if __name__ == '__main__':

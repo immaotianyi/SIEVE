@@ -10,6 +10,8 @@ on:
       - 'experiments/r38-runtime-reference/**'
       - 'experiments/r39-forwarding/**'
       - 'experiments/r40-replay/manifest.json'
+      - 'experiments/r42-module-transfer/**'
+      - 'experiments/r43-transfer-replay/manifest.json'
       - 'operational/infra*.mjs'
       - '.github/workflows/sieve-agent-exchange.yml'
   pull_request:
@@ -22,6 +24,8 @@ on:
       - 'experiments/r38-runtime-reference/**'
       - 'experiments/r39-forwarding/**'
       - 'experiments/r40-replay/manifest.json'
+      - 'experiments/r42-module-transfer/**'
+      - 'experiments/r43-transfer-replay/manifest.json'
       - 'operational/infra*.mjs'
       - '.github/workflows/sieve-agent-exchange.yml'
 permissions:
@@ -64,6 +68,7 @@ jobs:
           python3 -B evaluation/test_verify_runtime.py -v
           (cd experiments/r38-runtime-reference && python3 -B -m unittest -v test_reference)
           (cd experiments/r39-forwarding && python3 -B -m unittest -v test_forwarding)
+          (cd experiments/r42-module-transfer && python3 -B -m unittest -v test_transfer)
       - name: Inherited native infrastructure controls
         run: |
           cd "SIEVE 本地"

@@ -31,7 +31,7 @@ After a task, `./sieve review` shows the private per-requirement counts and a [c
 
 ## Check the archived experiments
 
-Run `./sieve --verify-evidence` with Python 3 for an offline consistency check of 28 pinned files and 14 recorded calls. See the [original reference trial](experiments/r38-runtime-reference/README.md), [forwarding diagnostic](experiments/r39-forwarding/README.md) and [verification scope](experiments/r40-replay/README.md). The two cohorts are reported separately. The experimental extractor remains outside the active policy.
+Run `./sieve --verify-evidence` with Python 3 for an offline consistency check of 37 pinned files and 22 recorded calls. See the [original reference trial](experiments/r38-runtime-reference/README.md), [forwarding diagnostic](experiments/r39-forwarding/README.md), [failed transfer](experiments/r42-module-transfer/README.md) and [verification scope](experiments/r43-transfer-replay/README.md). The three cohorts are reported separately. Transfer added two correct predictions in one module and lost two in another. The experimental extractor remains outside the active policy.
 
 ## What is SIEVE?
 

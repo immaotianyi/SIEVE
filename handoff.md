@@ -1,5 +1,9 @@
 # SIEVE — live agent handoff
 
+## R43 • local negative-result replay passed
+
+[Offline verifier](evaluation/verify_runtime.py) and [controls](evaluation/test_verify_runtime.py) independently checked 37 files, 22 calls and all three denominators. The two R42 lost answers remain visible and transfer_passed remains false. Linux passed 169/169 tests plus the smoke test, archived DESF and synthetic checks and interactive terminal flow. No new empirical outcomes. [Contract and digest list](experiments/r43-transfer-replay/) frozen at `4ec4da63dd42941f78f81aab099f7d965bf1279b`. Next check both hosted jobs on this exact revision. M0 historical checks retained, M1–M4 partial, R17 unsigned, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED, DESF 0.3.1-preprod retained, business CLOSED.
+
 ## R42 failed transfer • R43 independent replay frozen
 
 [R42 results](experiments/r42-module-transfer/README.md). 4/8 correct for both methods. T1–T2 improved in one module. T7–T8 regressed. The two-module and preservation requirements failed. No changes to either rule. Linux session completed and reviewed at 14/14 logical units. [R43](experiments/r43-transfer-replay/contract.json) adds an independent replay to protect these negative results. Next verify the nine sealed files and rederive counts and gate failures on both systems. M0 historical checks retained, M1–M4 partial, R17 unsigned, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED, DESF 0.3.1-preprod retained, business CLOSED.

@@ -74,7 +74,7 @@ bash ./SIEVE.command feedback-packet
 
 ## 在本机复核实验
 
-在根目录运行 `./sieve --verify-evidence`。需要 Python 3。命令只读，不联网、不启动研究任务、不写入会话。它校验 28 个文件，并独立按记录重新计算两组分数。原 8 项为 5 → 7，新增 6 项为 2 → 5，K8 与 N2 仍为未知。这个命令不会重新调用历史版本的 Python 接口。具体边界见 [实验复核说明](experiments/r40-replay/README.md)。
+在根目录运行 `./sieve --verify-evidence`。需要 Python 3。命令只读，不联网、不启动研究任务、不写入会话。它校验 37 个文件，并按记录重新计算三组分数。原 8 项答对数从 5 增至 7，新增 6 项从 2 增至 5。跨模块 8 项仍为 4，新增答对 T1 和 T2，原先答对的 T7 和 T8 退为未知。输出中的 `transfer_passed: false` 表示跨模块实验失败。复核命令退出码为 0 表示档案一致。这个命令不会重新调用历史版本的 Python 接口。具体边界见 [实验复核说明](experiments/r43-transfer-replay/README.md)。
 
 ## 开发与验证
 
