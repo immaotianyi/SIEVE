@@ -1,5 +1,9 @@
 # SIEVE — live agent handoff
 
+## R39-F1 static candidate frozen • controls pending
+
+[Contract](experiments/r39-forwarding/contract.json) fixed at `4d36d6d0b6d954852c9cc5afb8c19d452974f90e`. [Candidate](sieve_live/keyword_evidence.py), [isolated runner](experiments/r39-forwarding/run.py) and [guards](experiments/r39-forwarding/test_forwarding.py). Next run controls, fetch the one new pinned manual, freeze all predictions and only then run additional calls. No previous evidence is modified. No default change or new authorization.
+
 ## R39-F0 diagnosis complete • F1 diagnostic frozen
 
 [R39 diagnosis](experiments/r39-forwarding/diagnostic.json) used five local inspections. K5/K7 span continued manual signatures. K5 also forwards to a simple constructor. K8 uses dynamic decoder selection. [F1 contract](experiments/r39-forwarding/contract.json) freezes the old eight and six additional calls separately. Started the private Linux task. Next freeze and validate an isolated extraction candidate, replay R38 from identical inputs and seal both vectors before six new observations. This is a non-promotional diagnostic. R38 remains 5 PASS and 3 UNKNOWN. No global changes.
