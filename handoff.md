@@ -1,5 +1,9 @@
 # SIEVE — live agent handoff
 
+## R39-F0 diagnosis complete • F1 diagnostic frozen
+
+[R39 diagnosis](experiments/r39-forwarding/diagnostic.json) used five local inspections. K5/K7 span continued manual signatures. K5 also forwards to a simple constructor. K8 uses dynamic decoder selection. [F1 contract](experiments/r39-forwarding/contract.json) freezes the old eight and six additional calls separately. Started the private Linux task. Next freeze and validate an isolated extraction candidate, replay R38 from identical inputs and seal both vectors before six new observations. This is a non-promotional diagnostic. R38 remains 5 PASS and 3 UNKNOWN. No global changes.
+
 ## R38 result • 8/8 objective outcomes, 5/8 coverage • R39 diagnostic frozen
 
 [R38 evidence and costs](experiments/r38-runtime-reference/README.md), [decision](experiments/r38-runtime-reference/decision.json). Verified public prediction SHA before running the isolated oracle. All eight controls and test pairs returned a determinate outcome. Five correct, three UNKNOWN, zero incorrect. Maximum 3/8 strict wins versus 6 required. No promotion competition. Linux Exchange completed with both counterevidence and limited-strength flags at 15/16 logical units. [R39 diagnostic only](experiments/r39-forwarding/diagnostic-contract.json) will examine the three unresolved records locally. Historical M0 passed. M1–M4 partial, R17 unsigned, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED, business CLOSED. Global DESF 0.3.1-preprod unchanged.

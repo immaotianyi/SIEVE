@@ -1,0 +1,12 @@
+{
+ "contract":"4adbd236a93a07783e784655197db368aabfd69c",
+ "status":"LOCAL_CAUSES_IDENTIFIED",
+ "inspections":5,
+ "reference":"Rehashed the 2 manuals and 2 installed modules against the sealed R38 receipts. Read one additional installed declaration. No call to a target API.",
+ "findings":[
+  {"id":"K5","manual":"textwrap.rst:54-56","source":"textwrap.py:398-411,125","cause":"Continuation backslashes were joined as literal characters. The public signature includes placeholder. The implementation forwards kwargs to TextWrapper, which declares placeholder. max_lines is already supplied at the call site, so accepting every constructor option would be unsafe."},
+  {"id":"K7","manual":"json.rst:207-210","source":"json/__init__.py:183-185","cause":"The directive itself declares sort_keys across a continuation. No semantic inference from a sibling function is needed."},
+  {"id":"K8","manual":"json.rst:284-290","source":"json/__init__.py:343-359 and json/decoder.py:285-287","extra_source_sha256":"382cd02af6f7efede5a6d4abbcda1015e5c7a75794b0016022878f9cf32a24f6","cause":"loads selects a decoder through a variable and forwards keywords. The installed default JSONDecoder constructor does not accept sort_keys. The manual exposes **kw. Runtime rejects this call, but a custom decoder and branches prevent general static inference."}
+ ],
+ "decision":"Try bounded multiline parsing and direct same-module constructor forwarding. Retain UNKNOWN for dynamic dispatch. Reject treating all **kwargs as support, hard-coded symbol exceptions and promotion on disclosed failures."
+}

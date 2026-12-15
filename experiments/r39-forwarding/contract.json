@@ -1,0 +1,20 @@
+{
+  "id":"R39-F1-STRICT-FORWARDING",
+  "scope":"Non-promotional diagnostic. Retain original R38 scores. Compare static evidence rules on identical inputs only to check for regressions and attributable recovery. Prior headroom prevents any promotion contest.",
+  "baseline":"4adbd236a93a07783e784655197db368aabfd69c",
+  "replay":"All eight original R38 tasks in original order. Use disclosed observations for development regression only.",
+  "new_tasks":[
+    ["N1","json","dump","sort_keys","dump({'z':1}, fresh StringIO(), sort_keys=True)"],
+    ["N2","json","load","sort_keys","load(fresh StringIO('{}'), sort_keys=True)"],
+    ["N3","textwrap","wrap","initial_indent","wrap('a bb', initial_indent='>')"],
+    ["N4","textwrap","shorten","max_lines","shorten('one two',5,max_lines=2)"],
+    ["N5","difflib","get_close_matches","cutoff","get_close_matches('a',['a'],cutoff=0.6)"],
+    ["N6","difflib","get_close_matches","limit","get_close_matches('a',['a'],limit=1)"]
+  ],
+  "novelty":"N1-N4 are new calls in previously inspected modules. N5-N6 use a new module. Convenience sample, not a hidden independent evaluation.",
+  "inputs":"Reuse the four R38 manuals by verified blob. One new GitHub fetch_file for Doc/library/difflib.rst from python/cpython@0fb18b02c8ad56299d6a2910be0bab8ad601ef24 and independently rehash. Read installed source for the same five modules. Require identical prior source and manual digests. Both extraction variants see the same bytes. CPython 3.12.16 only.",
+  "rule":"Use Python newline-aware parsing of a single bounded function directive. For **kwargs allow only a unique unconditional direct transfer of the untouched mapping to a simple same-module class constructor with no decorator, inherited behavior, alternate binding or extra expansion. Preserve UNKNOWN on dynamic callees, ambiguity, missing arguments, unsupported syntax, or source/document disagreement. Require agreement for any final YES or NO.",
+  "reference":"Seal both predictions on GitHub first. Separate fresh isolated Python process. New cases use identical clean controls with fresh arguments. YES on normal return. NO only for TypeError explicitly naming the queried unexpected or duplicate keyword. Otherwise UNKNOWN. No reuse of new observations during prediction.",
+  "gates":["All negative controls pass before acquisition. Frozen R38 baseline regenerated exactly. Original 5 confirmed predictions preserved. Recover at least one old unknown. No new false definite decisions. All 6 fresh references definitive. At least one definite YES and one definite NO among new predictions. Unknowns remain in denominator.","Report old and new counts separately, including any disagreements. No changes to original results, Champion, defaults or approvals."],
+  "budget":{"max_logical_units":16,"controls":1,"fresh_doc_reads":1,"cached_manual_reads":4,"local_source_reads":5,"prediction_seal":1,"runtime_reference_batch":1,"score":1,"headroom":1,"retries":0,"model_calls":0,"third_party_execution":0}
+}
