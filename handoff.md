@@ -1,5 +1,9 @@
 # SIEVE — live agent handoff
 
+## R42 • observed outcomes and baseline fixed
+
+Re-read [sealed predictions](experiments/r42-module-transfer/predictions.json) from `58efeff39d7116d8d530eab25061262c2eca745a` on GitHub and matched SHA-256 before the calls. [Eight controls and eight observed outcomes](experiments/r42-module-transfer/observed.json) are definite. [Baseline](experiments/r42-module-transfer/baseline.json) has four PASS and four UNKNOWN. [Preflight](experiments/r42-module-transfer/headroom.json) blocks promotion because at most four strict wins are possible and six are required. No new policy comparison authorized by this check. Next report the frozen diagnostic and all regressions. M0 historical checks retained, M1–M4 partial, R17 unsigned, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED, DESF 0.3.1-preprod retained, business CLOSED.
+
 ## R42 • eight paired predictions sealed before execution
 
 [Predictions](experiments/r42-module-transfer/predictions.json) SHA-256 `c1bb57a371b2b0a1996d3dc350ecd4e2492e777bf2da1beb8498292f4cbb3bc2`. [Recorder](experiments/r42-module-transfer/transfer.py) at `2e06766ec54032167bafaa15d13666c6f28e4872`. Four predeclared manual hashes and four installed sources bound. No target imported in prediction. Each method produced four definite answers on eight calls. T1 and T2 gained declarations while T7 and T8 lost them. These are ungraded. No runtime probe yet. Next verify the remote seal and collect all controls and observations once. M0 historical checks retained, M1–M4 partial, R17 unsigned, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED, DESF 0.3.1-preprod retained, business CLOSED.
