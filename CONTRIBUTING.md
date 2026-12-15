@@ -14,4 +14,4 @@ Use [Agent Exchange](agent/README.md) to capture an actual bounded task and type
 4. Test the entire affected path, preserve UNKNOWN, and retain Champion unless the independent whole-version gate passes.
 5. Update handoff and open a PR with exact native results and limitations. Tests alone do not establish global acceptance.
 
-No new software license is asserted. Verify rights before copying or redistributing code or evidence. No changes to business access or human approval may be inferred from contributions.
+Original SIEVE software and documentation are licensed under [MIT](LICENSE). Submit only material you have the right to contribute under that license. Third-party code, data and evidence retain their applicable terms; verify rights before copying or redistributing them. No changes to business access or human approval may be inferred from contributions.
