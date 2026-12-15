@@ -1,5 +1,9 @@
 # SIEVE — live agent handoff
 
+## R45 recovered T7 and T8 • R46 prospective tests frozen
+
+[Eight-case regression](experiments/r45-exports/README.md) reached 6 correct, 2 unknown, 0 wrong. No previous passes were lost. Added cost was one isolated _heapq export observation. [Native checks](https://github.com/immaotianyi/SIEVE/actions/runs/49440057464) passed Ubuntu 178/178 and macOS 177/177. Next seal [six new probes](experiments/r46-wildcard-transfer/contract.json) using dis, tokenize and bisect before runtime observation. This remains diagnostic. M0 verified historically, M1–M4 partial, R17 unsigned, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED, DESF 0.3.1-preprod retained, business CLOSED.
+
 ## R45 • export helper and guards ready
 
 [Contract](experiments/r45-exports/contract.json) at `7d3d94fc0478feadeef624c0b77a5518bc01b2b2`. All nine [controls](experiments/r45-exports/test_exports.py) passed, including an actual _bisect collision. [Opt-in reader](sieve_live/stdlib_binding.py) and [isolated helper](sieve_live/_stdlib_exports.py) leave the prior classifier unchanged. Next [replay](experiments/r45-exports/replay.py) the archived eight once under the original interpreter. No score yet. M0 verified historically, M1–M4 partial, R17 unsigned, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED, DESF 0.3.1-preprod retained, business CLOSED.

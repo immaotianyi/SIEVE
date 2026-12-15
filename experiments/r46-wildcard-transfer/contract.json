@@ -1,0 +1,18 @@
+{
+  "id":"R46-WILDCARD-TRANSFER",
+  "methods_commit":"b03a04aec8a0bd8c02a3bc3dd5812b40feb9080b",
+  "purpose":"Test whether additional export evidence transfers beyond heapq. Do not combine this denominator with R42. New author-selected calls. The bisect collision mechanism was already exercised synthetically and is a guard, not an independent discovery.",
+  "scope":"Six probes on Linux CPython 3.12.16. A separate control without the keyword and fresh arguments precedes every probe. Fully consume returned iterators. No compilation of external code, I/O outside memory, remote evaluation or installation.",
+  "cases":[
+    ["W1","dis","get_instructions","show_caches","list of instructions for a local identity function, show_caches=True"],
+    ["W2","dis","get_instructions","width","same identity function, width=80"],
+    ["W3","tokenize","detect_encoding","encoding","BytesIO(b'x=1\\n').readline, encoding='utf-8'"],
+    ["W4","tokenize","untokenize","errors","[(1,'x'),(0,'')], errors='strict'"],
+    ["W5","bisect","bisect_left","key","[1,3],2, key=None"],
+    ["W6","bisect","insort_right","lo","[1,3],2, lo=0"]
+  ],
+  "inputs":"R38 CPython v3.12.0 commit 0fb18b02c8ad56299d6a2910be0bab8ad601ef24, Doc/library/{module}.rst. Require R38 blob checks and installed source hashes for all three modules. Share identical bytes between frozen R39 and R45. R45 alone can observe exports of the paired dependency in a separate process, once per module at most. No target module imports in the predictor. Record cost and failures separately. Publish and verify both sets of predictions before reference calls.",
+  "reference":"Fresh isolated interpreter with no predictions. Successful control and successful probe yield YES. NO requires successful control plus TypeError naming the queried unexpected keyword per R39. Other outcomes remain UNKNOWN. Compare exact definite answers only. Count all six in coverage. Abstention earns no correct answer.",
+  "gates":["All control tests pass, all input bindings hold, all probes resolve, both YES and NO predicted, no incorrect definites and no previous correct answers lost.","Recover at least one correct previously unresolved answer in each of dis and tokenize. Preserve UNKNOWN on W5 and W6 and require evidence of both real collisions. Count the two abstentions in the coverage denominator.","Publish baseline and run the existing 70% outcome headroom guard before diagnostic scoring. No promotional comparison regardless of outcome. Stop on missing data, no replacement of failed cases or retroactive edits."],
+  "budget":{"logical_limit":16,"control_batches_max":2,"manual_reads":3,"source_reads":3,"dependency_probes_max":3,"seal":1,"reference":1,"baseline":1,"headroom":1,"score":1,"acquisition_retries":0,"external_judges":0,"third_party_execution":0,"paid_calls":0,"installs":0}
+}
