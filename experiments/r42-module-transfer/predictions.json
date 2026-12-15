@@ -1,0 +1,378 @@
+{
+  "binding": {
+    "contract": "2334417a2935f503f6834d552a19b78854f84e06cc03ef076bd326402de8e695",
+    "runner": "f9e957fe149306f81fb97a1d0aa8f3e31b9f3eb17a3a7ecbdbba0e0cc0741bf7"
+  },
+  "channels": [
+    {
+      "manual": {
+        "blob": "e883acd67d6c72f2354b61dc96ff2d39de044529",
+        "bytes": 16941,
+        "commit": "0fb18b02c8ad56299d6a2910be0bab8ad601ef24",
+        "elapsed_ms": 407,
+        "path": "Doc/library/pprint.rst",
+        "repo": "python/cpython"
+      },
+      "module": "pprint",
+      "read_parse_us": 4600,
+      "source_bytes": 24158,
+      "source_sha256": "1585c8d74d7f485590db2af46680ae0a73737ca9fb66022b2bcbbc4c4925e203"
+    },
+    {
+      "manual": {
+        "blob": "732ef3536863cc8f0d9fe2fe068869e5707c2f3e",
+        "bytes": 5443,
+        "commit": "0fb18b02c8ad56299d6a2910be0bab8ad601ef24",
+        "elapsed_ms": 407,
+        "path": "Doc/library/plistlib.rst",
+        "repo": "python/cpython"
+      },
+      "module": "plistlib",
+      "read_parse_us": 4632,
+      "source_bytes": 28582,
+      "source_sha256": "7f427a3b717507598c73bae26ff09d3fb7664540d9b7209ca97be80c76648069"
+    },
+    {
+      "manual": {
+        "blob": "157a7537f97dc6058c70588ee4563454ecd7c48c",
+        "bytes": 20009,
+        "commit": "0fb18b02c8ad56299d6a2910be0bab8ad601ef24",
+        "elapsed_ms": 394,
+        "path": "Doc/library/calendar.rst",
+        "repo": "python/cpython"
+      },
+      "module": "calendar",
+      "read_parse_us": 4090,
+      "source_bytes": 25864,
+      "source_sha256": "0010004d32c694e4afa554db2434952040819c09c438e88d465dcf6d9fb63718"
+    },
+    {
+      "manual": {
+        "blob": "8b00f7b27959b68188a8cc9a5506b943ae6ae770",
+        "bytes": 13920,
+        "commit": "0fb18b02c8ad56299d6a2910be0bab8ad601ef24",
+        "elapsed_ms": 397,
+        "path": "Doc/library/heapq.rst",
+        "repo": "python/cpython"
+      },
+      "module": "heapq",
+      "read_parse_us": 2018,
+      "source_bytes": 23024,
+      "source_sha256": "6d43277e5c76fc0f073cd388fcff852d14d068f6bb6d4886c340f8b75a1229a9"
+    }
+  ],
+  "python": "3.12.16",
+  "rows": [
+    {
+      "baseline": {
+        "answer": "UNKNOWN",
+        "manual": [
+          "UNKNOWN",
+          [
+            115,
+            115
+          ]
+        ],
+        "source": [
+          "YES",
+          [
+            57,
+            62
+          ]
+        ]
+      },
+      "diagnostic": {
+        "answer": "YES",
+        "manual": [
+          "YES",
+          [
+            115,
+            116
+          ]
+        ],
+        "source": [
+          "YES",
+          [
+            57,
+            62
+          ],
+          null
+        ]
+      },
+      "function": "pformat",
+      "id": "T1",
+      "keyword": "sort_dicts",
+      "module": "pprint"
+    },
+    {
+      "baseline": {
+        "answer": "UNKNOWN",
+        "manual": [
+          "UNKNOWN",
+          [
+            115,
+            115
+          ]
+        ],
+        "source": [
+          "NO",
+          [
+            57,
+            62
+          ]
+        ]
+      },
+      "diagnostic": {
+        "answer": "NO",
+        "manual": [
+          "NO",
+          [
+            115,
+            116
+          ]
+        ],
+        "source": [
+          "NO",
+          [
+            57,
+            62
+          ],
+          null
+        ]
+      },
+      "function": "pformat",
+      "id": "T2",
+      "keyword": "stream",
+      "module": "pprint"
+    },
+    {
+      "baseline": {
+        "answer": "YES",
+        "manual": [
+          "YES",
+          [
+            119,
+            119
+          ]
+        ],
+        "source": [
+          "YES",
+          [
+            915,
+            920
+          ]
+        ]
+      },
+      "diagnostic": {
+        "answer": "YES",
+        "manual": [
+          "YES",
+          [
+            119,
+            119
+          ]
+        ],
+        "source": [
+          "YES",
+          [
+            915,
+            920
+          ],
+          null
+        ]
+      },
+      "function": "dumps",
+      "id": "T3",
+      "keyword": "sort_keys",
+      "module": "plistlib"
+    },
+    {
+      "baseline": {
+        "answer": "NO",
+        "manual": [
+          "NO",
+          [
+            119,
+            119
+          ]
+        ],
+        "source": [
+          "NO",
+          [
+            915,
+            920
+          ]
+        ]
+      },
+      "diagnostic": {
+        "answer": "NO",
+        "manual": [
+          "NO",
+          [
+            119,
+            119
+          ]
+        ],
+        "source": [
+          "NO",
+          [
+            915,
+            920
+          ],
+          null
+        ]
+      },
+      "function": "dumps",
+      "id": "T4",
+      "keyword": "dict_type",
+      "module": "plistlib"
+    },
+    {
+      "baseline": {
+        "answer": "UNKNOWN",
+        "manual": [
+          "YES",
+          [
+            359,
+            359
+          ]
+        ],
+        "source": [
+          "UNKNOWN",
+          null
+        ]
+      },
+      "diagnostic": {
+        "answer": "UNKNOWN",
+        "manual": [
+          "YES",
+          [
+            359,
+            359
+          ]
+        ],
+        "source": [
+          "UNKNOWN",
+          null,
+          null
+        ]
+      },
+      "function": "month",
+      "id": "T5",
+      "keyword": "w",
+      "module": "calendar"
+    },
+    {
+      "baseline": {
+        "answer": "UNKNOWN",
+        "manual": [
+          "NO",
+          [
+            359,
+            359
+          ]
+        ],
+        "source": [
+          "UNKNOWN",
+          null
+        ]
+      },
+      "diagnostic": {
+        "answer": "UNKNOWN",
+        "manual": [
+          "NO",
+          [
+            359,
+            359
+          ]
+        ],
+        "source": [
+          "UNKNOWN",
+          null,
+          null
+        ]
+      },
+      "function": "month",
+      "id": "T6",
+      "keyword": "width",
+      "module": "calendar"
+    },
+    {
+      "baseline": {
+        "answer": "YES",
+        "manual": [
+          "YES",
+          [
+            86,
+            86
+          ]
+        ],
+        "source": [
+          "YES",
+          [
+            316,
+            394
+          ]
+        ]
+      },
+      "diagnostic": {
+        "answer": "UNKNOWN",
+        "manual": [
+          "YES",
+          [
+            86,
+            86
+          ]
+        ],
+        "source": [
+          "UNKNOWN",
+          null,
+          null
+        ]
+      },
+      "function": "merge",
+      "id": "T7",
+      "keyword": "reverse",
+      "module": "heapq"
+    },
+    {
+      "baseline": {
+        "answer": "NO",
+        "manual": [
+          "NO",
+          [
+            86,
+            86
+          ]
+        ],
+        "source": [
+          "NO",
+          [
+            316,
+            394
+          ]
+        ]
+      },
+      "diagnostic": {
+        "answer": "UNKNOWN",
+        "manual": [
+          "NO",
+          [
+            86,
+            86
+          ]
+        ],
+        "source": [
+          "UNKNOWN",
+          null,
+          null
+        ]
+      },
+      "function": "merge",
+      "id": "T8",
+      "keyword": "sorted",
+      "module": "heapq"
+    }
+  ],
+  "target_imports": 0
+}

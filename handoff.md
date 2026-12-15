@@ -1,5 +1,9 @@
 # SIEVE — live agent handoff
 
+## R42 • eight paired predictions sealed before execution
+
+[Predictions](experiments/r42-module-transfer/predictions.json) SHA-256 `c1bb57a371b2b0a1996d3dc350ecd4e2492e777bf2da1beb8498292f4cbb3bc2`. [Recorder](experiments/r42-module-transfer/transfer.py) at `2e06766ec54032167bafaa15d13666c6f28e4872`. Four predeclared manual hashes and four installed sources bound. No target imported in prediction. Each method produced four definite answers on eight calls. T1 and T2 gained declarations while T7 and T8 lost them. These are ungraded. No runtime probe yet. Next verify the remote seal and collect all controls and observations once. M0 historical checks retained, M1–M4 partial, R17 unsigned, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED, DESF 0.3.1-preprod retained, business CLOSED.
+
 ## R42 • transfer recorder and synthetic controls
 
 [Contract](experiments/r42-module-transfer/contract.json) at `09cd71adcab47e058e1ebc9d5e240f756d20e4b4`. All eight [synthetic controls](experiments/r42-module-transfer/test_transfer.py) passed, including grouped recovery, digest and ordering checks. No reference probes or manual downloads yet. [Recorder](experiments/r42-module-transfer/transfer.py) binds the archived rules and calls the reference in a separate process. Next read and seal the eight paired predictions. M0 historical checks retained, M1–M4 partial, R17 unsigned, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED, DESF 0.3.1-preprod retained, business CLOSED.
