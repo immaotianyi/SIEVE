@@ -1,5 +1,9 @@
 # SIEVE — live agent handoff
 
+## R39-F1 predictions sealed • six new runtime pairs NOT RUN
+
+[Predictions](experiments/r39-forwarding/predictions.json) SHA-256 `3c595835aafeaa2c9bf466150dee5c4a854af0718496bc6f30c63833bb50a766`, code `12ecf5d20aa71180c01bbed39d422241cf023616`. All 8 control groups passed. One pinned difflib manual fetched and rehashed, four prior manuals reused, all five source files bound, R38 baseline regenerated exactly. 12/16 logical units. Both views sealed on 8 regression and 6 additional cases. Next check remote bytes, observe six control and keyword pairs, score separately and run additional baseline headroom. No global or production changes.
+
 ## R39-F1 static candidate frozen • controls pending
 
 [Contract](experiments/r39-forwarding/contract.json) fixed at `4d36d6d0b6d954852c9cc5afb8c19d452974f90e`. [Candidate](sieve_live/keyword_evidence.py), [isolated runner](experiments/r39-forwarding/run.py) and [guards](experiments/r39-forwarding/test_forwarding.py). Next run controls, fetch the one new pinned manual, freeze all predictions and only then run additional calls. No previous evidence is modified. No default change or new authorization.

@@ -1,0 +1,559 @@
+{
+  "code": {
+    "../../sieve_live/keyword_evidence.py": "f82a9d80e1ffe79c8fb7c29adb5c2ce7c14f146ae8f8415a858182d214ef9c55",
+    "../r38-runtime-reference/contract.json": "4d11fe9603a4567b9275bc58e487adcbfae84ac35fa00cfddf36efa2a0fc98d0",
+    "../r38-runtime-reference/predictor.py": "0caa54ea88aa938d22625ebda27df92f0dbea1b7a8f6215740fdfcf419181ea8",
+    "extract.py": "6eeb812985d2cac839dcd44ef0ef45ea0ff4f40459d07792e1407b9410c2e9b2",
+    "observe.py": "683c7bbbedf8280b8bdc06859914679b5430af862d1314eece8e1033377a1358",
+    "run.py": "f9d8b915b9b6d21212433cb761ead14c199d605e1e1d1351b803c9df7c73102d"
+  },
+  "contract": "05a20475cdd2268b7eb66b8634abbadbccb9850c9a5f1acaa077689db32f64ee",
+  "files": [
+    {
+      "doc_blob": "d5b6af8c1928eff6cb08032b44af8f4698f90851",
+      "doc_bytes": 11219,
+      "manual_cached": true,
+      "module": "base64",
+      "path": "base64.py",
+      "source_bytes": 20635,
+      "source_sha256": "8d1f608dbf030d11d6ec4df9e4c55b73fb68cdfbd9f53a7c91684a93b55564b5"
+    },
+    {
+      "doc_blob": "6e6ca7cef3391f343f9e957cc890b875aee8f671",
+      "doc_bytes": 40506,
+      "manual_cached": true,
+      "module": "statistics",
+      "path": "statistics.py",
+      "source_bytes": 50227,
+      "source_sha256": "5845851a5833a1436bfdfd19001f7cd6b4d95a438b76c47162897106d29449c6"
+    },
+    {
+      "doc_blob": "e2952ce3cc2ca375a3879fa41b2920b2b3ad44cb",
+      "doc_bytes": 11438,
+      "manual_cached": true,
+      "module": "textwrap",
+      "path": "textwrap.py",
+      "source_bytes": 19718,
+      "source_sha256": "62867e40cdea6669b361f72af4d7daf0359f207c92cbeddfc7c7506397c1f31c"
+    },
+    {
+      "doc_blob": "6c3059381776c93d1f8160b94f5d6f04cfef0590",
+      "doc_bytes": 28781,
+      "manual_cached": true,
+      "module": "json",
+      "path": "json/__init__.py",
+      "source_bytes": 14020,
+      "source_sha256": "d5d41e2c29049515d295d81a6d40b4890fbec8d8482cfb401630f8ef2f77e4d5"
+    },
+    {
+      "doc_blob": "c553611401d0185bf8e147783323b7c1e892c484",
+      "doc_bytes": 30482,
+      "manual_cached": false,
+      "module": "difflib",
+      "path": "difflib.py",
+      "source_bytes": 83368,
+      "source_sha256": "3eb2d371b4a171b063921de6bbf115108bc39de8bf72866315868ce2599213b7"
+    }
+  ],
+  "original": "7cde1c16716b6b926c061b0a2def645c3e9a098e704abba66c0fc1851a332cc7",
+  "rows": [
+    {
+      "baseline": "YES",
+      "diagnostic": "YES",
+      "id": "K1",
+      "manual": [
+        "YES",
+        [
+          65,
+          65
+        ]
+      ],
+      "original_doc": [
+        "YES",
+        [
+          65,
+          65
+        ]
+      ],
+      "original_source": [
+        "YES",
+        [
+          65,
+          88
+        ]
+      ],
+      "source": [
+        "YES",
+        [
+          65,
+          88
+        ],
+        null
+      ]
+    },
+    {
+      "baseline": "NO",
+      "diagnostic": "NO",
+      "id": "K2",
+      "manual": [
+        "NO",
+        [
+          108,
+          108
+        ]
+      ],
+      "original_doc": [
+        "NO",
+        [
+          108,
+          108
+        ]
+      ],
+      "original_source": [
+        "NO",
+        [
+          121,
+          134
+        ]
+      ],
+      "source": [
+        "NO",
+        [
+          121,
+          134
+        ],
+        null
+      ]
+    },
+    {
+      "baseline": "YES",
+      "diagnostic": "YES",
+      "id": "K3",
+      "manual": [
+        "YES",
+        [
+          575,
+          575
+        ]
+      ],
+      "original_doc": [
+        "YES",
+        [
+          575,
+          575
+        ]
+      ],
+      "original_source": [
+        "YES",
+        [
+          825,
+          865
+        ]
+      ],
+      "source": [
+        "YES",
+        [
+          825,
+          865
+        ],
+        null
+      ]
+    },
+    {
+      "baseline": "NO",
+      "diagnostic": "NO",
+      "id": "K4",
+      "manual": [
+        "NO",
+        [
+          261,
+          261
+        ]
+      ],
+      "original_doc": [
+        "NO",
+        [
+          261,
+          261
+        ]
+      ],
+      "original_source": [
+        "NO",
+        [
+          601,
+          622
+        ]
+      ],
+      "source": [
+        "NO",
+        [
+          601,
+          622
+        ],
+        null
+      ]
+    },
+    {
+      "baseline": "UNKNOWN",
+      "diagnostic": "YES",
+      "id": "K5",
+      "manual": [
+        "YES",
+        [
+          54,
+          56
+        ]
+      ],
+      "original_doc": [
+        "UNKNOWN",
+        [
+          54,
+          54
+        ]
+      ],
+      "original_source": [
+        "UNKNOWN",
+        [
+          398,
+          411
+        ]
+      ],
+      "source": [
+        "YES",
+        [
+          398,
+          411
+        ],
+        {
+          "call_line": 410,
+          "constructor": "TextWrapper",
+          "constructor_lines": [
+            112,
+            137
+          ]
+        }
+      ]
+    },
+    {
+      "baseline": "YES",
+      "diagnostic": "YES",
+      "id": "K6",
+      "manual": [
+        "YES",
+        [
+          106,
+          106
+        ]
+      ],
+      "original_doc": [
+        "YES",
+        [
+          106,
+          106
+        ]
+      ],
+      "original_source": [
+        "YES",
+        [
+          470,
+          485
+        ]
+      ],
+      "source": [
+        "YES",
+        [
+          470,
+          485
+        ],
+        null
+      ]
+    },
+    {
+      "baseline": "UNKNOWN",
+      "diagnostic": "YES",
+      "id": "K7",
+      "manual": [
+        "YES",
+        [
+          207,
+          210
+        ]
+      ],
+      "original_doc": [
+        "UNKNOWN",
+        [
+          207,
+          207
+        ]
+      ],
+      "original_source": [
+        "YES",
+        [
+          183,
+          238
+        ]
+      ],
+      "source": [
+        "YES",
+        [
+          183,
+          238
+        ],
+        null
+      ]
+    },
+    {
+      "baseline": "UNKNOWN",
+      "diagnostic": "UNKNOWN",
+      "id": "K8",
+      "manual": [
+        "UNKNOWN",
+        [
+          284,
+          284
+        ]
+      ],
+      "original_doc": [
+        "UNKNOWN",
+        [
+          284,
+          284
+        ]
+      ],
+      "original_source": [
+        "UNKNOWN",
+        [
+          299,
+          359
+        ]
+      ],
+      "source": [
+        "UNKNOWN",
+        [
+          299,
+          359
+        ],
+        null
+      ]
+    },
+    {
+      "baseline": "UNKNOWN",
+      "diagnostic": "YES",
+      "id": "N1",
+      "manual": [
+        "YES",
+        [
+          137,
+          140
+        ]
+      ],
+      "original_doc": [
+        "UNKNOWN",
+        [
+          137,
+          137
+        ]
+      ],
+      "original_source": [
+        "YES",
+        [
+          120,
+          180
+        ]
+      ],
+      "source": [
+        "YES",
+        [
+          120,
+          180
+        ],
+        null
+      ]
+    },
+    {
+      "baseline": "UNKNOWN",
+      "diagnostic": "UNKNOWN",
+      "id": "N2",
+      "manual": [
+        "UNKNOWN",
+        [
+          225,
+          225
+        ]
+      ],
+      "original_doc": [
+        "UNKNOWN",
+        [
+          225,
+          225
+        ]
+      ],
+      "original_source": [
+        "UNKNOWN",
+        [
+          274,
+          296
+        ]
+      ],
+      "source": [
+        "UNKNOWN",
+        [
+          274,
+          296
+        ],
+        null
+      ]
+    },
+    {
+      "baseline": "UNKNOWN",
+      "diagnostic": "YES",
+      "id": "N3",
+      "manual": [
+        "YES",
+        [
+          20,
+          25
+        ]
+      ],
+      "original_doc": [
+        "UNKNOWN",
+        [
+          20,
+          20
+        ]
+      ],
+      "original_source": [
+        "UNKNOWN",
+        [
+          373,
+          384
+        ]
+      ],
+      "source": [
+        "YES",
+        [
+          373,
+          384
+        ],
+        {
+          "call_line": 383,
+          "constructor": "TextWrapper",
+          "constructor_lines": [
+            112,
+            137
+          ]
+        }
+      ]
+    },
+    {
+      "baseline": "UNKNOWN",
+      "diagnostic": "NO",
+      "id": "N4",
+      "manual": [
+        "NO",
+        [
+          54,
+          56
+        ]
+      ],
+      "original_doc": [
+        "UNKNOWN",
+        [
+          54,
+          54
+        ]
+      ],
+      "original_source": [
+        "UNKNOWN",
+        [
+          398,
+          411
+        ]
+      ],
+      "source": [
+        "NO",
+        [
+          398,
+          411
+        ],
+        {
+          "call_line": 410,
+          "constructor": "TextWrapper",
+          "constructor_lines": [
+            112,
+            137
+          ]
+        }
+      ]
+    },
+    {
+      "baseline": "YES",
+      "diagnostic": "YES",
+      "id": "N5",
+      "manual": [
+        "YES",
+        [
+          194,
+          194
+        ]
+      ],
+      "original_doc": [
+        "YES",
+        [
+          194,
+          194
+        ]
+      ],
+      "original_source": [
+        "YES",
+        [
+          666,
+          712
+        ]
+      ],
+      "source": [
+        "YES",
+        [
+          666,
+          712
+        ],
+        null
+      ]
+    },
+    {
+      "baseline": "NO",
+      "diagnostic": "NO",
+      "id": "N6",
+      "manual": [
+        "NO",
+        [
+          194,
+          194
+        ]
+      ],
+      "original_doc": [
+        "NO",
+        [
+          194,
+          194
+        ]
+      ],
+      "original_source": [
+        "NO",
+        [
+          666,
+          712
+        ]
+      ],
+      "source": [
+        "NO",
+        [
+          666,
+          712
+        ],
+        null
+      ]
+    }
+  ],
+  "target_imports": 0
+}
