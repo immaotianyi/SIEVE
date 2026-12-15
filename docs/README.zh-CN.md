@@ -1,8 +1,17 @@
-<img src="assets/sieve-logo.svg" alt="SIEVE 标识" width="96" height="96" />
+<p align="center">
+  <img src="assets/sieve-logo.svg" alt="SIEVE 标识" width="120" height="120" />
+</p>
 
-# SIEVE：筛选、求证、进化
+<h1 align="center">SIEVE</h1>
 
-**Self-Improving Evidence-based Vetting Engine**
+<p align="center"><strong>Self-Improving Evidence-based Vetting Engine</strong></p>
+<p align="center">筛选、求证、进化。 · Select. Verify. Evolve.</p>
+<p align="center">
+  <a href="../README.md">English</a> ·
+  <a href="agent-integration.zh-CN.md">Agent 接入</a> ·
+  <a href="architecture.md">架构</a> ·
+  <a href="../LICENSE">MIT 开源协议</a>
+</p>
 
 SIEVE 面向 AI 辅助研究和技术选型，尝试让 Agent 不仅筛选外部答案，也审查自己的研究行动，并以反证与独立实验验证方法改进。它目前是实验性框架，不是成熟的自动化研究平台。
 
@@ -26,3 +35,9 @@ L0：外部候选。L1：研究行为、证据、成本、停止决策。L2：�
 ## 对外接入验收记录
 
 [原生 CI](https://github.com/immaotianyi/SIEVE/actions/runs/49228229008) 在固定提交 `5a41927c8fcb3b1e4939d4ee1bbf4a243a41317e` 执行：7/7 新增接入测试、65/65 原运行基础设施测试、28/28 DESF 测试，以及原始证据重放与合成档案校验通过。此为工程控制测试，不代表外部独立 Agent 已实战、通用研究能力通过或跨用户学习已证明。
+
+## 开源协议与品牌资产
+
+SIEVE 原创软件及文档采用 [MIT 开源协议](../LICENSE)。第三方代码、数据、源码引用及其他外部材料仍遵循各自适用的权利与许可；MIT 不对这些材料重新授权。项目名称及标识用于识别 SIEVE，不代表背书或授予商标权。
+
+标识：[SVG 矢量原版](assets/sieve-logo.svg) · [PNG 高清版（1024 × 1024）](assets/sieve-logo.png)。
