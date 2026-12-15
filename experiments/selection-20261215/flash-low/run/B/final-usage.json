@@ -1,0 +1,18 @@
+{
+ "model": {
+  "provider": "deepseek-official",
+  "model": "deepseek-flash",
+  "reasoningEffort": "low"
+ },
+ "tokenUsage": {
+  "uncachedInputTokens": 2765,
+  "outputTokens": 3337,
+  "cacheReadTokens": 15104,
+  "cacheWriteTokens": 0
+ },
+ "calls": 1,
+ "wallMs": 12657,
+ "toolCalls": 0,
+ "sessionFingerprint": "839fb73c516ce13dfdec216aea5ac0379b1db3803161c7cb820ca7dadb18bb82",
+ "observedEnd": "idle"
+}

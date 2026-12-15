@@ -1,5 +1,9 @@
 # SIEVE — live agent handoff
 
+## 2026-12-15 · Flash Low stopped, D01 registered
+
+[Low records](experiments/selection-20261215/flash-low/run) close the preregistered 72a81f4 diagnostic. Each arm made one request, A 37,424 / B 21,206 / C 37,248 tokens exceeded 21,000. No scores, two incomplete-baseline preflights, all bindings closed. [Separate D01 protocol](experiments/selection-20261215/single/protocol.md) freezes three fresh single-decision sessions and the same 128 public probe results before inference. Only the submission mask varies. Next run D01 with one 75,000-token cap per session and sequential preflights. No Astra rerun or cross-protocol score comparison. DESF 0.3.1-preprod retained. M1–M4 PARTIAL, M5 NOT_GIVEN, business CLOSED.
+
 ## 2026-12-15 · F02 Flash Low preregistration
 
 [Protocol and hashes](experiments/selection-20261215/flash-low/protocol.md) freeze the three-session diagnostic before generation. Baseline is archived Astra medium and the prior Flash Max budget stops. Retain 8 tasks, 64 routes, 40 held-back cases, 21k/46k/75k cumulative checkpoints and the 70% strict-win threshold. The local source revision d61af96 uses the same agent, core and preflight sources as public eb79984. Basic adapter smoke checks passed 64/64. No Low outcome yet. Next run A, freeze its vector and preflight, then B and C as diagnostics only. DESF 0.3.1-preprod retained. M1–M4 PARTIAL, M5 NOT_GIVEN, business CLOSED.

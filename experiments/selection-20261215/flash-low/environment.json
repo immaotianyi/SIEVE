@@ -1,0 +1,29 @@
+{
+ "python": "3.14.0",
+ "platform": "Darwin 25.2.0 arm64",
+ "libraries": {
+  "pandas": "3.0.3",
+  "numpy": "2.4.4",
+  "pydantic-core": "2.46.4",
+  "httpx": "0.28.1",
+  "requests": "2.34.2",
+  "json5": "0.14.0",
+  "python-dateutil": "2.9.0.post0",
+  "wcwidth": "0.7.0",
+  "lxml": "6.0.2",
+  "beautifulsoup4": "4.14.3",
+  "packaging": "26.2"
+ },
+ "sqlite_python": "3.50.4",
+ "node -v": "v24.14.0",
+ "ruby -v": "ruby 2.6.10p210 (2022-04-12 revision 67958) [universal.arm64e-darwin25]",
+ "perl -e print($^V)": "v5.34.1",
+ "jq --version": "jq-1.7.1-apple",
+ "git --version": "git version 2.50.1 (Apple Git-155)",
+ "rg --version": "ripgrep 16.0.0 (rev 669cb4c755)",
+ "sqlite3 --version": "3.51.0 2025-06-12 13:14:41 f0ca7bba1c5e232e5d279fad6338121ab55af0c8c68c84cdfb18ba5114dcaapl (64-bit)",
+ "sort --version": "2.3-Apple (197)",
+ "codex --version": "codex-cli 0.177.3",
+ "semver": "7.7.3",
+ "minimatch": "10.1.2"
+}

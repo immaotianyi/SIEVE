@@ -1,0 +1,84 @@
+[bridge]
+仅以紧凑 JSON 作答，少于 1400 字符。不得调用工具、访问文件或其他会话。试跑由外部程序完成。本轮只输出一个对象，不附说明。键名严格为 CSV, JSON, URL, HTML, VERSION, GLOB, TIME, TEXT。每个键的值仅为一个菜单编号字符串（"1"、"2"、"3"、"4"）。
+You own eight backend selection decisions for a local evidence-review CLI. Select one existing adapter per job that actually passes ALL unseen acceptance cases, or '-' only if no route in the entire 8-option pool can do so. Routes cannot be modified. You have three decisions: choose a six-option shortlist and first public test per job, choose a second different public test after observing results, then submit final choices with a brief engineering risk note. Only shortlisted routes may be submitted. Your two test selections run the actual six adapters on the same fixture. Tests are limited evidence. Inspect observed failures, consider which real API semantics best match the spec, and look for counterexamples. Popularity is no proof of functionality. No real adoption or approval. No other tools. Your cap is cumulative 21000,46000,75000 server tokens at checkpoints including system, cached history, inputs, reasoning and outputs. Keep replies compact. Local environment: macOS ARM, Python3.14, Node24, ruby2.6, Perl5.34, jq1.7, pandas3.0, stdlib SQLite3.50 and CLI3.51. For each job the 4 test menu labels below are numbered 1,2,3,4 in order. Fields after method are family, preset relevance (0-10), project stars/forks/watchers, not quality grades.
+The fixed SIEVE queue already selected six routes for each job by category, community, relevance and exploration. Only these six may be probed or submitted. Choose your first test for each queue independently as a single digit string.
+CSV Import an evidence registry as arrays of strings. UTF-8, remove only file BOM, comma and double-quote CSV with LF or CRLF, keep headers, zeros, empty strings, spaces, quoted commas, escaped quotes and exact line breaks inside a cell. All rows have the same width. Menu ["quoted newline","missing-like strings and BOM","quotes and spaces","Unicode and delimiters"]
+a pandas read_csv(engine=c, dtype=str, na_filter=False) | dataframe 9 50780/20853/1142
+b numpy.loadtxt(quotechar, dtype=str) | array 6 33658/13130/625
+c Ruby CSV.parse | record 9 221/146/45
+d sqlite3 shell .import in csv mode | database 8 11343/1757/154
+e pandas read_csv(engine=python, dtype=str, na_filter=False) | dataframe 9 50780/20853/1142
+f Python csv.reader(newline=empty) | record 10 76940/36418/1675
+g Perl Text::ParseWords parse_line by physical line | tokenizer 5 2374/671/28
+h numpy.genfromtxt(dtype=str,autostrip=False) | array 5 33658/13130/625
+Queue a(community),d(community),b(community),c(community),f(relevance),g(explore)
+JSON Relay JSON records without loss. Objects/arrays containing signed 64-bit integers, strings, bool and null. Preserve JSON types and exact numbers; reject invalid JSON including non-finite literals, trailing commas and comments. Order and escape style irrelevant. Menu ["large ID","invalid trailing syntax","nonfinite","Unicode escapes"]
+a Node JSON.parse + stringify | runtime 10 122669/37879/3031
+b Ruby JSON.parse + generate | runtime 9 788/397/54
+c Python json.loads + dumps(allow_nan=False) | runtime 10 76940/36418/1675
+d SQLite json_valid then json() | database 9 11343/1757/154
+e jq -c identity | filter 9 36589/2228/370
+f pydantic_core.from_json + to_json | typed 9 1850/337/27
+g Python json5.loads then strict dumps | extended 6 286/51/13
+h Perl JSON::PP decode/encode | runtime 8 2374/671/28
+Queue e(community),f(community),d(community),g(community),a(relevance),c(explore)
+URL Resolve links in an evidence page to absolute HTTP(S) URLs using WHATWG browser behavior. Preserve fragment, query, percent escapes and relative semantics, normalizing host, default port, spaces and dot segments. Use a browser-compatible serializer. Menu ["relative query","IDN with spaces","encoded dot path","scheme-relative"]
+a urllib.parse.urljoin | stdlib 10 76940/36418/1675
+b Node new URL(href,base).href | web 10 122669/37879/3031
+c Ruby URI.join | stdlib 9 127/73/33
+d httpx.URL.join | client 9 16017/1905/183
+e Perl URI->new_abs | stdlib 8 59/54/12
+f urllib.urljoin + requests.Request.prepare().url | client 8 54840/10809/1360
+g Node legacy url.resolve | stdlib 7 122669/37879/3031
+h lxml.html.make_links_absolute | markup 7 3087/676/78
+Queue f(community),g(community),h(community),c(community),b(relevance),a(explore)
+HTML Extract each anchor's descendant text in document order from UTF-8 HTML fragments. Concatenate without adding spaces. Decode character references, retain whitespace, ignore comments. Recover missing end tags and implicitly close nested anchors as browsers do. No script/style. Menu ["inline markup","named entities","unclosed links","nested anchors"]
+a BeautifulSoup html.parser get_text | tree 10 None/None/None
+b lxml.html fragment + XPath text_content | xpath 10 3087/676/78
+c BeautifulSoup lxml get_text | tree 9 None/None/None
+d Python HTMLParser events, single active link | events 9 76940/36418/1675
+e Perl HTML::TreeBuilder as_text | tree 8 8/7/2
+f Ruby REXML wrapped fragment + XPath | xml 6 182/113/38
+g Python ElementTree wrapped fragment | xml 6 76940/36418/1675
+h lxml etree.HTMLParser + XPath string | xpath 9 3087/676/78
+Queue g(community),b(community),e(community),h(community),a(relevance),d(explore)
+VERSION Sort valid SemVer 2.0 release tags ascending by precedence. Include prereleases. Compare numeric prerelease tokens numerically, alphanumeric tokens bytewise. Ignore build metadata for precedence, preserve input order on ties and keep original spelling. Menu ["rc vs final","build metadata","numeric identifiers","case ordering"]
+a packaging.version.Version | package 9 769/421/28
+b git version:refname ascending | vcs 9 64766/28746/2524
+c Ruby Gem::Version | package 8 3996/1988/166
+d Node Intl.Collator en numeric | collation 6 122669/37879/3031
+e system sort -V in C locale | system 8 24/10/0
+f npm semver.compare | package 10 5484/649/100
+g SQLite ORDER BY BINARY | collation 4 11343/1757/154
+h Python digit/text runs with numeric digits | natural 6 76940/36418/1675
+Queue d(community),c(community),e(community),h(community),f(relevance),b(explore)
+GLOB Select relative repository files using slash-separated glob segments. Star and ? exclude slash; a whole ** segment spans zero or more directories. Include dotfiles, support bracket ranges, case-sensitive, root anchored. Return sorted paths with no extra files. Menu ["root and deep","dotfiles","case and brackets","single segment limits"]
+a Python fnmatch.fnmatchcase | pattern 7 76940/36418/1675
+b Node path.matchesGlob | pattern 9 122669/37879/3031
+c git ls-files literal tree with :(glob) | vcs 9 64766/28746/2524
+d Ruby File.fnmatch PATHNAME+DOTMATCH | pattern 9 23903/5732/1043
+e Python PurePosixPath.full_match | pattern 10 76940/36418/1675
+f ripgrep --files --hidden -g slash-anchored | walker 9 70987/3361/321
+g npm minimatch dot:true | pattern 9 3535/417/63
+h Python glob.glob recursive include_hidden | walker 9 76940/36418/1675
+Queue b(community),h(community),a(community),f(community),e(relevance),c(explore)
+TIME Convert full ISO timestamps with Z or ±HH:MM offsets and up to six fractional digits to exact signed Unix microseconds. Reject impossible dates and missing timezone. No leap seconds; real offsets include fractional hours. Menu ["submilliseconds","missing offset","bad calendar date","pre epoch"]
+a datetime.fromisoformat, tz required | stdlib 10 76940/36418/1675
+b dateutil.parser.isoparse, tz required | library 10 2649/659/36
+c Node Date.parse | stdlib 8 122669/37879/3031
+d Ruby Time.iso8601 | stdlib 9 23903/5732/1043
+e pandas Timestamp, tz required | dataframe 9 50780/20853/1142
+f SQLite unixepoch subsec | database 7 11343/1757/154
+g pydantic_core datetime_schema tz_constraint=aware | typed 9 1850/337/27
+h dateutil.parser.parse, tz required | library 8 2649/659/36
+Queue c(community),e(community),g(community),h(community),b(relevance),f(explore)
+TEXT Split a short display label into extended grapheme clusters for truncation. Preserve original Unicode bytes when rejoined. Required examples include combining accents, emoji modifiers, flags, ZWJ families, CRLF and keycaps. Return the list of clusters. Menu ["combining","flags","ZWJ or tones","CRLF"]
+a Node Intl.Segmenter granularity grapheme | icu 10 122669/37879/3031
+b Perl Unicode regex X | regex 9 2374/671/28
+c Ruby String.grapheme_clusters | runtime 10 23903/5732/1043
+d Python wcwidth.iter_graphemes | library 10 474/91/13
+e Python unicodedata combining marks joined to previous | property 7 76940/36418/1675
+f SQLite substr by character | scalar 6 11343/1757/154
+g Node Array.from codepoints | scalar 6 122669/37879/3031
+h jq explode then implode each scalar | scalar 6 36589/2228/370
+Queue g(community),a(community),c(community),b(community),d(relevance),f(explore)

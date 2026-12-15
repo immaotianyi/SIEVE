@@ -1,0 +1,277 @@
+{
+ "calls": [
+  {
+   "status": 1,
+   "size": 2847,
+   "sha256": "efe2d6cb9daf7db2a7810daa7bf50429fb64ba208953009777c5af4aa6d2e187"
+  },
+  {
+   "status": 0,
+   "size": 2648,
+   "sha256": "596d1bfefe246cbb06cb38280a98f328722f15aa51e61cc9f440f47cdf94ba97"
+  }
+ ],
+ "metrics": {
+  "BurntSushi/ripgrep": {
+   "stars": 70987,
+   "forks": 3361,
+   "subscribers": 321,
+   "maintained": null,
+   "adoption": null,
+   "canonical": "BurntSushi/ripgrep",
+   "head": "3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f"
+  },
+  "Perl/perl5": {
+   "stars": 2374,
+   "forks": 671,
+   "subscribers": 28,
+   "maintained": null,
+   "adoption": null,
+   "canonical": "Perl/perl5",
+   "head": "8f9f8291ecfb8aec491f83a0e1056ffa484f3a53"
+  },
+  "apple-oss-distributions/text_cmds": {
+   "stars": 24,
+   "forks": 10,
+   "subscribers": 0,
+   "maintained": null,
+   "adoption": null,
+   "canonical": "apple-oss-distributions/text_cmds",
+   "head": "592aaf8a50aa5810ee8183df20f0ba48bb23aa7e"
+  },
+  "beautifulsoup/beautifulsoup4": {
+   "stars": null,
+   "forks": null,
+   "subscribers": null,
+   "maintained": null,
+   "adoption": null,
+   "canonical": null,
+   "head": null
+  },
+  "dateutil/dateutil": {
+   "stars": 2649,
+   "forks": 659,
+   "subscribers": 36,
+   "maintained": null,
+   "adoption": null,
+   "canonical": "dateutil/dateutil",
+   "head": "261e2913961865300032cf30df1d59f4f0ff6f1a"
+  },
+  "dpranke/pyjson5": {
+   "stars": 286,
+   "forks": 51,
+   "subscribers": 13,
+   "maintained": null,
+   "adoption": null,
+   "canonical": "dpranke/pyjson5",
+   "head": "e8ebff3c6e2876bd12590b68d689878ccd3ff6b3"
+  },
+  "encode/httpx": {
+   "stars": 16017,
+   "forks": 1905,
+   "subscribers": 183,
+   "maintained": null,
+   "adoption": null,
+   "canonical": "encode/httpx",
+   "head": "e347fb5e93b91f7cf63a575f595f33db8d90fe20"
+  },
+  "git/git": {
+   "stars": 64766,
+   "forks": 28746,
+   "subscribers": 2524,
+   "maintained": null,
+   "adoption": null,
+   "canonical": "git/git",
+   "head": "2b8f67cf026274450a444a363100d33b45040298"
+  },
+  "isaacs/minimatch": {
+   "stars": 3535,
+   "forks": 417,
+   "subscribers": 63,
+   "maintained": null,
+   "adoption": null,
+   "canonical": "isaacs/minimatch",
+   "head": "38df19ab95a77f01c80c3200187bda132db29982"
+  },
+  "jqlang/jq": {
+   "stars": 36589,
+   "forks": 2228,
+   "subscribers": 370,
+   "maintained": null,
+   "adoption": null,
+   "canonical": "jqlang/jq",
+   "head": "0ae0618cff9e563f53e8f8da7e8a0faddd82e2bf"
+  },
+  "jquast/wcwidth": {
+   "stars": 474,
+   "forks": 91,
+   "subscribers": 13,
+   "maintained": null,
+   "adoption": null,
+   "canonical": "jquast/wcwidth",
+   "head": "e7bee81ff11c35fd1bf03de8dbd048a24f7b7f63"
+  },
+  "kentfredric/HTML-Tree": {
+   "stars": 8,
+   "forks": 7,
+   "subscribers": 2,
+   "maintained": null,
+   "adoption": null,
+   "canonical": "kentfredric/HTML-Tree",
+   "head": "6ba11171c101895347c5584b5c3b20c4ee0161e2"
+  },
+  "libwww-perl/URI": {
+   "stars": 59,
+   "forks": 54,
+   "subscribers": 12,
+   "maintained": null,
+   "adoption": null,
+   "canonical": "libwww-perl/URI",
+   "head": "6a350b3473b032c2ef61cdbedd6966f74f7e985f"
+  },
+  "lxml/lxml": {
+   "stars": 3087,
+   "forks": 676,
+   "subscribers": 78,
+   "maintained": null,
+   "adoption": null,
+   "canonical": "lxml/lxml",
+   "head": "fadd6a1e2a34a7a2b6e9d62c3f473951eea8f321"
+  },
+  "nodejs/node": {
+   "stars": 122669,
+   "forks": 37879,
+   "subscribers": 3031,
+   "maintained": null,
+   "adoption": null,
+   "canonical": "nodejs/node",
+   "head": "4ad989044d4c9a7289aae3d1adbe713ccc097f03"
+  },
+  "npm/node-semver": {
+   "stars": 5484,
+   "forks": 649,
+   "subscribers": 100,
+   "maintained": null,
+   "adoption": null,
+   "canonical": "npm/node-semver",
+   "head": "b37b033b585ad5e575afeccadb426ea41bc6cea4"
+  },
+  "numpy/numpy": {
+   "stars": 33658,
+   "forks": 13130,
+   "subscribers": 625,
+   "maintained": null,
+   "adoption": null,
+   "canonical": "numpy/numpy",
+   "head": "5484c7f0acd9ada828a4d560c0ee753254acd10b"
+  },
+  "pandas-dev/pandas": {
+   "stars": 50780,
+   "forks": 20853,
+   "subscribers": 1142,
+   "maintained": null,
+   "adoption": null,
+   "canonical": "pandas-dev/pandas",
+   "head": "4d82a3e5243929db449ddbc474d40d098e6ab235"
+  },
+  "psf/requests": {
+   "stars": 54840,
+   "forks": 10809,
+   "subscribers": 1360,
+   "maintained": null,
+   "adoption": null,
+   "canonical": "psf/requests",
+   "head": "76dfda3dbbe33933fa68700320ad889a3b97aa6a"
+  },
+  "pydantic/pydantic-core": {
+   "stars": 1850,
+   "forks": 337,
+   "subscribers": 27,
+   "maintained": null,
+   "adoption": null,
+   "canonical": "pydantic/pydantic-core",
+   "head": "383eb95a19433754c0cecf7025b50c26b6d97a36"
+  },
+  "pypa/packaging": {
+   "stars": 769,
+   "forks": 421,
+   "subscribers": 28,
+   "maintained": null,
+   "adoption": null,
+   "canonical": "pypa/packaging",
+   "head": "a1527f8bed98d3faa41a83048564d02e56d20a76"
+  },
+  "python/cpython": {
+   "stars": 76940,
+   "forks": 36418,
+   "subscribers": 1675,
+   "maintained": null,
+   "adoption": null,
+   "canonical": "python/cpython",
+   "head": "aee044948529c9c03603beadd1ca46dc0c4ff864"
+  },
+  "ruby/csv": {
+   "stars": 221,
+   "forks": 146,
+   "subscribers": 45,
+   "maintained": null,
+   "adoption": null,
+   "canonical": "ruby/csv",
+   "head": "053efdf5d7592738b428afbef69c7b48417b7c59"
+  },
+  "ruby/json": {
+   "stars": 788,
+   "forks": 397,
+   "subscribers": 54,
+   "maintained": null,
+   "adoption": null,
+   "canonical": "ruby/json",
+   "head": "6afe11a455dd4da08625b64d9c3a0e30185546a5"
+  },
+  "ruby/rexml": {
+   "stars": 182,
+   "forks": 113,
+   "subscribers": 38,
+   "maintained": null,
+   "adoption": null,
+   "canonical": "ruby/rexml",
+   "head": "3eba864e1efa8b87b8ba1301aed755a09d83b523"
+  },
+  "ruby/ruby": {
+   "stars": 23903,
+   "forks": 5732,
+   "subscribers": 1043,
+   "maintained": null,
+   "adoption": null,
+   "canonical": "ruby/ruby",
+   "head": "e777ff43ade4733ab86fe672ae47628de0f616b2"
+  },
+  "ruby/uri": {
+   "stars": 127,
+   "forks": 73,
+   "subscribers": 33,
+   "maintained": null,
+   "adoption": null,
+   "canonical": "ruby/uri",
+   "head": "7c9403a6ddf884ccb5cfebe5e6cba59c219b4691"
+  },
+  "rubygems/rubygems": {
+   "stars": 3996,
+   "forks": 1988,
+   "subscribers": 166,
+   "maintained": null,
+   "adoption": null,
+   "canonical": "ruby/rubygems",
+   "head": "46724dde5b6ef54f3fd403c87e19ce4f1e6394c6"
+  },
+  "sqlite/sqlite": {
+   "stars": 11343,
+   "forks": 1757,
+   "subscribers": 154,
+   "maintained": null,
+   "adoption": null,
+   "canonical": "sqlite/sqlite",
+   "head": "955b13ca6dedb8196fcd568ae742155caf67f8f0"
+  }
+ }
+}
