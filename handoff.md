@@ -1,5 +1,9 @@
 # SIEVE — live agent handoff
 
+## R46 • recorder ready before acquisition
+
+[Protocol](experiments/r46-wildcard-transfer/contract.json) at `cb13bef00539545bd293b7bfeba47f914119f7be`. [Eight synthetic scoring controls](experiments/r46-wildcard-transfer/test_trial.py) passed. [Recorder](experiments/r46-wildcard-transfer/trial.py) verified code pins and no preloaded targets in an isolated preflight. Next obtain the three inputs, seal all six pairs and verify the public digest before any probe. M0 verified historically, M1–M4 partial, R17 unsigned, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED, DESF 0.3.1-preprod retained, business CLOSED.
+
 ## R45 recovered T7 and T8 • R46 prospective tests frozen
 
 [Eight-case regression](experiments/r45-exports/README.md) reached 6 correct, 2 unknown, 0 wrong. No previous passes were lost. Added cost was one isolated _heapq export observation. [Native checks](https://github.com/immaotianyi/SIEVE/actions/runs/49440057464) passed Ubuntu 178/178 and macOS 177/177. Next seal [six new probes](experiments/r46-wildcard-transfer/contract.json) using dis, tokenize and bisect before runtime observation. This remains diagnostic. M0 verified historically, M1–M4 partial, R17 unsigned, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED, DESF 0.3.1-preprod retained, business CLOSED.
