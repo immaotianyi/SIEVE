@@ -1,5 +1,9 @@
 # SIEVE — live agent handoff
 
+## R42 • transfer recorder and synthetic controls
+
+[Contract](experiments/r42-module-transfer/contract.json) at `09cd71adcab47e058e1ebc9d5e240f756d20e4b4`. All eight [synthetic controls](experiments/r42-module-transfer/test_transfer.py) passed, including grouped recovery, digest and ordering checks. No reference probes or manual downloads yet. [Recorder](experiments/r42-module-transfer/transfer.py) binds the archived rules and calls the reference in a separate process. Next read and seal the eight paired predictions. M0 historical checks retained, M1–M4 partial, R17 unsigned, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED, DESF 0.3.1-preprod retained, business CLOSED.
+
 ## R42 • cross-module transfer frozen before collection
 
 [Contract](experiments/r42-module-transfer/contract.json). R39 only improved on previously inspected modules. Compare its unchanged rule with R38 on eight calls in four further modules. Both answers must be public before observation. This author-defined diagnostic cannot promote any version. Linux task started. No new reference observed. Next validate the collector and guards before reading inputs. M0 historical checks retained, M1–M4 partial, R17 unsigned, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED, DESF 0.3.1-preprod retained, business CLOSED.
