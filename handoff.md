@@ -1,5 +1,9 @@
 # SIEVE — live agent handoff
 
+## R42 • cross-module transfer frozen before collection
+
+[Contract](experiments/r42-module-transfer/contract.json). R39 only improved on previously inspected modules. Compare its unchanged rule with R38 on eight calls in four further modules. Both answers must be public before observation. This author-defined diagnostic cannot promote any version. Linux task started. No new reference observed. Next validate the collector and guards before reading inputs. M0 historical checks retained, M1–M4 partial, R17 unsigned, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED, DESF 0.3.1-preprod retained, business CLOSED.
+
 ## R41 local review • Linux and macOS interface checks passed
 
 [Results](experiments/r41-local-review/results.json) and [hosted logs](https://github.com/immaotianyi/SIEVE/actions/runs/49427203838) for `b4fa9227a44505e31bbf7bfd95c721754b390376`. All 155 Ubuntu and 154 macOS checks passed, including five review controls on each host. Local Linux also passed 155 checks. The Linux session used the R39 record. Review is private and read-only. The hosted jobs exercised both launchers and offline records, with no measurement of user feedback quality or installation on a personal Mac. This merge includes the approved identity and MIT license from `6c3bba540b11636dcc49d7c27fefd5b72b5bf788` with no change to tested code.

@@ -1,0 +1,21 @@
+{
+  "id":"R42-MODULE-TRANSFER",
+  "base":"2a2e07fd3ae8ae29e95454262b3423795941feab",
+  "scope":"Prospective replication only. A comparison of two frozen diagnostic rules on four modules absent from R38 and R39. No training, new challenger, model, production call or adoption. Author-selected pairs share modules and cannot establish general performance.",
+  "question":"Does R39 recover a correct definite answer over R38 in at least two of four additional modules while preserving every correct answer and adding no wrong definite answers?",
+  "cases":[
+    ["T1","pprint","pformat",[{"z":1}],"sort_dicts",false],
+    ["T2","pprint","pformat",[{"z":1}],"stream",null],
+    ["T3","plistlib","dumps",[{"z":1}],"sort_keys",false],
+    ["T4","plistlib","dumps",[{"z":1}],"dict_type",null],
+    ["T5","calendar","month",[2024,2],"w",2],
+    ["T6","calendar","month",[2024,2],"width",2],
+    ["T7","heapq","merge",[[1],[2]],"reverse",false],
+    ["T8","heapq","merge",[[1],[2]],"sorted",true]
+  ],
+  "selection":"Two different keyword probes per API. Formatting, property lists, calendars and iterators. All eight count even when a declaration is absent. No replacements, no selection on scores and no combination with the original 14 rows.",
+  "inputs":"Reuse the exact R38 documentation commit and receipt checks for Doc/library/{module}.rst, and CPython 3.12.16 Linux installed stdlib {module}.py at the same 262144 byte ceiling. One read per channel per module. The two methods must use the same bytes. Report hashes and acquisition time. Missing input stops the study as incomplete.",
+  "rules":"Frozen R38 predictor and R39 keyword_evidence at base. Parse only. Require two matching definite channels. No importing any target during prediction. Freeze both sets of answers in GitHub before calls. Separate isolated python3 -I -S -B observation process receives only the frozen cases. Run without the keyword first, then with it using fresh inputs. Consume merge into a list. Use R39 control and TypeError classification. Measure completion only.",
+  "acceptance":"All controls pass first. Require eight definite references, at least one YES and NO prediction under R39, no wrong definite R39 answers, no lost baseline PASS and at least one new PASS in each of at least two distinct modules. Report strict wins, ties, regressions, unknowns, failed controls and per-module counts. Execute the existing 70% headroom preflight on the sealed baseline outcomes. This is non-promotional regardless of result.",
+  "budget":{"unit":"logical batch or per-module read","limit":14,"controls":1,"manuals":4,"local_sources":4,"seal":1,"observe":1,"baseline_score":1,"preflight":1,"diagnostic_score":1,"retries":0,"external_runtime":0,"installs":0,"paid_calls":0,"new_judges":0,"publications_of_private_data":0}
+}
