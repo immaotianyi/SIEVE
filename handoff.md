@@ -1,5 +1,9 @@
 # SIEVE — live agent handoff
 
+## R42 failed transfer • R43 independent replay frozen
+
+[R42 results](experiments/r42-module-transfer/README.md). 4/8 correct for both methods. T1–T2 improved in one module. T7–T8 regressed. The two-module and preservation requirements failed. No changes to either rule. Linux session completed and reviewed at 14/14 logical units. [R43](experiments/r43-transfer-replay/contract.json) adds an independent replay to protect these negative results. Next verify the nine sealed files and rederive counts and gate failures on both systems. M0 historical checks retained, M1–M4 partial, R17 unsigned, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED, DESF 0.3.1-preprod retained, business CLOSED.
+
 ## R42 • observed outcomes and baseline fixed
 
 Re-read [sealed predictions](experiments/r42-module-transfer/predictions.json) from `58efeff39d7116d8d530eab25061262c2eca745a` on GitHub and matched SHA-256 before the calls. [Eight controls and eight observed outcomes](experiments/r42-module-transfer/observed.json) are definite. [Baseline](experiments/r42-module-transfer/baseline.json) has four PASS and four UNKNOWN. [Preflight](experiments/r42-module-transfer/headroom.json) blocks promotion because at most four strict wins are possible and six are required. No new policy comparison authorized by this check. Next report the frozen diagnostic and all regressions. M0 historical checks retained, M1–M4 partial, R17 unsigned, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED, DESF 0.3.1-preprod retained, business CLOSED.

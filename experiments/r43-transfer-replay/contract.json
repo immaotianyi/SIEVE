@@ -1,0 +1,6 @@
+{
+  "id":"R43-TRANSFER-REPLAY",
+  "scope":"Offline archive checks only. Retain R40 manifest and individual denominators. Extend the standard verification command to expose the failed R42 transfer and all lost passes. No new observations, deployment, scoring policy or permission change.",
+  "acceptance":["Use a second immutable digest list. R38 and R39 continue to replay identically.","Recompute R42 controls, grades, gains by distinct module, regressions, gate failures and preflight from pinned records. Fail on row or receipt substitution, changed losses, threshold, wrong keyword and scope escalation.","Report the three cohorts separately. Run local and native hosted controls without importing target APIs or fetching data for replay."],
+  "budget":{"external_research":0,"new_observations":0,"dependencies":0,"local_suite_batches_max":5,"hosted_per_revision":1}
+}

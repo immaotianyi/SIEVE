@@ -1,0 +1,20 @@
+{
+  "id": "R42-MODULE-TRANSFER",
+  "status": "TRANSFER_FAILED_RETAIN_BASELINE",
+  "contract": "09cd71adcab47e058e1ebc9d5e240f756d20e4b4",
+  "recorder": "2e06766ec54032167bafaa15d13666c6f28e4872",
+  "pre_observation_commit": "58efeff39d7116d8d530eab25061262c2eca745a",
+  "remote_seal_checked_before_probes": "c1bb57a371b2b0a1996d3dc350ecd4e2492e777bf2da1beb8498292f4cbb3bc2",
+  "baseline_and_observations": "e34d62ab2ec55291d12b4caf80b1a0b5e1225a38",
+  "cost": {
+    "units": 14, "limit": 14, "retries": 0, "synthetic_controls": 8,
+    "manual_bytes": 56313, "manual_elapsed_ms": 1605,
+    "source_bytes": 101628, "source_read_parse_us": 15340,
+    "controls": 8, "keyword_calls": 8, "paid_calls": 0, "package_installs": 0
+  },
+  "exchange": "Finished on Linux. Two requirements supported and two contradicted. No private ledger or feedback packet published.",
+  "reason": "Only one module gained. T7 and T8 lost baseline passes. Both rules had 4 PASS, 4 UNKNOWN and 0 FAIL. The preflight requires 6 wins but allows at most 4.",
+  "stop": "Frozen budget exhausted. No refit or relabeling. Keep R39 opt-in. Additional evidence requires a fresh frozen protocol.",
+  "promotion": "NONE", "champion": "DESF 0.3.1-preprod", "M1_M4": "PARTIAL",
+  "M5": "NOT_GIVEN", "absolute": "NOT_DEMONSTRATED", "business": "CLOSED"
+}

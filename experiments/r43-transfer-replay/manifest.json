@@ -1,0 +1,11 @@
+{
+  "experiments/r42-module-transfer/baseline.json": "174fb20c6f13962e03f5842459a76fb92d4b74133f5ed6eea1d0e60b43fa0047",
+  "experiments/r42-module-transfer/contract.json": "2334417a2935f503f6834d552a19b78854f84e06cc03ef076bd326402de8e695",
+  "experiments/r42-module-transfer/decision.json": "9ddd0891cbf6e9992706410c7682fc202998ed3ef8af49d048184dfaea2e565a",
+  "experiments/r42-module-transfer/headroom.json": "bdd58def8d944ca4bd0529bf761b2d47d6c865b9097935664c4bbaae5c1c856f",
+  "experiments/r42-module-transfer/observed.json": "708775634a58cdb85d7e3d29da82f9268b64cd204b57de31f984e1eb14d21e14",
+  "experiments/r42-module-transfer/predictions.json": "c1bb57a371b2b0a1996d3dc350ecd4e2492e777bf2da1beb8498292f4cbb3bc2",
+  "experiments/r42-module-transfer/scores.json": "a8421da5ee10b7a1ed34ec644805bfbcde55d5647fe4588fead92f1fda6927b8",
+  "experiments/r42-module-transfer/test_transfer.py": "29b00bce33efe1dfa9a30f48c3cba2c4ed7b0fe507a07ad36da6eba56dd4d5b4",
+  "experiments/r42-module-transfer/transfer.py": "f9e957fe149306f81fb97a1d0aa8f3e31b9f3eb17a3a7ecbdbba0e0cc0741bf7"
+}
