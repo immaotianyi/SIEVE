@@ -1,0 +1,62 @@
+{
+  "id": "R41-LOCAL-REVIEW",
+  "status": "LOCAL_INTERFACE_CONTROLS_PASSED",
+  "contract_commit": "d03cf89aeec6af90097c474fac4033f22bf85461",
+  "tested_commit": "b4fa9227a44505e31bbf7bfd95c721754b390376",
+  "run": "https://github.com/immaotianyi/SIEVE/actions/runs/49427203838",
+  "groups_in_order": [
+    "exchange",
+    "helper and platform",
+    "DESF",
+    "replay controls",
+    "R38 controls",
+    "R39 controls",
+    "operational"
+  ],
+  "local_linux": {
+    "passed": 155,
+    "failed": 0,
+    "review_tests_included": 5,
+    "terminal": "Synthetic pseudo-terminal finish and review passed. The local R39 session displayed four requirements with counterevidence."
+  },
+  "job_logs": [
+    {
+      "id": 152142588840,
+      "runner": "ubuntu-latest",
+      "passed": [
+        7,
+        26,
+        28,
+        9,
+        11,
+        8,
+        66
+      ],
+      "total": 155,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "id": 152142589507,
+      "runner": "macos-latest",
+      "passed": [
+        7,
+        26,
+        28,
+        9,
+        11,
+        8,
+        65
+      ],
+      "total": 154,
+      "failed": 0,
+      "skipped": 0
+    }
+  ],
+  "observations": [
+    "The mixed E1/E2 case showed both levels separately with LOW_STRENGTH unchanged.",
+    "The projection preserves original requirement order. Pending, interrupted, locked, stale and empty sessions are rejected.",
+    "State, journal and feedback packet retained their original bytes. No review decision was saved or submitted."
+  ],
+  "scope": "Caller-side interface only. Field effectiveness, individual device installation and independent generalization remain unmeasured. No change to the public packet, authorization, Champion or business gate."
+}

@@ -1,16 +1,23 @@
-<img src="docs/assets/sieve-logo.svg" alt="SIEVE logo" width="96" height="96" />
+<p align="center">
+  <img src="docs/assets/sieve-logo.svg" alt="SIEVE" width="120" height="120" />
+</p>
 
-# SIEVE
+<h1 align="center">SIEVE</h1>
 
-**Self-Improving Evidence-based Vetting Engine**
+<p align="center"><strong>Self-Improving Evidence-based Vetting Engine</strong></p>
+<p align="center">Select. Verify. Evolve. · 筛选、求证、进化。</p>
+<p align="center">
+  <a href="docs/README.zh-CN.md">中文</a> ·
+  <a href="agent/README.md">Agent quickstart</a> ·
+  <a href="docs/architecture.md">Architecture</a> ·
+  <a href="LICENSE">MIT License</a>
+</p>
 
-*Select. Verify. Evolve.* · 筛选、求证、进化。
-
-An experimental evidence-driven research and technical decision framework that evaluates not only candidates, but also the evidence, actions and methods used to select them.
+SIEVE is an experimental evidence-driven framework for AI-assisted research and technical decisions. It evaluates candidates, evidence, actions, and the methods used to select them.
 
 > Popularity prioritizes discovery. Evidence determines what to believe. Independent experiments determine what to adopt.
 
-[中文说明](docs/README.zh-CN.md) · [Agent quickstart](agent/README.md) · [中文 Agent 接入](docs/agent-integration.zh-CN.md) · [Architecture](docs/architecture.md) · [Live handoff](handoff.md)
+[中文 Agent 接入](docs/agent-integration.zh-CN.md) · [Live handoff](handoff.md)
 
 **Status: research prototype. Global Champion DESF 0.3.1-preprod; business gate CLOSED. No autonomous adoption or demonstrated general self-improvement.**
 
@@ -47,7 +54,7 @@ The loop is an architectural objective, not evidence that every stage is fully a
 
 ## Use SIEVE with your own AI agent
 
-**New: experimental Agent Exchange.** Bring your own model and authorized search tools. The local CLI accepts a frozen contract and complete reported outcomes, then automatically records typed feedback for future use. No network access, API key, dependencies, telemetry or automatic adoption.
+**Experimental Agent Exchange.** Bring your own model and authorized search tools. The local CLI accepts a frozen contract and complete reported outcomes, then automatically records typed feedback for future use. No network access, API key, dependencies, telemetry or automatic adoption.
 
 ```sh
 git clone https://github.com/immaotianyi/SIEVE.git
@@ -129,4 +136,10 @@ See [roadmap](ROADMAP.md), [absolute preproduction proof](PREPRODUCTION.md), [go
 
 ## Contribute feedback responsibly
 
-Use the local agent exchange to capture a gap; share only an explicitly reviewed, redacted, reproducible public report via the issue template. Maintain the exact version, frozen requirements, failure and unknowns. An optional aggregate-only [feedback packet](agent/README.md#optional-automated-public-feedback-handoff) supports approved handoff to maintainers without private task content. No automatic upload, central trust or self-approved improvement. Do not commit private records, credentials or unlicensed third-party material. No new software license is asserted; verify rights before copying or redistribution.
+Use the local agent exchange to capture a gap; share only an explicitly reviewed, redacted, reproducible public report via the issue template. Maintain the exact version, frozen requirements, failure and unknowns. An optional aggregate-only [feedback packet](agent/README.md#optional-automated-public-feedback-handoff) supports approved handoff to maintainers without private task content. No automatic upload, central trust or self-approved improvement. Do not commit private records, credentials or unlicensed third-party material.
+
+## License and brand assets
+
+Original SIEVE software and documentation are licensed under the [MIT License](LICENSE). Third-party code, data, source excerpts, and other external materials retain their applicable terms; this license does not relicense them. The project name and logo identify SIEVE and do not imply endorsement or grant trademark rights.
+
+Logo: [SVG](docs/assets/sieve-logo.svg) · [PNG (1024 × 1024)](docs/assets/sieve-logo.png).

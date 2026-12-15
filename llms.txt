@@ -15,6 +15,7 @@ Current global Champion: DESF 0.3.1-preprod. Business gate CLOSED; M1–M4 not j
 
 ## Human and research entry
 - [Project overview](README.md)
+- [MIT License](LICENSE): original SIEVE software and documentation; third-party materials retain their applicable terms.
 - [Architecture and flywheel](docs/architecture.md)
 - [Current handoff](handoff.md)
 - [Frozen goal](experiments/goal-m1-m4-001.json)

@@ -1,5 +1,14 @@
 # 在 Linux 和 macOS 上使用 SIEVE
 
+## 获取双平台版本
+
+两种系统都需要 Node.js 20 或更高版本，可用 `node -v` 检查。下载[开发分支源码包](https://github.com/immaotianyi/SIEVE/archive/refs/heads/r37-cross-platform.zip)并解压到新目录，或用 Git 获取同一分支。
+
+```sh
+git clone --single-branch --branch r37-cross-platform https://github.com/immaotianyi/SIEVE.git SIEVE-local
+cd SIEVE-local
+```
+
 ## Linux 快速启动
 
 在项目根目录运行 `./sieve --check` 自检，再运行 `./sieve`。有交互式终端时显示中文菜单，无终端时仅初始化或检查既有会话。后面的示例中可将 `bash ./SIEVE.command` 换为 `./sieve`。
@@ -8,9 +17,9 @@ Linux 默认会话位于 `~/.local/state/sieve/session`。如果 `XDG_STATE_HOME
 
 ## macOS 快速启动
 
-解压到独立目录，保留原有项目和账本。需要 **Node.js 20 或更高版本**。终端中可运行 `node -v` 检查。没有 Node.js 时可从 [Node.js 官网](https://nodejs.org/) 获取对应架构的安装包。日常入口无需 Python、Git、npm 安装步骤或 API 密钥。
+保留原有项目和账本。没有 Node.js 时可从 [Node.js 官网](https://nodejs.org/) 获取对应架构的安装包。日常入口无需 Python、Git、npm 安装步骤或 API 密钥。
 
-## 第一次启动
+### 第一次启动
 
 双击 **SIEVE.command** 打开中文终端菜单。如果用终端操作，先进入解压目录，然后运行以下命令。脚本不修改系统设置。此源码包没有 Apple 签名或公证，请先核对来源和脚本内容。
 
