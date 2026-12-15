@@ -1,0 +1,15 @@
+{
+ "id":"R38-RUNTIME-REFERENCE-1",
+ "contract_commit":"1ddb15cfb61209e5d43254bc02d1fc3988e23ece",
+ "implementation_commit":"001bbd125b21e9c2a69227c20e67839ef6a28bd6",
+ "sealed_before_observation_commit":"42aea3160a6b79d2e1a14a73f4860e889530c7b0",
+ "public_prediction_sha256_rechecked":true,
+ "controls":{"passed":11,"total":11},
+ "attempts":{"logical":15,"limit":16,"pin_reads":2,"manual":{"reads":4,"bound":4,"bytes":91944,"connector_elapsed_ms":1852},"installed":{"reads":4,"bound":4,"bytes":104600,"local_read_and_parse_us":17939},"baseline_calls":8,"keyword_calls":8,"retries":0,"third_party_execution":0},
+ "reference":"QUALIFIED_CLOSED_FORM_ONLY_8_OF_8",
+ "coverage":"INCOMPLETE_5_PASS_3_UNKNOWN_0_FAIL",
+ "exchange":{"completed":1,"codes":["COUNTEREVIDENCE","LOW_STRENGTH"],"authority":"UNVERIFIED_AGENT_REPORT"},
+ "inflection":{"expectation":"Two declaration views should identify keyword support","discrepancy":"K5 and K8 both variadic but opposite outcomes. K7 only the installed AST answered.","hypotheses":["Forwarding needs callee evidence","A signature may be documented by reference rather than enumerated"],"alternatives":["Treat **kwargs as unconditional support (contradicted by K8)","Trace one bounded downstream declaration and qualified documentation relation","Preserve UNKNOWN when forwarding remains ambiguous"],"decision":"Retain original and register only a scoped non-promotional diagnostic on unresolved rows. No rescoring."},
+ "headroom":{"state":"BLOCKED_PROMOTION_UNREACHABLE","required":6,"maximum":3,"challenger_run":false},
+ "global":{"champion":"DESF 0.3.1-preprod","M0":"historical regression passed","M1_M4":"PARTIAL","M5":"NOT_GIVEN","R17":"unsigned","absolute":"NOT_DEMONSTRATED","business":"CLOSED","promotion":"NONE"}
+}

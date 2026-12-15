@@ -1,5 +1,9 @@
 # SIEVE — live agent handoff
 
+## R38 result • 8/8 objective outcomes, 5/8 coverage • R39 diagnostic frozen
+
+[R38 evidence and costs](experiments/r38-runtime-reference/README.md), [decision](experiments/r38-runtime-reference/decision.json). Verified public prediction SHA before running the isolated oracle. All eight controls and test pairs returned a determinate outcome. Five correct, three UNKNOWN, zero incorrect. Maximum 3/8 strict wins versus 6 required. No promotion competition. Linux Exchange completed with both counterevidence and limited-strength flags at 15/16 logical units. [R39 diagnostic only](experiments/r39-forwarding/diagnostic-contract.json) will examine the three unresolved records locally. Historical M0 passed. M1–M4 partial, R17 unsigned, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED, business CLOSED. Global DESF 0.3.1-preprod unchanged.
+
 ## R38 predictions sealed • observations still NOT RUN
 
 [All eight predictions and receipts](experiments/r38-runtime-reference/predictions.json). Runner `001bbd125b21e9c2a69227c20e67839ef6a28bd6`. 11/11 controls passed. 4/4 pinned GitHub documentation reads rehashed, 4/4 installed AST sources read. Prediction SHA-256 `7cde1c16716b6b926c061b0a2def645c3e9a098e704abba66c0fc1851a332cc7`. Five definite predictions, K5/K7/K8 UNKNOWN. No imported target during prediction. Twelve of sixteen logical units used. Next verify the public seal, run the isolated controls and keyword calls once, score all eight, run headroom, and finish the private Exchange record. No policy, admission or readiness change.

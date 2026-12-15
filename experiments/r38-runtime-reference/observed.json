@@ -1,0 +1,67 @@
+{
+  "binary_sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796",
+  "control_and_keyword_us": 208,
+  "prediction_sha256": "7cde1c16716b6b926c061b0a2def645c3e9a098e704abba66c0fc1851a332cc7",
+  "python": "3.12.16",
+  "rows": [
+    {
+      "control": "OK",
+      "id": "K1",
+      "keyword": "validate",
+      "observed": "YES",
+      "result_type": "bytes"
+    },
+    {
+      "control": "OK",
+      "error": "TypeError",
+      "id": "K2",
+      "keyword": "validate",
+      "message": "urlsafe_b64decode() got an unexpected keyword argument 'validate'",
+      "observed": "NO"
+    },
+    {
+      "control": "OK",
+      "id": "K3",
+      "keyword": "method",
+      "observed": "YES",
+      "result_type": "list"
+    },
+    {
+      "control": "OK",
+      "error": "TypeError",
+      "id": "K4",
+      "keyword": "method",
+      "message": "median() got an unexpected keyword argument 'method'",
+      "observed": "NO"
+    },
+    {
+      "control": "OK",
+      "id": "K5",
+      "keyword": "placeholder",
+      "observed": "YES",
+      "result_type": "str"
+    },
+    {
+      "control": "OK",
+      "id": "K6",
+      "keyword": "predicate",
+      "observed": "YES",
+      "result_type": "str"
+    },
+    {
+      "control": "OK",
+      "id": "K7",
+      "keyword": "sort_keys",
+      "observed": "YES",
+      "result_type": "str"
+    },
+    {
+      "control": "OK",
+      "error": "TypeError",
+      "id": "K8",
+      "keyword": "sort_keys",
+      "message": "JSONDecoder.__init__() got an unexpected keyword argument 'sort_keys'",
+      "observed": "NO"
+    }
+  ]
+}

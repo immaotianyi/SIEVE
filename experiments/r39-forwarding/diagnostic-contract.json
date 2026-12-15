@@ -1,0 +1,8 @@
+{
+ "id":"R39-F0-BOUNDARY",
+ "purpose":"Diagnose R38 K5, K7, K8 failure mechanisms without changing their original scores. No paired competition.",
+ "budget":{"local_inspections":5,"external_reads":0,"runtime_task_calls":0,"paid_calls":0,"retries":0},
+ "evidence":["Read previously hashed manual and AST source for json and textwrap in the R38 records","One additional read of the installed json/decoder.py constructor. Record its digest."],
+ "criteria":["Check whether an explicit doc relationship or syntax explains missing information. Do not infer from substring or a similarly named sibling.","Identify the actual callee used on the frozen call and the limits of applicability before any correction. Do not assume arbitrary **kwargs are accepted.","Keep UNKNOWN for unproven resolution. No live research, policy switch or adoption."],
+ "next":"Freeze any proposed code against new inputs before running it. Retain the original 5/8 outcome and the infeasible promotion gate."
+}

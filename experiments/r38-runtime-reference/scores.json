@@ -1,0 +1,24 @@
+{
+  "business": "CLOSED",
+  "counts": {
+    "FAIL": 0,
+    "PASS": 5,
+    "UNKNOWN": 3
+  },
+  "coverage_passed": false,
+  "independent_semantic_acceptance": false,
+  "observations_sha256": "b84fd93010f8930459312141c00aaace0c81ee2810f6fe0b7b3f892a3ba3773f",
+  "outcomes": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "UNKNOWN",
+    "PASS",
+    "UNKNOWN",
+    "UNKNOWN"
+  ],
+  "prediction_sha256": "7cde1c16716b6b926c061b0a2def645c3e9a098e704abba66c0fc1851a332cc7",
+  "promotion": "NONE",
+  "reference_feasible": true
+}
