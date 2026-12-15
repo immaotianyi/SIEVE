@@ -1,0 +1,40 @@
+{
+ "fetch": [
+  {
+   "bytes": 183732,
+   "code": "200",
+   "ms": 3022,
+   "sha256": "895c42b32ca6f41a283422697e188b3667255f4ab6da32f1e2385ce7661eaa4d",
+   "status": 0,
+   "url": "https://registry.npmjs.org/superagent/-/superagent-10.4.2.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 9,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "lib/node/index.js"
+  },
+  "fail": [
+   "dependencies",
+   "size",
+   "types"
+  ],
+  "files": 21,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "superagent",
+  "size": 627702,
+  "sri_verified": true,
+  "tgz_sha256": "895c42b32ca6f41a283422697e188b3667255f4ab6da32f1e2385ce7661eaa4d",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "10.4.2"
+ }
+}

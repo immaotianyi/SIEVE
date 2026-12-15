@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 1594616,
+   "code": "200",
+   "ms": 3043,
+   "sha256": "eb106d1e9276213d6144b221c103e4abb7d92186734f7505f5a3860427b41a06",
+   "status": 0,
+   "url": "https://registry.npmjs.org/date-fns/-/date-fns-4.4.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "size",
+   "types"
+  ],
+  "files": 5136,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "date-fns",
+  "size": 10902084,
+  "sri_verified": true,
+  "tgz_sha256": "eb106d1e9276213d6144b221c103e4abb7d92186734f7505f5a3860427b41a06",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "4.4.0"
+ }
+}

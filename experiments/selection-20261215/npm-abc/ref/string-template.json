@@ -1,0 +1,36 @@
+{
+ "fetch": [
+  {
+   "bytes": 20438,
+   "code": "200",
+   "ms": 891,
+   "sha256": "d971160952fe69e06ff2df647565ce4180a5d1b6f8f97ac50783d1efc77ee653",
+   "status": 0,
+   "url": "https://registry.npmjs.org/string-template/-/string-template-1.0.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": true,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [],
+  "files": 17,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "string-template",
+  "size": 78908,
+  "sri_verified": true,
+  "tgz_sha256": "d971160952fe69e06ff2df647565ce4180a5d1b6f8f97ac50783d1efc77ee653",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "1.0.0"
+ }
+}

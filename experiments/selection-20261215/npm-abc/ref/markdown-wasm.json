@@ -1,0 +1,36 @@
+{
+ "fetch": [
+  {
+   "bytes": 71800,
+   "code": "200",
+   "ms": 1027,
+   "sha256": "aef5c1baa9ed9fc9f7ff0c30736e4fc7e9c190942ca7a8456d78fd6b93e9516f",
+   "status": 0,
+   "url": "https://registry.npmjs.org/markdown-wasm/-/markdown-wasm-1.2.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": true,
+  "entry": {
+   "ok": true,
+   "path": "dist/markdown.node.js"
+  },
+  "fail": [],
+  "files": 11,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "markdown-wasm",
+  "size": 165140,
+  "sri_verified": true,
+  "tgz_sha256": "aef5c1baa9ed9fc9f7ff0c30736e4fc7e9c190942ca7a8456d78fd6b93e9516f",
+  "type_exists": true,
+  "type_path": "markdown.d.ts",
+  "version": "1.2.0"
+ }
+}

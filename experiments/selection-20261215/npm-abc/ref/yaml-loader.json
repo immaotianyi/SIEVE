@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 3047,
+   "code": "200",
+   "ms": 647,
+   "sha256": "e38adfbdb91d623e91937acf0dc8f6bd5f6db0d9dd09d4de3fdcb8dc39a625ee",
+   "status": 0,
+   "url": "https://registry.npmjs.org/yaml-loader/-/yaml-loader-0.9.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 2,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "dependencies",
+   "types"
+  ],
+  "files": 4,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "yaml-loader",
+  "size": 6442,
+  "sri_verified": true,
+  "tgz_sha256": "e38adfbdb91d623e91937acf0dc8f6bd5f6db0d9dd09d4de3fdcb8dc39a625ee",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "0.9.0"
+ }
+}

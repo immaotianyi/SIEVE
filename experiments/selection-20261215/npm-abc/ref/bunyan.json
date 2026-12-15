@@ -1,0 +1,40 @@
+{
+ "fetch": [
+  {
+   "bytes": 60299,
+   "code": "200",
+   "ms": 601,
+   "sha256": "6aa5bff2c71158f8ea393fb938bf3915cbcb2f2b7d5c24542b01272845c3ffce",
+   "status": 0,
+   "url": "https://registry.npmjs.org/bunyan/-/bunyan-1.8.15.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 4,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "lib/bunyan.js"
+  },
+  "fail": [
+   "optionalDependencies",
+   "size",
+   "types"
+  ],
+  "files": 6,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "bunyan",
+  "size": 201267,
+  "sri_verified": true,
+  "tgz_sha256": "6aa5bff2c71158f8ea393fb938bf3915cbcb2f2b7d5c24542b01272845c3ffce",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "1.8.15"
+ }
+}

@@ -1,0 +1,12 @@
+{"id":"s01","rev":1,"title":"白鹭网关 · 灰度环境","body":"在灰度环境看到 WG-108 时，请等待证书缓存刷新，默认等待 45 秒。不要重新创建租户。"}
+{"id":"s02","rev":1,"title":"白鹭网关 · 正式环境","body":"正式环境 WG-108 表示路由尚未生效。值班工程师应先核对区域映射，映射更新要等三分钟。"}
+{"id":"s03","rev":2,"title":"白鹭网关 · 远端超时","body":"WG-180 表示远端服务超时。客户端使用两次重试，每次间隔五秒。"}
+{"id":"s04","rev":1,"title":"Exporting a notebook","body":"For offline notebooks, the export action places attachments in a sibling folder named media. Absolute paths are not preserved."}
+{"id":"s05","rev":1,"title":"笔记本导入","body":"导入工具会读取附件目录。找不到图片时只保留标题，并将缺失文件的名称记入导入日志。"}
+{"id":"s06","rev":4,"title":"Cache eviction in Finch","body":"Finch removes the least recently used entry once the local cache reaches 640 MiB. Pinned items are retained."}
+{"id":"s07","rev":2,"title":"Finch 服务端存储","body":"每个账号的历史版本暂存七天，服务端按创建时间清理。该规则不影响设备本地副本。"}
+{"id":"s08","rev":1,"title":"导出报表中的日期","body":"分析报表使用 UTC 保存原始时间，页面按查看者选择的时区展示。导出的 CSV 不带时区名称。"}
+{"id":"s09","rev":1,"title":"工作台索引维护","body":"索引状态显示等待时可以继续查阅旧记录。批量修改完成后，最新记录将在下一次刷新时出现。"}
+{"id":"s10","rev":3,"title":"Atlas job recovery","body":"The Atlas worker resumes an interrupted copy from its last checkpoint. A missing checkpoint triggers a clean copy."}
+{"id":"s11","rev":1,"title":"Atlas 迁移预检","body":"Atlas 在复制前检查目标目录剩余空间。磁盘不足会暂停任务，腾出空间后可从控制台继续。"}
+{"id":"s12","rev":1,"title":"同步提示","body":"设备显示 SYNC_411 时，先完成时钟校准。只有状态变为就绪后才能再次同步。"}

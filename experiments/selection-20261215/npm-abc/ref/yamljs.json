@@ -1,0 +1,40 @@
+{
+ "fetch": [
+  {
+   "bytes": 153883,
+   "code": "200",
+   "ms": 1215,
+   "sha256": "74f5f545d585643078afb894cfcb288a87924d880035d10fa73314a21e12d2ba",
+   "status": 0,
+   "url": "https://registry.npmjs.org/yamljs/-/yamljs-0.3.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 2,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "lib/Yaml.js"
+  },
+  "fail": [
+   "dependencies",
+   "size",
+   "types"
+  ],
+  "files": 50,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "yamljs",
+  "size": 694080,
+  "sri_verified": true,
+  "tgz_sha256": "74f5f545d585643078afb894cfcb288a87924d880035d10fa73314a21e12d2ba",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "0.3.0"
+ }
+}

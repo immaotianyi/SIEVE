@@ -1,0 +1,360 @@
+{
+  "ranked": [
+    {
+      "repo": "Virus-101/Repo-Scout",
+      "category": "software",
+      "relevance": 4,
+      "why": "技术选型与静态核查",
+      "stars": 3,
+      "forks": 1,
+      "subscribers": 0,
+      "maintained": null,
+      "adoption": null,
+      "sha": "6562b28e07e8f9141addb19e0913006a31490868",
+      "spdx": "MIT",
+      "priority_interval": [
+        66.25,
+        91.25
+      ],
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "stars": 1.0,
+        "forks": 0.75,
+        "maintained": null,
+        "subscribers": 0.5,
+        "adoption": null
+      }
+    },
+    {
+      "repo": "eshitakundu/ARIS",
+      "category": "software",
+      "relevance": 4,
+      "why": "技术采用建议",
+      "stars": 1,
+      "forks": 0,
+      "subscribers": 0,
+      "maintained": null,
+      "adoption": null,
+      "sha": "1b053738c531a8222f3dc5737c3f043ad7ff3eae",
+      "spdx": "MIT",
+      "priority_interval": [
+        5.0,
+        30.0
+      ],
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "stars": 0.0,
+        "forks": 0.0,
+        "maintained": null,
+        "subscribers": 0.5,
+        "adoption": null
+      }
+    },
+    {
+      "repo": "trippyogi/gitworthy",
+      "category": "software",
+      "relevance": 3,
+      "why": "仓库预检",
+      "stars": 2,
+      "forks": 1,
+      "subscribers": 0,
+      "maintained": null,
+      "adoption": null,
+      "sha": "cffa82a74637042783f8f70d57238a7673506338",
+      "spdx": "MIT",
+      "priority_interval": [
+        41.25,
+        66.25
+      ],
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "stars": 0.5,
+        "forks": 0.75,
+        "maintained": null,
+        "subscribers": 0.5,
+        "adoption": null
+      }
+    },
+    {
+      "repo": "Future-House/paper-qa",
+      "category": "evidence",
+      "relevance": 3,
+      "why": "科学文献有据问答",
+      "stars": 9778,
+      "forks": 974,
+      "subscribers": 62,
+      "maintained": null,
+      "adoption": null,
+      "sha": "c692d0dfeac4a0296599f7fe21a253a58b7ac12a",
+      "spdx": "Apache-2.0",
+      "priority_interval": [
+        75.0,
+        100.0
+      ],
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "stars": 1.0,
+        "forks": 1.0,
+        "maintained": null,
+        "subscribers": 1.0,
+        "adoption": null
+      }
+    },
+    {
+      "repo": "asreview/asreview",
+      "category": "evidence",
+      "relevance": 3,
+      "why": "主动学习筛文献",
+      "stars": 1088,
+      "forks": 197,
+      "subscribers": 21,
+      "maintained": null,
+      "adoption": null,
+      "sha": "45b09da33dfc2bd115e3a79b593a00031d206cf6",
+      "spdx": "Apache-2.0",
+      "priority_interval": [
+        0.0,
+        25.0
+      ],
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "stars": 0.0,
+        "forks": 0.0,
+        "maintained": null,
+        "subscribers": 0.0,
+        "adoption": null
+      }
+    },
+    {
+      "repo": "UKGovernmentBEIS/inspect_ai",
+      "category": "evaluation",
+      "relevance": 3,
+      "why": "任务与评估分离",
+      "stars": 3537,
+      "forks": 1096,
+      "subscribers": 24,
+      "maintained": null,
+      "adoption": null,
+      "sha": "5b0fd593b6977e9a2ef33915256254cabd96cf79",
+      "spdx": "MIT",
+      "priority_interval": [
+        75.0,
+        100.0
+      ],
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "stars": 1.0,
+        "forks": 1.0,
+        "maintained": null,
+        "subscribers": 1.0,
+        "adoption": null
+      }
+    },
+    {
+      "repo": "hypervolve-ai/rsi-compass",
+      "category": "evaluation",
+      "relevance": 4,
+      "why": "自我改进评估",
+      "stars": 21,
+      "forks": 1,
+      "subscribers": 0,
+      "maintained": null,
+      "adoption": null,
+      "sha": "f454e18410cea74191a9cf66df85175c35ef3b6c",
+      "spdx": "Apache-2.0",
+      "priority_interval": [
+        0.0,
+        25.0
+      ],
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "stars": 0.0,
+        "forks": 0.0,
+        "maintained": null,
+        "subscribers": 0.0,
+        "adoption": null
+      }
+    },
+    {
+      "repo": "CherYou/AutoResearchBench",
+      "category": "evaluation",
+      "relevance": 3,
+      "why": "科研检索基准",
+      "stars": 80,
+      "forks": 3,
+      "subscribers": 1,
+      "maintained": null,
+      "adoption": null,
+      "sha": "da243cbbfec046262eccab72057c3a3494578e3a",
+      "spdx": "Apache-2.0",
+      "priority_interval": [
+        37.5,
+        62.5
+      ],
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "stars": 0.5,
+        "forks": 0.5,
+        "maintained": null,
+        "subscribers": 0.5,
+        "adoption": null
+      }
+    },
+    {
+      "repo": "gepa-ai/gepa",
+      "category": "optimization",
+      "relevance": 4,
+      "why": "反馈指导优化",
+      "stars": 7832,
+      "forks": 663,
+      "subscribers": 25,
+      "maintained": null,
+      "adoption": null,
+      "sha": "a1c0d0339aaac1b547448c3b7f0aa7eab63ecc47",
+      "spdx": "MIT",
+      "priority_interval": [
+        0.0,
+        25.0
+      ],
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "stars": 0.0,
+        "forks": 0.0,
+        "maintained": null,
+        "subscribers": 0.0,
+        "adoption": null
+      }
+    },
+    {
+      "repo": "algorithmicsuperintelligence/openevolve",
+      "category": "optimization",
+      "relevance": 4,
+      "why": "演化搜索",
+      "stars": 8020,
+      "forks": 1263,
+      "subscribers": 51,
+      "maintained": null,
+      "adoption": null,
+      "sha": "ec2f40ff47d6f463cd0685c8e4484b1baa49010e",
+      "spdx": "Apache-2.0",
+      "priority_interval": [
+        75.0,
+        100.0
+      ],
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "stars": 1.0,
+        "forks": 1.0,
+        "maintained": null,
+        "subscribers": 1.0,
+        "adoption": null
+      }
+    },
+    {
+      "repo": "EvoScientist/EvoScientist",
+      "category": "research",
+      "relevance": 4,
+      "why": "研究过程与经验积累",
+      "stars": 5172,
+      "forks": 388,
+      "subscribers": 47,
+      "maintained": null,
+      "adoption": null,
+      "sha": "963250a4b7fb097a29419f5e1634eafdf5100bad",
+      "spdx": "Apache-2.0",
+      "priority_interval": [
+        0.0,
+        25.0
+      ],
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "stars": 0.0,
+        "forks": 0.0,
+        "maintained": null,
+        "subscribers": 0.0,
+        "adoption": null
+      }
+    },
+    {
+      "repo": "karpathy/autoresearch",
+      "category": "research",
+      "relevance": 4,
+      "why": "指标驱动实验",
+      "stars": 102299,
+      "forks": 13973,
+      "subscribers": 745,
+      "maintained": null,
+      "adoption": null,
+      "sha": "228791fb499afffb54b46200aca536f79142f117",
+      "spdx": null,
+      "priority_interval": [
+        75.0,
+        100.0
+      ],
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "stars": 1.0,
+        "forks": 1.0,
+        "maintained": null,
+        "subscribers": 1.0,
+        "adoption": null
+      }
+    }
+  ],
+  "queue": [
+    {
+      "repo": "algorithmicsuperintelligence/openevolve",
+      "category": "optimization",
+      "lane": "community",
+      "priority_interval": [
+        75.0,
+        100.0
+      ]
+    },
+    {
+      "repo": "karpathy/autoresearch",
+      "category": "research",
+      "lane": "community",
+      "priority_interval": [
+        75.0,
+        100.0
+      ]
+    },
+    {
+      "repo": "Future-House/paper-qa",
+      "category": "evidence",
+      "lane": "community",
+      "priority_interval": [
+        75.0,
+        100.0
+      ]
+    },
+    {
+      "repo": "UKGovernmentBEIS/inspect_ai",
+      "category": "evaluation",
+      "lane": "community",
+      "priority_interval": [
+        75.0,
+        100.0
+      ]
+    },
+    {
+      "repo": "EvoScientist/EvoScientist",
+      "category": "research",
+      "lane": "relevance",
+      "priority_interval": [
+        0.0,
+        25.0
+      ]
+    },
+    {
+      "repo": "asreview/asreview",
+      "category": "evidence",
+      "lane": "explore",
+      "priority_interval": [
+        0.0,
+        25.0
+      ]
+    }
+  ]
+}

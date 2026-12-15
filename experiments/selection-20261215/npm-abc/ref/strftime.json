@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 18379,
+   "code": "200",
+   "ms": 694,
+   "sha256": "a6d0aab14be9706468621b8580b93b9dc4c500df9e77b2d3cec2d4371cb9a50a",
+   "status": 0,
+   "url": "https://registry.npmjs.org/strftime/-/strftime-0.10.3.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "strftime.js"
+  },
+  "fail": [
+   "types"
+  ],
+  "files": 9,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "strftime",
+  "size": 74565,
+  "sri_verified": true,
+  "tgz_sha256": "a6d0aab14be9706468621b8580b93b9dc4c500df9e77b2d3cec2d4371cb9a50a",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "0.10.3"
+ }
+}

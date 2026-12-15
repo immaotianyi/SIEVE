@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 157624,
+   "code": "200",
+   "ms": 1094,
+   "sha256": "f745d3dee0bddd39f11226335ee6dbbe3d49cc037168f2b31a8cdbe78f0e6216",
+   "status": 0,
+   "url": "https://registry.npmjs.org/pino/-/pino-10.4.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 11,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "pino.js"
+  },
+  "fail": [
+   "dependencies",
+   "size"
+  ],
+  "files": 203,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "pino",
+  "size": 705711,
+  "sri_verified": true,
+  "tgz_sha256": "f745d3dee0bddd39f11226335ee6dbbe3d49cc037168f2b31a8cdbe78f0e6216",
+  "type_exists": true,
+  "type_path": "pino.d.ts",
+  "version": "10.4.0"
+ }
+}

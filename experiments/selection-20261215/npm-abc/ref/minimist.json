@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 15520,
+   "code": "200",
+   "ms": 830,
+   "sha256": "350a76c115b393c19d24654834261e5dc9f0e8cc5e08f3937fa80140f3e4ce83",
+   "status": 0,
+   "url": "https://registry.npmjs.org/minimist/-/minimist-1.2.8.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "types"
+  ],
+  "files": 24,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "minimist",
+  "size": 54477,
+  "sri_verified": true,
+  "tgz_sha256": "350a76c115b393c19d24654834261e5dc9f0e8cc5e08f3937fa80140f3e4ce83",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "1.2.8"
+ }
+}

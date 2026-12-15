@@ -1,0 +1,9 @@
+{
+ "answer": {
+  "max_wins": 4,
+  "n": 12,
+  "required_wins": 9,
+  "state": "BLOCKED_PROMOTION_UNREACHABLE"
+ },
+ "rc": 2
+}

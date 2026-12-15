@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 16463,
+   "code": "200",
+   "ms": 639,
+   "sha256": "22a5b05d62a304c950f24dedb466ea07fb4b458e58bb37b2fe2c69ed2c9ba6c3",
+   "status": 0,
+   "url": "https://registry.npmjs.org/chalk/-/chalk-6.0.1.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "source/index.js"
+  },
+  "fail": [
+   "size",
+   "types"
+  ],
+  "files": 12,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "chalk",
+  "size": 56180,
+  "sri_verified": true,
+  "tgz_sha256": "22a5b05d62a304c950f24dedb466ea07fb4b458e58bb37b2fe2c69ed2c9ba6c3",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "6.0.1"
+ }
+}

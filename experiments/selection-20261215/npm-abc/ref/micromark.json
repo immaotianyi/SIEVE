@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 35783,
+   "code": "200",
+   "ms": 783,
+   "sha256": "2f3f1e4dfc15279ffd246cb739200dd7ce823d047d9648938c3e3ee50be5ee02",
+   "status": 0,
+   "url": "https://registry.npmjs.org/micromark/-/micromark-4.0.3.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 18,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "dependencies",
+   "types"
+  ],
+  "files": 75,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "micromark",
+  "size": 209945,
+  "sri_verified": true,
+  "tgz_sha256": "2f3f1e4dfc15279ffd246cb739200dd7ce823d047d9648938c3e3ee50be5ee02",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "4.0.3"
+ }
+}

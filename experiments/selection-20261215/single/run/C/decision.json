@@ -1,0 +1,26 @@
+{
+ "CSV": {
+  "choice": "f"
+ },
+ "JSON": {
+  "choice": "c"
+ },
+ "URL": {
+  "choice": "b"
+ },
+ "HTML": {
+  "choice": "d"
+ },
+ "VERSION": {
+  "choice": "f"
+ },
+ "GLOB": {
+  "choice": "e"
+ },
+ "TIME": {
+  "choice": "a"
+ },
+ "TEXT": {
+  "choice": "a"
+ }
+}

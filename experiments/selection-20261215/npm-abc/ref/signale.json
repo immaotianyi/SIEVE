@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 10606,
+   "code": "200",
+   "ms": 668,
+   "sha256": "605717b4a85c86f2be5dbf0be646d7bd56a225e200c2650d210127de39f18520",
+   "status": 0,
+   "url": "https://registry.npmjs.org/signale/-/signale-1.4.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 3,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "dependencies",
+   "types"
+  ],
+  "files": 6,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "signale",
+  "size": 37225,
+  "sri_verified": true,
+  "tgz_sha256": "605717b4a85c86f2be5dbf0be646d7bd56a225e200c2650d210127de39f18520",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "1.4.0"
+ }
+}

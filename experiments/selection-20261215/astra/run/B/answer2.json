@@ -1,0 +1,31 @@
+{
+ "usage": {
+  "total": {
+   "totalTokens": 23825,
+   "inputTokens": 23721,
+   "cachedInputTokens": 11520,
+   "cacheWriteInputTokens": 0,
+   "outputTokens": 104,
+   "reasoningOutputTokens": 14
+  },
+  "last": {
+   "totalTokens": 12242,
+   "inputTokens": 12182,
+   "cachedInputTokens": 11520,
+   "cacheWriteInputTokens": 0,
+   "outputTokens": 60,
+   "reasoningOutputTokens": 14
+  },
+  "modelContextWindow": 258400
+ },
+ "items": [
+  "userMessage",
+  "reasoning",
+  "agentMessage"
+ ],
+ "updates": 1,
+ "response": "{\"CSV\":\"2\",\"JSON\":\"3\",\"URL\":\"3\",\"HTML\":\"2\",\"VERSION\":\"2\",\"GLOB\":\"2\",\"TIME\":\"4\",\"TEXT\":\"2\"}",
+ "ms": 4486,
+ "accepted": true,
+ "cap": 46000
+}

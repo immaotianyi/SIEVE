@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 13916,
+   "code": "200",
+   "ms": 648,
+   "sha256": "866174d91a2bb9c7ee0551c50f5be6ae3206478f73e6a41d9bc8a44dd8cb26c7",
+   "status": 0,
+   "url": "https://registry.npmjs.org/lodash.template/-/lodash.template-4.18.1.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 2,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "dependencies"
+  ],
+  "files": 4,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "lodash.template",
+  "size": 50231,
+  "sri_verified": true,
+  "tgz_sha256": "866174d91a2bb9c7ee0551c50f5be6ae3206478f73e6a41d9bc8a44dd8cb26c7",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "4.18.1"
+ }
+}

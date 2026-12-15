@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 10359,
+   "code": "200",
+   "ms": 559,
+   "sha256": "561b7baeafa52120f32a959b39a3251b311d2555261e343e472d4c1685bf2bd1",
+   "status": 0,
+   "url": "https://registry.npmjs.org/json-diff/-/json-diff-1.0.6.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 3,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "lib/index.js"
+  },
+  "fail": [
+   "dependencies",
+   "types"
+  ],
+  "files": 11,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "json-diff",
+  "size": 39630,
+  "sri_verified": true,
+  "tgz_sha256": "561b7baeafa52120f32a959b39a3251b311d2555261e343e472d4c1685bf2bd1",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "1.0.6"
+ }
+}

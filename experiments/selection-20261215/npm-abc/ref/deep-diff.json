@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 121109,
+   "code": "200",
+   "ms": 1122,
+   "sha256": "80f2b6cffe35b99c8de24c3f07f8e94e40df69f821e63a656e9bf30de72e9ea0",
+   "status": 0,
+   "url": "https://registry.npmjs.org/deep-diff/-/deep-diff-1.0.2.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "size",
+   "types"
+  ],
+  "files": 40,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "deep-diff",
+  "size": 542187,
+  "sri_verified": true,
+  "tgz_sha256": "80f2b6cffe35b99c8de24c3f07f8e94e40df69f821e63a656e9bf30de72e9ea0",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "1.0.2"
+ }
+}

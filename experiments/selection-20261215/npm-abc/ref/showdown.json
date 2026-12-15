@@ -1,0 +1,40 @@
+{
+ "fetch": [
+  {
+   "bytes": 166240,
+   "code": "200",
+   "ms": 2087,
+   "sha256": "bc89bd1b2848ae20605d42e19c2b207e2b63d9f48033f5a8f5b8398540484b5b",
+   "status": 0,
+   "url": "https://registry.npmjs.org/showdown/-/showdown-2.1.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 1,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "dist/showdown.js"
+  },
+  "fail": [
+   "dependencies",
+   "size",
+   "types"
+  ],
+  "files": 8,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "showdown",
+  "size": 800519,
+  "sri_verified": true,
+  "tgz_sha256": "bc89bd1b2848ae20605d42e19c2b207e2b63d9f48033f5a8f5b8398540484b5b",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "2.1.0"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "fetch": [
+  {
+   "bytes": 467748,
+   "code": "200",
+   "ms": 1566,
+   "sha256": "3c060c7bd5be36c3a2b0cdf01d6589253a5efb3c66e5e06257dd8b08acc2f16f",
+   "status": 0,
+   "url": "https://registry.npmjs.org/nunjucks/-/nunjucks-3.2.4.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 3,
+   "optionalDependencies": 0,
+   "peerDependencies": 1
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "dependencies",
+   "peerDependencies",
+   "size"
+  ],
+  "files": 35,
+  "gyp": false,
+  "hooks": [],
+  "license": "BSD-2-Clause",
+  "name": "nunjucks",
+  "size": 1774549,
+  "sri_verified": true,
+  "tgz_sha256": "3c060c7bd5be36c3a2b0cdf01d6589253a5efb3c66e5e06257dd8b08acc2f16f",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "3.2.4"
+ }
+}

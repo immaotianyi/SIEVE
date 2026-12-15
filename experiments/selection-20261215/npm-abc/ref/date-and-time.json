@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 153324,
+   "code": "200",
+   "ms": 1170,
+   "sha256": "59788919392cd31d38453c5b2bcf2eb97902035798128f4b5a49dd6a31336389",
+   "status": 0,
+   "url": "https://registry.npmjs.org/date-and-time/-/date-and-time-4.9.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "dist/index.js"
+  },
+  "fail": [
+   "size"
+  ],
+  "files": 1907,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "date-and-time",
+  "size": 855250,
+  "sri_verified": true,
+  "tgz_sha256": "59788919392cd31d38453c5b2bcf2eb97902035798128f4b5a49dd6a31336389",
+  "type_exists": true,
+  "type_path": "dist/index.d.ts",
+  "version": "4.9.0"
+ }
+}

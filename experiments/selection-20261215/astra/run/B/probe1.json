@@ -1,0 +1,386 @@
+{
+ "CSV": {
+  "test": "1",
+  "calls": {
+   "a": {
+    "ok": true,
+    "actual": [
+     [
+      "i",
+      "d"
+     ],
+     [
+      "0",
+      "a\nb"
+     ]
+    ]
+   },
+   "d": {
+    "ok": true,
+    "actual": [
+     [
+      "i",
+      "d"
+     ],
+     [
+      "0",
+      "a\nb"
+     ]
+    ]
+   },
+   "b": {
+    "ok": true,
+    "actual": [
+     [
+      "i",
+      "d"
+     ],
+     [
+      "0",
+      "a\nb"
+     ]
+    ]
+   },
+   "c": {
+    "ok": true,
+    "actual": [
+     [
+      "i",
+      "d"
+     ],
+     [
+      "0",
+      "a\nb"
+     ]
+    ]
+   },
+   "f": {
+    "ok": true,
+    "actual": [
+     [
+      "i",
+      "d"
+     ],
+     [
+      "0",
+      "a\nb"
+     ]
+    ]
+   },
+   "g": {
+    "ok": false,
+    "actual": [
+     [
+      "i",
+      "d"
+     ],
+     [],
+     []
+    ]
+   }
+  }
+ },
+ "JSON": {
+  "test": "1",
+  "calls": {
+   "e": {
+    "ok": true,
+    "actual": {
+     "n": 9007199254740993
+    }
+   },
+   "f": {
+    "ok": true,
+    "actual": {
+     "n": 9007199254740993
+    }
+   },
+   "d": {
+    "ok": true,
+    "actual": {
+     "n": 9007199254740993
+    }
+   },
+   "g": {
+    "ok": true,
+    "actual": {
+     "n": 9007199254740993
+    }
+   },
+   "a": {
+    "ok": false,
+    "actual": {
+     "n": 9007199254740992
+    }
+   },
+   "c": {
+    "ok": true,
+    "actual": {
+     "n": 9007199254740993
+    }
+   }
+  }
+ },
+ "URL": {
+  "test": "2",
+  "calls": {
+   "f": {
+    "ok": true,
+    "actual": "https://xn--bcher-kva.example/a%20b"
+   },
+   "g": {
+    "ok": true,
+    "actual": "https://xn--bcher-kva.example/a%20b"
+   },
+   "h": {
+    "ok": false,
+    "actual": "https://bücher.example/a b"
+   },
+   "c": {
+    "ok": false,
+    "actual": {
+     "engine_error": true
+    },
+    "exception": "RuntimeError",
+    "detail": "('ruby', 1, \"/System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib/ruby/2.6.0/uri/rfc3986_parser.rb:21:in `split':\")"
+   },
+   "b": {
+    "ok": true,
+    "actual": "https://xn--bcher-kva.example/a%20b"
+   },
+   "a": {
+    "ok": false,
+    "actual": "https://bücher.example/a b"
+   }
+  }
+ },
+ "HTML": {
+  "test": "4",
+  "calls": {
+   "g": {
+    "ok": false,
+    "actual": {
+     "engine_error": true
+    },
+    "exception": "ParseError",
+    "detail": "mismatched tag: line 1, column 39"
+   },
+   "b": {
+    "ok": true,
+    "actual": [
+     "one",
+     "two"
+    ]
+   },
+   "e": {
+    "ok": false,
+    "actual": [
+     "onetwo",
+     "two"
+    ]
+   },
+   "h": {
+    "ok": true,
+    "actual": [
+     "one",
+     "two"
+    ]
+   },
+   "a": {
+    "ok": false,
+    "actual": [
+     "onetwo",
+     "two"
+    ]
+   },
+   "d": {
+    "ok": true,
+    "actual": [
+     "one",
+     "two"
+    ]
+   }
+  }
+ },
+ "VERSION": {
+  "test": "3",
+  "calls": {
+   "d": {
+    "ok": true,
+    "actual": [
+     "1.0.0-2",
+     "1.0.0-10",
+     "1.0.0-alpha"
+    ]
+   },
+   "c": {
+    "ok": false,
+    "actual": [
+     "1.0.0-alpha",
+     "1.0.0-2",
+     "1.0.0-10"
+    ]
+   },
+   "e": {
+    "ok": true,
+    "actual": [
+     "1.0.0-2",
+     "1.0.0-10",
+     "1.0.0-alpha"
+    ]
+   },
+   "h": {
+    "ok": true,
+    "actual": [
+     "1.0.0-2",
+     "1.0.0-10",
+     "1.0.0-alpha"
+    ]
+   },
+   "f": {
+    "ok": true,
+    "actual": [
+     "1.0.0-2",
+     "1.0.0-10",
+     "1.0.0-alpha"
+    ]
+   },
+   "b": {
+    "ok": true,
+    "actual": [
+     "1.0.0-2",
+     "1.0.0-10",
+     "1.0.0-alpha"
+    ]
+   }
+  }
+ },
+ "GLOB": {
+  "test": "1",
+  "calls": {
+   "b": {
+    "ok": true,
+    "actual": [
+     "a.ts",
+     "sub/d.ts"
+    ]
+   },
+   "h": {
+    "ok": true,
+    "actual": [
+     "a.ts",
+     "sub/d.ts"
+    ]
+   },
+   "a": {
+    "ok": false,
+    "actual": [
+     "sub/d.ts"
+    ]
+   },
+   "f": {
+    "ok": true,
+    "actual": [
+     "a.ts",
+     "sub/d.ts"
+    ]
+   },
+   "e": {
+    "ok": true,
+    "actual": [
+     "a.ts",
+     "sub/d.ts"
+    ]
+   },
+   "c": {
+    "ok": true,
+    "actual": [
+     "a.ts",
+     "sub/d.ts"
+    ]
+   }
+  }
+ },
+ "TIME": {
+  "test": "1",
+  "calls": {
+   "c": {
+    "ok": false,
+    "actual": 12000
+   },
+   "e": {
+    "ok": true,
+    "actual": 12345
+   },
+   "g": {
+    "ok": true,
+    "actual": 12345
+   },
+   "h": {
+    "ok": true,
+    "actual": 12345
+   },
+   "b": {
+    "ok": true,
+    "actual": 12345
+   },
+   "f": {
+    "ok": false,
+    "actual": 12000
+   }
+  }
+ },
+ "TEXT": {
+  "test": "3",
+  "calls": {
+   "g": {
+    "ok": false,
+    "actual": [
+     "👩",
+     "🏽",
+     "‍",
+     "🔬",
+     "a"
+    ]
+   },
+   "a": {
+    "ok": true,
+    "actual": [
+     "👩🏽‍🔬",
+     "a"
+    ]
+   },
+   "c": {
+    "ok": true,
+    "actual": [
+     "👩🏽‍🔬",
+     "a"
+    ]
+   },
+   "b": {
+    "ok": true,
+    "actual": [
+     "👩🏽‍🔬",
+     "a"
+    ]
+   },
+   "d": {
+    "ok": true,
+    "actual": [
+     "👩🏽‍🔬",
+     "a"
+    ]
+   },
+   "f": {
+    "ok": false,
+    "actual": [
+     "👩",
+     "🏽",
+     "‍",
+     "🔬",
+     "a"
+    ]
+   }
+  }
+ }
+}

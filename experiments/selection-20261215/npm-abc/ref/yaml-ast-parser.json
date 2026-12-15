@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 86935,
+   "code": "200",
+   "ms": 2491,
+   "sha256": "8020fec3360cdb78524a090c7668877ce5f52c28210b71b2b5bb95a5aaa57582",
+   "status": 0,
+   "url": "https://registry.npmjs.org/yaml-ast-parser/-/yaml-ast-parser-0.0.43.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "dist/src/index.js"
+  },
+  "fail": [
+   "size"
+  ],
+  "files": 158,
+  "gyp": false,
+  "hooks": [],
+  "license": "Apache-2.0",
+  "name": "yaml-ast-parser",
+  "size": 414329,
+  "sri_verified": true,
+  "tgz_sha256": "8020fec3360cdb78524a090c7668877ce5f52c28210b71b2b5bb95a5aaa57582",
+  "type_exists": true,
+  "type_path": "dist/src/index.d.ts",
+  "version": "0.0.43"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "fetch": [
+  {
+   "bytes": 8407,
+   "code": "200",
+   "ms": 1620,
+   "sha256": "23b6d8e0cd8460e7d8784d204fa3c7fc6289a0effac8546047d47f2b9f942bc3",
+   "status": 0,
+   "url": "https://registry.npmjs.org/csv-string/-/csv-string-4.1.1.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": true,
+  "entry": {
+   "ok": true,
+   "path": "dist/index.js"
+  },
+  "fail": [],
+  "files": 13,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "csv-string",
+  "size": 30345,
+  "sri_verified": true,
+  "tgz_sha256": "23b6d8e0cd8460e7d8784d204fa3c7fc6289a0effac8546047d47f2b9f942bc3",
+  "type_exists": true,
+  "type_path": "dist/index.d.ts",
+  "version": "4.1.1"
+ }
+}

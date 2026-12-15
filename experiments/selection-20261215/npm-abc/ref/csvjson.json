@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 9058,
+   "code": "200",
+   "ms": 859,
+   "sha256": "73815714423455677c116a6f83c2877cc97a92e4ead679d266adc2b97d5fffd5",
+   "status": 0,
+   "url": "https://registry.npmjs.org/csvjson/-/csvjson-5.1.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "types"
+  ],
+  "files": 16,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "csvjson",
+  "size": 36195,
+  "sri_verified": true,
+  "tgz_sha256": "73815714423455677c116a6f83c2877cc97a92e4ead679d266adc2b97d5fffd5",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "5.1.0"
+ }
+}

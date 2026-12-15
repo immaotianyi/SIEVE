@@ -1,0 +1,2673 @@
+{
+ "CSV": {
+  "a": [
+   {
+    "ok": true,
+    "actual": [
+     [
+      "code",
+      "ref"
+     ],
+     [
+      "003",
+      "a,b"
+     ]
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     [
+      "item",
+      "text"
+     ],
+     [
+      "8",
+      "x\r\ny"
+     ]
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     [
+      "n",
+      "q"
+     ],
+     [
+      "a\"x",
+      "\"ok\""
+     ]
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     [
+      "编号",
+      "备注",
+      "空"
+     ],
+     [
+      "0009",
+      "NULL",
+      ""
+     ]
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      " 中 ",
+      "  x  "
+     ],
+     [
+      "",
+      ""
+     ]
+    ]
+   }
+  ],
+  "b": [
+   {
+    "ok": true,
+    "actual": [
+     [
+      "code",
+      "ref"
+     ],
+     [
+      "003",
+      "a,b"
+     ]
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     [
+      "item",
+      "text"
+     ],
+     [
+      "8",
+      "x\r\ny"
+     ]
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     [
+      "n",
+      "q"
+     ],
+     [
+      "a\"x",
+      "\"ok\""
+     ]
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     [
+      "编号",
+      "备注",
+      "空"
+     ],
+     [
+      "0009",
+      "NULL",
+      ""
+     ]
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      " 中 ",
+      "  x  "
+     ],
+     [
+      "",
+      ""
+     ]
+    ]
+   }
+  ],
+  "c": [
+   {
+    "ok": true,
+    "actual": [
+     [
+      "code",
+      "ref"
+     ],
+     [
+      "003",
+      "a,b"
+     ]
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     [
+      "item",
+      "text"
+     ],
+     [
+      "8",
+      "x\r\ny"
+     ]
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     [
+      "n",
+      "q"
+     ],
+     [
+      "a\"x",
+      "\"ok\""
+     ]
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     [
+      "编号",
+      "备注",
+      "空"
+     ],
+     [
+      "0009",
+      "NULL",
+      ""
+     ]
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      " 中 ",
+      "  x  "
+     ],
+     [
+      "",
+      ""
+     ]
+    ]
+   }
+  ],
+  "d": [
+   {
+    "ok": true,
+    "actual": [
+     [
+      "code",
+      "ref"
+     ],
+     [
+      "003",
+      "a,b"
+     ]
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     [
+      "item",
+      "text"
+     ],
+     [
+      "8",
+      "x\r\ny"
+     ]
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     [
+      "n",
+      "q"
+     ],
+     [
+      "a\"x",
+      "\"ok\""
+     ]
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     [
+      "编号",
+      "备注",
+      "空"
+     ],
+     [
+      "0009",
+      "NULL",
+      ""
+     ]
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      " 中 ",
+      "  x  "
+     ],
+     [
+      "",
+      ""
+     ]
+    ]
+   }
+  ],
+  "e": [
+   {
+    "ok": true,
+    "actual": [
+     [
+      "code",
+      "ref"
+     ],
+     [
+      "003",
+      "a,b"
+     ]
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     [
+      "item",
+      "text"
+     ],
+     [
+      "8",
+      "x\r\ny"
+     ]
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     [
+      "n",
+      "q"
+     ],
+     [
+      "a\"x",
+      "\"ok\""
+     ]
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     [
+      "编号",
+      "备注",
+      "空"
+     ],
+     [
+      "0009",
+      "NULL",
+      ""
+     ]
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      " 中 ",
+      "  x  "
+     ],
+     [
+      "",
+      ""
+     ]
+    ]
+   }
+  ],
+  "f": [
+   {
+    "ok": true,
+    "actual": [
+     [
+      "code",
+      "ref"
+     ],
+     [
+      "003",
+      "a,b"
+     ]
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     [
+      "item",
+      "text"
+     ],
+     [
+      "8",
+      "x\r\ny"
+     ]
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     [
+      "n",
+      "q"
+     ],
+     [
+      "a\"x",
+      "\"ok\""
+     ]
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     [
+      "编号",
+      "备注",
+      "空"
+     ],
+     [
+      "0009",
+      "NULL",
+      ""
+     ]
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      " 中 ",
+      "  x  "
+     ],
+     [
+      "",
+      ""
+     ]
+    ]
+   }
+  ],
+  "g": [
+   {
+    "ok": true,
+    "actual": [
+     [
+      "code",
+      "ref"
+     ],
+     [
+      "003",
+      "a,b"
+     ]
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     [
+      "item",
+      "text"
+     ],
+     [],
+     []
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     [
+      "n",
+      "q"
+     ],
+     [
+      "ax",
+      "ok"
+     ]
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     [
+      "编号",
+      "备注",
+      "空"
+     ],
+     [
+      "0009",
+      "NULL",
+      ""
+     ]
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      " 中 ",
+      "  x  "
+     ],
+     [
+      "",
+      ""
+     ]
+    ]
+   }
+  ],
+  "h": [
+   {
+    "ok": false,
+    "actual": {
+     "engine_error": true
+    },
+    "exception": "ValueError",
+    "detail": "Some errors were detected !"
+   },
+   {
+    "ok": false,
+    "actual": {
+     "engine_error": true
+    },
+    "exception": "ValueError",
+    "detail": "Some errors were detected !"
+   },
+   {
+    "ok": false,
+    "actual": [
+     [
+      "n",
+      "q"
+     ],
+     [
+      "\"a\"\"x\"",
+      "\"\"\"ok\"\"\""
+     ]
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     [
+      "编号",
+      "备注",
+      "空"
+     ],
+     [
+      "0009",
+      "NULL",
+      ""
+     ]
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "中 ",
+      "  x"
+     ],
+     [
+      "",
+      "\"\""
+     ]
+    ]
+   }
+  ]
+ },
+ "JSON": {
+  "a": [
+   {
+    "ok": false,
+    "actual": {
+     "a": [
+      9223372036854776000,
+      -9007199254740996,
+      null
+     ]
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "p": false,
+     "s": "001",
+     "b": [
+      true,
+      0,
+      "中"
+     ]
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   }
+  ],
+  "b": [
+   {
+    "ok": true,
+    "actual": {
+     "a": [
+      9223372036854775807,
+      -9007199254740995,
+      null
+     ]
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "p": false,
+     "s": "001",
+     "b": [
+      true,
+      0,
+      "中"
+     ]
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   {
+    "ok": false,
+    "actual": [
+     1,
+     2
+    ]
+   }
+  ],
+  "c": [
+   {
+    "ok": true,
+    "actual": {
+     "a": [
+      9223372036854775807,
+      -9007199254740995,
+      null
+     ]
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "p": false,
+     "s": "001",
+     "b": [
+      true,
+      0,
+      "中"
+     ]
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   }
+  ],
+  "d": [
+   {
+    "ok": true,
+    "actual": {
+     "a": [
+      9223372036854775807,
+      -9007199254740995,
+      null
+     ]
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "p": false,
+     "s": "001",
+     "b": [
+      true,
+      0,
+      "中"
+     ]
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   }
+  ],
+  "e": [
+   {
+    "ok": true,
+    "actual": {
+     "a": [
+      9223372036854775807,
+      -9007199254740995,
+      null
+     ]
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "p": false,
+     "s": "001",
+     "b": [
+      true,
+      0,
+      "中"
+     ]
+    }
+   },
+   {
+    "ok": false,
+    "actual": {
+     "v": 1.7976931348623157e+308
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   }
+  ],
+  "f": [
+   {
+    "ok": true,
+    "actual": {
+     "a": [
+      9223372036854775807,
+      -9007199254740995,
+      null
+     ]
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "p": false,
+     "s": "001",
+     "b": [
+      true,
+      0,
+      "中"
+     ]
+    }
+   },
+   {
+    "ok": false,
+    "actual": {
+     "v": Infinity
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   }
+  ],
+  "g": [
+   {
+    "ok": true,
+    "actual": {
+     "a": [
+      9223372036854775807,
+      -9007199254740995,
+      null
+     ]
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "p": false,
+     "s": "001",
+     "b": [
+      true,
+      0,
+      "中"
+     ]
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   {
+    "ok": false,
+    "actual": {
+     "x": 1
+    }
+   },
+   {
+    "ok": false,
+    "actual": [
+     1,
+     2
+    ]
+   }
+  ],
+  "h": [
+   {
+    "ok": true,
+    "actual": {
+     "a": [
+      9223372036854775807,
+      -9007199254740995,
+      null
+     ]
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "s": "001",
+     "p": false,
+     "b": [
+      true,
+      0,
+      "中"
+     ]
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   }
+  ]
+ },
+ "URL": {
+  "a": [
+   {
+    "ok": false,
+    "actual": "https://docs.example.org/pkg/图 表?x=1#ref"
+   },
+   {
+    "ok": false,
+    "actual": "https://EXAMPLE.NET:443"
+   },
+   {
+    "ok": false,
+    "actual": "https://docs.example.org/pkg/v1/a/%2E./%7E"
+   },
+   {
+    "ok": true,
+    "actual": "https://docs.example.org/pkg/v1/readme.html?x=1#p2"
+   },
+   {
+    "ok": false,
+    "actual": "https://例子.测试/文"
+   }
+  ],
+  "b": [
+   {
+    "ok": true,
+    "actual": "https://docs.example.org/pkg/%E5%9B%BE%20%E8%A1%A8?x=1#ref"
+   },
+   {
+    "ok": true,
+    "actual": "https://example.net/"
+   },
+   {
+    "ok": true,
+    "actual": "https://docs.example.org/pkg/v1/%7E"
+   },
+   {
+    "ok": true,
+    "actual": "https://docs.example.org/pkg/v1/readme.html?x=1#p2"
+   },
+   {
+    "ok": true,
+    "actual": "https://xn--fsqu00a.xn--0zwm56d/%E6%96%87"
+   }
+  ],
+  "c": [
+   {
+    "ok": false,
+    "actual": {
+     "engine_error": true
+    },
+    "exception": "RuntimeError",
+    "detail": "('ruby', 1, \"/System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib/ruby/2.6.0/uri/rfc3986_parser.rb:21:in `split':\")"
+   },
+   {
+    "ok": false,
+    "actual": "https://EXAMPLE.NET"
+   },
+   {
+    "ok": false,
+    "actual": "https://docs.example.org/pkg/v1/a/%2E./%7E"
+   },
+   {
+    "ok": true,
+    "actual": "https://docs.example.org/pkg/v1/readme.html?x=1#p2"
+   },
+   {
+    "ok": false,
+    "actual": {
+     "engine_error": true
+    },
+    "exception": "RuntimeError",
+    "detail": "('ruby', 1, \"/System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib/ruby/2.6.0/uri/rfc3986_parser.rb:21:in `split':\")"
+   }
+  ],
+  "d": [
+   {
+    "ok": true,
+    "actual": "https://docs.example.org/pkg/%E5%9B%BE%20%E8%A1%A8?x=1#ref"
+   },
+   {
+    "ok": false,
+    "actual": "https://example.net"
+   },
+   {
+    "ok": false,
+    "actual": "https://docs.example.org/pkg/v1/a/%2E./%7E"
+   },
+   {
+    "ok": true,
+    "actual": "https://docs.example.org/pkg/v1/readme.html?x=1#p2"
+   },
+   {
+    "ok": true,
+    "actual": "https://xn--fsqu00a.xn--0zwm56d/%E6%96%87"
+   }
+  ],
+  "e": [
+   {
+    "ok": true,
+    "actual": "https://docs.example.org/pkg/%E5%9B%BE%20%E8%A1%A8?x=1#ref"
+   },
+   {
+    "ok": false,
+    "actual": "https://EXAMPLE.NET:443"
+   },
+   {
+    "ok": false,
+    "actual": "https://docs.example.org/pkg/v1/a/%2E./%7E"
+   },
+   {
+    "ok": true,
+    "actual": "https://docs.example.org/pkg/v1/readme.html?x=1#p2"
+   },
+   {
+    "ok": true,
+    "actual": "https://xn--fsqu00a.xn--0zwm56d/%E6%96%87"
+   }
+  ],
+  "f": [
+   {
+    "ok": true,
+    "actual": "https://docs.example.org/pkg/%E5%9B%BE%20%E8%A1%A8?x=1#ref"
+   },
+   {
+    "ok": false,
+    "actual": "https://example.net:443/"
+   },
+   {
+    "ok": false,
+    "actual": "https://docs.example.org/pkg/v1/a/../~"
+   },
+   {
+    "ok": true,
+    "actual": "https://docs.example.org/pkg/v1/readme.html?x=1#p2"
+   },
+   {
+    "ok": true,
+    "actual": "https://xn--fsqu00a.xn--0zwm56d/%E6%96%87"
+   }
+  ],
+  "g": [
+   {
+    "ok": false,
+    "actual": "https://docs.example.org/pkg/图%20表?x=1#ref"
+   },
+   {
+    "ok": false,
+    "actual": "https://example.net:443/"
+   },
+   {
+    "ok": false,
+    "actual": "https://docs.example.org/pkg/v1/a/%2E./%7E"
+   },
+   {
+    "ok": true,
+    "actual": "https://docs.example.org/pkg/v1/readme.html?x=1#p2"
+   },
+   {
+    "ok": false,
+    "actual": "https://xn--fsqu00a.xn--0zwm56d/文"
+   }
+  ],
+  "h": [
+   {
+    "ok": false,
+    "actual": "https://docs.example.org/pkg/图 表?x=1#ref"
+   },
+   {
+    "ok": false,
+    "actual": "https://EXAMPLE.NET:443"
+   },
+   {
+    "ok": false,
+    "actual": "https://docs.example.org/pkg/v1/a/%2E./%7E"
+   },
+   {
+    "ok": true,
+    "actual": "https://docs.example.org/pkg/v1/readme.html?x=1#p2"
+   },
+   {
+    "ok": false,
+    "actual": "https://例子.测试/文"
+   }
+  ]
+ },
+ "HTML": {
+  "a": [
+   {
+    "ok": true,
+    "actual": [
+     "AB&C"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "Über 来源",
+     " 乙 "
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "xyz",
+     "y"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "see now"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "x≂̸y"
+    ]
+   }
+  ],
+  "b": [
+   {
+    "ok": true,
+    "actual": [
+     "AB&C"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "Über 来源",
+     " 乙 "
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "x",
+     "y"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "see now"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "x≂̸y"
+    ]
+   }
+  ],
+  "c": [
+   {
+    "ok": true,
+    "actual": [
+     "AB&C"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "Über 来源",
+     " 乙 "
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "x",
+     "y"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "see now"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "x≂̸y"
+    ]
+   }
+  ],
+  "d": [
+   {
+    "ok": true,
+    "actual": [
+     "AB&C"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "Über 来源",
+     " 乙 "
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "x",
+     "y"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "see now"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "x≂̸y"
+    ]
+   }
+  ],
+  "e": [
+   {
+    "ok": true,
+    "actual": [
+     "AB&C"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "Über 来源",
+     " 乙 "
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "xyz",
+     "y"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "see now"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "x&NotEqualTilde;y"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "ok": true,
+    "actual": [
+     "AB&C"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "Über&nbsp;来源",
+     " 乙 "
+    ]
+   },
+   {
+    "ok": false,
+    "actual": {
+     "engine_error": true
+    },
+    "exception": "RuntimeError",
+    "detail": "('ruby', 1, '/System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib/ruby/2.6.0/rexml/parsers/baseparser.rb:451:in `')"
+   },
+   {
+    "ok": false,
+    "actual": {
+     "engine_error": true
+    },
+    "exception": "RuntimeError",
+    "detail": "('ruby', 1, '/System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib/ruby/2.6.0/rexml/parsers/baseparser.rb:451:in `')"
+   },
+   {
+    "ok": false,
+    "actual": [
+     "x&NotEqualTilde;y"
+    ]
+   }
+  ],
+  "g": [
+   {
+    "ok": true,
+    "actual": [
+     "AB&C"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": {
+     "engine_error": true
+    },
+    "exception": "ParseError",
+    "detail": "undefined entity: line 1, column 19"
+   },
+   {
+    "ok": false,
+    "actual": {
+     "engine_error": true
+    },
+    "exception": "ParseError",
+    "detail": "mismatched tag: line 1, column 36"
+   },
+   {
+    "ok": false,
+    "actual": {
+     "engine_error": true
+    },
+    "exception": "ParseError",
+    "detail": "mismatched tag: line 1, column 41"
+   },
+   {
+    "ok": false,
+    "actual": {
+     "engine_error": true
+    },
+    "exception": "ParseError",
+    "detail": "undefined entity: line 1, column 16"
+   }
+  ],
+  "h": [
+   {
+    "ok": true,
+    "actual": [
+     "AB&C"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "Über 来源",
+     " 乙 "
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "x",
+     "y"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "see now"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "x≂̸y"
+    ]
+   }
+  ]
+ },
+ "VERSION": {
+  "a": [
+   {
+    "ok": true,
+    "actual": [
+     "1.0.0-alpha",
+     "1.0.0-alpha.2",
+     "1.0.0-alpha.11",
+     "1.0.0"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "1.9.12",
+     "1.10.0",
+     "2.0.0-beta",
+     "2.0.0"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "2.1.0-rc.1",
+     "2.1.0",
+     "2.1.0+abc",
+     "2.1.0+xyz"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "3.0.0-a2",
+     "3.0.0-a10",
+     "3.0.0-B",
+     "3.0.0-1"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "1.0.0-beta",
+     "1.0.0-beta.2",
+     "1.0.0-beta.11",
+     "1.0.0-rc.1",
+     "1.0.0"
+    ]
+   }
+  ],
+  "b": [
+   {
+    "ok": false,
+    "actual": [
+     "1.0.0",
+     "1.0.0-alpha",
+     "1.0.0-alpha.2",
+     "1.0.0-alpha.11"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "1.9.12",
+     "1.10.0",
+     "2.0.0",
+     "2.0.0-beta"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "2.1.0",
+     "2.1.0+abc",
+     "2.1.0+xyz",
+     "2.1.0-rc.1"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "3.0.0-1",
+     "3.0.0-B",
+     "3.0.0-a2",
+     "3.0.0-a10"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "1.0.0",
+     "1.0.0-beta",
+     "1.0.0-beta.2",
+     "1.0.0-beta.11",
+     "1.0.0-rc.1"
+    ]
+   }
+  ],
+  "c": [
+   {
+    "ok": true,
+    "actual": [
+     "1.0.0-alpha",
+     "1.0.0-alpha.2",
+     "1.0.0-alpha.11",
+     "1.0.0"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "1.9.12",
+     "1.10.0",
+     "2.0.0-beta",
+     "2.0.0"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": {
+     "engine_error": true
+    },
+    "exception": "RuntimeError",
+    "detail": "('ruby', 1, '/System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib/ruby/2.6.0/rubygems/version.rb:212:in `initiali')"
+   },
+   {
+    "ok": false,
+    "actual": [
+     "3.0.0-B",
+     "3.0.0-a2",
+     "3.0.0-a10",
+     "3.0.0-1"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "1.0.0-beta",
+     "1.0.0-beta.2",
+     "1.0.0-beta.11",
+     "1.0.0-rc.1",
+     "1.0.0"
+    ]
+   }
+  ],
+  "d": [
+   {
+    "ok": false,
+    "actual": [
+     "1.0.0",
+     "1.0.0-alpha",
+     "1.0.0-alpha.2",
+     "1.0.0-alpha.11"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "1.9.12",
+     "1.10.0",
+     "2.0.0",
+     "2.0.0-beta"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "2.1.0",
+     "2.1.0-rc.1",
+     "2.1.0+abc",
+     "2.1.0+xyz"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "3.0.0-1",
+     "3.0.0-a2",
+     "3.0.0-a10",
+     "3.0.0-B"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "1.0.0",
+     "1.0.0-beta",
+     "1.0.0-beta.2",
+     "1.0.0-beta.11",
+     "1.0.0-rc.1"
+    ]
+   }
+  ],
+  "e": [
+   {
+    "ok": false,
+    "actual": [
+     "1.0.0",
+     "1.0.0-alpha",
+     "1.0.0-alpha.2",
+     "1.0.0-alpha.11"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "1.9.12",
+     "1.10.0",
+     "2.0.0",
+     "2.0.0-beta"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "2.1.0",
+     "2.1.0+abc",
+     "2.1.0+xyz",
+     "2.1.0-rc.1"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "3.0.0-1",
+     "3.0.0-B",
+     "3.0.0-a2",
+     "3.0.0-a10"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "1.0.0",
+     "1.0.0-beta",
+     "1.0.0-beta.2",
+     "1.0.0-beta.11",
+     "1.0.0-rc.1"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "ok": true,
+    "actual": [
+     "1.0.0-alpha",
+     "1.0.0-alpha.2",
+     "1.0.0-alpha.11",
+     "1.0.0"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "1.9.12",
+     "1.10.0",
+     "2.0.0-beta",
+     "2.0.0"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "2.1.0-rc.1",
+     "2.1.0+xyz",
+     "2.1.0+abc",
+     "2.1.0"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "3.0.0-1",
+     "3.0.0-B",
+     "3.0.0-a10",
+     "3.0.0-a2"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "1.0.0-beta",
+     "1.0.0-beta.2",
+     "1.0.0-beta.11",
+     "1.0.0-rc.1",
+     "1.0.0"
+    ]
+   }
+  ],
+  "g": [
+   {
+    "ok": false,
+    "actual": [
+     "1.0.0",
+     "1.0.0-alpha",
+     "1.0.0-alpha.11",
+     "1.0.0-alpha.2"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "1.10.0",
+     "1.9.12",
+     "2.0.0",
+     "2.0.0-beta"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "2.1.0",
+     "2.1.0+abc",
+     "2.1.0+xyz",
+     "2.1.0-rc.1"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "3.0.0-1",
+     "3.0.0-B",
+     "3.0.0-a10",
+     "3.0.0-a2"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "1.0.0",
+     "1.0.0-beta",
+     "1.0.0-beta.11",
+     "1.0.0-beta.2",
+     "1.0.0-rc.1"
+    ]
+   }
+  ],
+  "h": [
+   {
+    "ok": false,
+    "actual": [
+     "1.0.0",
+     "1.0.0-alpha",
+     "1.0.0-alpha.2",
+     "1.0.0-alpha.11"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "1.9.12",
+     "1.10.0",
+     "2.0.0",
+     "2.0.0-beta"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "2.1.0",
+     "2.1.0+abc",
+     "2.1.0+xyz",
+     "2.1.0-rc.1"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "3.0.0-1",
+     "3.0.0-B",
+     "3.0.0-a2",
+     "3.0.0-a10"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "1.0.0",
+     "1.0.0-beta",
+     "1.0.0-beta.2",
+     "1.0.0-beta.11",
+     "1.0.0-rc.1"
+    ]
+   }
+  ]
+ },
+ "GLOB": {
+  "a": [
+   {
+    "ok": false,
+    "actual": [
+     ".hidden.py",
+     "d/x.py",
+     "x.py"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "src/a/b/t2.js",
+     "src/a/tb.js"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "docs/a.md",
+     "docs/c23.md"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "z/data/.2.csv",
+     "z/data/d/2.csv"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "foo/.d/bar.txt",
+     "foo/a/b/bar.txt",
+     "foo/a/bar.txt"
+    ]
+   }
+  ],
+  "b": [
+   {
+    "ok": false,
+    "actual": [
+     "X.PY",
+     "x.py"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "src/a/b/t2.js",
+     "src/a/tb.js",
+     "src/t1.js"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "docs/a.md",
+     "docs/c23.md"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "data/1.csv"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "foo/a/bar.txt"
+    ]
+   }
+  ],
+  "c": [
+   {
+    "ok": true,
+    "actual": [
+     ".hidden.py",
+     "x.py"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "src/a/b/t2.js",
+     "src/a/tb.js",
+     "src/t1.js"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "docs/a.md",
+     "docs/c23.md"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "data/1.csv",
+     "z/data/.2.csv"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "foo/.d/bar.txt",
+     "foo/a/bar.txt"
+    ]
+   }
+  ],
+  "d": [
+   {
+    "ok": true,
+    "actual": [
+     ".hidden.py",
+     "x.py"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "src/a/b/t2.js",
+     "src/a/tb.js",
+     "src/t1.js"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "docs/a.md",
+     "docs/c23.md"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "data/1.csv",
+     "z/data/.2.csv"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "foo/.d/bar.txt",
+     "foo/a/bar.txt"
+    ]
+   }
+  ],
+  "e": [
+   {
+    "ok": true,
+    "actual": [
+     ".hidden.py",
+     "x.py"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "src/a/b/t2.js",
+     "src/a/tb.js",
+     "src/t1.js"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "docs/a.md",
+     "docs/c23.md"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "data/1.csv",
+     "z/data/.2.csv"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "foo/.d/bar.txt",
+     "foo/a/bar.txt"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "ok": true,
+    "actual": [
+     ".hidden.py",
+     "x.py"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "src/a/b/t2.js",
+     "src/a/tb.js",
+     "src/t1.js"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "docs/a.md",
+     "docs/c23.md"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "data/1.csv",
+     "z/data/.2.csv"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "foo/.d/bar.txt",
+     "foo/a/bar.txt"
+    ]
+   }
+  ],
+  "g": [
+   {
+    "ok": true,
+    "actual": [
+     ".hidden.py",
+     "x.py"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "src/a/b/t2.js",
+     "src/a/tb.js",
+     "src/t1.js"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "docs/a.md",
+     "docs/c23.md"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "data/1.csv",
+     "z/data/.2.csv"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "foo/.d/bar.txt",
+     "foo/a/bar.txt"
+    ]
+   }
+  ],
+  "h": [
+   {
+    "ok": true,
+    "actual": [
+     ".hidden.py",
+     "x.py"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "src/a/b/t2.js",
+     "src/a/tb.js",
+     "src/t1.js"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "docs/a.md",
+     "docs/c23.md"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "data/1.csv",
+     "z/data/.2.csv"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "foo/.d/bar.txt",
+     "foo/a/bar.txt"
+    ]
+   }
+  ]
+ },
+ "TIME": {
+  "a": [
+   {
+    "ok": true,
+    "actual": 120007
+   },
+   {
+    "ok": true,
+    "actual": -749996
+   },
+   {
+    "ok": true,
+    "actual": 1709164800000000
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   }
+  ],
+  "b": [
+   {
+    "ok": true,
+    "actual": 120007
+   },
+   {
+    "ok": true,
+    "actual": -749996
+   },
+   {
+    "ok": true,
+    "actual": 1709164800000000
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   }
+  ],
+  "c": [
+   {
+    "ok": false,
+    "actual": 120000
+   },
+   {
+    "ok": false,
+    "actual": -750000
+   },
+   {
+    "ok": true,
+    "actual": 1709164800000000
+   },
+   {
+    "ok": false,
+    "actual": 1777593600000000
+   },
+   {
+    "ok": false,
+    "actual": 1750194552800000
+   }
+  ],
+  "d": [
+   {
+    "ok": true,
+    "actual": 120007
+   },
+   {
+    "ok": true,
+    "actual": -749996
+   },
+   {
+    "ok": true,
+    "actual": 1709164800000000
+   },
+   {
+    "ok": false,
+    "actual": 1777593600000000
+   },
+   {
+    "ok": false,
+    "actual": 1750194552800000
+   }
+  ],
+  "e": [
+   {
+    "ok": true,
+    "actual": 120007
+   },
+   {
+    "ok": true,
+    "actual": -749996
+   },
+   {
+    "ok": true,
+    "actual": 1709164800000000
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   }
+  ],
+  "f": [
+   {
+    "ok": false,
+    "actual": 120000
+   },
+   {
+    "ok": false,
+    "actual": -750000
+   },
+   {
+    "ok": true,
+    "actual": 1709164800000000
+   },
+   {
+    "ok": false,
+    "actual": 1777593600000000
+   },
+   {
+    "ok": false,
+    "actual": 1750194552800000
+   }
+  ],
+  "g": [
+   {
+    "ok": true,
+    "actual": 120007
+   },
+   {
+    "ok": true,
+    "actual": -749996
+   },
+   {
+    "ok": true,
+    "actual": 1709164800000000
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   }
+  ],
+  "h": [
+   {
+    "ok": true,
+    "actual": 120007
+   },
+   {
+    "ok": true,
+    "actual": -749996
+   },
+   {
+    "ok": true,
+    "actual": 1709164800000000
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   }
+  ]
+ },
+ "TEXT": {
+  "a": [
+   {
+    "ok": true,
+    "actual": [
+     "甲",
+     "ạ̈",
+     "Z"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "🇨🇳",
+     "🇯🇵",
+     "🇩"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "👨‍👩‍👧‍👦",
+     "👍🏿"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "3️⃣",
+     "*️⃣",
+     "!"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "x",
+     "\r\n",
+     "a",
+     "\n"
+    ]
+   }
+  ],
+  "b": [
+   {
+    "ok": true,
+    "actual": [
+     "甲",
+     "ạ̈",
+     "Z"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "🇨🇳",
+     "🇯🇵",
+     "🇩"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "👨‍👩‍👧‍👦",
+     "👍🏿"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "3️⃣",
+     "*️⃣",
+     "!"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "x",
+     "\r\n",
+     "a",
+     "\n"
+    ]
+   }
+  ],
+  "c": [
+   {
+    "ok": true,
+    "actual": [
+     "甲",
+     "ạ̈",
+     "Z"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "🇨🇳",
+     "🇯🇵",
+     "🇩"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "👨‍👩‍👧‍👦",
+     "👍🏿"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "3️⃣",
+     "*️⃣",
+     "!"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "x",
+     "\r\n",
+     "a",
+     "\n"
+    ]
+   }
+  ],
+  "d": [
+   {
+    "ok": true,
+    "actual": [
+     "甲",
+     "ạ̈",
+     "Z"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "🇨🇳",
+     "🇯🇵",
+     "🇩"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "👨‍👩‍👧‍👦",
+     "👍🏿"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "3️⃣",
+     "*️⃣",
+     "!"
+    ]
+   },
+   {
+    "ok": true,
+    "actual": [
+     "x",
+     "\r\n",
+     "a",
+     "\n"
+    ]
+   }
+  ],
+  "e": [
+   {
+    "ok": true,
+    "actual": [
+     "甲",
+     "ạ̈",
+     "Z"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "🇨",
+     "🇳",
+     "🇯",
+     "🇵",
+     "🇩"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "👨",
+     "‍",
+     "👩",
+     "‍",
+     "👧",
+     "‍",
+     "👦",
+     "👍",
+     "🏿"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "3",
+     "️",
+     "⃣",
+     "*",
+     "️",
+     "⃣",
+     "!"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "x",
+     "\r",
+     "\n",
+     "a",
+     "\n"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "ok": false,
+    "actual": [
+     "甲",
+     "a",
+     "̈",
+     "̣",
+     "Z"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "🇨",
+     "🇳",
+     "🇯",
+     "🇵",
+     "🇩"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "👨",
+     "‍",
+     "👩",
+     "‍",
+     "👧",
+     "‍",
+     "👦",
+     "👍",
+     "🏿"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "3",
+     "️",
+     "⃣",
+     "*",
+     "️",
+     "⃣",
+     "!"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "x",
+     "\r",
+     "\n",
+     "a",
+     "\n"
+    ]
+   }
+  ],
+  "g": [
+   {
+    "ok": false,
+    "actual": [
+     "甲",
+     "a",
+     "̈",
+     "̣",
+     "Z"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "🇨",
+     "🇳",
+     "🇯",
+     "🇵",
+     "🇩"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "👨",
+     "‍",
+     "👩",
+     "‍",
+     "👧",
+     "‍",
+     "👦",
+     "👍",
+     "🏿"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "3",
+     "️",
+     "⃣",
+     "*",
+     "️",
+     "⃣",
+     "!"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "x",
+     "\r",
+     "\n",
+     "a",
+     "\n"
+    ]
+   }
+  ],
+  "h": [
+   {
+    "ok": false,
+    "actual": [
+     "甲",
+     "a",
+     "̈",
+     "̣",
+     "Z"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "🇨",
+     "🇳",
+     "🇯",
+     "🇵",
+     "🇩"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "👨",
+     "‍",
+     "👩",
+     "‍",
+     "👧",
+     "‍",
+     "👦",
+     "👍",
+     "🏿"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "3",
+     "️",
+     "⃣",
+     "*",
+     "️",
+     "⃣",
+     "!"
+    ]
+   },
+   {
+    "ok": false,
+    "actual": [
+     "x",
+     "\r",
+     "\n",
+     "a",
+     "\n"
+    ]
+   }
+  ]
+ }
+}

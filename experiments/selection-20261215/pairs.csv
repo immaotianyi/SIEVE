@@ -1,0 +1,9 @@
+study,challenger,baseline,win,loss,tie,unknown,missing
+astra,B,A,0,0,8,0,0
+astra,C,B,0,0,8,0,0
+flash-max,B,A,0,0,0,0,8
+flash-max,C,B,0,0,0,0,8
+flash-low,B,A,0,0,0,0,8
+flash-low,C,B,0,0,0,0,8
+single,B,A,0,0,8,0,0
+single,C,B,0,0,8,0,0

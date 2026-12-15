@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 289422,
+   "code": "200",
+   "ms": 2594,
+   "sha256": "0f85fa02b60ff788ebe291eaea0eab510b618af60fc17f289b59f0bd9bba3af9",
+   "status": 0,
+   "url": "https://registry.npmjs.org/@sinclair/typebox/-/typebox-0.34.52.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "build/esm/index.mjs"
+  },
+  "fail": [
+   "size"
+  ],
+  "files": 1074,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "@sinclair/typebox",
+  "size": 1907776,
+  "sri_verified": true,
+  "tgz_sha256": "0f85fa02b60ff788ebe291eaea0eab510b618af60fc17f289b59f0bd9bba3af9",
+  "type_exists": true,
+  "type_path": "build/cjs/index.d.ts",
+  "version": "0.34.52"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "fetch": [
+  {
+   "bytes": 165465,
+   "code": "200",
+   "ms": 1318,
+   "sha256": "da3b40eb5a06824b4618ed5a2964bec3f4e6a95fd3dd904715f9293c777828f1",
+   "status": 0,
+   "url": "https://registry.npmjs.org/commonmark/-/commonmark-0.31.2.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 3,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "lib/index.js"
+  },
+  "fail": [
+   "dependencies",
+   "size",
+   "types"
+  ],
+  "files": 16,
+  "gyp": false,
+  "hooks": [],
+  "license": "BSD-2-Clause",
+  "name": "commonmark",
+  "size": 673094,
+  "sri_verified": true,
+  "tgz_sha256": "da3b40eb5a06824b4618ed5a2964bec3f4e6a95fd3dd904715f9293c777828f1",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "0.31.2"
+ }
+}

@@ -1,0 +1,1202 @@
+{
+ "@fast-csv/parse": {
+  "adoption": null,
+  "archived": false,
+  "forks": 234,
+  "maintained": null,
+  "repo": "C2FO/fast-csv",
+  "sha": "da856c9f69f573dc95e3dcf6c7bf6ea161209a35",
+  "stars": 1791,
+  "subscribers": 46
+ },
+ "@sinclair/typebox": {
+  "adoption": null,
+  "archived": false,
+  "forks": 1,
+  "maintained": null,
+  "repo": "sinclairzx81/sinclair-typebox",
+  "sha": "20f9f9bdf04b84742fa8a5872bca5a24d9575598",
+  "stars": 16,
+  "subscribers": 0
+ },
+ "@ts-stack/markdown": {
+  "adoption": null,
+  "archived": false,
+  "forks": 25,
+  "maintained": null,
+  "repo": "ts-stack/markdown",
+  "sha": "6faf59bb262debf5f784e17054cf34675670d7cd",
+  "stars": 145,
+  "subscribers": 5
+ },
+ "ajv": {
+  "adoption": null,
+  "archived": false,
+  "forks": 1084,
+  "maintained": null,
+  "repo": "ajv-validator/ajv",
+  "sha": "f177fe323420ccb23e1a79445fd470cbf80aee7c",
+  "stars": 14901,
+  "subscribers": 108
+ },
+ "ansi-colors": {
+  "adoption": null,
+  "archived": false,
+  "forks": 36,
+  "maintained": null,
+  "repo": "doowb/ansi-colors",
+  "sha": "5d3bc7330142e914fddc0ca6a5ea7a0da38a6224",
+  "stars": 454,
+  "subscribers": 6
+ },
+ "ansi-styles": {
+  "adoption": null,
+  "archived": false,
+  "forks": 86,
+  "maintained": null,
+  "repo": "chalk/ansi-styles",
+  "sha": "8cf247afbecf29a8227f7d0beb69c2997fc6bc61",
+  "stars": 472,
+  "subscribers": 10
+ },
+ "ansis": {
+  "adoption": null,
+  "archived": false,
+  "forks": 17,
+  "maintained": null,
+  "repo": "webdiscus/ansis",
+  "sha": "6d09f2a4163d3b0f5ee0fc471bb44787fc09ac49",
+  "stars": 512,
+  "subscribers": 3
+ },
+ "anymatch": {
+  "adoption": null,
+  "archived": false,
+  "forks": 41,
+  "maintained": null,
+  "repo": "micromatch/anymatch",
+  "sha": "cbd278e43710eaf325d2061fa11aefd127c509be",
+  "stars": 404,
+  "subscribers": 10
+ },
+ "arg": {
+  "adoption": null,
+  "archived": false,
+  "forks": 58,
+  "maintained": null,
+  "repo": "vercel/arg",
+  "sha": "07b9cadc447bfeddbe9a6b252ee1e6671833ba23",
+  "stars": 1295,
+  "subscribers": 55
+ },
+ "arktype": {
+  "adoption": null,
+  "archived": false,
+  "forks": 191,
+  "maintained": null,
+  "repo": "arktypeio/arktype",
+  "sha": "cc5351e603b41037bc428ca0b2d6c741b546ecce",
+  "stars": 7933,
+  "subscribers": 12
+ },
+ "axios": {
+  "adoption": null,
+  "archived": false,
+  "forks": 12627,
+  "maintained": null,
+  "repo": "axios/axios",
+  "sha": "26fd9fd43a0c8690341a4254abcd60649c27e9c2",
+  "stars": 109396,
+  "subscribers": 1205
+ },
+ "bunyan": {
+  "adoption": null,
+  "archived": false,
+  "forks": 499,
+  "maintained": null,
+  "repo": "trentm/node-bunyan",
+  "sha": "5c2258ecb1d33ba34bd7fbd6167e33023dc06e40",
+  "stars": 7205,
+  "subscribers": 106
+ },
+ "cac": {
+  "adoption": null,
+  "archived": false,
+  "forks": 130,
+  "maintained": null,
+  "repo": "cacjs/cac",
+  "sha": "16499bfe8f05dfd5329c746df16f259aba3bdbbb",
+  "stars": 3160,
+  "subscribers": 14
+ },
+ "chalk": {
+  "adoption": null,
+  "archived": false,
+  "forks": 1932,
+  "maintained": null,
+  "repo": "chalk/chalk",
+  "sha": "72110019e147683f60e13fa0ff5c14a0c27cd9fe",
+  "stars": 23347,
+  "subscribers": 143
+ },
+ "cleye": {
+  "adoption": null,
+  "archived": false,
+  "forks": 19,
+  "maintained": null,
+  "repo": "privatenumber/cleye",
+  "sha": "b6b2e754bfbed22d1652493c245bd800be81add3",
+  "stars": 695,
+  "subscribers": 2
+ },
+ "cli-color": {
+  "adoption": null,
+  "archived": false,
+  "forks": 34,
+  "maintained": null,
+  "repo": "medikoo/cli-color",
+  "sha": "b9080d464c76930b3cbfb7f281999fcc26f39fb1",
+  "stars": 675,
+  "subscribers": 7
+ },
+ "colorette": {
+  "adoption": null,
+  "archived": false,
+  "forks": 59,
+  "maintained": null,
+  "repo": "jorgebucaran/colorette",
+  "sha": "fdfab65a93faa31f4335eb0bb945a306a732f023",
+  "stars": 1625,
+  "subscribers": 11
+ },
+ "colors": {
+  "adoption": null,
+  "archived": false,
+  "forks": 438,
+  "maintained": null,
+  "repo": "Marak/colors.js",
+  "sha": "3b1702a5ee1a9ae357a59597a74c000585178a10",
+  "stars": 5157,
+  "subscribers": 46
+ },
+ "commander": {
+  "adoption": null,
+  "archived": false,
+  "forks": 1804,
+  "maintained": null,
+  "repo": "tj/commander.js",
+  "sha": "6d7d1143f1a681dae2116f216cf255212a6208f8",
+  "stars": 28469,
+  "subscribers": 225
+ },
+ "commonmark": {
+  "adoption": null,
+  "archived": false,
+  "forks": 236,
+  "maintained": null,
+  "repo": "commonmark/commonmark.js",
+  "sha": "5698703660e3b56e568687a260529abcdaf6731c",
+  "stars": 1574,
+  "subscribers": 30
+ },
+ "consola": {
+  "adoption": null,
+  "archived": false,
+  "forks": 238,
+  "maintained": null,
+  "repo": "unjs/consola",
+  "sha": "c47faac1738b7383971c6c20b5a34ffa15e7cc3b",
+  "stars": 7434,
+  "subscribers": 29
+ },
+ "cross-fetch": {
+  "adoption": null,
+  "archived": false,
+  "forks": 106,
+  "maintained": null,
+  "repo": "lquixada/cross-fetch",
+  "sha": "9e6898ee848ba6dc942f787f2c35ca6fa30eb014",
+  "stars": 1692,
+  "subscribers": 10
+ },
+ "csv-parse": {
+  "adoption": null,
+  "archived": false,
+  "forks": 345,
+  "maintained": null,
+  "repo": "adaltas/node-csv",
+  "sha": "2a23e5d84896d9e726937aee005d641ee5e01239",
+  "stars": 4289,
+  "subscribers": 38
+ },
+ "csv-parser": {
+  "adoption": null,
+  "archived": false,
+  "forks": 146,
+  "maintained": null,
+  "repo": "mafintosh/csv-parser",
+  "sha": "3629a97cc456d009686656b4df4aee860ef781fe",
+  "stars": 1504,
+  "subscribers": 15
+ },
+ "csv-reader": {
+  "adoption": null,
+  "archived": false,
+  "forks": 11,
+  "maintained": null,
+  "repo": "danielgindi/node-csv-reader",
+  "sha": "76ef8cd3b3d639e0c03001645eb6e2d603e702dd",
+  "stars": 35,
+  "subscribers": 2
+ },
+ "csv-string": {
+  "adoption": null,
+  "archived": false,
+  "forks": 19,
+  "maintained": null,
+  "repo": "Inist-CNRS/node-csv-string",
+  "sha": "09d10e6799f387f41bb9e0fd840dd90f644ff2eb",
+  "stars": 86,
+  "subscribers": 4
+ },
+ "csvjson": {
+  "adoption": null,
+  "archived": false,
+  "forks": 21,
+  "maintained": null,
+  "repo": "pradeep-mishra/csvjson",
+  "sha": "27af00adaf45bd7681c9752220a208b92f86b59e",
+  "stars": 57,
+  "subscribers": 2
+ },
+ "csvtojson": {
+  "adoption": null,
+  "archived": false,
+  "forks": 268,
+  "maintained": null,
+  "repo": "Keyang/node-csvtojson",
+  "sha": "de1eac2ea5646a69a0c25672bb668d1ee1330cbf",
+  "stars": 2029,
+  "subscribers": 32
+ },
+ "d3-dsv": {
+  "adoption": null,
+  "archived": false,
+  "forks": 84,
+  "maintained": null,
+  "repo": "d3/d3-dsv",
+  "sha": "485751b00344f95f0fd9aee75e262ee09eef7f88",
+  "stars": 448,
+  "subscribers": 7
+ },
+ "date-and-time": {
+  "adoption": null,
+  "archived": false,
+  "forks": 43,
+  "maintained": null,
+  "repo": "knowledgecode/date-and-time",
+  "sha": "3d8ef5ab74dce0b4c0080d9a4bc4280d7bb57c42",
+  "stars": 188,
+  "subscribers": 4
+ },
+ "date-fns": {
+  "adoption": null,
+  "archived": false,
+  "forks": 2232,
+  "maintained": null,
+  "repo": "date-fns/date-fns",
+  "sha": "a9739fb3e5384a810e90d7376446f6d84ecc5029",
+  "stars": 36658,
+  "subscribers": 196
+ },
+ "date-fns-tz": {
+  "adoption": null,
+  "archived": false,
+  "forks": 115,
+  "maintained": null,
+  "repo": "marnusw/date-fns-tz",
+  "sha": "4f3383b26a5907a73b14512a2701f3dfd8cf1579",
+  "stars": 1179,
+  "subscribers": 5
+ },
+ "dateformat": {
+  "adoption": null,
+  "archived": false,
+  "forks": 158,
+  "maintained": null,
+  "repo": "felixge/node-dateformat",
+  "sha": "e6800aa902fcbd523d5ea06a9a79050878cfa48e",
+  "stars": 1290,
+  "subscribers": 18
+ },
+ "dayjs": {
+  "adoption": null,
+  "archived": false,
+  "forks": 3507,
+  "maintained": null,
+  "repo": "iamkun/dayjs",
+  "sha": "86949ca09f12ad94762ce676ba9611b44369be44",
+  "stars": 48620,
+  "subscribers": 271
+ },
+ "debug": {
+  "adoption": null,
+  "archived": false,
+  "forks": 1001,
+  "maintained": null,
+  "repo": "debug-js/debug",
+  "sha": "666dbc50680933bde9e7fde3a6c3241102e8f60b",
+  "stars": 11468,
+  "subscribers": 133
+ },
+ "deep-diff": {
+  "adoption": null,
+  "archived": false,
+  "forks": 0,
+  "maintained": null,
+  "repo": "Srivatsa-Kasagar/diff",
+  "sha": "dd50ae354e25137205eec5dc94018401ddb5a5de",
+  "stars": 0,
+  "subscribers": 0
+ },
+ "deep-object-diff": {
+  "adoption": null,
+  "archived": false,
+  "forks": 97,
+  "maintained": null,
+  "repo": "mattphillips/deep-object-diff",
+  "sha": "a24d61fea6d6d644fc3e32a853f685953d6d5b41",
+  "stars": 1137,
+  "subscribers": 9
+ },
+ "dot": {
+  "adoption": null,
+  "archived": false,
+  "forks": 997,
+  "maintained": null,
+  "repo": "olado/doT",
+  "sha": "031d3bb7520eed6b93886df2b650b7fce12a7007",
+  "stars": 5035,
+  "subscribers": 156
+ },
+ "ejs": {
+  "adoption": null,
+  "archived": false,
+  "forks": 847,
+  "maintained": null,
+  "repo": "mde/ejs",
+  "sha": "f40249b8a853cf52d39f7183bda8b494002f83d8",
+  "stars": 8137,
+  "subscribers": 118
+ },
+ "eta": {
+  "adoption": null,
+  "archived": false,
+  "forks": 89,
+  "maintained": null,
+  "repo": "bgub/eta",
+  "sha": "f1119dee575a28bc52a181d274cfe0e9e4a5f878",
+  "stars": 1776,
+  "subscribers": 11
+ },
+ "fast-json-patch": {
+  "adoption": null,
+  "archived": false,
+  "forks": 222,
+  "maintained": null,
+  "repo": "Starcounter-Jack/JSON-Patch",
+  "sha": "a2366f1760d2467e85f8b8c1d249b8aba61c43d6",
+  "stars": 1989,
+  "subscribers": 25
+ },
+ "fecha": {
+  "adoption": null,
+  "archived": false,
+  "forks": 123,
+  "maintained": null,
+  "repo": "taylorhakes/fecha",
+  "sha": "2aa169dea2746dca03187abbfcceecf9002f9dd4",
+  "stars": 2065,
+  "subscribers": 23
+ },
+ "glob-to-regexp": {
+  "adoption": null,
+  "archived": true,
+  "forks": 23,
+  "maintained": null,
+  "repo": "fitzgen/glob-to-regexp",
+  "sha": "2abf65a834259c6504ed3b80e85f893f8cd99127",
+  "stars": 151,
+  "subscribers": 1
+ },
+ "globrex": {
+  "adoption": null,
+  "archived": false,
+  "forks": 5,
+  "maintained": null,
+  "repo": "terkelg/globrex",
+  "sha": "a895e48b099e3a7fb586adc3d4ce7c7150d78324",
+  "stars": 76,
+  "subscribers": 3
+ },
+ "got": {
+  "adoption": null,
+  "archived": false,
+  "forks": 1079,
+  "maintained": null,
+  "repo": "sindresorhus/got",
+  "sha": "566cf21b78bae3f0168ee79107db517424926482",
+  "stars": 14974,
+  "subscribers": 106
+ },
+ "gray-matter": {
+  "adoption": null,
+  "archived": false,
+  "forks": 177,
+  "maintained": null,
+  "repo": "jonschlinkert/gray-matter",
+  "sha": "310f9349381775d10a221cef903989eb5acc8843",
+  "stars": 4495,
+  "subscribers": 27
+ },
+ "handlebars": {
+  "adoption": null,
+  "archived": false,
+  "forks": 2092,
+  "maintained": null,
+  "repo": "handlebars-lang/handlebars.js",
+  "sha": "13a7a679910d2adbfe7f6fad61ce8f98426b0378",
+  "stars": 18699,
+  "subscribers": 432
+ },
+ "io-ts": {
+  "adoption": null,
+  "archived": false,
+  "forks": 319,
+  "maintained": null,
+  "repo": "gcanti/io-ts",
+  "sha": "864a3a2f03c5d7b974afeb1da0faf46c21758779",
+  "stars": 6812,
+  "subscribers": 49
+ },
+ "jiff": {
+  "adoption": null,
+  "archived": false,
+  "forks": 40,
+  "maintained": null,
+  "repo": "cujojs/jiff",
+  "sha": "035d5acebaf693b309c161db5b867bb11949f561",
+  "stars": 641,
+  "subscribers": 9
+ },
+ "joi": {
+  "adoption": null,
+  "archived": false,
+  "forks": 1539,
+  "maintained": null,
+  "repo": "hapijs/joi",
+  "sha": "7cfb3ce20017a4289f7efdcd8803625d4be889df",
+  "stars": 21163,
+  "subscribers": 167
+ },
+ "js-yaml": {
+  "adoption": null,
+  "archived": false,
+  "forks": 872,
+  "maintained": null,
+  "repo": "nodeca/js-yaml",
+  "sha": "4ac6e193e2faa8fdcd180a249aeae84290c185f5",
+  "stars": 6640,
+  "subscribers": 75
+ },
+ "json-diff": {
+  "adoption": null,
+  "archived": false,
+  "forks": 135,
+  "maintained": null,
+  "repo": "andreyvit/json-diff",
+  "sha": "990116365f562f9f1a5e71e3ef23c6dc363656ab",
+  "stars": 1203,
+  "subscribers": 13
+ },
+ "json8-patch": {
+  "adoption": null,
+  "archived": false,
+  "forks": 13,
+  "maintained": null,
+  "repo": "sonnyp/JSON8",
+  "sha": "ce842eeaba65fa68cccdd57a372a2c269a4f2c5f",
+  "stars": 106,
+  "subscribers": 2
+ },
+ "jsondiffpatch": {
+  "adoption": null,
+  "archived": false,
+  "forks": 502,
+  "maintained": null,
+  "repo": "benjamine/jsondiffpatch",
+  "sha": "ce76b39942891bbbeb60bf6a2ab3b7cbdb758923",
+  "stars": 5356,
+  "subscribers": 81
+ },
+ "just-diff": {
+  "adoption": null,
+  "archived": false,
+  "forks": 213,
+  "maintained": null,
+  "repo": "angus-c/just",
+  "sha": "d8c5dd18941062d8db7e9310ecc8f53fd607df54",
+  "stars": 6186,
+  "subscribers": 36
+ },
+ "kleur": {
+  "adoption": null,
+  "archived": false,
+  "forks": 57,
+  "maintained": null,
+  "repo": "lukeed/kleur",
+  "sha": "fa3454483899ddab550d08c18c028e6db1aab0e5",
+  "stars": 1774,
+  "subscribers": 8
+ },
+ "ky": {
+  "adoption": null,
+  "archived": false,
+  "forks": 1117,
+  "maintained": null,
+  "repo": "sindresorhus/ky",
+  "sha": "1feef4d0774c3704a5bf1e36f3c9f4e10367b72a",
+  "stars": 17264,
+  "subscribers": 60
+ },
+ "liquidjs": {
+  "adoption": null,
+  "archived": false,
+  "forks": 309,
+  "maintained": null,
+  "repo": "harttle/liquidjs",
+  "sha": "0f2fbe313be57ab4ca9229d6fee1a1079f647750",
+  "stars": 1896,
+  "subscribers": 25
+ },
+ "load-yaml-file": {
+  "adoption": null,
+  "archived": false,
+  "forks": 2,
+  "maintained": null,
+  "repo": "LinusU/load-yaml-file",
+  "sha": "a0a351b7477a24747e8d2de34587e9f70cdd0fd2",
+  "stars": 3,
+  "subscribers": 1
+ },
+ "lodash.template": {
+  "adoption": null,
+  "archived": false,
+  "forks": 7778,
+  "maintained": null,
+  "repo": "lodash/lodash",
+  "sha": "2b5e6f7399a7b48005140b5d5c6bc6c0e62919a8",
+  "stars": 61288,
+  "subscribers": 844
+ },
+ "log4js": {
+  "adoption": null,
+  "archived": false,
+  "forks": 750,
+  "maintained": null,
+  "repo": "log4js-node/log4js-node",
+  "sha": "b3759be628719fe96eb52e606905b0238837e6db",
+  "stars": 5824,
+  "subscribers": 105
+ },
+ "loglevel": {
+  "adoption": null,
+  "archived": false,
+  "forks": 161,
+  "maintained": null,
+  "repo": "pimterry/loglevel",
+  "sha": "4cdd146ac3599331b943ce8c3c22203457033d3b",
+  "stars": 2746,
+  "subscribers": 36
+ },
+ "loglevelnext": {
+  "adoption": null,
+  "archived": false,
+  "forks": 6,
+  "maintained": null,
+  "repo": "shellscape/loglevelnext",
+  "sha": "3fd015ffd6305f709a483044d5b561938d437223",
+  "stars": 40,
+  "subscribers": 2
+ },
+ "luxon": {
+  "adoption": null,
+  "archived": false,
+  "forks": 830,
+  "maintained": null,
+  "repo": "moment/luxon",
+  "sha": "f427515a38f6a671f8de663e6bcc040ed81f114e",
+  "stars": 16459,
+  "subscribers": 99
+ },
+ "markdown": {
+  "adoption": null,
+  "archived": false,
+  "forks": 826,
+  "maintained": null,
+  "repo": "evilstreak/markdown-js",
+  "sha": "14344a8f0eb1ca5d6ff99eb3fa54c1fd821bf484",
+  "stars": 7652,
+  "subscribers": 181
+ },
+ "markdown-it": {
+  "adoption": null,
+  "archived": false,
+  "forks": 1860,
+  "maintained": null,
+  "repo": "markdown-it/markdown-it",
+  "sha": "bafa1c281bc6c58700c7df5d06a0c7fdb0bb05e0",
+  "stars": 22089,
+  "subscribers": 178
+ },
+ "markdown-wasm": {
+  "adoption": null,
+  "archived": false,
+  "forks": 68,
+  "maintained": null,
+  "repo": "rsms/markdown-wasm",
+  "sha": "0d99d1151ff4d929a8ac8f3a191bfec54a10a869",
+  "stars": 1673,
+  "subscribers": 20
+ },
+ "marked": {
+  "adoption": null,
+  "archived": false,
+  "forks": 3928,
+  "maintained": null,
+  "repo": "markedjs/marked",
+  "sha": "e9e66277c31957bec31f4f28236d9b18ee19c886",
+  "stars": 37361,
+  "subscribers": 377
+ },
+ "matcher": {
+  "adoption": null,
+  "archived": false,
+  "forks": 31,
+  "maintained": null,
+  "repo": "sindresorhus/matcher",
+  "sha": "1cc522ff404ba896cb57332d66a67634ded098a4",
+  "stars": 541,
+  "subscribers": 4
+ },
+ "meow": {
+  "adoption": null,
+  "archived": false,
+  "forks": 153,
+  "maintained": null,
+  "repo": "sindresorhus/meow",
+  "sha": "1f3ec6cfd29a2df43ad637023be57001db49c410",
+  "stars": 3724,
+  "subscribers": 20
+ },
+ "microdiff": {
+  "adoption": null,
+  "archived": false,
+  "forks": 84,
+  "maintained": null,
+  "repo": "AsyncBanana/microdiff",
+  "sha": "0949d1c556d45fda23f567f33f91cb838b88bfb2",
+  "stars": 3877,
+  "subscribers": 25
+ },
+ "micromark": {
+  "adoption": null,
+  "archived": false,
+  "forks": 107,
+  "maintained": null,
+  "repo": "micromark/micromark",
+  "sha": "84cf0ee41a4ca5763dd0784c209962dbb63b18f7",
+  "stars": 2252,
+  "subscribers": 12
+ },
+ "micromatch": {
+  "adoption": null,
+  "archived": false,
+  "forks": 227,
+  "maintained": null,
+  "repo": "micromatch/micromatch",
+  "sha": "8bd704ec0d9894693d35da425d827819916be920",
+  "stars": 3045,
+  "subscribers": 22
+ },
+ "minimatch": {
+  "adoption": null,
+  "archived": false,
+  "forks": 417,
+  "maintained": null,
+  "repo": "isaacs/minimatch",
+  "sha": "38df19ab95a77f01c80c3200187bda132db29982",
+  "stars": 3535,
+  "subscribers": 63
+ },
+ "minimist": {
+  "adoption": null,
+  "archived": false,
+  "forks": 72,
+  "maintained": null,
+  "repo": "minimistjs/minimist",
+  "sha": "ecfdaea23e7931c0d529c52b743c711c3278a8ce",
+  "stars": 666,
+  "subscribers": 6
+ },
+ "moment": {
+  "adoption": null,
+  "archived": false,
+  "forks": 7026,
+  "maintained": null,
+  "repo": "moment/moment",
+  "sha": "c2a703a4d84aa57ee2722ff8fb4a8016279fb3c4",
+  "stars": 47848,
+  "subscribers": 812
+ },
+ "mri": {
+  "adoption": null,
+  "archived": false,
+  "forks": 32,
+  "maintained": null,
+  "repo": "lukeed/mri",
+  "sha": "62b9ce4f25e1f7b476c99858c20882d86c010085",
+  "stars": 743,
+  "subscribers": 3
+ },
+ "multimatch": {
+  "adoption": null,
+  "archived": false,
+  "forks": 23,
+  "maintained": null,
+  "repo": "sindresorhus/multimatch",
+  "sha": "10ba21e5cd6cbdb4a65d4dc4788da84e58d276f3",
+  "stars": 304,
+  "subscribers": 6
+ },
+ "mustache": {
+  "adoption": null,
+  "archived": false,
+  "forks": 2333,
+  "maintained": null,
+  "repo": "janl/mustache.js",
+  "sha": "972fd2b27a036888acfcb60d6119317744fac7ee",
+  "stars": 16722,
+  "subscribers": 385
+ },
+ "nanomatch": {
+  "adoption": null,
+  "archived": false,
+  "forks": 21,
+  "maintained": null,
+  "repo": "micromatch/nanomatch",
+  "sha": "a983ca01207f0e01a5ef5368aa9bd60e882135e9",
+  "stars": 97,
+  "subscribers": 6
+ },
+ "neat-csv": {
+  "adoption": null,
+  "archived": false,
+  "forks": 18,
+  "maintained": null,
+  "repo": "sindresorhus/neat-csv",
+  "sha": "129b96e63422b7a009c2040d203679ebae2fac2b",
+  "stars": 327,
+  "subscribers": 5
+ },
+ "needle": {
+  "adoption": null,
+  "archived": false,
+  "forks": 239,
+  "maintained": null,
+  "repo": "tomas/needle",
+  "sha": "0d982294e00096c0a79b19a8a6d233c8a3e68d5c",
+  "stars": 1634,
+  "subscribers": 27
+ },
+ "node-fetch": {
+  "adoption": null,
+  "archived": false,
+  "forks": 1072,
+  "maintained": null,
+  "repo": "node-fetch/node-fetch",
+  "sha": "8b3320d2a7c07bce4afc6b2bf6c3bbddda85b01f",
+  "stars": 8845,
+  "subscribers": 89
+ },
+ "nunjucks": {
+  "adoption": null,
+  "archived": false,
+  "forks": 671,
+  "maintained": null,
+  "repo": "mozilla/nunjucks",
+  "sha": "a3e90a92a1e38217bd9631f4cf60b010780d41a7",
+  "stars": 9016,
+  "subscribers": 128
+ },
+ "ofetch": {
+  "adoption": null,
+  "archived": false,
+  "forks": 229,
+  "maintained": null,
+  "repo": "unjs/ofetch",
+  "sha": "1dbc37fd1ceab832fc7c90cad81b1091c95ba563",
+  "stars": 5470,
+  "subscribers": 14
+ },
+ "papaparse": {
+  "adoption": null,
+  "archived": false,
+  "forks": 1251,
+  "maintained": null,
+  "repo": "mholt/PapaParse",
+  "sha": "86676d17883ea5a9d21142449be1a987f22ef80e",
+  "stars": 13616,
+  "subscribers": 143
+ },
+ "picocolors": {
+  "adoption": null,
+  "archived": false,
+  "forks": 56,
+  "maintained": null,
+  "repo": "alexeyraspopov/picocolors",
+  "sha": "0e7c4af2de299dd7bc5916f2bddd151fa2f66740",
+  "stars": 1761,
+  "subscribers": 10
+ },
+ "picomatch": {
+  "adoption": null,
+  "archived": false,
+  "forks": 208,
+  "maintained": null,
+  "repo": "micromatch/picomatch",
+  "sha": "9fab7bf61913ea334c4203ed321c426cfde44a42",
+  "stars": 1356,
+  "subscribers": 13
+ },
+ "pino": {
+  "adoption": null,
+  "archived": false,
+  "forks": 1045,
+  "maintained": null,
+  "repo": "pinojs/pino",
+  "sha": "8faeddc588a19343ddd4e901c99de6809d5d4dab",
+  "stars": 18339,
+  "subscribers": 83
+ },
+ "pupa": {
+  "adoption": null,
+  "archived": false,
+  "forks": 21,
+  "maintained": null,
+  "repo": "sindresorhus/pupa",
+  "sha": "03881bea2855fcf86399a66f7f761c7b1e53d3ff",
+  "stars": 373,
+  "subscribers": 6
+ },
+ "read-yaml": {
+  "adoption": null,
+  "archived": false,
+  "forks": 7,
+  "maintained": null,
+  "repo": "jonschlinkert/read-yaml",
+  "sha": "f711f36f68d322bcd30dddc06473e091df49ef44",
+  "stars": 26,
+  "subscribers": 3
+ },
+ "remark-html": {
+  "adoption": null,
+  "archived": false,
+  "forks": 20,
+  "maintained": null,
+  "repo": "remarkjs/remark-html",
+  "sha": "b63ddf4d1828ea28ce3f232c19236176dfb5f549",
+  "stars": 335,
+  "subscribers": 9
+ },
+ "rfc6902": {
+  "adoption": null,
+  "archived": false,
+  "forks": 43,
+  "maintained": null,
+  "repo": "chbrown/rfc6902",
+  "sha": "0f232418524b7144573fe36e55ca5b104086612d",
+  "stars": 384,
+  "subscribers": 4
+ },
+ "roarr": {
+  "adoption": null,
+  "archived": false,
+  "forks": 42,
+  "maintained": null,
+  "repo": "gajus/roarr",
+  "sha": "2334e9f88a3312d4d8a3a0a2988025e58e1a0971",
+  "stars": 1140,
+  "subscribers": 6
+ },
+ "runtypes": {
+  "adoption": null,
+  "archived": false,
+  "forks": 95,
+  "maintained": null,
+  "repo": "runtypes/runtypes",
+  "sha": "e956d4c4602ffd149e8e622528c3b18ff00fae7e",
+  "stars": 2701,
+  "subscribers": 10
+ },
+ "sade": {
+  "adoption": null,
+  "archived": false,
+  "forks": 28,
+  "maintained": null,
+  "repo": "lukeed/sade",
+  "sha": "8aa4a69e95fbfba88cf49082713900ecbe27f183",
+  "stars": 1076,
+  "subscribers": 7
+ },
+ "showdown": {
+  "adoption": null,
+  "archived": false,
+  "forks": 1560,
+  "maintained": null,
+  "repo": "showdownjs/showdown",
+  "sha": "d1a8d16344b855ea2f37677ee8a9e0cc2c597ea4",
+  "stars": 14888,
+  "subscribers": 183
+ },
+ "signale": {
+  "adoption": null,
+  "archived": false,
+  "forks": 235,
+  "maintained": null,
+  "repo": "klaudiosinani/signale",
+  "sha": "a0119bb6b3b4d63b51318585c06d519c54897333",
+  "stars": 9169,
+  "subscribers": 70
+ },
+ "snarkdown": {
+  "adoption": null,
+  "archived": false,
+  "forks": 116,
+  "maintained": null,
+  "repo": "developit/snarkdown",
+  "sha": "7619436b10a3e31e6779bf1209da4762409b86be",
+  "stars": 2401,
+  "subscribers": 23
+ },
+ "strftime": {
+  "adoption": null,
+  "archived": false,
+  "forks": 98,
+  "maintained": null,
+  "repo": "samsonjs/strftime",
+  "sha": "f2d5290d284379c5266543a1dc37ec5de6fd428c",
+  "stars": 658,
+  "subscribers": 8
+ },
+ "string-template": {
+  "adoption": null,
+  "archived": false,
+  "forks": 48,
+  "maintained": null,
+  "repo": "Matt-Esch/string-template",
+  "sha": "f63e51a5b60e98e5be1ed07da20332d415482edb",
+  "stars": 279,
+  "subscribers": 4
+ },
+ "sugar-date": {
+  "adoption": null,
+  "archived": false,
+  "forks": 302,
+  "maintained": null,
+  "repo": "andrewplummer/Sugar",
+  "sha": "3ca57818332473b601434001ac1445552d7753ff",
+  "stars": 4497,
+  "subscribers": 95
+ },
+ "superagent": {
+  "adoption": null,
+  "archived": false,
+  "forks": 1329,
+  "maintained": null,
+  "repo": "forwardemail/superagent",
+  "sha": "d26bf6ae1a181a00dc71b756d03e8120b92207c4",
+  "stars": 16639,
+  "subscribers": 213
+ },
+ "superstruct": {
+  "adoption": null,
+  "archived": false,
+  "forks": 226,
+  "maintained": null,
+  "repo": "ianstormtaylor/superstruct",
+  "sha": "e414c8afd3b69f6bc0173b8ee25f71d8e5694f01",
+  "stars": 7119,
+  "subscribers": 42
+ },
+ "undici": {
+  "adoption": null,
+  "archived": false,
+  "forks": 1267,
+  "maintained": null,
+  "repo": "nodejs/undici",
+  "sha": "68fb086096eab0ead398390c1f70c73814fed905",
+  "stars": 7827,
+  "subscribers": 56
+ },
+ "valibot": {
+  "adoption": null,
+  "archived": false,
+  "forks": 453,
+  "maintained": null,
+  "repo": "open-circle/valibot",
+  "sha": "0441a3e7e61c6f89188c10b564d9b036ac40ec51",
+  "stars": 9173,
+  "subscribers": 19
+ },
+ "wildcard": {
+  "adoption": null,
+  "archived": false,
+  "forks": 5,
+  "maintained": null,
+  "repo": "DamonOehlman/wildcard",
+  "sha": "119827757597b9377d65b8b240f7ff7c6f25e348",
+  "stars": 38,
+  "subscribers": 2
+ },
+ "winston": {
+  "adoption": null,
+  "archived": false,
+  "forks": 1864,
+  "maintained": null,
+  "repo": "winstonjs/winston",
+  "sha": "ff0b79de8562bb322c390fbc82fe71c11f373428",
+  "stars": 24519,
+  "subscribers": 213
+ },
+ "wretch": {
+  "adoption": null,
+  "archived": false,
+  "forks": 111,
+  "maintained": null,
+  "repo": "elbywan/wretch",
+  "sha": "80e8f4c005b1fed4195c3348c9c21aab8144f206",
+  "stars": 5176,
+  "subscribers": 24
+ },
+ "yaml": {
+  "adoption": null,
+  "archived": false,
+  "forks": 203,
+  "maintained": null,
+  "repo": "eemeli/yaml",
+  "sha": "528ef30d6ded4bd9f2c3521b670eb2b29d503c5c",
+  "stars": 1718,
+  "subscribers": 14
+ },
+ "yaml-ast-parser": {
+  "adoption": null,
+  "archived": true,
+  "forks": 31,
+  "maintained": null,
+  "repo": "mulesoft-labs/yaml-ast-parser",
+  "sha": "99872d488bc90854597cdb8f92206f33c65b7636",
+  "stars": 89,
+  "subscribers": 71
+ },
+ "yaml-eslint-parser": {
+  "adoption": null,
+  "archived": false,
+  "forks": 8,
+  "maintained": null,
+  "repo": "ota-meshi/yaml-eslint-parser",
+  "sha": "ee858f745ec467f6e1409ae2d9cb6566b93e0d37",
+  "stars": 17,
+  "subscribers": 1
+ },
+ "yaml-front-matter": {
+  "adoption": null,
+  "archived": false,
+  "forks": 18,
+  "maintained": null,
+  "repo": "dworthen/js-yaml-front-matter",
+  "sha": "b26f02d07eacdf5b84fc4a365bcfb48ae4ba0d4b",
+  "stars": 194,
+  "subscribers": 3
+ },
+ "yaml-loader": {
+  "adoption": null,
+  "archived": false,
+  "forks": 26,
+  "maintained": null,
+  "repo": "eemeli/yaml-loader",
+  "sha": "1b723a6afbb1a3b23c65a1033217db19de976702",
+  "stars": 153,
+  "subscribers": 1
+ },
+ "yamljs": {
+  "adoption": null,
+  "archived": false,
+  "forks": 140,
+  "maintained": null,
+  "repo": "jeremyfa/yaml.js",
+  "sha": "efe8ce18704ae43383e4177aa7de1a2619bd4e67",
+  "stars": 880,
+  "subscribers": 16
+ },
+ "yargs": {
+  "adoption": null,
+  "archived": false,
+  "forks": 1079,
+  "maintained": null,
+  "repo": "yargs/yargs",
+  "sha": "1c05d042541b6f1ec3a5f08e5be2897f8b34d9f3",
+  "stars": 11513,
+  "subscribers": 72
+ },
+ "yargs-parser": {
+  "adoption": null,
+  "archived": false,
+  "forks": 130,
+  "maintained": null,
+  "repo": "yargs/yargs-parser",
+  "sha": "495259fb3d3af0bed01daac5136eb76461dfb709",
+  "stars": 524,
+  "subscribers": 8
+ },
+ "yoctocolors": {
+  "adoption": null,
+  "archived": false,
+  "forks": 36,
+  "maintained": null,
+  "repo": "sindresorhus/yoctocolors",
+  "sha": "a85b98a90e5731914567d8c209e7ec45ac2d24e2",
+  "stars": 881,
+  "subscribers": 5
+ },
+ "yup": {
+  "adoption": null,
+  "archived": false,
+  "forks": 967,
+  "maintained": null,
+  "repo": "jquense/yup",
+  "sha": "ff31eee8a2b10c938bb3a22544d9e33957a8cf01",
+  "stars": 23648,
+  "subscribers": 74
+ },
+ "zod": {
+  "adoption": null,
+  "archived": false,
+  "forks": 2455,
+  "maintained": null,
+  "repo": "colinhacks/zod",
+  "sha": "e3309646b9165cffa3e0af305d9c01f6167bc2da",
+  "stars": 44556,
+  "subscribers": 79
+ }
+}

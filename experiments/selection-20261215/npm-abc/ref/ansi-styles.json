@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 6614,
+   "code": "200",
+   "ms": 654,
+   "sha256": "5583a0ce8a1377d2e486791124437e1b4e9b37ce34f69983ac59f8a28c915bd5",
+   "status": 0,
+   "url": "https://registry.npmjs.org/ansi-styles/-/ansi-styles-7.0.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "types"
+  ],
+  "files": 5,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "ansi-styles",
+  "size": 22120,
+  "sri_verified": true,
+  "tgz_sha256": "5583a0ce8a1377d2e486791124437e1b4e9b37ce34f69983ac59f8a28c915bd5",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "7.0.0"
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "baseline": {
+    "acquisition": 14,
+    "data_requests": 7,
+    "total": 21,
+    "passed": 7
+  },
+  "candidate": {
+    "acquisition": 7,
+    "data_requests": 7,
+    "total": 14,
+    "passed": 7
+  }
+}

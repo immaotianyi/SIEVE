@@ -1,5 +1,9 @@
 # SIEVE — live agent handoff
 
+## 2026-12-15 · F02 and D01 evidence archive closed
+
+[Results, manifests and offline replay](experiments/selection-20261215/) cover reverse review, the 120-package ABC pilot, historical Astra medium, Flash Max/Low and D01. The F02 Flash arms all hit the first checkpoint. The separately registered D01 comparison (11bc629) produced 8/8 tasks and 40/40 checks for each arm at 49,982 / 42,780 / 48,582 tokens. Only JSON and HTML retained hidden failures among public-pass options. No accuracy increment or reliable cost claim. Both D01 native preflights block promotion with zero available strict wins. Verified 12 fingerprints, historical DESF verification, 28 tests, 1,616 local functional executions including repeated cases, and public eb79984 Exchange replay. No private ledger or reserved answers. DESF 0.3.1-preprod retained. M1–M4 PARTIAL, M5 NOT_GIVEN, business CLOSED. No runtime changes. Next run the offline verifier documented in the archive. Further research needs new discriminating unseen tasks and a new predeclared budget.
+
 ## 2026-12-15 · Flash Low stopped, D01 registered
 
 [Low records](experiments/selection-20261215/flash-low/run) close the preregistered 72a81f4 diagnostic. Each arm made one request, A 37,424 / B 21,206 / C 37,248 tokens exceeded 21,000. No scores, two incomplete-baseline preflights, all bindings closed. [Separate D01 protocol](experiments/selection-20261215/single/protocol.md) freezes three fresh single-decision sessions and the same 128 public probe results before inference. Only the submission mask varies. Next run D01 with one 75,000-token cap per session and sequential preflights. No Astra rerun or cross-protocol score comparison. DESF 0.3.1-preprod retained. M1–M4 PARTIAL, M5 NOT_GIVEN, business CLOSED.

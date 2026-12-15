@@ -1,0 +1,36 @@
+{
+ "fetch": [
+  {
+   "bytes": 35065,
+   "code": "200",
+   "ms": 629,
+   "sha256": "8b02b0ddf37ed32a62c80f03d5c21ed170f605800ab2ad1064f8499391f15f06",
+   "status": 0,
+   "url": "https://registry.npmjs.org/superstruct/-/superstruct-2.0.2.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": true,
+  "entry": {
+   "ok": true,
+   "path": "dist/index.cjs"
+  },
+  "fail": [],
+  "files": 23,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "superstruct",
+  "size": 182337,
+  "sri_verified": true,
+  "tgz_sha256": "8b02b0ddf37ed32a62c80f03d5c21ed170f605800ab2ad1064f8499391f15f06",
+  "type_exists": true,
+  "type_path": "dist/index.d.ts",
+  "version": "2.0.2"
+ }
+}

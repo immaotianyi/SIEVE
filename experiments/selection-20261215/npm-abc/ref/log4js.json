@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 39119,
+   "code": "200",
+   "ms": 858,
+   "sha256": "97533fc491a6c08a27bdfa2ce81b74e363b49d511a8a3d5a5510b0259f782263",
+   "status": 0,
+   "url": "https://registry.npmjs.org/log4js/-/log4js-6.9.1.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 5,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "lib/log4js.js"
+  },
+  "fail": [
+   "dependencies",
+   "size"
+  ],
+  "files": 33,
+  "gyp": false,
+  "hooks": [],
+  "license": "Apache-2.0",
+  "name": "log4js",
+  "size": 159728,
+  "sri_verified": true,
+  "tgz_sha256": "97533fc491a6c08a27bdfa2ce81b74e363b49d511a8a3d5a5510b0259f782263",
+  "type_exists": true,
+  "type_path": "types/log4js.d.ts",
+  "version": "6.9.1"
+ }
+}

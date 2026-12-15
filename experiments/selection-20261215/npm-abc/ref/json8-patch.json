@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 8424,
+   "code": "200",
+   "ms": 883,
+   "sha256": "906d572f1f8ffb9e49fc723f4e61008dc020052edfb3b22265e65014e7e01b2c",
+   "status": 0,
+   "url": "https://registry.npmjs.org/json8-patch/-/json8-patch-1.0.6.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 2,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "dependencies",
+   "types"
+  ],
+  "files": 23,
+  "gyp": false,
+  "hooks": [],
+  "license": "ISC",
+  "name": "json8-patch",
+  "size": 30659,
+  "sri_verified": true,
+  "tgz_sha256": "906d572f1f8ffb9e49fc723f4e61008dc020052edfb3b22265e65014e7e01b2c",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "1.0.6"
+ }
+}

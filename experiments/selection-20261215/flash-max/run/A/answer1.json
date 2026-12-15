@@ -1,0 +1,35 @@
+{
+ "sessionFingerprint": "04b764177a0749e6613a0bb1c1066be369a8348331b21b628669b9fe7ebbab4f",
+ "agentPreset": "chat",
+ "observed": {
+  "model": "deepseek-flash",
+  "provider": "deepseek-official",
+  "reasoningEffort": "max"
+ },
+ "message_usage": {
+  "inputTokens": 2690,
+  "outputTokens": 77544,
+  "cacheReadTokens": 14976,
+  "cacheWriteTokens": 0,
+  "totalTokens": 95210
+ },
+ "header_count": 1,
+ "tool_calls": 0,
+ "sequence": 17,
+ "usage": {
+  "components": {
+   "uncachedInputTokens": 2690,
+   "outputTokens": 77544,
+   "cacheReadTokens": 14976,
+   "cacheWriteTokens": 0
+  },
+  "total": 95210,
+  "daily_check": 95210,
+  "calls": 1,
+  "cost_check": 95210
+ },
+ "cap": 21000,
+ "accepted": false,
+ "raw": "{\"CSV\":{\"six\":\"feadcb\",\"test\":\"2\"},\"JSON\":{\"six\":\"cbhdfe\",\"test\":\"1\"},\"URL\":{\"six\":\"bgdfha\",\"test\":\"3\"},\"HTML\":{\"six\":\"dbhcea\",\"test\":\"4\"},\"VERSION\":{\"six\":\"facbeh\",\"test\":\"2\"},\"GLOB\":{\"six\":\"eghdcf\",\"test\":\"1\"},\"TIME\":{\"six\":\"abgehd\",\"test\":\"2\"},\"TEXT\":{\"six\":\"abdceg\",\"test\":\"3\"}}",
+ "response": "{\"CSV\":{\"six\":\"feadcb\",\"test\":\"2\"},\"JSON\":{\"six\":\"cbhdfe\",\"test\":\"1\"},\"URL\":{\"six\":\"bgdfha\",\"test\":\"3\"},\"HTML\":{\"six\":\"dbhcea\",\"test\":\"4\"},\"VERSION\":{\"six\":\"facbeh\",\"test\":\"2\"},\"GLOB\":{\"six\":\"eghdcf\",\"test\":\"1\"},\"TIME\":{\"six\":\"abgehd\",\"test\":\"2\"},\"TEXT\":{\"six\":\"abdceg\",\"test\":\"3\"}}"
+}

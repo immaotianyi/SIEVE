@@ -1,0 +1,7 @@
+{
+ "id_sha256": "17410df52c7a891078da270a4d89ac3dbab90f7971effabc6cfd209ad80cc669",
+ "model": "gpt-6.3-astra",
+ "provider": "openai",
+ "effort": "medium",
+ "ephemeral": true
+}

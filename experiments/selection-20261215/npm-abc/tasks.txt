@@ -1,0 +1,132 @@
+@CLI 64 1 命令行选项解析
+mri lukeed/mri flags
+arg vercel/arg schema
+cleye privatenumber/cleye schema
+minimist minimistjs/minimist flags
+sade lukeed/sade command
+cac cacjs/cac command
+commander tj/commander command
+yargs-parser yargs/yargs-parser flags
+meow sindresorhus/meow helper
+yargs yargs/yargs framework
+@COLOR 32 1 终端证据高亮
+picocolors alexeyraspopov/picocolors basic
+kleur lukeed/kleur chain
+colorette jorgebucaran/colorette basic
+yoctocolors sindresorhus/yoctocolors basic
+ansis webdiscus/ansis chain
+ansi-colors doowb/ansi-colors chain
+chalk chalk/chalk chain
+colors Marak/colors.js prototype
+cli-color medikoo/cli-color toolkit
+ansi-styles chalk/ansi-styles basic
+@PATTERN 128 0 路径通配符匹配
+globrex teremhain/globrex regex
+glob-to-regexp fitzgen/glob-to-regexp regex
+picomatch micromatch/picomatch predicate
+wildcard DamonOehlman/wildcard predicate
+minimatch isaacs/minimatch predicate
+matcher sindresorhus/matcher filter
+micromatch micromatch/micromatch filter
+anymatch micromatch/anymatch predicate
+multimatch sindresorhus/multimatch filter
+nanomatch micromatch/nanomatch filter
+@CSV 256 1 读取逗号分隔的候选表
+d3-dsv d3/d3-dsv table
+csv-string gianmarcotoso/csv-string table
+csv-parse adaltas/node-csv stream
+papaparse mholt/PapaParse table
+csv-parser mafintosh/csv-parser stream
+csvtojson Keyang/node-csvtojson convert
+@fast-csv/parse C2FO/fast-csv stream
+neat-csv sindresorhus/neat-csv async
+csvjson rajasegar/csvjson convert
+csv-reader bminer/node-csv-reader stream
+@YAML 256 1 YAML 配置导入工具预筛（含加载器及文档头）
+yaml eemeli/yaml document
+js-yaml nodeca/js-yaml value
+yamljs jeremyfa/yaml.js value
+yaml-ast-parser mulesoft-labs/yaml-ast-parser document
+yaml-eslint-parser ota-meshi/yaml-eslint-parser ast
+yaml-loader eemeli/yaml-loader loader
+yaml-front-matter dworthen/js-yaml-front-matter frontmatter
+gray-matter jonschlinkert/gray-matter frontmatter
+read-yaml jonschlinkert/read-yaml file
+load-yaml-file jamiebuilds/load-yaml-file file
+@MD 512 1 Markdown 转 HTML 工具预筛（含插件）
+snarkdown developit/snarkdown direct
+marked markedjs/marked direct
+showdown showdownjs/showdown converter
+markdown-it markdown-it/markdown-it extensible
+micromark micromark/micromark extensible
+markdown evilstreak/markdown-js direct
+commonmark commonmark/commonmark.js ast
+remark-html remarkjs/remark-html plugin
+markdown-wasm rsms/markdown-wasm wasm
+@ts-stack/markdown ts-stack/markdown converter
+@SCHEMA 256 1 输入对象结构校验工具预筛（含模式构建器）
+superstruct ianstormtaylor/superstruct builder
+valibot fabian-hiller/valibot functional
+arktype arktypeio/arktype dsl
+runtypes runtypes/runtypes builder
+zod colinhacks/zod builder
+joi hapijs/joi builder
+yup jquense/yup builder
+ajv ajv-validator/ajv jsonschema
+io-ts gcanti/io-ts functional
+@sinclair/typebox sinclairzx81/typebox jsonschema
+@DATE 128 1 审计日期显示与时间戳格式化
+dateformat felixge/node-dateformat mask
+fecha taylorhakes/fecha mask
+dayjs iamkun/dayjs object
+date-and-time knowledgecode/date-and-time mask
+luxon moment/luxon object
+moment moment/moment object
+date-fns date-fns/date-fns functional
+sugar-date andrewplummer/Sugar extension
+strftime samsonjs/strftime mask
+date-fns-tz marnusw/date-fns-tz timezone
+@LOG 128 1 命令行诊断日志
+loglevel pimterry/loglevel levels
+consola unjs/consola console
+roarr gajus/roarr structured
+debug debug-js/debug namespace
+loglevelnext shellscape/loglevelnext levels
+signale klauscfhq/signale console
+pino pinojs/pino structured
+winston winstonjs/winston transports
+bunyan trentm/node-bunyan structured
+log4js log4js-node/log4js-node transports
+@TEMPLATE 128 0 纯文本报告模板插值
+pupa sindresorhus/pupa simple
+string-template mattesch/string-template simple
+mustache janl/mustache logicless
+dot olado/doT compiled
+ejs mde/ejs compiled
+eta bgub/eta compiled
+handlebars handlebars-lang/handlebars.js logicless
+liquidjs harttle/liquidjs dsl
+nunjucks mozilla/nunjucks dsl
+lodash.template lodash/lodash compiled
+@DIFF 256 1 比较两次审查导出的 JSON 对象
+microdiff AsyncBanana/microdiff changes
+just-diff angus-c/just changes
+deep-object-diff mattphillips/deep-object-diff tree
+fast-json-patch Starcounter-Jack/JSON-Patch patch
+rfc6902 chbrown/rfc6902 patch
+jsondiffpatch benjamine/jsondiffpatch tree
+deep-diff flitbit/diff changes
+json-diff AndreyGanske/json-diff tree
+jiff cujojs/jiff patch
+json8-patch sonnyp/JSON8 patch
+@HTTP 128 1 为远程证据读取选择 HTTP 客户端
+ky sindresorhus/ky fetch
+ofetch unjs/ofetch fetch
+node-fetch node-fetch/node-fetch fetch
+cross-fetch lquixada/cross-fetch fetch
+got sindresorhus/got node
+axios axios/axios universal
+undici nodejs/undici node
+superagent forwardemail/superagent universal
+needle tomas/needle node
+wretch elbywan/wretch chain

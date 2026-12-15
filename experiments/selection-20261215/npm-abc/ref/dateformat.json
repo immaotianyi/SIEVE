@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 6081,
+   "code": "200",
+   "ms": 761,
+   "sha256": "4b92bc669477e125162493e9bf41fd900c73839cdfa2a168c8169d24b45a64ea",
+   "status": 0,
+   "url": "https://registry.npmjs.org/dateformat/-/dateformat-5.0.5.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "lib/dateformat.js"
+  },
+  "fail": [
+   "types"
+  ],
+  "files": 4,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "dateformat",
+  "size": 19843,
+  "sri_verified": true,
+  "tgz_sha256": "4b92bc669477e125162493e9bf41fd900c73839cdfa2a168c8169d24b45a64ea",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "5.0.5"
+ }
+}

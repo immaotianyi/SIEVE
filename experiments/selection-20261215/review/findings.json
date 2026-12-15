@@ -1,0 +1,434 @@
+[
+  {
+    "id": "sieve_l0",
+    "state": "SUPPORTED_REPORTED",
+    "evidence": [
+      {
+        "action_index": 11,
+        "strength": "E4",
+        "locator": "SIEVE d61af96cf6b64fa03fc82552c5b940b1e0e2ec70 / select_pool.py → selection.json, six seats"
+      },
+      {
+        "action_index": 34,
+        "strength": "E2",
+        "locator": "SIEVE d61af96cf6b64fa03fc82552c5b940b1e0e2ec70 / desf-preprod/desf/core.py#L149-L184"
+      }
+    ],
+    "counterevidence": [
+      {
+        "action_index": 38,
+        "strength": "E4",
+        "locator": "SIEVE d61af96cf6b64fa03fc82552c5b940b1e0e2ec70 / sensitivity.json, uncovered software"
+      },
+      {
+        "action_index": 50,
+        "strength": "E4",
+        "locator": "SIEVE d61af96cf6b64fa03fc82552c5b940b1e0e2ec70 / diagnostic.json"
+      }
+    ],
+    "statement": "SIEVE 现有代码能按不同优先通道形成有预算的候选审查队列。"
+  },
+  {
+    "id": "sieve_l1",
+    "state": "SUPPORTED_REPORTED",
+    "evidence": [
+      {
+        "action_index": 39,
+        "strength": "E4",
+        "locator": "SIEVE d61af96cf6b64fa03fc82552c5b940b1e0e2ec70 / paired.mjs, omitted rejected and CLAIM_UNKNOWN"
+      },
+      {
+        "action_index": 34,
+        "strength": "E2",
+        "locator": "SIEVE d61af96cf6b64fa03fc82552c5b940b1e0e2ec70 / agent/exchange.mjs#L77-L112"
+      }
+    ],
+    "counterevidence": [],
+    "statement": "SIEVE 的外部接口会拒绝漏报必核命题，并保留 UNKNOWN。"
+  },
+  {
+    "id": "sieve_truth",
+    "state": "CONTRADICTED_REPORTED",
+    "evidence": [],
+    "counterevidence": [
+      {
+        "action_index": 39,
+        "strength": "E4",
+        "locator": "SIEVE d61af96cf6b64fa03fc82552c5b940b1e0e2ec70 / exchange-controls.json, real and invented feedback identical"
+      },
+      {
+        "action_index": 34,
+        "strength": "E2",
+        "locator": "SIEVE d61af96cf6b64fa03fc82552c5b940b1e0e2ec70 / agent/exchange.mjs#L86-L112"
+      }
+    ],
+    "statement": "SIEVE Agent Exchange 能据条目和证据等级，区分内容真实且相关的证据与虚构来源。"
+  },
+  {
+    "id": "sieve_l2",
+    "state": "UNKNOWN",
+    "evidence": [
+      {
+        "action_index": 49,
+        "strength": "E4",
+        "locator": "SIEVE d61af96cf6b64fa03fc82552c5b940b1e0e2ec70 / R12.json, archived R12 cost arithmetic only"
+      },
+      {
+        "action_index": 34,
+        "strength": "E1",
+        "locator": "SIEVE d61af96cf6b64fa03fc82552c5b940b1e0e2ec70 / experiments/snowball-r12-runtime/runtime-default-release.json"
+      }
+    ],
+    "counterevidence": [
+      {
+        "action_index": 34,
+        "strength": "E1",
+        "locator": "SIEVE d61af96cf6b64fa03fc82552c5b940b1e0e2ec70 / handoff.md, M1–M4 partial and R46 not run"
+      },
+      {
+        "action_index": 40,
+        "strength": "E4",
+        "locator": "SIEVE d61af96cf6b64fa03fc82552c5b940b1e0e2ec70 / gates.json, failed R42 transfer"
+      }
+    ],
+    "statement": "SIEVE 已有同一完整通用版本凭独立真实留出对照胜出、改变默认行为并在新任务继续获益的证据。"
+  },
+  {
+    "id": "transfer",
+    "state": "UNKNOWN",
+    "evidence": [
+      {
+        "action_index": 40,
+        "strength": "E4",
+        "locator": "SIEVE d61af96cf6b64fa03fc82552c5b940b1e0e2ec70 / gates.json, R45 regression on same rows"
+      },
+      {
+        "action_index": 49,
+        "strength": "E1",
+        "locator": "SIEVE d61af96cf6b64fa03fc82552c5b940b1e0e2ec70 / experiments/snowball-r12-runtime/recurrence-results.json"
+      }
+    ],
+    "counterevidence": [
+      {
+        "action_index": 40,
+        "strength": "E4",
+        "locator": "SIEVE d61af96cf6b64fa03fc82552c5b940b1e0e2ec70 / gates.json, R42 lost T7 and T8"
+      },
+      {
+        "action_index": 34,
+        "strength": "E1",
+        "locator": "SIEVE d61af96cf6b64fa03fc82552c5b940b1e0e2ec70 / experiments/r46-wildcard-transfer/preparation-results.json"
+      }
+    ],
+    "statement": "SIEVE 的历史局部修复已经在未参与开发的新任务上证实可稳定迁移。"
+  },
+  {
+    "id": "slot1",
+    "state": "SUPPORTED_REPORTED",
+    "evidence": [
+      {
+        "action_index": 20,
+        "strength": "E2",
+        "locator": "https://github.com/algorithmicsuperintelligence/openevolve/blob/ec2f40ff47d6f463cd0685c8e4484b1baa49010e/openevolve/evaluator.py#L801-L820"
+      },
+      {
+        "action_index": 45,
+        "strength": "E2",
+        "locator": "https://github.com/algorithmicsuperintelligence/openevolve/blob/ec2f40ff47d6f463cd0685c8e4484b1baa49010e/openevolve/database.py#L1577-L1595"
+      }
+    ],
+    "counterevidence": [],
+    "statement": "队列第 1 名能以固定提交源码定位至少一条与 L0/L1/L2 相关的机制。"
+  },
+  {
+    "id": "slot2",
+    "state": "SUPPORTED_REPORTED",
+    "evidence": [
+      {
+        "action_index": 22,
+        "strength": "E2",
+        "locator": "https://github.com/karpathy/autoresearch/blob/228791fb499afffb54b46200aca536f79142f117/prepare.py#L344-L365"
+      },
+      {
+        "action_index": 21,
+        "strength": "E1",
+        "locator": "https://github.com/karpathy/autoresearch/blob/228791fb499afffb54b46200aca536f79142f117/program.md#L90-L104"
+      }
+    ],
+    "counterevidence": [],
+    "statement": "队列第 2 名能以固定提交源码定位至少一条与 L0/L1/L2 相关的机制。"
+  },
+  {
+    "id": "slot3",
+    "state": "SUPPORTED_REPORTED",
+    "evidence": [
+      {
+        "action_index": 23,
+        "strength": "E2",
+        "locator": "https://github.com/Future-House/paper-qa/blob/c692d0dfeac4a0296599f7fe21a253a58b7ac12a/src/paperqa/agents/tools.py#L253-L270"
+      },
+      {
+        "action_index": 44,
+        "strength": "E2",
+        "locator": "https://github.com/Future-House/paper-qa/blob/c692d0dfeac4a0296599f7fe21a253a58b7ac12a/src/paperqa/docs.py#L521-L583"
+      },
+      {
+        "action_index": 54,
+        "strength": "E1",
+        "locator": "https://arxiv.org/abs/2409.13740"
+      }
+    ],
+    "counterevidence": [],
+    "statement": "队列第 3 名能以固定提交源码定位至少一条与 L0/L1/L2 相关的机制。"
+  },
+  {
+    "id": "slot4",
+    "state": "SUPPORTED_REPORTED",
+    "evidence": [
+      {
+        "action_index": 24,
+        "strength": "E2",
+        "locator": "https://github.com/UKGovernmentBEIS/inspect_ai/blob/5b0fd593b6977e9a2ef33915256254cabd96cf79/src/inspect_ai/_eval/task/run.py#L3812-L3824"
+      }
+    ],
+    "counterevidence": [],
+    "statement": "队列第 4 名能以固定提交源码定位至少一条与 L0/L1/L2 相关的机制。"
+  },
+  {
+    "id": "slot5",
+    "state": "SUPPORTED_REPORTED",
+    "evidence": [
+      {
+        "action_index": 47,
+        "strength": "E2",
+        "locator": "https://github.com/EvoScientist/EvoScientist/blob/963250a4b7fb097a29419f5e1634eafdf5100bad/EvoScientist/memory/autoskills/candidates.py#L154-L183"
+      },
+      {
+        "action_index": 25,
+        "strength": "E2",
+        "locator": "https://github.com/EvoScientist/EvoScientist/blob/963250a4b7fb097a29419f5e1634eafdf5100bad/EvoScientist/memory/autoskills/proposals.py#L2036-L2058"
+      }
+    ],
+    "counterevidence": [],
+    "statement": "队列第 5 名能以固定提交源码定位至少一条与 L0/L1/L2 相关的机制。"
+  },
+  {
+    "id": "slot6",
+    "state": "SUPPORTED_REPORTED",
+    "evidence": [
+      {
+        "action_index": 26,
+        "strength": "E2",
+        "locator": "https://github.com/asreview/asreview/blob/45b09da33dfc2bd115e3a79b593a00031d206cf6/asreview/learner.py#L149-L194"
+      },
+      {
+        "action_index": 48,
+        "strength": "E2",
+        "locator": "https://github.com/asreview/asreview/blob/45b09da33dfc2bd115e3a79b593a00031d206cf6/asreview/simulation/simulate.py#L278-L309"
+      }
+    ],
+    "counterevidence": [
+      {
+        "action_index": 57,
+        "strength": "E1",
+        "locator": "https://link.springer.com/article/10.1186/s13643-024-02699-7"
+      }
+    ],
+    "statement": "队列第 6 名能以固定提交源码定位至少一条与 L0/L1/L2 相关的机制。"
+  },
+  {
+    "id": "precedent",
+    "state": "SUPPORTED_REPORTED",
+    "evidence": [
+      {
+        "action_index": 42,
+        "strength": "E2",
+        "locator": "https://github.com/Virus-101/Repo-Scout/blob/6562b28e07e8f9141addb19e0913006a31490868/packages/discovery/src/engine.ts#L280-L302"
+      },
+      {
+        "action_index": 27,
+        "strength": "E2",
+        "locator": "https://github.com/Virus-101/Repo-Scout/blob/6562b28e07e8f9141addb19e0913006a31490868/packages/scoring/src/evaluate.ts#L635-L652"
+      },
+      {
+        "action_index": 44,
+        "strength": "E2",
+        "locator": "https://github.com/Future-House/paper-qa/blob/c692d0dfeac4a0296599f7fe21a253a58b7ac12a/src/paperqa/docs.py#L521-L583"
+      },
+      {
+        "action_index": 24,
+        "strength": "E2",
+        "locator": "https://github.com/UKGovernmentBEIS/inspect_ai/blob/5b0fd593b6977e9a2ef33915256254cabd96cf79/src/inspect_ai/_eval/task/run.py#L3812-L3824"
+      },
+      {
+        "action_index": 28,
+        "strength": "E2",
+        "locator": "https://github.com/gepa-ai/gepa/blob/a1c0d0339aaac1b547448c3b7f0aa7eab63ecc47/src/gepa/core/engine.py#L1095-L1102"
+      },
+      {
+        "action_index": 46,
+        "strength": "E2",
+        "locator": "https://github.com/gepa-ai/gepa/blob/a1c0d0339aaac1b547448c3b7f0aa7eab63ecc47/src/gepa/strategies/acceptance.py#L44-L53"
+      },
+      {
+        "action_index": 32,
+        "strength": "E1",
+        "locator": "https://arxiv.org/abs/2605.22905"
+      }
+    ],
+    "counterevidence": [],
+    "statement": "外部项目中可分别确认候选筛选、证据检验、基于反馈的策略改进三种机制存在。"
+  },
+  {
+    "id": "peer",
+    "state": "UNKNOWN",
+    "evidence": [
+      {
+        "action_index": 42,
+        "strength": "E2",
+        "locator": "https://github.com/Virus-101/Repo-Scout/blob/6562b28e07e8f9141addb19e0913006a31490868/packages/discovery/src/engine.ts#L480-L503"
+      },
+      {
+        "action_index": 25,
+        "strength": "E2",
+        "locator": "https://github.com/EvoScientist/EvoScientist/blob/963250a4b7fb097a29419f5e1634eafdf5100bad/EvoScientist/memory/autoskills/proposals.py#L1833-L1854"
+      },
+      {
+        "action_index": 33,
+        "strength": "E1",
+        "locator": "https://arxiv.org/abs/2612.18769"
+      }
+    ],
+    "counterevidence": [
+      {
+        "action_index": 43,
+        "strength": "E2",
+        "locator": "https://github.com/Virus-101/Repo-Scout/blob/6562b28e07e8f9141addb19e0913006a31490868/packages/analysis/src/inspect.ts#L117-L132"
+      },
+      {
+        "action_index": 58,
+        "strength": "E4",
+        "locator": "SIEVE d61af96cf6b64fa03fc82552c5b940b1e0e2ec70 / bound.json, limited static evidence only"
+      }
+    ],
+    "statement": "审查池中存在已证实把三层合在同一通用技术选型系统中并通过独立验收的等价产品。"
+  },
+  {
+    "id": "bounded",
+    "state": "SUPPORTED_REPORTED",
+    "evidence": [
+      {
+        "action_index": 41,
+        "strength": "E1",
+        "locator": "https://arxiv.org/html/2610.12601v1"
+      },
+      {
+        "action_index": 30,
+        "strength": "E1",
+        "locator": "https://arxiv.org/abs/2507.19457"
+      },
+      {
+        "action_index": 32,
+        "strength": "E1",
+        "locator": "https://arxiv.org/abs/2605.22905"
+      }
+    ],
+    "counterevidence": [
+      {
+        "action_index": 59,
+        "strength": "E1",
+        "locator": "https://arxiv.org/html/2610.12601v1"
+      },
+      {
+        "action_index": 41,
+        "strength": "E1",
+        "locator": "https://arxiv.org/html/2610.12601v1"
+      }
+    ],
+    "statement": "公开研究中至少有一个可测目标上的对照实验显示，外部反馈驱动的迭代能优于起始方案。"
+  },
+  {
+    "id": "intrinsic",
+    "state": "CONTRADICTED_REPORTED",
+    "evidence": [
+      {
+        "action_index": 55,
+        "strength": "E1",
+        "locator": "https://aclanthology.org/2024.emnlp-main.714/"
+      }
+    ],
+    "counterevidence": [
+      {
+        "action_index": 31,
+        "strength": "E1",
+        "locator": "https://arxiv.org/abs/2310.01798"
+      }
+    ],
+    "statement": "仅靠系统审查自己的输出就能普遍提升正确性。"
+  },
+  {
+    "id": "threshold",
+    "state": "CONTRADICTED_REPORTED",
+    "evidence": [],
+    "counterevidence": [
+      {
+        "action_index": 40,
+        "strength": "E4",
+        "locator": "SIEVE d61af96cf6b64fa03fc82552c5b940b1e0e2ec70 / gates.json, preflight: 4/8, 3/10, 4/10 and 5/10"
+      },
+      {
+        "action_index": 60,
+        "strength": "E4",
+        "locator": "SIEVE d61af96cf6b64fa03fc82552c5b940b1e0e2ec70 / replay.py verifies preflight"
+      }
+    ],
+    "statement": "以全部任务为分母的 70% 严格胜率在只计结果、基线已有一半正确时仍允许完美方案通过。"
+  },
+  {
+    "id": "value",
+    "state": "UNKNOWN",
+    "evidence": [
+      {
+        "action_index": 49,
+        "strength": "E4",
+        "locator": "SIEVE d61af96cf6b64fa03fc82552c5b940b1e0e2ec70 / R12 cost arithmetic, scoped source routing"
+      },
+      {
+        "action_index": 50,
+        "strength": "E4",
+        "locator": "SIEVE d61af96cf6b64fa03fc82552c5b940b1e0e2ec70 / diagnostic.json, coverage only"
+      }
+    ],
+    "counterevidence": [
+      {
+        "action_index": 41,
+        "strength": "E1",
+        "locator": "https://arxiv.org/html/2610.12601v1"
+      },
+      {
+        "action_index": 40,
+        "strength": "E4",
+        "locator": "SIEVE d61af96cf6b64fa03fc82552c5b940b1e0e2ec70 / gates.json, R42 did not increase number correct"
+      }
+    ],
+    "statement": "等预算、等工具、等权限下，SIEVE 相对简化的证据清单能持续改善真实选型结果。"
+  },
+  {
+    "id": "adopt",
+    "state": "UNKNOWN",
+    "evidence": [],
+    "counterevidence": [
+      {
+        "action_index": 58,
+        "strength": "E4",
+        "locator": "SIEVE d61af96cf6b64fa03fc82552c5b940b1e0e2ec70 / bound.json, licence, security, integration unknown"
+      },
+      {
+        "action_index": 34,
+        "strength": "E1",
+        "locator": "SIEVE d61af96cf6b64fa03fc82552c5b940b1e0e2ec70 / handoff.md, no global authorization"
+      }
+    ],
+    "statement": "至少一个外部项目已在 SIEVE 内通过运行、许可、安全与集成验证，可直接采用。"
+  }
+]

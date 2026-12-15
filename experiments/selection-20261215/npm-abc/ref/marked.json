@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 172900,
+   "code": "200",
+   "ms": 1185,
+   "sha256": "1fff39e398ee8031cdb36acf7e9573885641553c69ffc60e40fc100924aeaad0",
+   "status": 0,
+   "url": "https://registry.npmjs.org/marked/-/marked-18.4.1.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "lib/marked.esm.js"
+  },
+  "fail": [
+   "size"
+  ],
+  "files": 12,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "marked",
+  "size": 673932,
+  "sri_verified": true,
+  "tgz_sha256": "1fff39e398ee8031cdb36acf7e9573885641553c69ffc60e40fc100924aeaad0",
+  "type_exists": true,
+  "type_path": "lib/marked.d.ts",
+  "version": "18.4.1"
+ }
+}

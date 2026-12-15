@@ -1,0 +1,3433 @@
+{
+ "CLI": {
+  "charged": 6,
+  "choice": "mri",
+  "local_ms": 311.162,
+  "rows": [
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "command",
+    "entry": "./index.js",
+    "forks": 1804,
+    "issues": [
+     "size"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 582,
+    "maintained": null,
+    "manifest_sha256": "d5a991feab5e0b19b7f229e5328a328b61ffd5219d636d566aec476c9cec2cc3",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 1.0
+    },
+    "pkg": "commander",
+    "priority_interval": [
+     75.0,
+     100.0
+    ],
+    "relevance": 4,
+    "repo": "tj/commander.js",
+    "sha": "6d7d1143f1a681dae2116f216cf255212a6208f8",
+    "size": 207052,
+    "stars": 28469,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 225,
+    "unknown": [],
+    "version": "15.1.0"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "helper",
+    "entry": "./build/index.js",
+    "forks": 153,
+    "issues": [
+     "size",
+     "types"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 513,
+    "maintained": null,
+    "manifest_sha256": "5583040afa445699e7e0db21367ba73679b7175212fd7e75c90e82d31c80871c",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.5,
+     "maintained": null,
+     "stars": 0.5,
+     "subscribers": 0.5
+    },
+    "pkg": "meow",
+    "priority_interval": [
+     37.5,
+     62.5
+    ],
+    "relevance": 2,
+    "repo": "sindresorhus/meow",
+    "sha": "1f3ec6cfd29a2df43ad637023be57001db49c410",
+    "size": 410886,
+    "stars": 3724,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 20,
+    "unknown": [],
+    "version": "14.1.0"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "framework",
+    "entry": "./index.mjs",
+    "forks": 1079,
+    "issues": [
+     "dependencies",
+     "size",
+     "types"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 738,
+    "maintained": null,
+    "manifest_sha256": "474f24cb7a3b7bbad3ae5cbe7683e6b84207206b7fa1dc0b8575a38750637503",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.5,
+     "maintained": null,
+     "stars": 0.5,
+     "subscribers": 0.5
+    },
+    "pkg": "yargs",
+    "priority_interval": [
+     37.5,
+     62.5
+    ],
+    "relevance": 1,
+    "repo": "yargs/yargs",
+    "sha": "1c05d042541b6f1ec3a5f08e5be2897f8b34d9f3",
+    "size": 236570,
+    "stars": 11513,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 72,
+    "unknown": [],
+    "version": "18.2.1"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "flags",
+    "entry": "index.js",
+    "forks": 72,
+    "issues": [
+     "types"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 463,
+    "maintained": null,
+    "manifest_sha256": "65186347544bbe1600d36059bd622eed85894e79ad3669eba237742aa094e964",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.5,
+     "maintained": null,
+     "stars": 0.5,
+     "subscribers": 0.5
+    },
+    "pkg": "minimist",
+    "priority_interval": [
+     37.5,
+     62.5
+    ],
+    "relevance": 7,
+    "repo": "minimistjs/minimist",
+    "sha": "ecfdaea23e7931c0d529c52b743c711c3278a8ce",
+    "size": 54477,
+    "stars": 666,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 6,
+    "unknown": [],
+    "version": "1.2.8"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "flags",
+    "entry": "lib/index.js",
+    "forks": 32,
+    "issues": [],
+    "lane": "relevance",
+    "lic": "MIT",
+    "local_bytes": 472,
+    "maintained": null,
+    "manifest_sha256": "38c0b508acd27b9902e5c0ccf2521a196df4eb998d56183f0422c97237d7667d",
+    "metric_coverage_pct": 75.0,
+    "ok": true,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 0.0
+    },
+    "pkg": "mri",
+    "priority_interval": [
+     50.0,
+     75.0
+    ],
+    "relevance": 10,
+    "repo": "lukeed/mri",
+    "sha": "62b9ce4f25e1f7b476c99858c20882d86c010085",
+    "size": 13261,
+    "stars": 743,
+    "states": {
+     "capability": "VERIFIED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 3,
+    "unknown": [],
+    "version": "1.2.0"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "schema",
+    "entry": "index.js",
+    "forks": 58,
+    "issues": [],
+    "lane": "explore",
+    "lic": "MIT",
+    "local_bytes": 468,
+    "maintained": null,
+    "manifest_sha256": "cdad1220b12454ab3780a7c11dc396ad69803bf4f0c32c9627015feb1807b902",
+    "metric_coverage_pct": 75.0,
+    "ok": true,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 1.0
+    },
+    "pkg": "arg",
+    "priority_interval": [
+     75.0,
+     100.0
+    ],
+    "relevance": 9,
+    "repo": "vercel/arg",
+    "sha": "07b9cadc447bfeddbe9a6b252ee1e6671833ba23",
+    "size": 13665,
+    "stars": 1295,
+    "states": {
+     "capability": "VERIFIED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 55,
+    "unknown": [],
+    "version": "5.0.2"
+   }
+  ],
+  "session": {
+   "actions": 6,
+   "adoption": "BLOCKED",
+   "claims": 24,
+   "codes": [
+    "CLAIM_UNKNOWN",
+    "COUNTEREVIDENCE",
+    "LOW_STRENGTH"
+   ],
+   "completed": 1,
+   "counts": {
+    "FAILED": 0,
+    "OK": 6,
+    "UNKNOWN": 0
+   },
+   "diagnosed": true,
+   "pending": null,
+   "promotion": "NONE",
+   "trust": "UNVERIFIED_AGENT_REPORT"
+  }
+ },
+ "COLOR": {
+  "charged": 6,
+  "choice": "ansis",
+  "local_ms": 263.095,
+  "rows": [
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "prototype",
+    "entry": "lib/index.js",
+    "forks": 438,
+    "issues": [
+     "size",
+     "types"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 465,
+    "maintained": null,
+    "manifest_sha256": "6c4902e1ea48bc6006a6267d5242abe260f551bff36dd96e9111c210d1469730",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.5,
+     "maintained": null,
+     "stars": 0.5,
+     "subscribers": 0.5
+    },
+    "pkg": "colors",
+    "priority_interval": [
+     37.5,
+     62.5
+    ],
+    "relevance": 3,
+    "repo": "Marak/colors.js",
+    "sha": "3b1702a5ee1a9ae357a59597a74c000585178a10",
+    "size": 39506,
+    "stars": 5157,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 46,
+    "unknown": [],
+    "version": "1.4.0"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "toolkit",
+    "entry": "index.js",
+    "forks": 34,
+    "issues": [
+     "dependencies",
+     "size",
+     "types"
+    ],
+    "lane": "community",
+    "lic": "ISC",
+    "local_bytes": 506,
+    "maintained": null,
+    "manifest_sha256": "700c1de8f12574c6c168ca016d8f63719ed396d58c581e5a466c6498402d25da",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.5,
+     "maintained": null,
+     "stars": 0.5,
+     "subscribers": 0.5
+    },
+    "pkg": "cli-color",
+    "priority_interval": [
+     37.5,
+     62.5
+    ],
+    "relevance": 2,
+    "repo": "medikoo/cli-color",
+    "sha": "b9080d464c76930b3cbfb7f281999fcc26f39fb1",
+    "size": 39623,
+    "stars": 675,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 7,
+    "unknown": [],
+    "version": "2.0.4"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "chain",
+    "entry": "./source/index.js",
+    "forks": 1932,
+    "issues": [
+     "size",
+     "types"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 509,
+    "maintained": null,
+    "manifest_sha256": "09d62be18672b6c5fa4f8b9cbff584d4e2af603d522761519496ba9b011e5161",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 1.0
+    },
+    "pkg": "chalk",
+    "priority_interval": [
+     75.0,
+     100.0
+    ],
+    "relevance": 4,
+    "repo": "chalk/chalk",
+    "sha": "72110019e147683f60e13fa0ff5c14a0c27cd9fe",
+    "size": 56180,
+    "stars": 23347,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 143,
+    "unknown": [],
+    "version": "6.0.1"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "basic",
+    "entry": "./index.js",
+    "forks": 59,
+    "issues": [],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 632,
+    "maintained": null,
+    "manifest_sha256": "1fb71f153a5654aef311dbf468124d26368489f0586af29327faf225f37f47a2",
+    "metric_coverage_pct": 75.0,
+    "ok": true,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.6666666666666666,
+     "maintained": null,
+     "stars": 0.6666666666666666,
+     "subscribers": 1.0
+    },
+    "pkg": "colorette",
+    "priority_interval": [
+     53.33,
+     78.33
+    ],
+    "relevance": 8,
+    "repo": "jorgebucaran/colorette",
+    "sha": "fdfab65a93faa31f4335eb0bb945a306a732f023",
+    "size": 17009,
+    "stars": 1625,
+    "states": {
+     "capability": "VERIFIED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 11,
+    "unknown": [],
+    "version": "2.0.20"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "basic",
+    "entry": "./picocolors.js",
+    "forks": 56,
+    "issues": [],
+    "lane": "relevance",
+    "lic": "ISC",
+    "local_bytes": 517,
+    "maintained": null,
+    "manifest_sha256": "54bd931c02d8c33c8dca4ee28135a29ea76970e97c4ff82d2024ec4b5ae7625b",
+    "metric_coverage_pct": 75.0,
+    "ok": true,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.3333333333333333,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 0.5
+    },
+    "pkg": "picocolors",
+    "priority_interval": [
+     60.0,
+     85.0
+    ],
+    "relevance": 10,
+    "repo": "alexeyraspopov/picocolors",
+    "sha": "0e7c4af2de299dd7bc5916f2bddd151fa2f66740",
+    "size": 6373,
+    "stars": 1761,
+    "states": {
+     "capability": "VERIFIED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 10,
+    "unknown": [],
+    "version": "1.1.1"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "chain",
+    "entry": "./index.mjs",
+    "forks": 17,
+    "issues": [],
+    "lane": "explore",
+    "lic": "ISC",
+    "local_bytes": 556,
+    "maintained": null,
+    "manifest_sha256": "fe15088a2f2bb71bcb018e5a71ef3e36b950dcf169c54cb44302d4b862ab8b1c",
+    "metric_coverage_pct": 75.0,
+    "ok": true,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.0,
+     "maintained": null,
+     "stars": 0.3333333333333333,
+     "subscribers": 0.0
+    },
+    "pkg": "ansis",
+    "priority_interval": [
+     16.67,
+     41.67
+    ],
+    "relevance": 6,
+    "repo": "webdiscus/ansis",
+    "sha": "6d09f2a4163d3b0f5ee0fc471bb44787fc09ac49",
+    "size": 5714,
+    "stars": 512,
+    "states": {
+     "capability": "VERIFIED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 3,
+    "unknown": [],
+    "version": "4.5.1"
+   }
+  ],
+  "session": {
+   "actions": 6,
+   "adoption": "BLOCKED",
+   "claims": 24,
+   "codes": [
+    "CLAIM_UNKNOWN",
+    "COUNTEREVIDENCE",
+    "LOW_STRENGTH"
+   ],
+   "completed": 1,
+   "counts": {
+    "FAILED": 0,
+    "OK": 6,
+    "UNKNOWN": 0
+   },
+   "diagnosed": true,
+   "pending": null,
+   "promotion": "NONE",
+   "trust": "UNVERIFIED_AGENT_REPORT"
+  }
+ },
+ "CSV": {
+  "charged": 6,
+  "choice": "csv-string",
+  "local_ms": 265.302,
+  "rows": [
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "convert",
+    "entry": "./v2/index.js",
+    "forks": 268,
+    "issues": [
+     "dependencies",
+     "size"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 518,
+    "maintained": null,
+    "manifest_sha256": "25b390bed4065df6dccc6ca9e33dd26c6c0e4952d29bf825f290c5aa3a89e820",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 1.0
+    },
+    "pkg": "csvtojson",
+    "priority_interval": [
+     75.0,
+     100.0
+    ],
+    "relevance": 5,
+    "repo": "Keyang/node-csvtojson",
+    "sha": "de1eac2ea5646a69a0c25672bb668d1ee1330cbf",
+    "size": 355784,
+    "stars": 2029,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 32,
+    "unknown": [],
+    "version": "2.0.14"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "stream",
+    "entry": "./lib/index.js",
+    "forks": 345,
+    "issues": [
+     "size"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 1232,
+    "maintained": null,
+    "manifest_sha256": "294a8cfea2e347bf47e4fbc36a8cc97299c6d76ca06a06a90938b1ab15302ca4",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 0.6666666666666666
+    },
+    "pkg": "csv-parse",
+    "priority_interval": [
+     71.67,
+     96.67
+    ],
+    "relevance": 8,
+    "repo": "adaltas/node-csv",
+    "sha": "2a23e5d84896d9e726937aee005d641ee5e01239",
+    "size": 1610302,
+    "stars": 4289,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 38,
+    "unknown": [],
+    "version": "7.0.3"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "async",
+    "entry": "./index.js",
+    "forks": 18,
+    "issues": [
+     "dependencies",
+     "types"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 501,
+    "maintained": null,
+    "manifest_sha256": "3323d46e76b245d62328acea9efae0ca6cde379c1bc93d4e71d042256bfdce87",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.5,
+     "maintained": null,
+     "stars": 0.5,
+     "subscribers": 0.5
+    },
+    "pkg": "neat-csv",
+    "priority_interval": [
+     37.5,
+     62.5
+    ],
+    "relevance": 3,
+    "repo": "sindresorhus/neat-csv",
+    "sha": "129b96e63422b7a009c2040d203679ebae2fac2b",
+    "size": 4561,
+    "stars": 327,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 5,
+    "unknown": [],
+    "version": "7.0.0"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "stream",
+    "entry": "build/src/index.js",
+    "forks": 234,
+    "issues": [],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 548,
+    "maintained": null,
+    "manifest_sha256": "e16736c23c46edaa83d339349e4708dcfd2f6636b20942668944890e54f66f50",
+    "metric_coverage_pct": 75.0,
+    "ok": true,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.6666666666666666,
+     "maintained": null,
+     "stars": 0.6666666666666666,
+     "subscribers": 1.0
+    },
+    "pkg": "@fast-csv/parse",
+    "priority_interval": [
+     53.33,
+     78.33
+    ],
+    "relevance": 4,
+    "repo": "C2FO/fast-csv",
+    "sha": "da856c9f69f573dc95e3dcf6c7bf6ea161209a35",
+    "size": 85553,
+    "stars": 1791,
+    "states": {
+     "capability": "VERIFIED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 46,
+    "unknown": [],
+    "version": "5.0.8"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "table",
+    "entry": "./dist/d3-dsv.mjs",
+    "forks": 84,
+    "issues": [
+     "dependencies",
+     "types"
+    ],
+    "lane": "relevance",
+    "lic": "ISC",
+    "local_bytes": 567,
+    "maintained": null,
+    "manifest_sha256": "08b98015cd15f120568df7679a95ddcb6d1aa42de12aa34e0b1b54b0f166de4b",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.5,
+     "maintained": null,
+     "stars": 0.5,
+     "subscribers": 0.5
+    },
+    "pkg": "d3-dsv",
+    "priority_interval": [
+     37.5,
+     62.5
+    ],
+    "relevance": 10,
+    "repo": "d3/d3-dsv",
+    "sha": "485751b00344f95f0fd9aee75e262ee09eef7f88",
+    "size": 27988,
+    "stars": 448,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 7,
+    "unknown": [],
+    "version": "3.0.2"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "table",
+    "entry": "./dist/index.js",
+    "forks": 19,
+    "issues": [],
+    "lane": "explore",
+    "lic": "MIT",
+    "local_bytes": 519,
+    "maintained": null,
+    "manifest_sha256": "f42fea5a041febd540bcd1ba2ed3e937d7c05858da051c6745fdd0cc9fd6ff5c",
+    "metric_coverage_pct": 75.0,
+    "ok": true,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.0,
+     "maintained": null,
+     "stars": 0.0,
+     "subscribers": 0.0
+    },
+    "pkg": "csv-string",
+    "priority_interval": [
+     0.0,
+     25.0
+    ],
+    "relevance": 9,
+    "repo": "Inist-CNRS/node-csv-string",
+    "sha": "09d10e6799f387f41bb9e0fd840dd90f644ff2eb",
+    "size": 30345,
+    "stars": 86,
+    "states": {
+     "capability": "VERIFIED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 4,
+    "unknown": [],
+    "version": "4.1.1"
+   }
+  ],
+  "session": {
+   "actions": 6,
+   "adoption": "BLOCKED",
+   "claims": 24,
+   "codes": [
+    "CLAIM_UNKNOWN",
+    "COUNTEREVIDENCE",
+    "LOW_STRENGTH"
+   ],
+   "completed": 1,
+   "counts": {
+    "FAILED": 0,
+    "OK": 6,
+    "UNKNOWN": 0
+   },
+   "diagnosed": true,
+   "pending": null,
+   "promotion": "NONE",
+   "trust": "UNVERIFIED_AGENT_REPORT"
+  }
+ },
+ "DATE": {
+  "charged": 6,
+  "choice": null,
+  "local_ms": 361.582,
+  "rows": [
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "object",
+    "entry": "dayjs.min.js",
+    "forks": 3507,
+    "issues": [
+     "size"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 485,
+    "maintained": null,
+    "manifest_sha256": "abbe85b1655e49af1b090e52fabedee959d8cf0abbde84e840ae33e6a1b06709",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.5,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 0.5
+    },
+    "pkg": "dayjs",
+    "priority_interval": [
+     62.5,
+     87.5
+    ],
+    "relevance": 8,
+    "repo": "iamkun/dayjs",
+    "sha": "86949ca09f12ad94762ce676ba9611b44369be44",
+    "size": 681693,
+    "stars": 48620,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 271,
+    "unknown": [],
+    "version": "1.11.23"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "functional",
+    "entry": "./index.js",
+    "forks": 2232,
+    "issues": [
+     "size",
+     "types"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 147157,
+    "maintained": null,
+    "manifest_sha256": "32909567df95bcb75b7d742d7dbe9ab52887e6999c746f05add6eb10156141c4",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.5,
+     "maintained": null,
+     "stars": 0.5,
+     "subscribers": 0.5
+    },
+    "pkg": "date-fns",
+    "priority_interval": [
+     37.5,
+     62.5
+    ],
+    "relevance": 4,
+    "repo": "date-fns/date-fns",
+    "sha": "a9739fb3e5384a810e90d7376446f6d84ecc5029",
+    "size": 10902084,
+    "stars": 36658,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 196,
+    "unknown": [],
+    "version": "4.4.0"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "extension",
+    "entry": "index.js",
+    "forks": 302,
+    "issues": [
+     "dependencies",
+     "size"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 514,
+    "maintained": null,
+    "manifest_sha256": "bae52a29e23b47a575354a39556d80e83e47800c2ec20586611629c3887ae142",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.5,
+     "maintained": null,
+     "stars": 0.5,
+     "subscribers": 0.5
+    },
+    "pkg": "sugar-date",
+    "priority_interval": [
+     37.5,
+     62.5
+    ],
+    "relevance": 3,
+    "repo": "andrewplummer/Sugar",
+    "sha": "3ca57818332473b601434001ac1445552d7753ff",
+    "size": 1125460,
+    "stars": 4497,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 95,
+    "unknown": [],
+    "version": "2.0.6"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "timezone",
+    "entry": "./dist/esm/index.js",
+    "forks": 115,
+    "issues": [
+     "peerDependencies",
+     "size"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 2883,
+    "maintained": null,
+    "manifest_sha256": "e9f17802d5be73ad5cc45f6317dc6082f5e0dd83cad57e9ac8d082c9933a5b7e",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.5,
+     "maintained": null,
+     "stars": 0.5,
+     "subscribers": 0.5
+    },
+    "pkg": "date-fns-tz",
+    "priority_interval": [
+     37.5,
+     62.5
+    ],
+    "relevance": 1,
+    "repo": "marnusw/date-fns-tz",
+    "sha": "4f3383b26a5907a73b14512a2701f3dfd8cf1579",
+    "size": 217678,
+    "stars": 1179,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 5,
+    "unknown": [],
+    "version": "3.2.0"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "mask",
+    "entry": "lib/dateformat.js",
+    "forks": 158,
+    "issues": [
+     "types"
+    ],
+    "lane": "relevance",
+    "lic": "MIT",
+    "local_bytes": 488,
+    "maintained": null,
+    "manifest_sha256": "7235d1c6e1ccd490b2b54182d1be06f5de5e34960c915793d2e5513c745017f2",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 0.6666666666666666,
+     "subscribers": 0.6666666666666666
+    },
+    "pkg": "dateformat",
+    "priority_interval": [
+     55.0,
+     80.0
+    ],
+    "relevance": 10,
+    "repo": "felixge/node-dateformat",
+    "sha": "e6800aa902fcbd523d5ea06a9a79050878cfa48e",
+    "size": 19843,
+    "stars": 1290,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 18,
+    "unknown": [],
+    "version": "5.0.5"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "mask",
+    "entry": "lib/fecha.umd.js",
+    "forks": 123,
+    "issues": [
+     "size"
+    ],
+    "lane": "explore",
+    "lic": "MIT",
+    "local_bytes": 506,
+    "maintained": null,
+    "manifest_sha256": "ea6a7e619fb9f0ae0e30a2404d596cc15ea702e107a18868c6d7c69aeda113f6",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.6666666666666666,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 1.0
+    },
+    "pkg": "fecha",
+    "priority_interval": [
+     70.0,
+     95.0
+    ],
+    "relevance": 9,
+    "repo": "taylorhakes/fecha",
+    "sha": "2aa169dea2746dca03187abbfcceecf9002f9dd4",
+    "size": 143859,
+    "stars": 2065,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 23,
+    "unknown": [],
+    "version": "4.2.3"
+   }
+  ],
+  "session": {
+   "actions": 6,
+   "adoption": "BLOCKED",
+   "claims": 24,
+   "codes": [
+    "CLAIM_UNKNOWN",
+    "COUNTEREVIDENCE",
+    "LOW_STRENGTH"
+   ],
+   "completed": 1,
+   "counts": {
+    "FAILED": 0,
+    "OK": 6,
+    "UNKNOWN": 0
+   },
+   "diagnosed": true,
+   "pending": null,
+   "promotion": "NONE",
+   "trust": "UNVERIFIED_AGENT_REPORT"
+  }
+ },
+ "DIFF": {
+  "charged": 6,
+  "choice": "microdiff",
+  "local_ms": 221.22,
+  "rows": [
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "patch",
+    "entry": "index.js",
+    "forks": 222,
+    "issues": [],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 518,
+    "maintained": null,
+    "manifest_sha256": "ea76223afb60d15a80c6e26d707ff82845213da8b3a2cf4e54ed19a82f9680ad",
+    "metric_coverage_pct": 75.0,
+    "ok": true,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 1.0
+    },
+    "pkg": "fast-json-patch",
+    "priority_interval": [
+     75.0,
+     100.0
+    ],
+    "relevance": 7,
+    "repo": "Starcounter-Jack/JSON-Patch",
+    "sha": "a2366f1760d2467e85f8b8c1d249b8aba61c43d6",
+    "size": 158616,
+    "stars": 1989,
+    "states": {
+     "capability": "VERIFIED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 25,
+    "unknown": [],
+    "version": "3.1.3"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "changes",
+    "entry": "./index.mjs",
+    "forks": 213,
+    "issues": [],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 621,
+    "maintained": null,
+    "manifest_sha256": "9ff03fabf12f0385506571de10b1eda8412e37f632dc00150801d85c00b2ed68",
+    "metric_coverage_pct": 75.0,
+    "ok": true,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 1.0
+    },
+    "pkg": "just-diff",
+    "priority_interval": [
+     75.0,
+     100.0
+    ],
+    "relevance": 9,
+    "repo": "angus-c/just",
+    "sha": "d8c5dd18941062d8db7e9310ecc8f53fd607df54",
+    "size": 18674,
+    "stars": 6186,
+    "states": {
+     "capability": "VERIFIED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 36,
+    "unknown": [],
+    "version": "6.0.2"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "tree",
+    "entry": "./lib/index.js",
+    "forks": 502,
+    "issues": [
+     "dependencies"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 741,
+    "maintained": null,
+    "manifest_sha256": "b76bea6d8c744d1b1c3f182481254f09641e6c61567442b4ee097ebc032289fe",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 1.0
+    },
+    "pkg": "jsondiffpatch",
+    "priority_interval": [
+     75.0,
+     100.0
+    ],
+    "relevance": 5,
+    "repo": "benjamine/jsondiffpatch",
+    "sha": "ce76b39942891bbbeb60bf6a2ab3b7cbdb758923",
+    "size": 163369,
+    "stars": 5356,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 81,
+    "unknown": [],
+    "version": "0.7.7"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "patch",
+    "entry": "jiff.js",
+    "forks": 40,
+    "issues": [
+     "types"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 438,
+    "maintained": null,
+    "manifest_sha256": "6b496bea69c9bc93f110825f5534057b3a4e0fb61eac10f2d951ed59225330d6",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.3333333333333333,
+     "maintained": null,
+     "stars": 0.6666666666666666,
+     "subscribers": 0.6666666666666666
+    },
+    "pkg": "jiff",
+    "priority_interval": [
+     45.0,
+     70.0
+    ],
+    "relevance": 2,
+    "repo": "cujojs/jiff",
+    "sha": "035d5acebaf693b309c161db5b867bb11949f561",
+    "size": null,
+    "stars": 641,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 9,
+    "unknown": [
+     "size"
+    ],
+    "version": "0.7.3"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "changes",
+    "entry": "./dist/index.js",
+    "forks": 84,
+    "issues": [],
+    "lane": "relevance",
+    "lic": "MIT",
+    "local_bytes": 585,
+    "maintained": null,
+    "manifest_sha256": "e35d2abbc476c164aea211d83e1a8252bbc1cb419515741c2f7233d26c0d9db8",
+    "metric_coverage_pct": 75.0,
+    "ok": true,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.5,
+     "maintained": null,
+     "stars": 0.5,
+     "subscribers": 0.5
+    },
+    "pkg": "microdiff",
+    "priority_interval": [
+     37.5,
+     62.5
+    ],
+    "relevance": 10,
+    "repo": "AsyncBanana/microdiff",
+    "sha": "0949d1c556d45fda23f567f33f91cb838b88bfb2",
+    "size": 13888,
+    "stars": 3877,
+    "states": {
+     "capability": "VERIFIED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 25,
+    "unknown": [],
+    "version": "1.6.0"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "tree",
+    "entry": "lib/index.js",
+    "forks": 135,
+    "issues": [
+     "dependencies",
+     "types"
+    ],
+    "lane": "explore",
+    "lic": "MIT",
+    "local_bytes": 507,
+    "maintained": null,
+    "manifest_sha256": "98ff580772c149b8826f3e8da47ff9c6e5bc42527db7e81d41c353e03be3dd61",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.5,
+     "maintained": null,
+     "stars": 0.5,
+     "subscribers": 0.5
+    },
+    "pkg": "json-diff",
+    "priority_interval": [
+     37.5,
+     62.5
+    ],
+    "relevance": 3,
+    "repo": "andreyvit/json-diff",
+    "sha": "990116365f562f9f1a5e71e3ef23c6dc363656ab",
+    "size": 39630,
+    "stars": 1203,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 13,
+    "unknown": [],
+    "version": "1.0.6"
+   }
+  ],
+  "session": {
+   "actions": 6,
+   "adoption": "BLOCKED",
+   "claims": 24,
+   "codes": [
+    "CLAIM_UNKNOWN",
+    "COUNTEREVIDENCE",
+    "LOW_STRENGTH"
+   ],
+   "completed": 1,
+   "counts": {
+    "FAILED": 0,
+    "OK": 6,
+    "UNKNOWN": 0
+   },
+   "diagnosed": true,
+   "pending": null,
+   "promotion": "NONE",
+   "trust": "UNVERIFIED_AGENT_REPORT"
+  }
+ },
+ "HTTP": {
+  "charged": 6,
+  "choice": null,
+  "local_ms": 280.271,
+  "rows": [
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "universal",
+    "entry": "./index.js",
+    "forks": 12627,
+    "issues": [
+     "dependencies",
+     "size"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 1700,
+    "maintained": null,
+    "manifest_sha256": "0ee1e7e0d5284178dad0bddf6a382c17641b594f44bb321cb0cc41bb0678526b",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 1.0
+    },
+    "pkg": "axios",
+    "priority_interval": [
+     75.0,
+     100.0
+    ],
+    "relevance": 5,
+    "repo": "axios/axios",
+    "sha": "26fd9fd43a0c8690341a4254abcd60649c27e9c2",
+    "size": 2301821,
+    "stars": 109396,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 1205,
+    "unknown": [],
+    "version": "1.22.0"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "node",
+    "entry": "./dist/source/index.js",
+    "forks": 1079,
+    "issues": [
+     "dependencies",
+     "size",
+     "types"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 689,
+    "maintained": null,
+    "manifest_sha256": "9abc2bc77c7f9c4cc292f32b3d09e283f91c5f546b94c15364fbf5500c907ac5",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.5,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 1.0
+    },
+    "pkg": "got",
+    "priority_interval": [
+     67.5,
+     92.5
+    ],
+    "relevance": 6,
+    "repo": "sindresorhus/got",
+    "sha": "566cf21b78bae3f0168ee79107db517424926482",
+    "size": 534847,
+    "stars": 14974,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 106,
+    "unknown": [],
+    "version": "16.3.2"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "fetch",
+    "entry": "./src/index.js",
+    "forks": 1072,
+    "issues": [
+     "dependencies"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 571,
+    "maintained": null,
+    "manifest_sha256": "06e66be51c792dea6d504e07ec36a0720eabc046039a764f3d73dce734133831",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.6666666666666666,
+     "maintained": null,
+     "stars": 0.6666666666666666,
+     "subscribers": 1.0
+    },
+    "pkg": "node-fetch",
+    "priority_interval": [
+     53.33,
+     78.33
+    ],
+    "relevance": 8,
+    "repo": "node-fetch/node-fetch",
+    "sha": "8b3320d2a7c07bce4afc6b2bf6c3bbddda85b01f",
+    "size": 107319,
+    "stars": 8845,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 89,
+    "unknown": [],
+    "version": "3.3.2"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "node",
+    "entry": "index.js",
+    "forks": 1267,
+    "issues": [
+     "size"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 484,
+    "maintained": null,
+    "manifest_sha256": "f6348f92f4cf46206e4c26f56fa95ba4a012a03687f944afd12ef2f0a91c9542",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 0.5,
+     "subscribers": 0.5
+    },
+    "pkg": "undici",
+    "priority_interval": [
+     45.0,
+     70.0
+    ],
+    "relevance": 4,
+    "repo": "nodejs/undici",
+    "sha": "68fb086096eab0ead398390c1f70c73814fed905",
+    "size": 2234319,
+    "stars": 7827,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 56,
+    "unknown": [],
+    "version": "8.14.1"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "fetch",
+    "entry": "./distribution/index.js",
+    "forks": 1117,
+    "issues": [
+     "size"
+    ],
+    "lane": "relevance",
+    "lic": "MIT",
+    "local_bytes": 590,
+    "maintained": null,
+    "manifest_sha256": "236a1de9ce957e33c4a62fab10c47eb0fbd2d9fd911d1b8cb53f33bce5131370",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 0.6666666666666666
+    },
+    "pkg": "ky",
+    "priority_interval": [
+     71.67,
+     96.67
+    ],
+    "relevance": 10,
+    "repo": "sindresorhus/ky",
+    "sha": "1feef4d0774c3704a5bf1e36f3c9f4e10367b72a",
+    "size": 605752,
+    "stars": 17264,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 60,
+    "unknown": [],
+    "version": "2.3.0"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "chain",
+    "entry": "./dist/index.js",
+    "forks": 111,
+    "issues": [
+     "size"
+    ],
+    "lane": "explore",
+    "lic": "MIT",
+    "local_bytes": 1816,
+    "maintained": null,
+    "manifest_sha256": "ea7a35c1f2a31c973dcd5b832cbe0b13af2a8fc52fb491d82ebb69044dcce03b",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.5,
+     "maintained": null,
+     "stars": 0.5,
+     "subscribers": 0.5
+    },
+    "pkg": "wretch",
+    "priority_interval": [
+     37.5,
+     62.5
+    ],
+    "relevance": 1,
+    "repo": "elbywan/wretch",
+    "sha": "80e8f4c005b1fed4195c3348c9c21aab8144f206",
+    "size": 956500,
+    "stars": 5176,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 24,
+    "unknown": [],
+    "version": "3.1.0"
+   }
+  ],
+  "session": {
+   "actions": 6,
+   "adoption": "BLOCKED",
+   "claims": 24,
+   "codes": [
+    "CLAIM_UNKNOWN",
+    "COUNTEREVIDENCE",
+    "LOW_STRENGTH"
+   ],
+   "completed": 1,
+   "counts": {
+    "FAILED": 0,
+    "OK": 6,
+    "UNKNOWN": 0
+   },
+   "diagnosed": true,
+   "pending": null,
+   "promotion": "NONE",
+   "trust": "UNVERIFIED_AGENT_REPORT"
+  }
+ },
+ "LOG": {
+  "charged": 6,
+  "choice": "loglevel",
+  "local_ms": 324.721,
+  "rows": [
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "transports",
+    "entry": "./lib/winston.js",
+    "forks": 1864,
+    "issues": [
+     "dependencies",
+     "size"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 677,
+    "maintained": null,
+    "manifest_sha256": "f9cc50ecd1a3528e9fed8a6fadb2df40a0adaa842e323d92fc276126ea5549a6",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 1.0
+    },
+    "pkg": "winston",
+    "priority_interval": [
+     75.0,
+     100.0
+    ],
+    "relevance": 3,
+    "repo": "winstonjs/winston",
+    "sha": "ff0b79de8562bb322c390fbc82fe71c11f373428",
+    "size": 274893,
+    "stars": 24519,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 213,
+    "unknown": [],
+    "version": "3.19.0"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "console",
+    "entry": "index.js",
+    "forks": 235,
+    "issues": [
+     "dependencies",
+     "types"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 476,
+    "maintained": null,
+    "manifest_sha256": "8fcdf7ed632eb22720c2b0e92964fac475d4bbc14d3c410acdccbda334b18cbb",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 1.0
+    },
+    "pkg": "signale",
+    "priority_interval": [
+     60.0,
+     85.0
+    ],
+    "relevance": 5,
+    "repo": "klaudiosinani/signale",
+    "sha": "a0119bb6b3b4d63b51318585c06d519c54897333",
+    "size": 37225,
+    "stars": 9169,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 70,
+    "unknown": [],
+    "version": "1.4.0"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "namespace",
+    "entry": "./src/index.js",
+    "forks": 1001,
+    "issues": [
+     "dependencies",
+     "types"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 459,
+    "maintained": null,
+    "manifest_sha256": "53dcee6f706271d08320486a3f8d5999fe66302596d9297dcbb070afc59a258f",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.5,
+     "maintained": null,
+     "stars": 0.5,
+     "subscribers": 0.5
+    },
+    "pkg": "debug",
+    "priority_interval": [
+     37.5,
+     62.5
+    ],
+    "relevance": 7,
+    "repo": "debug-js/debug",
+    "sha": "666dbc50680933bde9e7fde3a6c3241102e8f60b",
+    "size": 42793,
+    "stars": 11468,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 133,
+    "unknown": [],
+    "version": "4.4.3"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "structured",
+    "entry": "./lib/bunyan.js",
+    "forks": 499,
+    "issues": [
+     "dependencies",
+     "optionalDependencies",
+     "size",
+     "types"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 578,
+    "maintained": null,
+    "manifest_sha256": "458d1188d7a97d8d9cc6214ddbdb99b47aadc1f782fde4af32227aa586af5511",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.5,
+     "maintained": null,
+     "stars": 0.5,
+     "subscribers": 1.0
+    },
+    "pkg": "bunyan",
+    "priority_interval": [
+     42.5,
+     67.5
+    ],
+    "relevance": 2,
+    "repo": "trentm/node-bunyan",
+    "sha": "5c2258ecb1d33ba34bd7fbd6167e33023dc06e40",
+    "size": 201267,
+    "stars": 7205,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 106,
+    "unknown": [],
+    "version": "1.8.15"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "levels",
+    "entry": "lib/loglevel.js",
+    "forks": 161,
+    "issues": [],
+    "lane": "relevance",
+    "lic": "MIT",
+    "local_bytes": 493,
+    "maintained": null,
+    "manifest_sha256": "d2cf7e5dd37f17b1874413622a8ea9db28b755c6ba59382c3af3f7150ea0a287",
+    "metric_coverage_pct": 75.0,
+    "ok": true,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 1.0
+    },
+    "pkg": "loglevel",
+    "priority_interval": [
+     75.0,
+     100.0
+    ],
+    "relevance": 10,
+    "repo": "pimterry/loglevel",
+    "sha": "4cdd146ac3599331b943ce8c3c22203457033d3b",
+    "size": 86169,
+    "stars": 2746,
+    "states": {
+     "capability": "VERIFIED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 36,
+    "unknown": [],
+    "version": "1.9.2"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "structured",
+    "entry": "pino.js",
+    "forks": 1045,
+    "issues": [
+     "dependencies",
+     "size"
+    ],
+    "lane": "explore",
+    "lic": "MIT",
+    "local_bytes": 694,
+    "maintained": null,
+    "manifest_sha256": "a6d88e33b22c29a0fe7084a942ea4698261844b927bf58980fbca5021112f009",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 0.5
+    },
+    "pkg": "pino",
+    "priority_interval": [
+     70.0,
+     95.0
+    ],
+    "relevance": 4,
+    "repo": "pinojs/pino",
+    "sha": "8faeddc588a19343ddd4e901c99de6809d5d4dab",
+    "size": 705711,
+    "stars": 18339,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 83,
+    "unknown": [],
+    "version": "10.4.0"
+   }
+  ],
+  "session": {
+   "actions": 6,
+   "adoption": "BLOCKED",
+   "claims": 24,
+   "codes": [
+    "CLAIM_UNKNOWN",
+    "COUNTEREVIDENCE",
+    "LOW_STRENGTH"
+   ],
+   "completed": 1,
+   "counts": {
+    "FAILED": 0,
+    "OK": 6,
+    "UNKNOWN": 0
+   },
+   "diagnosed": true,
+   "pending": null,
+   "promotion": "NONE",
+   "trust": "UNVERIFIED_AGENT_REPORT"
+  }
+ },
+ "MD": {
+  "charged": 6,
+  "choice": "snarkdown",
+  "local_ms": 701.609,
+  "rows": [
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "converter",
+    "entry": "./dist/showdown.js",
+    "forks": 1560,
+    "issues": [
+     "dependencies",
+     "size",
+     "types"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 540,
+    "maintained": null,
+    "manifest_sha256": "6ff371f3d3dd9c5b8b5c7a7e5ae580768a8b8e878abe6498e639419a0396b4e2",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 1.0
+    },
+    "pkg": "showdown",
+    "priority_interval": [
+     75.0,
+     100.0
+    ],
+    "relevance": 8,
+    "repo": "showdownjs/showdown",
+    "sha": "d1a8d16344b855ea2f37677ee8a9e0cc2c597ea4",
+    "size": 800519,
+    "stars": 14888,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 183,
+    "unknown": [],
+    "version": "2.1.0"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "extensible",
+    "entry": "./dist/markdown-it.mjs",
+    "forks": 1860,
+    "issues": [
+     "dependencies",
+     "size"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 1115,
+    "maintained": null,
+    "manifest_sha256": "18ba8ea5e2b3e2634a9458a67c5ab2b966673413bedf61db06cf2de9eb4bd042",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 1.0
+    },
+    "pkg": "markdown-it",
+    "priority_interval": [
+     75.0,
+     100.0
+    ],
+    "relevance": 7,
+    "repo": "markdown-it/markdown-it",
+    "sha": "bafa1c281bc6c58700c7df5d06a0c7fdb0bb05e0",
+    "size": 2087571,
+    "stars": 22089,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 178,
+    "unknown": [],
+    "version": "15.1.0"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "ast",
+    "entry": "./lib/index.js",
+    "forks": 236,
+    "issues": [
+     "dependencies",
+     "size",
+     "types"
+    ],
+    "lane": "community",
+    "lic": "BSD-2-Clause",
+    "local_bytes": 619,
+    "maintained": null,
+    "manifest_sha256": "4e569a82f4d23a900385088d5951633e3dcb49cfd5bc7fbac15c0904cb523da2",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.5,
+     "maintained": null,
+     "stars": 0.5,
+     "subscribers": 0.5
+    },
+    "pkg": "commonmark",
+    "priority_interval": [
+     37.5,
+     62.5
+    ],
+    "relevance": 4,
+    "repo": "commonmark/commonmark.js",
+    "sha": "5698703660e3b56e568687a260529abcdaf6731c",
+    "size": 673094,
+    "stars": 1574,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 30,
+    "unknown": [],
+    "version": "0.31.2"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "plugin",
+    "entry": "./index.js",
+    "forks": 20,
+    "issues": [
+     "dependencies"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 601,
+    "maintained": null,
+    "manifest_sha256": "c236ffd97033d9c018fe64830aa69985df5174fb2f6510c1a8ea7ba8459f5732",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.5,
+     "maintained": null,
+     "stars": 0.5,
+     "subscribers": 0.5
+    },
+    "pkg": "remark-html",
+    "priority_interval": [
+     37.5,
+     62.5
+    ],
+    "relevance": 3,
+    "repo": "remarkjs/remark-html",
+    "sha": "b63ddf4d1828ea28ce3f232c19236176dfb5f549",
+    "size": 16952,
+    "stars": 335,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 9,
+    "unknown": [],
+    "version": "16.0.1"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "direct",
+    "entry": "./dist/snarkdown.js",
+    "forks": 116,
+    "issues": [],
+    "lane": "relevance",
+    "lic": "MIT",
+    "local_bytes": 512,
+    "maintained": null,
+    "manifest_sha256": "48a10dc50b304f32817a6e7334cdee20182dd02c92b5b624c9eb89d29d1f29e3",
+    "metric_coverage_pct": 75.0,
+    "ok": true,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.0,
+     "maintained": null,
+     "stars": 0.0,
+     "subscribers": 0.0
+    },
+    "pkg": "snarkdown",
+    "priority_interval": [
+     0.0,
+     25.0
+    ],
+    "relevance": 10,
+    "repo": "developit/snarkdown",
+    "sha": "7619436b10a3e31e6779bf1209da4762409b86be",
+    "size": 39999,
+    "stars": 2401,
+    "states": {
+     "capability": "VERIFIED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 23,
+    "unknown": [],
+    "version": "2.0.0"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "direct",
+    "entry": "./lib/marked.esm.js",
+    "forks": 3928,
+    "issues": [
+     "size"
+    ],
+    "lane": "explore",
+    "lic": "MIT",
+    "local_bytes": 658,
+    "maintained": null,
+    "manifest_sha256": "2215b33dbdafaa87f1eee73c0da70996698bc85016bac536c58136b1c1596148",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 1.0
+    },
+    "pkg": "marked",
+    "priority_interval": [
+     75.0,
+     100.0
+    ],
+    "relevance": 9,
+    "repo": "markedjs/marked",
+    "sha": "e9e66277c31957bec31f4f28236d9b18ee19c886",
+    "size": 673932,
+    "stars": 37361,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 377,
+    "unknown": [],
+    "version": "18.4.1"
+   }
+  ],
+  "session": {
+   "actions": 6,
+   "adoption": "BLOCKED",
+   "claims": 24,
+   "codes": [
+    "CLAIM_UNKNOWN",
+    "COUNTEREVIDENCE",
+    "LOW_STRENGTH"
+   ],
+   "completed": 1,
+   "counts": {
+    "FAILED": 0,
+    "OK": 6,
+    "UNKNOWN": 0
+   },
+   "diagnosed": true,
+   "pending": null,
+   "promotion": "NONE",
+   "trust": "UNVERIFIED_AGENT_REPORT"
+  }
+ },
+ "PATTERN": {
+  "charged": 6,
+  "choice": "globrex",
+  "local_ms": 273.922,
+  "rows": [
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "predicate",
+    "entry": "./dist/esm/index.js",
+    "forks": 417,
+    "issues": [
+     "license",
+     "dependencies",
+     "size"
+    ],
+    "lane": "community",
+    "lic": "BlueOak-1.0.0",
+    "local_bytes": 820,
+    "maintained": null,
+    "manifest_sha256": "e79522d43ca98cb101dcc53e3bbea15351c6acaef538bdc1bb4bbedc172ff5c9",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 1.0
+    },
+    "pkg": "minimatch",
+    "priority_interval": [
+     75.0,
+     100.0
+    ],
+    "relevance": 6,
+    "repo": "isaacs/minimatch",
+    "sha": "38df19ab95a77f01c80c3200187bda132db29982",
+    "size": 519881,
+    "stars": 3535,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "FAILED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 63,
+    "unknown": [],
+    "version": "11.0.13"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "filter",
+    "entry": "index.js",
+    "forks": 227,
+    "issues": [
+     "dependencies"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 498,
+    "maintained": null,
+    "manifest_sha256": "8c1c886a15926e21fb6152c2058bb03d772af1abf52861c1f42d4498d54ce7c3",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 1.0
+    },
+    "pkg": "micromatch",
+    "priority_interval": [
+     75.0,
+     100.0
+    ],
+    "relevance": 4,
+    "repo": "micromatch/micromatch",
+    "sha": "8bd704ec0d9894693d35da425d827819916be920",
+    "size": 56599,
+    "stars": 3045,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 22,
+    "unknown": [],
+    "version": "4.0.8"
+   },
+   {
+    "adoption": null,
+    "archived": true,
+    "category": "regex",
+    "entry": "index.js",
+    "forks": 23,
+    "issues": [],
+    "lane": "community",
+    "lic": "BSD-2-Clause",
+    "local_bytes": 499,
+    "maintained": null,
+    "manifest_sha256": "c5a4a23bd162f040c7909b1431d8e66418f5329361152e75c89784a51242da61",
+    "metric_coverage_pct": 75.0,
+    "ok": true,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 0.0
+    },
+    "pkg": "glob-to-regexp",
+    "priority_interval": [
+     65.0,
+     90.0
+    ],
+    "relevance": 9,
+    "repo": "fitzgen/glob-to-regexp",
+    "sha": "2abf65a834259c6504ed3b80e85f893f8cd99127",
+    "size": 18100,
+    "stars": 151,
+    "states": {
+     "capability": "VERIFIED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 1,
+    "unknown": [],
+    "version": "0.4.1"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "predicate",
+    "entry": "index.js",
+    "forks": 208,
+    "issues": [],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 473,
+    "maintained": null,
+    "manifest_sha256": "45ba2bba93f46bd9304349219532fc05879bb230a7597fc7ec420dc3a95b0069",
+    "metric_coverage_pct": 75.0,
+    "ok": true,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.6666666666666666,
+     "maintained": null,
+     "stars": 0.6666666666666666,
+     "subscribers": 0.6666666666666666
+    },
+    "pkg": "picomatch",
+    "priority_interval": [
+     50.0,
+     75.0
+    ],
+    "relevance": 8,
+    "repo": "micromatch/picomatch",
+    "sha": "9fab7bf61913ea334c4203ed321c426cfde44a42",
+    "size": 93759,
+    "stars": 1356,
+    "states": {
+     "capability": "VERIFIED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 13,
+    "unknown": [],
+    "version": "4.0.7"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "regex",
+    "entry": "index.js",
+    "forks": 5,
+    "issues": [],
+    "lane": "relevance",
+    "lic": "MIT",
+    "local_bytes": 462,
+    "maintained": null,
+    "manifest_sha256": "9dd64e2a5e5163f0db10d542b4bc3212df0342abcf7d700869aeabb0eb118f35",
+    "metric_coverage_pct": 75.0,
+    "ok": true,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.0,
+     "maintained": null,
+     "stars": 0.0,
+     "subscribers": 1.0
+    },
+    "pkg": "globrex",
+    "priority_interval": [
+     10.0,
+     35.0
+    ],
+    "relevance": 10,
+    "repo": "terkelg/globrex",
+    "sha": "a895e48b099e3a7fb586adc3d4ce7c7150d78324",
+    "size": 14164,
+    "stars": 76,
+    "states": {
+     "capability": "VERIFIED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 3,
+    "unknown": [],
+    "version": "0.1.2"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "filter",
+    "entry": "index.js",
+    "forks": 21,
+    "issues": [
+     "dependencies"
+    ],
+    "lane": "explore",
+    "lic": "MIT",
+    "local_bytes": 635,
+    "maintained": null,
+    "manifest_sha256": "5b123703248c1eac907c31ff137426f5c922162ca08498efe8ab27cdcd873c89",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.0,
+     "maintained": null,
+     "stars": 0.0,
+     "subscribers": 0.5
+    },
+    "pkg": "nanomatch",
+    "priority_interval": [
+     5.0,
+     30.0
+    ],
+    "relevance": 1,
+    "repo": "micromatch/nanomatch",
+    "sha": "a983ca01207f0e01a5ef5368aa9bd60e882135e9",
+    "size": 86258,
+    "stars": 97,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 6,
+    "unknown": [],
+    "version": "1.2.13"
+   }
+  ],
+  "session": {
+   "actions": 6,
+   "adoption": "BLOCKED",
+   "claims": 24,
+   "codes": [
+    "CLAIM_UNKNOWN",
+    "COUNTEREVIDENCE",
+    "LOW_STRENGTH"
+   ],
+   "completed": 1,
+   "counts": {
+    "FAILED": 0,
+    "OK": 6,
+    "UNKNOWN": 0
+   },
+   "diagnosed": true,
+   "pending": null,
+   "promotion": "NONE",
+   "trust": "UNVERIFIED_AGENT_REPORT"
+  }
+ },
+ "SCHEMA": {
+  "charged": 6,
+  "choice": "superstruct",
+  "local_ms": 224.029,
+  "rows": [
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "jsonschema",
+    "entry": "dist/ajv.js",
+    "forks": 1084,
+    "issues": [
+     "dependencies",
+     "size"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 561,
+    "maintained": null,
+    "manifest_sha256": "71b637181b8f1c161d2134219a86647392108090c5c811d33e690276ff7b57b9",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 1.0
+    },
+    "pkg": "ajv",
+    "priority_interval": [
+     75.0,
+     100.0
+    ],
+    "relevance": 3,
+    "repo": "ajv-validator/ajv",
+    "sha": "f177fe323420ccb23e1a79445fd470cbf80aee7c",
+    "size": 1033496,
+    "stars": 14901,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 108,
+    "unknown": [],
+    "version": "8.20.0"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "dsl",
+    "entry": "./out/index.js",
+    "forks": 191,
+    "issues": [
+     "size"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 6553,
+    "maintained": null,
+    "manifest_sha256": "5b99e22dc0e0ce7ce88b5d936be3556fab780e70789de7d5ddd20af515e351b4",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.5,
+     "maintained": null,
+     "stars": 0.5,
+     "subscribers": 0.5
+    },
+    "pkg": "arktype",
+    "priority_interval": [
+     37.5,
+     62.5
+    ],
+    "relevance": 8,
+    "repo": "arktypeio/arktype",
+    "sha": "cc5351e603b41037bc428ca0b2d6c741b546ecce",
+    "size": 3447941,
+    "stars": 7933,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 12,
+    "unknown": [],
+    "version": "3.0.7"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "builder",
+    "entry": "./index.js",
+    "forks": 2455,
+    "issues": [
+     "size"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 2116,
+    "maintained": null,
+    "manifest_sha256": "1f7c795ac8d42236238aea5f4e7da7d6f79cb336d1f7aff8b19c59e64b4dfe48",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 0.75
+    },
+    "pkg": "zod",
+    "priority_interval": [
+     72.5,
+     97.5
+    ],
+    "relevance": 6,
+    "repo": "colinhacks/zod",
+    "sha": "e3309646b9165cffa3e0af305d9c01f6167bc2da",
+    "size": 6148944,
+    "stars": 44556,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 79,
+    "unknown": [],
+    "version": "4.6.7"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "functional",
+    "entry": "lib/index.js",
+    "forks": 319,
+    "issues": [
+     "peerDependencies",
+     "size"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 496,
+    "maintained": null,
+    "manifest_sha256": "5129fc4b8c89d2166deab0ea576fa149a90f8b61dcabb4d1b78f7b0733bbc45c",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.0,
+     "maintained": null,
+     "stars": 0.0,
+     "subscribers": 1.0
+    },
+    "pkg": "io-ts",
+    "priority_interval": [
+     10.0,
+     35.0
+    ],
+    "relevance": 2,
+    "repo": "gcanti/io-ts",
+    "sha": "864a3a2f03c5d7b974afeb1da0faf46c21758779",
+    "size": 460155,
+    "stars": 6812,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 49,
+    "unknown": [],
+    "version": "2.2.22"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "functional",
+    "entry": "./dist/index.mjs",
+    "forks": 453,
+    "issues": [
+     "peerDependencies",
+     "size"
+    ],
+    "lane": "relevance",
+    "lic": "MIT",
+    "local_bytes": 688,
+    "maintained": null,
+    "manifest_sha256": "fb7609e47b6ddbc0aafedfd2d99299ff4c0d5b45e5745ff6a43a4bdb671e5f12",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 0.0
+    },
+    "pkg": "valibot",
+    "priority_interval": [
+     65.0,
+     90.0
+    ],
+    "relevance": 9,
+    "repo": "open-circle/valibot",
+    "sha": "0441a3e7e61c6f89188c10b564d9b036ac40ec51",
+    "size": 1893212,
+    "stars": 9173,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 19,
+    "unknown": [],
+    "version": "1.6.0"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "builder",
+    "entry": "./dist/index.cjs",
+    "forks": 226,
+    "issues": [],
+    "lane": "explore",
+    "lic": "MIT",
+    "local_bytes": 518,
+    "maintained": null,
+    "manifest_sha256": "aa990972c4d84cd34c41e066e98619473cbcc0f79af14ace6c41d5ab3921d912",
+    "metric_coverage_pct": 75.0,
+    "ok": true,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.25,
+     "maintained": null,
+     "stars": 0.25,
+     "subscribers": 0.25
+    },
+    "pkg": "superstruct",
+    "priority_interval": [
+     18.75,
+     43.75
+    ],
+    "relevance": 10,
+    "repo": "ianstormtaylor/superstruct",
+    "sha": "e414c8afd3b69f6bc0173b8ee25f71d8e5694f01",
+    "size": 182337,
+    "stars": 7119,
+    "states": {
+     "capability": "VERIFIED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 42,
+    "unknown": [],
+    "version": "2.0.2"
+   }
+  ],
+  "session": {
+   "actions": 6,
+   "adoption": "BLOCKED",
+   "claims": 24,
+   "codes": [
+    "CLAIM_UNKNOWN",
+    "COUNTEREVIDENCE",
+    "LOW_STRENGTH"
+   ],
+   "completed": 1,
+   "counts": {
+    "FAILED": 0,
+    "OK": 6,
+    "UNKNOWN": 0
+   },
+   "diagnosed": true,
+   "pending": null,
+   "promotion": "NONE",
+   "trust": "UNVERIFIED_AGENT_REPORT"
+  }
+ },
+ "TEMPLATE": {
+  "charged": 6,
+  "choice": null,
+  "local_ms": 423.475,
+  "rows": [
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "dsl",
+    "entry": "index.js",
+    "forks": 671,
+    "issues": [
+     "peerDependencies",
+     "dependencies",
+     "size"
+    ],
+    "lane": "community",
+    "lic": "BSD-2-Clause",
+    "local_bytes": 526,
+    "maintained": null,
+    "manifest_sha256": "449288e378a76c8e2ad2d8da8063d7e354a0704cac01a5cefc8e672bf54e0c5b",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 1.0
+    },
+    "pkg": "nunjucks",
+    "priority_interval": [
+     75.0,
+     100.0
+    ],
+    "relevance": 2,
+    "repo": "mozilla/nunjucks",
+    "sha": "a3e90a92a1e38217bd9631f4cf60b010780d41a7",
+    "size": 1774549,
+    "stars": 9016,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 128,
+    "unknown": [],
+    "version": "3.2.4"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "compiled",
+    "entry": "index.js",
+    "forks": 7778,
+    "issues": [
+     "dependencies"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 516,
+    "maintained": null,
+    "manifest_sha256": "a55c2bbe440257ec64edd5f36edebdc992135ef166c0256ce60a0b95186988d7",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 1.0
+    },
+    "pkg": "lodash.template",
+    "priority_interval": [
+     75.0,
+     100.0
+    ],
+    "relevance": 1,
+    "repo": "lodash/lodash",
+    "sha": "2b5e6f7399a7b48005140b5d5c6bc6c0e62919a8",
+    "size": 50231,
+    "stars": 61288,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 844,
+    "unknown": [],
+    "version": "4.18.1"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "compiled",
+    "entry": "./lib/esm/ejs.js",
+    "forks": 847,
+    "issues": [
+     "size"
+    ],
+    "lane": "community",
+    "lic": "Apache-2.0",
+    "local_bytes": 553,
+    "maintained": null,
+    "manifest_sha256": "56f43d5bf0275014630f678e29c4357047dada893497ab98ff22921de9b37053",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.3333333333333333,
+     "maintained": null,
+     "stars": 0.6666666666666666,
+     "subscribers": 0.3333333333333333
+    },
+    "pkg": "ejs",
+    "priority_interval": [
+     41.67,
+     66.67
+    ],
+    "relevance": 6,
+    "repo": "mde/ejs",
+    "sha": "f40249b8a853cf52d39f7183bda8b494002f83d8",
+    "size": 218428,
+    "stars": 8137,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 118,
+    "unknown": [],
+    "version": "7.0.2"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "simple",
+    "entry": "index.js",
+    "forks": 48,
+    "issues": [],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 486,
+    "maintained": null,
+    "manifest_sha256": "4b50eb3669138aa8d964a1db77cd58c833e10f8c7d045cd3e7f891d6472013f8",
+    "metric_coverage_pct": 75.0,
+    "ok": null,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 0.0,
+     "subscribers": 0.0
+    },
+    "pkg": "string-template",
+    "priority_interval": [
+     15.0,
+     40.0
+    ],
+    "relevance": 9,
+    "repo": "Matt-Esch/string-template",
+    "sha": "f63e51a5b60e98e5be1ed07da20332d415482edb",
+    "size": null,
+    "stars": 279,
+    "states": {
+     "capability": "UNKNOWN",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 4,
+    "unknown": [
+     "size"
+    ],
+    "version": "1.0.0"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "simple",
+    "entry": "./index.js",
+    "forks": 21,
+    "issues": [
+     "dependencies"
+    ],
+    "lane": "relevance",
+    "lic": "MIT",
+    "local_bytes": 498,
+    "maintained": null,
+    "manifest_sha256": "858d45f6b3afa8db067da90f37bd11186f56287b678a8e3d7eefe3f11603edd7",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 1.0
+    },
+    "pkg": "pupa",
+    "priority_interval": [
+     60.0,
+     85.0
+    ],
+    "relevance": 10,
+    "repo": "sindresorhus/pupa",
+    "sha": "03881bea2855fcf86399a66f7f761c7b1e53d3ff",
+    "size": 13160,
+    "stars": 373,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 6,
+    "unknown": [],
+    "version": "3.3.1"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "logicless",
+    "entry": "lib/index.js",
+    "forks": 2092,
+    "issues": [
+     "dependencies",
+     "optionalDependencies",
+     "size"
+    ],
+    "lane": "explore",
+    "lic": "MIT",
+    "local_bytes": 595,
+    "maintained": null,
+    "manifest_sha256": "f9f5cd74ae181641a285b50ffb039466f23991727689b3b1c59c3d15c1810e39",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 1.0
+    },
+    "pkg": "handlebars",
+    "priority_interval": [
+     60.0,
+     85.0
+    ],
+    "relevance": 4,
+    "repo": "handlebars-lang/handlebars.js",
+    "sha": "13a7a679910d2adbfe7f6fad61ce8f98426b0378",
+    "size": 2957513,
+    "stars": 18699,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 432,
+    "unknown": [],
+    "version": "4.7.10"
+   }
+  ],
+  "session": {
+   "actions": 6,
+   "adoption": "BLOCKED",
+   "claims": 24,
+   "codes": [
+    "CLAIM_UNKNOWN",
+    "COUNTEREVIDENCE",
+    "LOW_STRENGTH"
+   ],
+   "completed": 1,
+   "counts": {
+    "FAILED": 0,
+    "OK": 6,
+    "UNKNOWN": 0
+   },
+   "diagnosed": true,
+   "pending": null,
+   "promotion": "NONE",
+   "trust": "UNVERIFIED_AGENT_REPORT"
+  }
+ },
+ "YAML": {
+  "charged": 6,
+  "choice": null,
+  "local_ms": 309.452,
+  "rows": [
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "value",
+    "entry": "./dist/js-yaml.mjs",
+    "forks": 872,
+    "issues": [
+     "dependencies",
+     "size"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 865,
+    "maintained": null,
+    "manifest_sha256": "9f14aeef3c8b6aaa0a3bc1319426e77dcd6d774c515bc1bc0a1183220a13a5a4",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 1.0
+    },
+    "pkg": "js-yaml",
+    "priority_interval": [
+     75.0,
+     100.0
+    ],
+    "relevance": 9,
+    "repo": "nodeca/js-yaml",
+    "sha": "4ac6e193e2faa8fdcd180a249aeae84290c185f5",
+    "size": 1667998,
+    "stars": 6640,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 75,
+    "unknown": [],
+    "version": "5.6.0"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "frontmatter",
+    "entry": "index.js",
+    "forks": 177,
+    "issues": [
+     "dependencies"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 573,
+    "maintained": null,
+    "manifest_sha256": "a626291776cbe6d5e3cd48abc48cdd964530b919e969c051480c81689e1e7c24",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 1.0
+    },
+    "pkg": "gray-matter",
+    "priority_interval": [
+     75.0,
+     100.0
+    ],
+    "relevance": 3,
+    "repo": "jonschlinkert/gray-matter",
+    "sha": "310f9349381775d10a221cef903989eb5acc8843",
+    "size": 38621,
+    "stars": 4495,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 27,
+    "unknown": [],
+    "version": "4.0.3"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "ast",
+    "entry": "./lib/index.mjs",
+    "forks": 8,
+    "issues": [
+     "dependencies"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 686,
+    "maintained": null,
+    "manifest_sha256": "9f48287c296ccf4c45b6fe241d0e222754252c87e93fd231c3ff227bf550ceda",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.5,
+     "maintained": null,
+     "stars": 0.5,
+     "subscribers": 0.5
+    },
+    "pkg": "yaml-eslint-parser",
+    "priority_interval": [
+     37.5,
+     62.5
+    ],
+    "relevance": 6,
+    "repo": "ota-meshi/yaml-eslint-parser",
+    "sha": "ee858f745ec467f6e1409ae2d9cb6566b93e0d37",
+    "size": 64016,
+    "stars": 17,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 1,
+    "unknown": [],
+    "version": "2.1.0"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "loader",
+    "entry": "index.js",
+    "forks": 26,
+    "issues": [
+     "dependencies",
+     "types"
+    ],
+    "lane": "community",
+    "lic": "MIT",
+    "local_bytes": 506,
+    "maintained": null,
+    "manifest_sha256": "755db13b16a7b849ff8ad72cbbddf122947b0ed475f89680e890cffc3d50237b",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.5,
+     "maintained": null,
+     "stars": 0.5,
+     "subscribers": 0.5
+    },
+    "pkg": "yaml-loader",
+    "priority_interval": [
+     37.5,
+     62.5
+    ],
+    "relevance": 5,
+    "repo": "eemeli/yaml-loader",
+    "sha": "1b723a6afbb1a3b23c65a1033217db19de976702",
+    "size": 6442,
+    "stars": 153,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 1,
+    "unknown": [],
+    "version": "0.9.0"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "document",
+    "entry": "./dist/index.js",
+    "forks": 203,
+    "issues": [
+     "size"
+    ],
+    "lane": "relevance",
+    "lic": "ISC",
+    "local_bytes": 737,
+    "maintained": null,
+    "manifest_sha256": "3e1a1db4d0f6c6e77ea3cf9e77a300e17ebcf34f93652a476992b3294b5604f1",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 1.0,
+     "maintained": null,
+     "stars": 1.0,
+     "subscribers": 0.0
+    },
+    "pkg": "yaml",
+    "priority_interval": [
+     65.0,
+     90.0
+    ],
+    "relevance": 10,
+    "repo": "eemeli/yaml",
+    "sha": "528ef30d6ded4bd9f2c3521b670eb2b29d503c5c",
+    "size": 686297,
+    "stars": 1718,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 14,
+    "unknown": [],
+    "version": "2.9.1"
+   },
+   {
+    "adoption": null,
+    "archived": false,
+    "category": "file",
+    "entry": "./index.js",
+    "forks": 2,
+    "issues": [
+     "dependencies",
+     "types"
+    ],
+    "lane": "explore",
+    "lic": "MIT",
+    "local_bytes": 530,
+    "maintained": null,
+    "manifest_sha256": "205b281400eb52f39307419498cbecca154554f169bf5454cef54d6da15751c7",
+    "metric_coverage_pct": 75.0,
+    "ok": false,
+    "percentiles": {
+     "adoption": null,
+     "forks": 0.0,
+     "maintained": null,
+     "stars": 0.0,
+     "subscribers": 0.0
+    },
+    "pkg": "load-yaml-file",
+    "priority_interval": [
+     0.0,
+     25.0
+    ],
+    "relevance": 1,
+    "repo": "LinusU/load-yaml-file",
+    "sha": "a0a351b7477a24747e8d2de34587e9f70cdd0fd2",
+    "size": 3974,
+    "stars": 3,
+    "states": {
+     "capability": "FAILED",
+     "integration": "UNKNOWN",
+     "licence": "VERIFIED",
+     "security": "UNKNOWN"
+    },
+    "subscribers": 1,
+    "unknown": [],
+    "version": "1.0.0"
+   }
+  ],
+  "session": {
+   "actions": 6,
+   "adoption": "BLOCKED",
+   "claims": 24,
+   "codes": [
+    "CLAIM_UNKNOWN",
+    "COUNTEREVIDENCE",
+    "LOW_STRENGTH"
+   ],
+   "completed": 1,
+   "counts": {
+    "FAILED": 0,
+    "OK": 6,
+    "UNKNOWN": 0
+   },
+   "diagnosed": true,
+   "pending": null,
+   "promotion": "NONE",
+   "trust": "UNVERIFIED_AGENT_REPORT"
+  }
+ }
+}

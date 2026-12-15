@@ -1,0 +1,2 @@
+# Preserve byte-exact experimental manifests across Git line-ending settings.
+* -text

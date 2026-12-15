@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 3508,
+   "code": "200",
+   "ms": 583,
+   "sha256": "b35cd6371c7d08e7a1b1fbf1c796b3d589d77f1e18e50c1365dc1051b44b7ccc",
+   "status": 0,
+   "url": "https://registry.npmjs.org/ansis/-/ansis-4.5.1.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.mjs"
+  },
+  "fail": [
+   "types"
+  ],
+  "files": 6,
+  "gyp": false,
+  "hooks": [],
+  "license": "ISC",
+  "name": "ansis",
+  "size": 5714,
+  "sri_verified": true,
+  "tgz_sha256": "b35cd6371c7d08e7a1b1fbf1c796b3d589d77f1e18e50c1365dc1051b44b7ccc",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "4.5.1"
+ }
+}

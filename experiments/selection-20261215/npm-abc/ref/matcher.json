@@ -1,0 +1,36 @@
+{
+ "fetch": [
+  {
+   "bytes": 5413,
+   "code": "200",
+   "ms": 576,
+   "sha256": "3aed5bcd43a92a6acb73f41c8dd68974a8b208c2c04f2894e473828844e67d0a",
+   "status": 0,
+   "url": "https://registry.npmjs.org/matcher/-/matcher-7.0.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": true,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [],
+  "files": 5,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "matcher",
+  "size": 17415,
+  "sri_verified": true,
+  "tgz_sha256": "3aed5bcd43a92a6acb73f41c8dd68974a8b208c2c04f2894e473828844e67d0a",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "7.0.0"
+ }
+}

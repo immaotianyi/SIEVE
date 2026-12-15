@@ -1,0 +1,286 @@
+{
+  "default": {
+    "seed": "DESF-0.3.1",
+    "explore": "asreview/asreview",
+    "before": [
+      "evaluation",
+      "evidence",
+      "optimization",
+      "research"
+    ],
+    "after": [
+      "evaluation",
+      "evidence",
+      "optimization",
+      "research",
+      "software"
+    ],
+    "added": [
+      "Virus-101/Repo-Scout"
+    ],
+    "removed": [
+      "Future-House/paper-qa"
+    ]
+  },
+  "all_identities": [
+    {
+      "seed": "diagnostic-0",
+      "explore": "Future-House/paper-qa",
+      "before": [
+        "evaluation",
+        "evidence",
+        "optimization",
+        "research",
+        "software"
+      ],
+      "after": [
+        "evaluation",
+        "evidence",
+        "optimization",
+        "research",
+        "software"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "seed": "diagnostic-1",
+      "explore": "eshitakundu/ARIS",
+      "before": [
+        "evaluation",
+        "evidence",
+        "optimization",
+        "research",
+        "software"
+      ],
+      "after": [
+        "evaluation",
+        "evidence",
+        "optimization",
+        "research",
+        "software"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "seed": "diagnostic-2",
+      "explore": "trippyogi/gitworthy",
+      "before": [
+        "evaluation",
+        "evidence",
+        "optimization",
+        "research",
+        "software"
+      ],
+      "after": [
+        "evaluation",
+        "evidence",
+        "optimization",
+        "research",
+        "software"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "seed": "diagnostic-4",
+      "explore": "algorithmicsuperintelligence/openevolve",
+      "before": [
+        "evaluation",
+        "evidence",
+        "optimization",
+        "research",
+        "software"
+      ],
+      "after": [
+        "evaluation",
+        "evidence",
+        "optimization",
+        "research",
+        "software"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "seed": "diagnostic-9",
+      "explore": "karpathy/autoresearch",
+      "before": [
+        "evaluation",
+        "evidence",
+        "optimization",
+        "research",
+        "software"
+      ],
+      "after": [
+        "evaluation",
+        "evidence",
+        "optimization",
+        "research",
+        "software"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "seed": "diagnostic-11",
+      "explore": "CherYou/AutoResearchBench",
+      "before": [
+        "evaluation",
+        "evidence",
+        "optimization",
+        "research"
+      ],
+      "after": [
+        "evaluation",
+        "evidence",
+        "optimization",
+        "research",
+        "software"
+      ],
+      "added": [
+        "Virus-101/Repo-Scout"
+      ],
+      "removed": [
+        "UKGovernmentBEIS/inspect_ai"
+      ]
+    },
+    {
+      "seed": "diagnostic-13",
+      "explore": "UKGovernmentBEIS/inspect_ai",
+      "before": [
+        "evaluation",
+        "evidence",
+        "optimization",
+        "research",
+        "software"
+      ],
+      "after": [
+        "evaluation",
+        "evidence",
+        "optimization",
+        "research",
+        "software"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "seed": "diagnostic-14",
+      "explore": "asreview/asreview",
+      "before": [
+        "evaluation",
+        "evidence",
+        "optimization",
+        "research"
+      ],
+      "after": [
+        "evaluation",
+        "evidence",
+        "optimization",
+        "research",
+        "software"
+      ],
+      "added": [
+        "Virus-101/Repo-Scout"
+      ],
+      "removed": [
+        "Future-House/paper-qa"
+      ]
+    },
+    {
+      "seed": "diagnostic-17",
+      "explore": "hypervolve-ai/rsi-compass",
+      "before": [
+        "evaluation",
+        "evidence",
+        "optimization",
+        "research"
+      ],
+      "after": [
+        "evaluation",
+        "evidence",
+        "optimization",
+        "research",
+        "software"
+      ],
+      "added": [
+        "Virus-101/Repo-Scout"
+      ],
+      "removed": [
+        "UKGovernmentBEIS/inspect_ai"
+      ]
+    },
+    {
+      "seed": "diagnostic-21",
+      "explore": "Virus-101/Repo-Scout",
+      "before": [
+        "evaluation",
+        "evidence",
+        "optimization",
+        "research",
+        "software"
+      ],
+      "after": [
+        "evaluation",
+        "evidence",
+        "optimization",
+        "research",
+        "software"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "seed": "diagnostic-29",
+      "explore": "gepa-ai/gepa",
+      "before": [
+        "evaluation",
+        "evidence",
+        "optimization",
+        "research"
+      ],
+      "after": [
+        "evaluation",
+        "evidence",
+        "optimization",
+        "research",
+        "software"
+      ],
+      "added": [
+        "Virus-101/Repo-Scout"
+      ],
+      "removed": [
+        "karpathy/autoresearch"
+      ]
+    },
+    {
+      "seed": "diagnostic-33",
+      "explore": "EvoScientist/EvoScientist",
+      "before": [
+        "evaluation",
+        "evidence",
+        "optimization",
+        "research",
+        "software"
+      ],
+      "after": [
+        "evaluation",
+        "evidence",
+        "optimization",
+        "research",
+        "software"
+      ],
+      "added": [],
+      "removed": []
+    }
+  ],
+  "gains": 4,
+  "losses": 0,
+  "unchanged_lists_by_membership": 8,
+  "full_before": 8,
+  "full_after": 12,
+  "quality": "UNKNOWN",
+  "promotion": "NONE"
+}

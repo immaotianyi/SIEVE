@@ -1,0 +1,938 @@
+{
+ "CSV": {
+  "1": {
+   "a": {
+    "ok": true,
+    "actual": [
+     [
+      "i",
+      "d"
+     ],
+     [
+      "0",
+      "a\nb"
+     ]
+    ]
+   },
+   "b": {
+    "ok": true,
+    "actual": [
+     [
+      "i",
+      "d"
+     ],
+     [
+      "0",
+      "a\nb"
+     ]
+    ]
+   },
+   "c": {
+    "ok": true,
+    "actual": [
+     [
+      "i",
+      "d"
+     ],
+     [
+      "0",
+      "a\nb"
+     ]
+    ]
+   },
+   "d": {
+    "ok": true,
+    "actual": [
+     [
+      "i",
+      "d"
+     ],
+     [
+      "0",
+      "a\nb"
+     ]
+    ]
+   },
+   "e": {
+    "ok": true,
+    "actual": [
+     [
+      "i",
+      "d"
+     ],
+     [
+      "0",
+      "a\nb"
+     ]
+    ]
+   },
+   "f": {
+    "ok": true,
+    "actual": [
+     [
+      "i",
+      "d"
+     ],
+     [
+      "0",
+      "a\nb"
+     ]
+    ]
+   },
+   "g": {
+    "ok": false,
+    "actual": [
+     [
+      "i",
+      "d"
+     ],
+     [],
+     []
+    ]
+   },
+   "h": {
+    "ok": false,
+    "actual": {
+     "engine_error": true
+    },
+    "exception": "ValueError",
+    "detail": "Some errors were detected !"
+   }
+  },
+  "3": {
+   "a": {
+    "ok": true,
+    "actual": [
+     [
+      "v",
+      "x"
+     ],
+     [
+      "a\"b",
+      "  c "
+     ]
+    ]
+   },
+   "b": {
+    "ok": true,
+    "actual": [
+     [
+      "v",
+      "x"
+     ],
+     [
+      "a\"b",
+      "  c "
+     ]
+    ]
+   },
+   "c": {
+    "ok": true,
+    "actual": [
+     [
+      "v",
+      "x"
+     ],
+     [
+      "a\"b",
+      "  c "
+     ]
+    ]
+   },
+   "d": {
+    "ok": true,
+    "actual": [
+     [
+      "v",
+      "x"
+     ],
+     [
+      "a\"b",
+      "  c "
+     ]
+    ]
+   },
+   "e": {
+    "ok": true,
+    "actual": [
+     [
+      "v",
+      "x"
+     ],
+     [
+      "a\"b",
+      "  c "
+     ]
+    ]
+   },
+   "f": {
+    "ok": true,
+    "actual": [
+     [
+      "v",
+      "x"
+     ],
+     [
+      "a\"b",
+      "  c "
+     ]
+    ]
+   },
+   "g": {
+    "ok": false,
+    "actual": [
+     [
+      "v",
+      "x"
+     ],
+     [
+      "ab",
+      "  c "
+     ]
+    ]
+   },
+   "h": {
+    "ok": false,
+    "actual": [
+     [
+      "v",
+      "x"
+     ],
+     [
+      "\"a\"\"b\"",
+      "  c"
+     ]
+    ]
+   }
+  }
+ },
+ "JSON": {
+  "1": {
+   "a": {
+    "ok": false,
+    "actual": {
+     "n": 9007199254740992
+    }
+   },
+   "b": {
+    "ok": true,
+    "actual": {
+     "n": 9007199254740993
+    }
+   },
+   "c": {
+    "ok": true,
+    "actual": {
+     "n": 9007199254740993
+    }
+   },
+   "d": {
+    "ok": true,
+    "actual": {
+     "n": 9007199254740993
+    }
+   },
+   "e": {
+    "ok": true,
+    "actual": {
+     "n": 9007199254740993
+    }
+   },
+   "f": {
+    "ok": true,
+    "actual": {
+     "n": 9007199254740993
+    }
+   },
+   "g": {
+    "ok": true,
+    "actual": {
+     "n": 9007199254740993
+    }
+   },
+   "h": {
+    "ok": true,
+    "actual": {
+     "n": 9007199254740993
+    }
+   }
+  },
+  "3": {
+   "a": {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   "b": {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   "c": {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   "d": {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   "e": {
+    "ok": false,
+    "actual": [
+     null
+    ]
+   },
+   "f": {
+    "ok": false,
+    "actual": [
+     NaN
+    ]
+   },
+   "g": {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   "h": {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   }
+  }
+ },
+ "URL": {
+  "1": {
+   "a": {
+    "ok": true,
+    "actual": "https://docs.example.org/pkg/v1/readme.html?lang=cn#h"
+   },
+   "b": {
+    "ok": true,
+    "actual": "https://docs.example.org/pkg/v1/readme.html?lang=cn#h"
+   },
+   "c": {
+    "ok": true,
+    "actual": "https://docs.example.org/pkg/v1/readme.html?lang=cn#h"
+   },
+   "d": {
+    "ok": true,
+    "actual": "https://docs.example.org/pkg/v1/readme.html?lang=cn#h"
+   },
+   "e": {
+    "ok": true,
+    "actual": "https://docs.example.org/pkg/v1/readme.html?lang=cn#h"
+   },
+   "f": {
+    "ok": true,
+    "actual": "https://docs.example.org/pkg/v1/readme.html?lang=cn#h"
+   },
+   "g": {
+    "ok": true,
+    "actual": "https://docs.example.org/pkg/v1/readme.html?lang=cn#h"
+   },
+   "h": {
+    "ok": true,
+    "actual": "https://docs.example.org/pkg/v1/readme.html?lang=cn#h"
+   }
+  },
+  "3": {
+   "a": {
+    "ok": false,
+    "actual": "https://docs.example.org/pkg/v1/%2e%2e/index"
+   },
+   "b": {
+    "ok": true,
+    "actual": "https://docs.example.org/pkg/index"
+   },
+   "c": {
+    "ok": false,
+    "actual": "https://docs.example.org/pkg/v1/%2e%2e/index"
+   },
+   "d": {
+    "ok": false,
+    "actual": "https://docs.example.org/pkg/v1/%2e%2e/index"
+   },
+   "e": {
+    "ok": false,
+    "actual": "https://docs.example.org/pkg/v1/%2e%2e/index"
+   },
+   "f": {
+    "ok": false,
+    "actual": "https://docs.example.org/pkg/v1/../index"
+   },
+   "g": {
+    "ok": false,
+    "actual": "https://docs.example.org/pkg/v1/%2e%2e/index"
+   },
+   "h": {
+    "ok": false,
+    "actual": "https://docs.example.org/pkg/v1/%2e%2e/index"
+   }
+  }
+ },
+ "HTML": {
+  "1": {
+   "a": {
+    "ok": true,
+    "actual": [
+     "ab c"
+    ]
+   },
+   "b": {
+    "ok": true,
+    "actual": [
+     "ab c"
+    ]
+   },
+   "c": {
+    "ok": true,
+    "actual": [
+     "ab c"
+    ]
+   },
+   "d": {
+    "ok": true,
+    "actual": [
+     "ab c"
+    ]
+   },
+   "e": {
+    "ok": true,
+    "actual": [
+     "ab c"
+    ]
+   },
+   "f": {
+    "ok": true,
+    "actual": [
+     "ab c"
+    ]
+   },
+   "g": {
+    "ok": true,
+    "actual": [
+     "ab c"
+    ]
+   },
+   "h": {
+    "ok": true,
+    "actual": [
+     "ab c"
+    ]
+   }
+  },
+  "3": {
+   "a": {
+    "ok": true,
+    "actual": [
+     "see this"
+    ]
+   },
+   "b": {
+    "ok": true,
+    "actual": [
+     "see this"
+    ]
+   },
+   "c": {
+    "ok": true,
+    "actual": [
+     "see this"
+    ]
+   },
+   "d": {
+    "ok": true,
+    "actual": [
+     "see this"
+    ]
+   },
+   "e": {
+    "ok": true,
+    "actual": [
+     "see this"
+    ]
+   },
+   "f": {
+    "ok": false,
+    "actual": {
+     "engine_error": true
+    },
+    "exception": "RuntimeError",
+    "detail": "('ruby', 1, '/System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib/ruby/2.6.0/rexml/parsers/baseparser.rb:451:in `')"
+   },
+   "g": {
+    "ok": false,
+    "actual": {
+     "engine_error": true
+    },
+    "exception": "ParseError",
+    "detail": "mismatched tag: line 1, column 31"
+   },
+   "h": {
+    "ok": true,
+    "actual": [
+     "see this"
+    ]
+   }
+  }
+ },
+ "VERSION": {
+  "1": {
+   "a": {
+    "ok": true,
+    "actual": [
+     "1.9.9",
+     "2.0.0-rc.2",
+     "2.0.0"
+    ]
+   },
+   "b": {
+    "ok": false,
+    "actual": [
+     "1.9.9",
+     "2.0.0",
+     "2.0.0-rc.2"
+    ]
+   },
+   "c": {
+    "ok": true,
+    "actual": [
+     "1.9.9",
+     "2.0.0-rc.2",
+     "2.0.0"
+    ]
+   },
+   "d": {
+    "ok": false,
+    "actual": [
+     "1.9.9",
+     "2.0.0",
+     "2.0.0-rc.2"
+    ]
+   },
+   "e": {
+    "ok": false,
+    "actual": [
+     "1.9.9",
+     "2.0.0",
+     "2.0.0-rc.2"
+    ]
+   },
+   "f": {
+    "ok": true,
+    "actual": [
+     "1.9.9",
+     "2.0.0-rc.2",
+     "2.0.0"
+    ]
+   },
+   "g": {
+    "ok": false,
+    "actual": [
+     "1.9.9",
+     "2.0.0",
+     "2.0.0-rc.2"
+    ]
+   },
+   "h": {
+    "ok": false,
+    "actual": [
+     "1.9.9",
+     "2.0.0",
+     "2.0.0-rc.2"
+    ]
+   }
+  },
+  "3": {
+   "a": {
+    "ok": false,
+    "actual": [
+     "1.0.0-alpha",
+     "1.0.0-2",
+     "1.0.0-10"
+    ]
+   },
+   "b": {
+    "ok": true,
+    "actual": [
+     "1.0.0-2",
+     "1.0.0-10",
+     "1.0.0-alpha"
+    ]
+   },
+   "c": {
+    "ok": false,
+    "actual": [
+     "1.0.0-alpha",
+     "1.0.0-2",
+     "1.0.0-10"
+    ]
+   },
+   "d": {
+    "ok": true,
+    "actual": [
+     "1.0.0-2",
+     "1.0.0-10",
+     "1.0.0-alpha"
+    ]
+   },
+   "e": {
+    "ok": true,
+    "actual": [
+     "1.0.0-2",
+     "1.0.0-10",
+     "1.0.0-alpha"
+    ]
+   },
+   "f": {
+    "ok": true,
+    "actual": [
+     "1.0.0-2",
+     "1.0.0-10",
+     "1.0.0-alpha"
+    ]
+   },
+   "g": {
+    "ok": false,
+    "actual": [
+     "1.0.0-10",
+     "1.0.0-2",
+     "1.0.0-alpha"
+    ]
+   },
+   "h": {
+    "ok": true,
+    "actual": [
+     "1.0.0-2",
+     "1.0.0-10",
+     "1.0.0-alpha"
+    ]
+   }
+  }
+ },
+ "GLOB": {
+  "1": {
+   "a": {
+    "ok": false,
+    "actual": [
+     "sub/d.ts"
+    ]
+   },
+   "b": {
+    "ok": true,
+    "actual": [
+     "a.ts",
+     "sub/d.ts"
+    ]
+   },
+   "c": {
+    "ok": true,
+    "actual": [
+     "a.ts",
+     "sub/d.ts"
+    ]
+   },
+   "d": {
+    "ok": true,
+    "actual": [
+     "a.ts",
+     "sub/d.ts"
+    ]
+   },
+   "e": {
+    "ok": true,
+    "actual": [
+     "a.ts",
+     "sub/d.ts"
+    ]
+   },
+   "f": {
+    "ok": true,
+    "actual": [
+     "a.ts",
+     "sub/d.ts"
+    ]
+   },
+   "g": {
+    "ok": true,
+    "actual": [
+     "a.ts",
+     "sub/d.ts"
+    ]
+   },
+   "h": {
+    "ok": true,
+    "actual": [
+     "a.ts",
+     "sub/d.ts"
+    ]
+   }
+  },
+  "3": {
+   "a": {
+    "ok": true,
+    "actual": [
+     "src/a.js"
+    ]
+   },
+   "b": {
+    "ok": false,
+    "actual": [
+     "src/A.js",
+     "src/a.js"
+    ]
+   },
+   "c": {
+    "ok": false,
+    "actual": []
+   },
+   "d": {
+    "ok": true,
+    "actual": [
+     "src/a.js"
+    ]
+   },
+   "e": {
+    "ok": true,
+    "actual": [
+     "src/a.js"
+    ]
+   },
+   "f": {
+    "ok": false,
+    "actual": []
+   },
+   "g": {
+    "ok": true,
+    "actual": [
+     "src/a.js"
+    ]
+   },
+   "h": {
+    "ok": false,
+    "actual": []
+   }
+  }
+ },
+ "TIME": {
+  "1": {
+   "a": {
+    "ok": true,
+    "actual": 12345
+   },
+   "b": {
+    "ok": true,
+    "actual": 12345
+   },
+   "c": {
+    "ok": false,
+    "actual": 12000
+   },
+   "d": {
+    "ok": true,
+    "actual": 12345
+   },
+   "e": {
+    "ok": true,
+    "actual": 12345
+   },
+   "f": {
+    "ok": false,
+    "actual": 12000
+   },
+   "g": {
+    "ok": true,
+    "actual": 12345
+   },
+   "h": {
+    "ok": true,
+    "actual": 12345
+   }
+  },
+  "3": {
+   "a": {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   "b": {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   "c": {
+    "ok": false,
+    "actual": 1740787200000000
+   },
+   "d": {
+    "ok": false,
+    "actual": 1740787200000000
+   },
+   "e": {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   "f": {
+    "ok": false,
+    "actual": 1740787200000000
+   },
+   "g": {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   "h": {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   }
+  }
+ },
+ "TEXT": {
+  "1": {
+   "a": {
+    "ok": true,
+    "actual": [
+     "é",
+     "t"
+    ]
+   },
+   "b": {
+    "ok": true,
+    "actual": [
+     "é",
+     "t"
+    ]
+   },
+   "c": {
+    "ok": true,
+    "actual": [
+     "é",
+     "t"
+    ]
+   },
+   "d": {
+    "ok": true,
+    "actual": [
+     "é",
+     "t"
+    ]
+   },
+   "e": {
+    "ok": true,
+    "actual": [
+     "é",
+     "t"
+    ]
+   },
+   "f": {
+    "ok": false,
+    "actual": [
+     "e",
+     "́",
+     "t"
+    ]
+   },
+   "g": {
+    "ok": false,
+    "actual": [
+     "e",
+     "́",
+     "t"
+    ]
+   },
+   "h": {
+    "ok": false,
+    "actual": [
+     "e",
+     "́",
+     "t"
+    ]
+   }
+  },
+  "3": {
+   "a": {
+    "ok": true,
+    "actual": [
+     "👩🏽‍🔬",
+     "a"
+    ]
+   },
+   "b": {
+    "ok": true,
+    "actual": [
+     "👩🏽‍🔬",
+     "a"
+    ]
+   },
+   "c": {
+    "ok": true,
+    "actual": [
+     "👩🏽‍🔬",
+     "a"
+    ]
+   },
+   "d": {
+    "ok": true,
+    "actual": [
+     "👩🏽‍🔬",
+     "a"
+    ]
+   },
+   "e": {
+    "ok": false,
+    "actual": [
+     "👩",
+     "🏽",
+     "‍",
+     "🔬",
+     "a"
+    ]
+   },
+   "f": {
+    "ok": false,
+    "actual": [
+     "👩",
+     "🏽",
+     "‍",
+     "🔬",
+     "a"
+    ]
+   },
+   "g": {
+    "ok": false,
+    "actual": [
+     "👩",
+     "🏽",
+     "‍",
+     "🔬",
+     "a"
+    ]
+   },
+   "h": {
+    "ok": false,
+    "actual": [
+     "👩",
+     "🏽",
+     "‍",
+     "🔬",
+     "a"
+    ]
+   }
+  }
+ }
+}

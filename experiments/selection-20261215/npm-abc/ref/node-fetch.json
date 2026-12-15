@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 31722,
+   "code": "200",
+   "ms": 1024,
+   "sha256": "615af90e363f8f276b4b54f8e6c163cf3686dce1d8867dd7e52cbed4d38d2dab",
+   "status": 0,
+   "url": "https://registry.npmjs.org/node-fetch/-/node-fetch-3.3.2.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 3,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "src/index.js"
+  },
+  "fail": [
+   "dependencies"
+  ],
+  "files": 17,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "node-fetch",
+  "size": 107319,
+  "sri_verified": true,
+  "tgz_sha256": "615af90e363f8f276b4b54f8e6c163cf3686dce1d8867dd7e52cbed4d38d2dab",
+  "type_exists": true,
+  "type_path": "@types/index.d.ts",
+  "version": "3.3.2"
+ }
+}

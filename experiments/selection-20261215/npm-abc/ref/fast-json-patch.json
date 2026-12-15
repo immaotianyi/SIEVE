@@ -1,0 +1,36 @@
+{
+ "fetch": [
+  {
+   "bytes": 33535,
+   "code": "200",
+   "ms": 846,
+   "sha256": "b66338cd84a65a9fa53f6f958a7e0a6cd84ef373a6dd790294ff518aed2c7cad",
+   "status": 0,
+   "url": "https://registry.npmjs.org/fast-json-patch/-/fast-json-patch-3.1.3.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": true,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [],
+  "files": 23,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "fast-json-patch",
+  "size": 158616,
+  "sri_verified": true,
+  "tgz_sha256": "b66338cd84a65a9fa53f6f958a7e0a6cd84ef373a6dd790294ff518aed2c7cad",
+  "type_exists": true,
+  "type_path": "index.d.ts",
+  "version": "3.1.3"
+ }
+}

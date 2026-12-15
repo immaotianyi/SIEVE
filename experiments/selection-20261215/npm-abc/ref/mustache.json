@@ -1,0 +1,36 @@
+{
+ "fetch": [
+  {
+   "bytes": 34584,
+   "code": "200",
+   "ms": 1004,
+   "sha256": "05ea84bf212d37d84fb201aa77a82b347a6f744a3fcaef750c88e58f889c357c",
+   "status": 0,
+   "url": "https://registry.npmjs.org/mustache/-/mustache-4.2.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": true,
+  "entry": {
+   "ok": true,
+   "path": "mustache.mjs"
+  },
+  "fail": [],
+  "files": 18,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "mustache",
+  "size": 113734,
+  "sri_verified": true,
+  "tgz_sha256": "05ea84bf212d37d84fb201aa77a82b347a6f744a3fcaef750c88e58f889c357c",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "4.2.0"
+ }
+}

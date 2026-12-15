@@ -1,0 +1,396 @@
+{
+ "CSV": {
+  "test": "2",
+  "calls": {
+   "f": {
+    "ok": true,
+    "actual": [
+     [
+      "k",
+      "a",
+      "b"
+     ],
+     [
+      "001",
+      "NA",
+      ""
+     ]
+    ]
+   },
+   "e": {
+    "ok": true,
+    "actual": [
+     [
+      "k",
+      "a",
+      "b"
+     ],
+     [
+      "001",
+      "NA",
+      ""
+     ]
+    ]
+   },
+   "c": {
+    "ok": true,
+    "actual": [
+     [
+      "k",
+      "a",
+      "b"
+     ],
+     [
+      "001",
+      "NA",
+      ""
+     ]
+    ]
+   },
+   "a": {
+    "ok": true,
+    "actual": [
+     [
+      "k",
+      "a",
+      "b"
+     ],
+     [
+      "001",
+      "NA",
+      ""
+     ]
+    ]
+   },
+   "d": {
+    "ok": true,
+    "actual": [
+     [
+      "k",
+      "a",
+      "b"
+     ],
+     [
+      "001",
+      "NA",
+      ""
+     ]
+    ]
+   },
+   "b": {
+    "ok": true,
+    "actual": [
+     [
+      "k",
+      "a",
+      "b"
+     ],
+     [
+      "001",
+      "NA",
+      ""
+     ]
+    ]
+   }
+  }
+ },
+ "JSON": {
+  "test": "3",
+  "calls": {
+   "c": {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   "b": {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   "d": {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   "f": {
+    "ok": false,
+    "actual": [
+     NaN
+    ]
+   },
+   "h": {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   "e": {
+    "ok": false,
+    "actual": [
+     null
+    ]
+   }
+  }
+ },
+ "URL": {
+  "test": "3",
+  "calls": {
+   "b": {
+    "ok": true,
+    "actual": "https://docs.example.org/pkg/index"
+   },
+   "d": {
+    "ok": false,
+    "actual": "https://docs.example.org/pkg/v1/%2e%2e/index"
+   },
+   "f": {
+    "ok": false,
+    "actual": "https://docs.example.org/pkg/v1/../index"
+   },
+   "g": {
+    "ok": false,
+    "actual": "https://docs.example.org/pkg/v1/%2e%2e/index"
+   },
+   "a": {
+    "ok": false,
+    "actual": "https://docs.example.org/pkg/v1/%2e%2e/index"
+   },
+   "e": {
+    "ok": false,
+    "actual": "https://docs.example.org/pkg/v1/%2e%2e/index"
+   }
+  }
+ },
+ "HTML": {
+  "test": "2",
+  "calls": {
+   "d": {
+    "ok": true,
+    "actual": [
+     "R&D 2026"
+    ]
+   },
+   "b": {
+    "ok": true,
+    "actual": [
+     "R&D 2026"
+    ]
+   },
+   "h": {
+    "ok": true,
+    "actual": [
+     "R&D 2026"
+    ]
+   },
+   "c": {
+    "ok": true,
+    "actual": [
+     "R&D 2026"
+    ]
+   },
+   "a": {
+    "ok": true,
+    "actual": [
+     "R&D 2026"
+    ]
+   },
+   "e": {
+    "ok": true,
+    "actual": [
+     "R&D 2026"
+    ]
+   }
+  }
+ },
+ "VERSION": {
+  "test": "3",
+  "calls": {
+   "f": {
+    "ok": true,
+    "actual": [
+     "1.0.0-2",
+     "1.0.0-10",
+     "1.0.0-alpha"
+    ]
+   },
+   "a": {
+    "ok": false,
+    "actual": [
+     "1.0.0-alpha",
+     "1.0.0-2",
+     "1.0.0-10"
+    ]
+   },
+   "c": {
+    "ok": false,
+    "actual": [
+     "1.0.0-alpha",
+     "1.0.0-2",
+     "1.0.0-10"
+    ]
+   },
+   "e": {
+    "ok": true,
+    "actual": [
+     "1.0.0-2",
+     "1.0.0-10",
+     "1.0.0-alpha"
+    ]
+   },
+   "b": {
+    "ok": true,
+    "actual": [
+     "1.0.0-2",
+     "1.0.0-10",
+     "1.0.0-alpha"
+    ]
+   },
+   "h": {
+    "ok": true,
+    "actual": [
+     "1.0.0-2",
+     "1.0.0-10",
+     "1.0.0-alpha"
+    ]
+   }
+  }
+ },
+ "GLOB": {
+  "test": "2",
+  "calls": {
+   "e": {
+    "ok": true,
+    "actual": [
+     ".env/a.py",
+     "src/.x.py"
+    ]
+   },
+   "g": {
+    "ok": true,
+    "actual": [
+     ".env/a.py",
+     "src/.x.py"
+    ]
+   },
+   "d": {
+    "ok": true,
+    "actual": [
+     ".env/a.py",
+     "src/.x.py"
+    ]
+   },
+   "h": {
+    "ok": true,
+    "actual": [
+     ".env/a.py",
+     "src/.x.py"
+    ]
+   },
+   "c": {
+    "ok": true,
+    "actual": [
+     ".env/a.py",
+     "src/.x.py"
+    ]
+   },
+   "f": {
+    "ok": true,
+    "actual": [
+     ".env/a.py",
+     "src/.x.py"
+    ]
+   }
+  }
+ },
+ "TIME": {
+  "test": "3",
+  "calls": {
+   "a": {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   "b": {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   "g": {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   "e": {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   "h": {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   "d": {
+    "ok": false,
+    "actual": 1740787200000000
+   }
+  }
+ },
+ "TEXT": {
+  "test": "2",
+  "calls": {
+   "a": {
+    "ok": true,
+    "actual": [
+     "🇫🇷",
+     "!"
+    ]
+   },
+   "d": {
+    "ok": true,
+    "actual": [
+     "🇫🇷",
+     "!"
+    ]
+   },
+   "b": {
+    "ok": true,
+    "actual": [
+     "🇫🇷",
+     "!"
+    ]
+   },
+   "c": {
+    "ok": true,
+    "actual": [
+     "🇫🇷",
+     "!"
+    ]
+   },
+   "e": {
+    "ok": false,
+    "actual": [
+     "🇫",
+     "🇷",
+     "!"
+    ]
+   },
+   "g": {
+    "ok": false,
+    "actual": [
+     "🇫",
+     "🇷",
+     "!"
+    ]
+   }
+  }
+ }
+}

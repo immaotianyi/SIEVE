@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 11775,
+   "code": "200",
+   "ms": 837,
+   "sha256": "2328a45656a86412b7418f59cb64b95eeedb4f287350ad7680bb8a30a981fbbf",
+   "status": 0,
+   "url": "https://registry.npmjs.org/gray-matter/-/gray-matter-4.0.3.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 4,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "dependencies"
+  ],
+  "files": 14,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "gray-matter",
+  "size": 38621,
+  "sri_verified": true,
+  "tgz_sha256": "2328a45656a86412b7418f59cb64b95eeedb4f287350ad7680bb8a30a981fbbf",
+  "type_exists": true,
+  "type_path": "gray-matter.d.ts",
+  "version": "4.0.3"
+ }
+}

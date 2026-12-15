@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 35549,
+   "code": "200",
+   "ms": 2916,
+   "sha256": "727d7b27625e3831780111911fb194200d286fbe8d02803628ba48cd2cb7d3ca",
+   "status": 0,
+   "url": "https://registry.npmjs.org/jsondiffpatch/-/jsondiffpatch-0.7.7.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 1,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "lib/index.js"
+  },
+  "fail": [
+   "dependencies"
+  ],
+  "files": 57,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "jsondiffpatch",
+  "size": 163369,
+  "sri_verified": true,
+  "tgz_sha256": "727d7b27625e3831780111911fb194200d286fbe8d02803628ba48cd2cb7d3ca",
+  "type_exists": true,
+  "type_path": "lib/index.d.ts",
+  "version": "0.7.7"
+ }
+}

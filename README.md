@@ -17,7 +17,7 @@ SIEVE is an experimental evidence-driven framework for AI-assisted research and 
 
 > Popularity prioritizes discovery. Evidence determines what to believe. Independent experiments determine what to adopt.
 
-[中文 Agent 接入](docs/agent-integration.zh-CN.md) · [Live handoff](handoff.md)
+[中文 Agent 接入](docs/agent-integration.zh-CN.md) · [Live handoff](handoff.md) · [技术选型实验与数据 · Flash / Astra](experiments/selection-20261215/)
 
 **Status: research prototype. Global Champion DESF 0.3.1-preprod; business gate CLOSED. No autonomous adoption or demonstrated general self-improvement.**
 

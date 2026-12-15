@@ -1,0 +1,40 @@
+{
+ "fetch": [
+  {
+   "bytes": 14171,
+   "code": "200",
+   "ms": 1015,
+   "sha256": "ed4c168890f79732f9730aef6e31f1a611aa093812b910a3bcda6a682579becd",
+   "status": 0,
+   "url": "https://registry.npmjs.org/cli-color/-/cli-color-2.0.4.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 5,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "dependencies",
+   "size",
+   "types"
+  ],
+  "files": 24,
+  "gyp": false,
+  "hooks": [],
+  "license": "ISC",
+  "name": "cli-color",
+  "size": 39623,
+  "sri_verified": true,
+  "tgz_sha256": "ed4c168890f79732f9730aef6e31f1a611aa093812b910a3bcda6a682579becd",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "2.0.4"
+ }
+}

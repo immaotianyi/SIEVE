@@ -1,0 +1,74 @@
+[
+  {
+    "repo": "Virus-101/Repo-Scout",
+    "category": "software",
+    "relevance": 4,
+    "why": "技术选型与静态核查"
+  },
+  {
+    "repo": "eshitakundu/ARIS",
+    "category": "software",
+    "relevance": 4,
+    "why": "技术采用建议"
+  },
+  {
+    "repo": "trippyogi/gitworthy",
+    "category": "software",
+    "relevance": 3,
+    "why": "仓库预检"
+  },
+  {
+    "repo": "Future-House/paper-qa",
+    "category": "evidence",
+    "relevance": 3,
+    "why": "科学文献有据问答"
+  },
+  {
+    "repo": "asreview/asreview",
+    "category": "evidence",
+    "relevance": 3,
+    "why": "主动学习筛文献"
+  },
+  {
+    "repo": "UKGovernmentBEIS/inspect_ai",
+    "category": "evaluation",
+    "relevance": 3,
+    "why": "任务与评估分离"
+  },
+  {
+    "repo": "hypervolve-ai/rsi-compass",
+    "category": "evaluation",
+    "relevance": 4,
+    "why": "自我改进评估"
+  },
+  {
+    "repo": "CherYou/AutoResearchBench",
+    "category": "evaluation",
+    "relevance": 3,
+    "why": "科研检索基准"
+  },
+  {
+    "repo": "gepa-ai/gepa",
+    "category": "optimization",
+    "relevance": 4,
+    "why": "反馈指导优化"
+  },
+  {
+    "repo": "algorithmicsuperintelligence/openevolve",
+    "category": "optimization",
+    "relevance": 4,
+    "why": "演化搜索"
+  },
+  {
+    "repo": "EvoScientist/EvoScientist",
+    "category": "research",
+    "relevance": 4,
+    "why": "研究过程与经验积累"
+  },
+  {
+    "repo": "karpathy/autoresearch",
+    "category": "research",
+    "relevance": 4,
+    "why": "指标驱动实验"
+  }
+]

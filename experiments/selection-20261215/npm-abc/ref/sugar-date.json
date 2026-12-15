@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 312325,
+   "code": "200",
+   "ms": 1587,
+   "sha256": "f51bb9acced5687ee438e1747ab3c77182eae337a3bb66a82e1cce50d95ca80c",
+   "status": 0,
+   "url": "https://registry.npmjs.org/sugar-date/-/sugar-date-2.0.6.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 1,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "dependencies",
+   "size"
+  ],
+  "files": 433,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "sugar-date",
+  "size": 1125460,
+  "sri_verified": true,
+  "tgz_sha256": "f51bb9acced5687ee438e1747ab3c77182eae337a3bb66a82e1cce50d95ca80c",
+  "type_exists": true,
+  "type_path": "sugar.d.ts",
+  "version": "2.0.6"
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "code": 2,
+ "result": {
+  "state": "BLOCKED_PROMOTION_UNREACHABLE",
+  "n": 8,
+  "required_wins": 6,
+  "max_wins": 0
+ }
+}

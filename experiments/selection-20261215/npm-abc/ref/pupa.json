@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 4684,
+   "code": "200",
+   "ms": 824,
+   "sha256": "8503f3bebc7905456c7a44eea08f065ae6ef61dbca93fd74f940951724cf9477",
+   "status": 0,
+   "url": "https://registry.npmjs.org/pupa/-/pupa-3.3.1.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 1,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "dependencies"
+  ],
+  "files": 5,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "pupa",
+  "size": 13160,
+  "sri_verified": true,
+  "tgz_sha256": "8503f3bebc7905456c7a44eea08f065ae6ef61dbca93fd74f940951724cf9477",
+  "type_exists": true,
+  "type_path": "index.d.ts",
+  "version": "3.3.1"
+ }
+}

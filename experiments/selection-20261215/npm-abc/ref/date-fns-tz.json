@@ -1,0 +1,40 @@
+{
+ "fetch": [
+  {
+   "bytes": 49674,
+   "code": "200",
+   "ms": 788,
+   "sha256": "bda52c77bf32d3d10a91dde74243311ae2ba5b1a77307c17bebb0e738c7cc6f9",
+   "status": 0,
+   "url": "https://registry.npmjs.org/date-fns-tz/-/date-fns-tz-3.2.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 1
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "dist/esm/index.js"
+  },
+  "fail": [
+   "peerDependencies",
+   "size",
+   "types"
+  ],
+  "files": 112,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "date-fns-tz",
+  "size": 217678,
+  "sri_verified": true,
+  "tgz_sha256": "bda52c77bf32d3d10a91dde74243311ae2ba5b1a77307c17bebb0e738c7cc6f9",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "3.2.0"
+ }
+}

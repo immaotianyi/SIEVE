@@ -1,0 +1,518 @@
+[
+  {
+    "index": 0,
+    "kind": "SEARCH",
+    "name": "self evolving deep research agent method selection evidence feedback improve agent scientific research code github benchmark self-evolving search agent research EvoResearch",
+    "outcome": "FAILED",
+    "note": "result parsing failure, no material used",
+    "elapsed_ms": null
+  },
+  {
+    "index": 1,
+    "kind": "SEARCH",
+    "name": "open source evidence based software selection vetting repositories agent compare github technical selection evidence reproducible decision framework alternatives SIEVE",
+    "outcome": "FAILED",
+    "note": "result parsing failure, no material used",
+    "elapsed_ms": null
+  },
+  {
+    "index": 2,
+    "kind": "SEARCH",
+    "name": "self improving agent framework optimizer evaluation loop GEPA open source harness engineering meta harness agent harness test evaluator code github",
+    "outcome": "FAILED",
+    "note": "result parsing failure, no material used",
+    "elapsed_ms": null
+  },
+  {
+    "index": 3,
+    "kind": "SEARCH",
+    "name": "self-evolving deep research agents search improvement agent Github research evidence scientific discovery paper evaluation",
+    "outcome": "OK",
+    "elapsed_ms": 4298
+  },
+  {
+    "index": 4,
+    "kind": "SEARCH",
+    "name": "site:github.com open source software selection agent evaluate github repositories alternatives technical due diligence compare evidence scorecard library selection github",
+    "outcome": "OK",
+    "batch": 4,
+    "elapsed_ms": 7088
+  },
+  {
+    "index": 5,
+    "kind": "SEARCH",
+    "name": "site:github.com self evolving deep research system evidence feedback EVE-Agent GEPA EvoScientist OpenScholar sources research agent",
+    "outcome": "OK",
+    "batch": 4,
+    "elapsed_ms": 7088
+  },
+  {
+    "index": 6,
+    "kind": "SEARCH",
+    "name": "site:github.com ai agent self improving research verifier selection evidence candidates research agent optimization autoresearch literature review paperqa2",
+    "outcome": "OK",
+    "batch": 4,
+    "elapsed_ms": 7088
+  },
+  {
+    "index": 7,
+    "kind": "SEARCH",
+    "name": "GEPA reflective prompt evolution ICLR benchmark held out improvement GEPA optimize evaluation feedback arxiv",
+    "outcome": "OK",
+    "batch": 7,
+    "elapsed_ms": 19651
+  },
+  {
+    "index": 8,
+    "kind": "SEARCH",
+    "name": "LLMs cannot self correct reasoning without external feedback ICLR Huang large language models self correction evaluation counterexample",
+    "outcome": "OK",
+    "batch": 7,
+    "elapsed_ms": 19651
+  },
+  {
+    "index": 9,
+    "kind": "SEARCH",
+    "name": "external feedback agent self-improvement generalization held-out transfer agent evaluation RSI Compass benchmark effects papers",
+    "outcome": "OK",
+    "batch": 7,
+    "elapsed_ms": 19651
+  },
+  {
+    "index": 10,
+    "kind": "FETCH",
+    "name": "GitHub GraphQL batch metadata, default head + stars, forks, subscribers, licence, archive flag for 12 named repositories",
+    "outcome": "OK",
+    "elapsed_ms": 2508
+  },
+  {
+    "index": 11,
+    "kind": "TEST",
+    "name": "Pinned DESF core.priority and review_queue on 12 projects with six seats, original quotas and seed",
+    "outcome": "OK",
+    "elapsed_ms": 358
+  },
+  {
+    "index": 12,
+    "kind": "FETCH",
+    "name": "GitHub tree repos/algorithmicsuperintelligence/openevolve/git/trees/ec2f40ff47d6f463cd0685c8e4484b1baa49010e?recursive=1",
+    "outcome": "OK",
+    "elapsed_ms": 1831
+  },
+  {
+    "index": 13,
+    "kind": "FETCH",
+    "name": "GitHub tree repos/karpathy/autoresearch/git/trees/228791fb499afffb54b46200aca536f79142f117?recursive=1",
+    "outcome": "OK",
+    "elapsed_ms": 1570
+  },
+  {
+    "index": 14,
+    "kind": "FETCH",
+    "name": "GitHub tree repos/Future-House/paper-qa/git/trees/c692d0dfeac4a0296599f7fe21a253a58b7ac12a?recursive=1",
+    "outcome": "OK",
+    "elapsed_ms": 1571
+  },
+  {
+    "index": 15,
+    "kind": "FETCH",
+    "name": "GitHub tree repos/UKGovernmentBEIS/inspect_ai/git/trees/5b0fd593b6977e9a2ef33915256254cabd96cf79?recursive=1",
+    "outcome": "OK",
+    "elapsed_ms": 6487
+  },
+  {
+    "index": 16,
+    "kind": "FETCH",
+    "name": "GitHub tree repos/EvoScientist/EvoScientist/git/trees/963250a4b7fb097a29419f5e1634eafdf5100bad?recursive=1",
+    "outcome": "OK",
+    "elapsed_ms": 1760
+  },
+  {
+    "index": 17,
+    "kind": "FETCH",
+    "name": "GitHub tree repos/asreview/asreview/git/trees/45b09da33dfc2bd115e3a79b593a00031d206cf6?recursive=1",
+    "outcome": "OK",
+    "elapsed_ms": 1712
+  },
+  {
+    "index": 18,
+    "kind": "FETCH",
+    "name": "GitHub tree repos/Virus-101/Repo-Scout/git/trees/6562b28e07e8f9141addb19e0913006a31490868?recursive=1",
+    "outcome": "OK",
+    "elapsed_ms": 2058
+  },
+  {
+    "index": 19,
+    "kind": "FETCH",
+    "name": "GitHub tree repos/gepa-ai/gepa/git/trees/a1c0d0339aaac1b547448c3b7f0aa7eab63ecc47?recursive=1",
+    "outcome": "OK",
+    "elapsed_ms": 1862
+  },
+  {
+    "index": 20,
+    "kind": "FETCH",
+    "name": "https://github.com/algorithmicsuperintelligence/openevolve/blob/ec2f40ff47d6f463cd0685c8e4484b1baa49010e/openevolve/evaluator.py",
+    "outcome": "OK",
+    "repo": "algorithmicsuperintelligence/openevolve",
+    "path": "openevolve/evaluator.py",
+    "git_blob": "95c6df0add149a00fd86369cf42f6b0090e37450",
+    "bytes": 47963,
+    "elapsed_ms": 4935
+  },
+  {
+    "index": 21,
+    "kind": "FETCH",
+    "name": "https://github.com/karpathy/autoresearch/blob/228791fb499afffb54b46200aca536f79142f117/program.md",
+    "outcome": "OK",
+    "repo": "karpathy/autoresearch",
+    "path": "program.md",
+    "git_blob": "dea9bcc0174f1502d0ba64000b94b81ba605855b",
+    "bytes": 7039,
+    "elapsed_ms": 3808
+  },
+  {
+    "index": 22,
+    "kind": "FETCH",
+    "name": "https://github.com/karpathy/autoresearch/blob/228791fb499afffb54b46200aca536f79142f117/prepare.py",
+    "outcome": "OK",
+    "repo": "karpathy/autoresearch",
+    "path": "prepare.py",
+    "git_blob": "06bea9165abd3ae94ea82dd733997aec7928f40c",
+    "bytes": 15043,
+    "elapsed_ms": 3757
+  },
+  {
+    "index": 23,
+    "kind": "FETCH",
+    "name": "https://github.com/Future-House/paper-qa/blob/c692d0dfeac4a0296599f7fe21a253a58b7ac12a/src/paperqa/agents/tools.py",
+    "outcome": "OK",
+    "repo": "Future-House/paper-qa",
+    "path": "src/paperqa/agents/tools.py",
+    "git_blob": "77b382167dbd2aa4680211709870c4a998a74885",
+    "bytes": 28526,
+    "elapsed_ms": 5349
+  },
+  {
+    "index": 24,
+    "kind": "FETCH",
+    "name": "https://github.com/UKGovernmentBEIS/inspect_ai/blob/5b0fd593b6977e9a2ef33915256254cabd96cf79/src/inspect_ai/_eval/task/run.py",
+    "outcome": "OK",
+    "repo": "UKGovernmentBEIS/inspect_ai",
+    "path": "src/inspect_ai/_eval/task/run.py",
+    "git_blob": "1960cc3e352d23e4a80704f4b7fe62a9626438c9",
+    "bytes": 223945,
+    "elapsed_ms": 8757
+  },
+  {
+    "index": 25,
+    "kind": "FETCH",
+    "name": "https://github.com/EvoScientist/EvoScientist/blob/963250a4b7fb097a29419f5e1634eafdf5100bad/EvoScientist/memory/autoskills/proposals.py",
+    "outcome": "OK",
+    "repo": "EvoScientist/EvoScientist",
+    "path": "EvoScientist/memory/autoskills/proposals.py",
+    "git_blob": "28222333a501ac37406cf5630d1686684045034a",
+    "bytes": 95925,
+    "elapsed_ms": 8733
+  },
+  {
+    "index": 26,
+    "kind": "FETCH",
+    "name": "https://github.com/asreview/asreview/blob/45b09da33dfc2bd115e3a79b593a00031d206cf6/asreview/learner.py",
+    "outcome": "OK",
+    "repo": "asreview/asreview",
+    "path": "asreview/learner.py",
+    "git_blob": "5bd58e2a778e6ef676d8ba448251fade3a32c5e6",
+    "bytes": 9963,
+    "elapsed_ms": 7590
+  },
+  {
+    "index": 27,
+    "kind": "FETCH",
+    "name": "https://github.com/Virus-101/Repo-Scout/blob/6562b28e07e8f9141addb19e0913006a31490868/packages/scoring/src/evaluate.ts",
+    "outcome": "OK",
+    "repo": "Virus-101/Repo-Scout",
+    "path": "packages/scoring/src/evaluate.ts",
+    "git_blob": "33485c33e144da274889246706aaec3a62aba669",
+    "bytes": 24447,
+    "elapsed_ms": 8232
+  },
+  {
+    "index": 28,
+    "kind": "FETCH",
+    "name": "https://github.com/gepa-ai/gepa/blob/a1c0d0339aaac1b547448c3b7f0aa7eab63ecc47/src/gepa/core/engine.py",
+    "outcome": "OK",
+    "repo": "gepa-ai/gepa",
+    "path": "src/gepa/core/engine.py",
+    "git_blob": "cf25bf661fb59a8cb164da15e46a6557b0fea88b",
+    "bytes": 59528,
+    "elapsed_ms": 10094
+  },
+  {
+    "index": 29,
+    "kind": "FETCH",
+    "name": "https://arxiv.org/abs/2610.12601",
+    "outcome": "OK",
+    "batch": 29,
+    "elapsed_ms": 5352
+  },
+  {
+    "index": 30,
+    "kind": "FETCH",
+    "name": "https://arxiv.org/abs/2507.19457",
+    "outcome": "OK",
+    "batch": 29,
+    "elapsed_ms": 5352
+  },
+  {
+    "index": 31,
+    "kind": "FETCH",
+    "name": "https://arxiv.org/abs/2310.01798",
+    "outcome": "OK",
+    "batch": 29,
+    "elapsed_ms": 5352
+  },
+  {
+    "index": 32,
+    "kind": "FETCH",
+    "name": "https://arxiv.org/abs/2605.22905",
+    "outcome": "OK",
+    "batch": 29,
+    "elapsed_ms": 5352
+  },
+  {
+    "index": 33,
+    "kind": "FETCH",
+    "name": "https://arxiv.org/abs/2612.18769",
+    "outcome": "OK",
+    "batch": 29,
+    "elapsed_ms": 5352
+  },
+  {
+    "index": 34,
+    "kind": "FETCH",
+    "name": "SIEVE local fixed revision architecture, status, release decisions, chronology and practical scope",
+    "outcome": "OK",
+    "elapsed_ms": 352
+  },
+  {
+    "index": 35,
+    "kind": "FETCH",
+    "name": "https://arxiv.org/html/2610.12601v1",
+    "outcome": "OK",
+    "batch": 35,
+    "elapsed_ms": 4283
+  },
+  {
+    "index": 36,
+    "kind": "FETCH",
+    "name": "https://arxiv.org/html/2507.19457v2",
+    "outcome": "OK",
+    "batch": 35,
+    "elapsed_ms": 4283
+  },
+  {
+    "index": 37,
+    "kind": "FETCH",
+    "name": "https://arxiv.org/html/2605.22905v1",
+    "outcome": "OK",
+    "batch": 35,
+    "elapsed_ms": 4282
+  },
+  {
+    "index": 38,
+    "kind": "TEST",
+    "name": "Local diagnostic on fixed inputs only: community tie and one-class omission, 6 vs 7 vs 8, multiply Repo-Scout stars only, isolate fork and subscriber tie, enumerate 12 exploration identities. No reselection.",
+    "outcome": "OK",
+    "elapsed_ms": 358
+  },
+  {
+    "index": 39,
+    "kind": "TEST",
+    "name": "Exchange paired synthetic control: real smoke vs fictitious E4, one omitted claim vs explicit UNKNOWN. Isolated ledgers, actual CLI smoke. No external calls",
+    "outcome": "OK",
+    "elapsed_ms": 813
+  },
+  {
+    "index": 40,
+    "kind": "TEST",
+    "name": "Unmodified preflight CLI for 4/8 actual R42 and 30%,40%,50% baselines. Historical offline archive and scoped R12 figures crosscheck",
+    "outcome": "OK",
+    "elapsed_ms": 527
+  },
+  {
+    "index": 41,
+    "kind": "FETCH",
+    "name": "https://arxiv.org/html/2610.12601v1 lines near 242",
+    "outcome": "OK",
+    "elapsed_ms": 5072
+  },
+  {
+    "index": 42,
+    "kind": "FETCH",
+    "name": "https://github.com/Virus-101/Repo-Scout/blob/6562b28e07e8f9141addb19e0913006a31490868/packages/discovery/src/engine.ts",
+    "outcome": "OK",
+    "repo": "Virus-101/Repo-Scout",
+    "path": "packages/discovery/src/engine.ts",
+    "git_blob": "848cc11845d9e24d35386b2b4d1097d65d059ed3",
+    "bytes": 34910,
+    "elapsed_ms": 1907
+  },
+  {
+    "index": 43,
+    "kind": "FETCH",
+    "name": "https://github.com/Virus-101/Repo-Scout/blob/6562b28e07e8f9141addb19e0913006a31490868/packages/analysis/src/inspect.ts",
+    "outcome": "OK",
+    "repo": "Virus-101/Repo-Scout",
+    "path": "packages/analysis/src/inspect.ts",
+    "git_blob": "bd80d9616e267f95c5341b840b70396c146a4a63",
+    "bytes": 10920,
+    "elapsed_ms": 3626
+  },
+  {
+    "index": 44,
+    "kind": "FETCH",
+    "name": "https://github.com/Future-House/paper-qa/blob/c692d0dfeac4a0296599f7fe21a253a58b7ac12a/src/paperqa/docs.py",
+    "outcome": "OK",
+    "repo": "Future-House/paper-qa",
+    "path": "src/paperqa/docs.py",
+    "git_blob": "82e6a8526fa39e61922d5a7e68a1f53d96a82247",
+    "bytes": 27486,
+    "elapsed_ms": 3818
+  },
+  {
+    "index": 45,
+    "kind": "FETCH",
+    "name": "https://github.com/algorithmicsuperintelligence/openevolve/blob/ec2f40ff47d6f463cd0685c8e4484b1baa49010e/openevolve/database.py",
+    "outcome": "OK",
+    "repo": "algorithmicsuperintelligence/openevolve",
+    "path": "openevolve/database.py",
+    "git_blob": "c8be51400034383d2e9695aede42dfdabc8e38a5",
+    "bytes": 124048,
+    "elapsed_ms": 3172
+  },
+  {
+    "index": 46,
+    "kind": "FETCH",
+    "name": "https://github.com/gepa-ai/gepa/blob/a1c0d0339aaac1b547448c3b7f0aa7eab63ecc47/src/gepa/strategies/acceptance.py",
+    "outcome": "OK",
+    "repo": "gepa-ai/gepa",
+    "path": "src/gepa/strategies/acceptance.py",
+    "git_blob": "e67d9c6a7379304262c13b3de1de4770e90e1ea9",
+    "bytes": 2646,
+    "elapsed_ms": 4539
+  },
+  {
+    "index": 47,
+    "kind": "FETCH",
+    "name": "https://github.com/EvoScientist/EvoScientist/blob/963250a4b7fb097a29419f5e1634eafdf5100bad/EvoScientist/memory/autoskills/candidates.py",
+    "outcome": "OK",
+    "repo": "EvoScientist/EvoScientist",
+    "path": "EvoScientist/memory/autoskills/candidates.py",
+    "git_blob": "f04ea4d412b994c58892ed31746d375a09d94794",
+    "bytes": 7503,
+    "elapsed_ms": 4646
+  },
+  {
+    "index": 48,
+    "kind": "FETCH",
+    "name": "https://github.com/asreview/asreview/blob/45b09da33dfc2bd115e3a79b593a00031d206cf6/asreview/simulation/simulate.py",
+    "outcome": "OK",
+    "repo": "asreview/asreview",
+    "path": "asreview/simulation/simulate.py",
+    "git_blob": "05ad2299594f70fa37b073ea0604e8bb26bda368",
+    "bytes": 14628,
+    "elapsed_ms": 4819
+  },
+  {
+    "index": 49,
+    "kind": "TEST",
+    "name": "R12 original record arithmetic and scope check: deduce source vs total cost per arm and recurrence exception from local files",
+    "outcome": "OK",
+    "elapsed_ms": 401
+  },
+  {
+    "index": 50,
+    "kind": "TEST",
+    "name": "One change only to category counting in an in-memory copy of pinned core.review_queue; frozen default and each of 12 possible exploration identities, costs and displacement",
+    "outcome": "OK",
+    "elapsed_ms": 436
+  },
+  {
+    "index": 51,
+    "kind": "SEARCH",
+    "name": "PaperQA2 Language agents achieve superhuman synthesis scientific knowledge source grounded QA benchmark Nature paper 2024",
+    "outcome": "OK",
+    "batch": 51,
+    "elapsed_ms": 8985
+  },
+  {
+    "index": 52,
+    "kind": "SEARCH",
+    "name": "ASReview active learning screening systematic reviews simulation stopping criteria missed relevant studies independent replication recall benchmark nature machine intelligence",
+    "outcome": "OK",
+    "batch": 51,
+    "elapsed_ms": 8984
+  },
+  {
+    "index": 53,
+    "kind": "FETCH",
+    "name": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13156873/",
+    "outcome": "FAILED",
+    "note": "reCAPTCHA; no text used",
+    "batch": 53,
+    "elapsed_ms": 5264
+  },
+  {
+    "index": 54,
+    "kind": "FETCH",
+    "name": "https://arxiv.org/abs/2409.13740",
+    "outcome": "OK",
+    "batch": 53,
+    "elapsed_ms": 5264
+  },
+  {
+    "index": 55,
+    "kind": "FETCH",
+    "name": "https://aclanthology.org/2024.emnlp-main.714/",
+    "outcome": "OK",
+    "batch": 53,
+    "elapsed_ms": 5264
+  },
+  {
+    "index": 56,
+    "kind": "FETCH",
+    "name": "https://pubmed.ncbi.nlm.nih.gov/38429798/",
+    "outcome": "OK",
+    "batch": 56,
+    "elapsed_ms": 6988
+  },
+  {
+    "index": 57,
+    "kind": "FETCH",
+    "name": "https://link.springer.com/article/10.1186/s13643-024-02699-7",
+    "outcome": "OK",
+    "batch": 56,
+    "elapsed_ms": 6988
+  },
+  {
+    "index": 58,
+    "kind": "TEST",
+    "name": "Run DESF evidence_records and normalize_claims against pinned source slices in 6 original rows, 2 omission diagnostics and SIEVE. Check hashes independently before import.",
+    "outcome": "OK",
+    "elapsed_ms": 390
+  },
+  {
+    "index": 59,
+    "kind": "FETCH",
+    "name": "https://arxiv.org/html/2610.12601v1 lines near 369",
+    "outcome": "OK",
+    "elapsed_ms": 5155
+  },
+  {
+    "index": 60,
+    "kind": "TEST",
+    "name": "Offline reproduction from the prepared scripts in a new temporary directory, from unchanged SIEVE d61af96. No new references.",
+    "outcome": "OK",
+    "elapsed_ms": 2772
+  }
+]

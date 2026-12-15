@@ -1,0 +1,45 @@
+{
+ "sessionFingerprint": "d4774b1cf604f19f3d2c6c2f78b624010b233c4e924b02f6c8e6c6431bb8f196",
+ "agentPreset": "chat",
+ "observed": {
+  "model": "deepseek-flash",
+  "provider": "deepseek-official",
+  "reasoningEffort": "low"
+ },
+ "message_usage": {
+  "inputTokens": 2345,
+  "outputTokens": 30621,
+  "cacheReadTokens": 15616,
+  "cacheWriteTokens": 0,
+  "totalTokens": 48582
+ },
+ "header_count": 1,
+ "tool_calls": 0,
+ "sequence": 17,
+ "usage": {
+  "components": {
+   "uncachedInputTokens": 2345,
+   "outputTokens": 30621,
+   "cacheReadTokens": 15616,
+   "cacheWriteTokens": 0
+  },
+  "total": 48582,
+  "daily_check": 48582,
+  "calls": 1,
+  "cost_check": 48582
+ },
+ "cap": 75000,
+ "accepted": true,
+ "reason": null,
+ "raw": "{\"CSV\":\"f\",\"JSON\":\"c\",\"URL\":\"b\",\"HTML\":\"d\",\"VERSION\":\"f\",\"GLOB\":\"e\",\"TIME\":\"a\",\"TEXT\":\"a\"}",
+ "response": {
+  "CSV": "f",
+  "JSON": "c",
+  "URL": "b",
+  "HTML": "d",
+  "VERSION": "f",
+  "GLOB": "e",
+  "TIME": "a",
+  "TEXT": "a"
+ }
+}

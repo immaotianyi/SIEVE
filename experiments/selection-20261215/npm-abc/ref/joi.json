@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 418440,
+   "code": "200",
+   "ms": 1771,
+   "sha256": "32e56f6aa607770c0f34cbe209e197b887c7815f9d31e8a03944f3cd54cc19b7",
+   "status": 0,
+   "url": "https://registry.npmjs.org/joi/-/joi-18.3.2.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 7,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "lib/index.js"
+  },
+  "fail": [
+   "dependencies",
+   "size"
+  ],
+  "files": 39,
+  "gyp": false,
+  "hooks": [],
+  "license": "BSD-3-Clause",
+  "name": "joi",
+  "size": 1894467,
+  "sri_verified": true,
+  "tgz_sha256": "32e56f6aa607770c0f34cbe209e197b887c7815f9d31e8a03944f3cd54cc19b7",
+  "type_exists": true,
+  "type_path": "lib/index.d.ts",
+  "version": "18.3.2"
+ }
+}

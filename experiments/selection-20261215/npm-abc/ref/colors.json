@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 11266,
+   "code": "200",
+   "ms": 556,
+   "sha256": "b50eb83eda7cc37519809e240338fded8e625169945bbfe6d4156445c6610498",
+   "status": 0,
+   "url": "https://registry.npmjs.org/colors/-/colors-1.4.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "lib/index.js"
+  },
+  "fail": [
+   "size",
+   "types"
+  ],
+  "files": 21,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "colors",
+  "size": 39506,
+  "sri_verified": true,
+  "tgz_sha256": "b50eb83eda7cc37519809e240338fded8e625169945bbfe6d4156445c6610498",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "1.4.0"
+ }
+}

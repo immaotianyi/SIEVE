@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 4538,
+   "code": "200",
+   "ms": 585,
+   "sha256": "abb3214409bcd4a48b1c49384f7441563368c54fa6251c6fb5ab8081907f7f5c",
+   "status": 0,
+   "url": "https://registry.npmjs.org/yoctocolors/-/yoctocolors-2.2.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "types"
+  ],
+  "files": 7,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "yoctocolors",
+  "size": 13519,
+  "sri_verified": true,
+  "tgz_sha256": "abb3214409bcd4a48b1c49384f7441563368c54fa6251c6fb5ab8081907f7f5c",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "2.2.0"
+ }
+}

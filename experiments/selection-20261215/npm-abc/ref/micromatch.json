@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 14663,
+   "code": "200",
+   "ms": 1162,
+   "sha256": "c78d05f20aff3bc95f024b19e53f72998cfc5f69c42b126c49dff8b1b271bc46",
+   "status": 0,
+   "url": "https://registry.npmjs.org/micromatch/-/micromatch-4.0.8.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 2,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "dependencies"
+  ],
+  "files": 4,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "micromatch",
+  "size": 56599,
+  "sri_verified": true,
+  "tgz_sha256": "c78d05f20aff3bc95f024b19e53f72998cfc5f69c42b126c49dff8b1b271bc46",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "4.0.8"
+ }
+}

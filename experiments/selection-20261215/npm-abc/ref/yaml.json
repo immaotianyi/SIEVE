@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 112114,
+   "code": "200",
+   "ms": 1152,
+   "sha256": "4ef6c54cf559b8a207b7b518378230805a1c84af239b14960e8c67c7d59de5d3",
+   "status": 0,
+   "url": "https://registry.npmjs.org/yaml/-/yaml-2.9.1.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "dist/index.js"
+  },
+  "fail": [
+   "size",
+   "types"
+  ],
+  "files": 233,
+  "gyp": false,
+  "hooks": [],
+  "license": "ISC",
+  "name": "yaml",
+  "size": 686297,
+  "sri_verified": true,
+  "tgz_sha256": "4ef6c54cf559b8a207b7b518378230805a1c84af239b14960e8c67c7d59de5d3",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "2.9.1"
+ }
+}

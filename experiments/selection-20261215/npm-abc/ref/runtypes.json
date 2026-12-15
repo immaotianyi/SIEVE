@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 99903,
+   "code": "200",
+   "ms": 867,
+   "sha256": "406ae6a580a5af283df6e8d835f12e6aa9e6e23b868a3db1aa07da7c0389ef3f",
+   "status": 0,
+   "url": "https://registry.npmjs.org/runtypes/-/runtypes-7.0.5.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "esm/index.js"
+  },
+  "fail": [
+   "size",
+   "types"
+  ],
+  "files": 222,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "runtypes",
+  "size": 370983,
+  "sri_verified": true,
+  "tgz_sha256": "406ae6a580a5af283df6e8d835f12e6aa9e6e23b868a3db1aa07da7c0389ef3f",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "7.0.5"
+ }
+}

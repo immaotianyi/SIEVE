@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 2055,
+   "code": "200",
+   "ms": 663,
+   "sha256": "832e673775aa4b89709bec101979852699760733b57d78a6abe69b7d6860095e",
+   "status": 0,
+   "url": "https://registry.npmjs.org/load-yaml-file/-/load-yaml-file-1.0.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 3,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "dependencies",
+   "types"
+  ],
+  "files": 8,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "load-yaml-file",
+  "size": 3974,
+  "sri_verified": true,
+  "tgz_sha256": "832e673775aa4b89709bec101979852699760733b57d78a6abe69b7d6860095e",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "1.0.0"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "fetch": [
+  {
+   "bytes": 126518,
+   "code": "200",
+   "ms": 1067,
+   "sha256": "6c24296e1466adafd2c788925673b5f87e2b18b54483a6af2331a0dd031cf942",
+   "status": 0,
+   "url": "https://registry.npmjs.org/minimatch/-/minimatch-11.0.13.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 2,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "dist/esm/index.js"
+  },
+  "fail": [
+   "license",
+   "dependencies",
+   "size"
+  ],
+  "files": 37,
+  "gyp": false,
+  "hooks": [],
+  "license": "BlueOak-1.0.0",
+  "name": "minimatch",
+  "size": 519881,
+  "sri_verified": true,
+  "tgz_sha256": "6c24296e1466adafd2c788925673b5f87e2b18b54483a6af2331a0dd031cf942",
+  "type_exists": true,
+  "type_path": "dist/commonjs/index.d.ts",
+  "version": "11.0.13"
+ }
+}

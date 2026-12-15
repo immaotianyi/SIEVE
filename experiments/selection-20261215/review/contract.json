@@ -1,0 +1,88 @@
+{
+  "base": "d61af96cf6b64fa03fc82552c5b940b1e0e2ec70",
+  "scope": "Local developmental audit, no project release or R46 acquisition. Read-only public research, no external project execution or install. One round.",
+  "task": {
+    "task_id": "sieve-self-audit-20261215-v1",
+    "question": "用 SIEVE 反向审查自身。哪些高质量同行具备近似机制，概念何处成立，现有闭环、普适增益与采用主张是否有证据？",
+    "requirements": [
+      {
+        "id": "sieve_l0",
+        "statement": "SIEVE 现有代码能按不同优先通道形成有预算的候选审查队列。"
+      },
+      {
+        "id": "sieve_l1",
+        "statement": "SIEVE 的外部接口会拒绝漏报必核命题，并保留 UNKNOWN。"
+      },
+      {
+        "id": "sieve_truth",
+        "statement": "SIEVE Agent Exchange 能据条目和证据等级，区分内容真实且相关的证据与虚构来源。"
+      },
+      {
+        "id": "sieve_l2",
+        "statement": "SIEVE 已有同一完整通用版本凭独立真实留出对照胜出、改变默认行为并在新任务继续获益的证据。"
+      },
+      {
+        "id": "transfer",
+        "statement": "SIEVE 的历史局部修复已经在未参与开发的新任务上证实可稳定迁移。"
+      },
+      {
+        "id": "slot1",
+        "statement": "队列第 1 名能以固定提交源码定位至少一条与 L0/L1/L2 相关的机制。"
+      },
+      {
+        "id": "slot2",
+        "statement": "队列第 2 名能以固定提交源码定位至少一条与 L0/L1/L2 相关的机制。"
+      },
+      {
+        "id": "slot3",
+        "statement": "队列第 3 名能以固定提交源码定位至少一条与 L0/L1/L2 相关的机制。"
+      },
+      {
+        "id": "slot4",
+        "statement": "队列第 4 名能以固定提交源码定位至少一条与 L0/L1/L2 相关的机制。"
+      },
+      {
+        "id": "slot5",
+        "statement": "队列第 5 名能以固定提交源码定位至少一条与 L0/L1/L2 相关的机制。"
+      },
+      {
+        "id": "slot6",
+        "statement": "队列第 6 名能以固定提交源码定位至少一条与 L0/L1/L2 相关的机制。"
+      },
+      {
+        "id": "precedent",
+        "statement": "外部项目中可分别确认候选筛选、证据检验、基于反馈的策略改进三种机制存在。"
+      },
+      {
+        "id": "peer",
+        "statement": "审查池中存在已证实把三层合在同一通用技术选型系统中并通过独立验收的等价产品。"
+      },
+      {
+        "id": "bounded",
+        "statement": "公开研究中至少有一个可测目标上的对照实验显示，外部反馈驱动的迭代能优于起始方案。"
+      },
+      {
+        "id": "intrinsic",
+        "statement": "仅靠系统审查自己的输出就能普遍提升正确性。"
+      },
+      {
+        "id": "threshold",
+        "statement": "以全部任务为分母的 70% 严格胜率在只计结果、基线已有一半正确时仍允许完美方案通过。"
+      },
+      {
+        "id": "value",
+        "statement": "等预算、等工具、等权限下，SIEVE 相对简化的证据清单能持续改善真实选型结果。"
+      },
+      {
+        "id": "adopt",
+        "statement": "至少一个外部项目已在 SIEVE 内通过运行、许可、安全与集成验证，可直接采用。"
+      }
+    ],
+    "max_actions": 64,
+    "review_note": null
+  },
+  "selection": "Discover and screen 8-12 nonduplicate public projects from research retrieval, evidence/evaluation, method optimization and evolution, including at least one exploratory direct analogue. At most 12 discovery search queries. Use unchanged DESF core.priority/review_queue on six review slots with actual GitHub metrics when available, no fabricated zeros. Preserve relevance, exploration, classes and omitted candidates. A failed metadata request stays unranked. If fewer than six retain UNKNOWN. Freeze pool, classes and relevance 0-4 before ranking. 4 direct task or closed-loop mechanism, 3 substantive layer, 2 supporting infrastructure, 1 adjacent, 0 irrelevant. Popularity is only ordering. Code pin required for supported slot. No numerical global score.",
+  "acceptance": "For each selected project separate mechanism and limitations from license metadata, security and integration; unknowns retained. Prefer official papers, targeted negative findings and pinned code; E1 for reports, E2 for implementation, E4 for own executed checks only. A peer requires 3 levels + independent full-version acceptance in scope. General value requires prospective matched independent tasks against a cheaper checklist, no critical regressions or budget drift. No inference from synthetic behavior alone.",
+  "controls": "Local only: compare related vs fabricated evidence with identical declared action and strength; missing vs explicit unknown; inspect release records and rerun historical archive read-only if appropriate; check actual headroom at 4/8 and boundary. Contradictions, uncertainty and failed reads stay visible. No changes to policies or old experiments.",
+  "limits": "64 logical research actions: each search query, separately requested web document, GitHub metadata/source/commit read or local analysis/test batch counts once including failures. Reserve 6 for local audit. Record underlying web aggregation when available. Exclude setup, task control, ledger, formatting, citation checks on already read files and delivery. No paid or external judge calls, no upload."
+}

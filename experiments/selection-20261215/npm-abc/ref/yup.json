@@ -1,0 +1,40 @@
+{
+ "fetch": [
+  {
+   "bytes": 65394,
+   "code": "200",
+   "ms": 867,
+   "sha256": "296196395b10ac29d5a4173171bf1c6a42a99541f0a363fc3a82e9cfed2252fa",
+   "status": 0,
+   "url": "https://registry.npmjs.org/yup/-/yup-1.7.1.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 4,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "dependencies",
+   "size",
+   "types"
+  ],
+  "files": 6,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "yup",
+  "size": 270432,
+  "sri_verified": true,
+  "tgz_sha256": "296196395b10ac29d5a4173171bf1c6a42a99541f0a363fc3a82e9cfed2252fa",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "1.7.1"
+ }
+}

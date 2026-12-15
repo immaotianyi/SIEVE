@@ -1,0 +1,36 @@
+{
+ "fetch": [
+  {
+   "bytes": 4489,
+   "code": "200",
+   "ms": 1371,
+   "sha256": "1fb53eed4789cff420e8e85db16a7d0141d6accf91daead3ca0e670864afd0ac",
+   "status": 0,
+   "url": "https://registry.npmjs.org/glob-to-regexp/-/glob-to-regexp-0.4.1.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": true,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [],
+  "files": 5,
+  "gyp": false,
+  "hooks": [],
+  "license": "BSD-2-Clause",
+  "name": "glob-to-regexp",
+  "size": 18100,
+  "sri_verified": true,
+  "tgz_sha256": "1fb53eed4789cff420e8e85db16a7d0141d6accf91daead3ca0e670864afd0ac",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "0.4.1"
+ }
+}

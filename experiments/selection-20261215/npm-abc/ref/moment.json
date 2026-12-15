@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 762471,
+   "code": "200",
+   "ms": 2158,
+   "sha256": "efddf549c13aa7cf270f573d9c464978ab0810c0652673ae6af1189bb56ab3f8",
+   "status": 0,
+   "url": "https://registry.npmjs.org/moment/-/moment-2.31.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "moment.js"
+  },
+  "fail": [
+   "size"
+  ],
+  "files": 545,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "moment",
+  "size": 4497001,
+  "sri_verified": true,
+  "tgz_sha256": "efddf549c13aa7cf270f573d9c464978ab0810c0652673ae6af1189bb56ab3f8",
+  "type_exists": true,
+  "type_path": "moment.d.ts",
+  "version": "2.31.0"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 27936,
+   "code": "200",
+   "ms": 850,
+   "sha256": "18cc132e5149172cd3e64ea4be69eb583d8f021a59d7716047932592150e082b",
+   "status": 0,
+   "url": "https://registry.npmjs.org/roarr/-/roarr-7.21.7.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 3,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "dist/Roarr.js"
+  },
+  "fail": [
+   "dependencies"
+  ],
+  "files": 79,
+  "gyp": false,
+  "hooks": [],
+  "license": "BSD-3-Clause",
+  "name": "roarr",
+  "size": 105220,
+  "sri_verified": true,
+  "tgz_sha256": "18cc132e5149172cd3e64ea4be69eb583d8f021a59d7716047932592150e082b",
+  "type_exists": true,
+  "type_path": "dist/Roarr.d.ts",
+  "version": "7.21.7"
+ }
+}

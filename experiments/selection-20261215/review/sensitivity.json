@@ -1,0 +1,185 @@
+{
+  "intervals": {
+    "Virus-101/Repo-Scout": [
+      66.25,
+      91.25
+    ],
+    "eshitakundu/ARIS": [
+      5.0,
+      30.0
+    ],
+    "trippyogi/gitworthy": [
+      41.25,
+      66.25
+    ],
+    "Future-House/paper-qa": [
+      75.0,
+      100.0
+    ],
+    "asreview/asreview": [
+      0.0,
+      25.0
+    ],
+    "UKGovernmentBEIS/inspect_ai": [
+      75.0,
+      100.0
+    ],
+    "hypervolve-ai/rsi-compass": [
+      0.0,
+      25.0
+    ],
+    "CherYou/AutoResearchBench": [
+      37.5,
+      62.5
+    ],
+    "gepa-ai/gepa": [
+      0.0,
+      25.0
+    ],
+    "algorithmicsuperintelligence/openevolve": [
+      75.0,
+      100.0
+    ],
+    "EvoScientist/EvoScientist": [
+      0.0,
+      25.0
+    ],
+    "karpathy/autoresearch": [
+      75.0,
+      100.0
+    ]
+  },
+  "slots": {
+    "6": [
+      "algorithmicsuperintelligence/openevolve",
+      "karpathy/autoresearch",
+      "Future-House/paper-qa",
+      "UKGovernmentBEIS/inspect_ai",
+      "EvoScientist/EvoScientist",
+      "asreview/asreview"
+    ],
+    "7": [
+      "algorithmicsuperintelligence/openevolve",
+      "karpathy/autoresearch",
+      "Future-House/paper-qa",
+      "UKGovernmentBEIS/inspect_ai",
+      "Virus-101/Repo-Scout",
+      "EvoScientist/EvoScientist",
+      "asreview/asreview"
+    ],
+    "8": [
+      "algorithmicsuperintelligence/openevolve",
+      "karpathy/autoresearch",
+      "Future-House/paper-qa",
+      "UKGovernmentBEIS/inspect_ai",
+      "trippyogi/gitworthy",
+      "EvoScientist/EvoScientist",
+      "Virus-101/Repo-Scout",
+      "asreview/asreview"
+    ]
+  },
+  "stars_only": [
+    "algorithmicsuperintelligence/openevolve",
+    "karpathy/autoresearch",
+    "Future-House/paper-qa",
+    "UKGovernmentBEIS/inspect_ai",
+    "EvoScientist/EvoScientist",
+    "asreview/asreview"
+  ],
+  "one_subscriber": [
+    "algorithmicsuperintelligence/openevolve",
+    "karpathy/autoresearch",
+    "Future-House/paper-qa",
+    "UKGovernmentBEIS/inspect_ai",
+    "EvoScientist/EvoScientist",
+    "asreview/asreview"
+  ],
+  "one_subscriber_one_more_fork": [
+    "Virus-101/Repo-Scout",
+    "algorithmicsuperintelligence/openevolve",
+    "karpathy/autoresearch",
+    "Future-House/paper-qa",
+    "EvoScientist/EvoScientist",
+    "asreview/asreview"
+  ],
+  "all_explore_choices": {
+    "Future-House/paper-qa": {
+      "seed": 0,
+      "software": [
+        "Virus-101/Repo-Scout"
+      ],
+      "distinct_categories": 5
+    },
+    "eshitakundu/ARIS": {
+      "seed": 1,
+      "software": [
+        "eshitakundu/ARIS"
+      ],
+      "distinct_categories": 5
+    },
+    "trippyogi/gitworthy": {
+      "seed": 2,
+      "software": [
+        "trippyogi/gitworthy"
+      ],
+      "distinct_categories": 5
+    },
+    "algorithmicsuperintelligence/openevolve": {
+      "seed": 4,
+      "software": [
+        "Virus-101/Repo-Scout"
+      ],
+      "distinct_categories": 5
+    },
+    "karpathy/autoresearch": {
+      "seed": 9,
+      "software": [
+        "Virus-101/Repo-Scout"
+      ],
+      "distinct_categories": 5
+    },
+    "CherYou/AutoResearchBench": {
+      "seed": 11,
+      "software": [],
+      "distinct_categories": 4
+    },
+    "UKGovernmentBEIS/inspect_ai": {
+      "seed": 13,
+      "software": [
+        "Virus-101/Repo-Scout"
+      ],
+      "distinct_categories": 5
+    },
+    "asreview/asreview": {
+      "seed": 14,
+      "software": [],
+      "distinct_categories": 4
+    },
+    "hypervolve-ai/rsi-compass": {
+      "seed": 17,
+      "software": [],
+      "distinct_categories": 4
+    },
+    "Virus-101/Repo-Scout": {
+      "seed": 21,
+      "software": [
+        "Virus-101/Repo-Scout"
+      ],
+      "distinct_categories": 5
+    },
+    "gepa-ai/gepa": {
+      "seed": 29,
+      "software": [],
+      "distinct_categories": 4
+    },
+    "EvoScientist/EvoScientist": {
+      "seed": 33,
+      "software": [
+        "Virus-101/Repo-Scout"
+      ],
+      "distinct_categories": 5
+    }
+  },
+  "choices_with_software": 8,
+  "choices_covering_five_classes": 8
+}

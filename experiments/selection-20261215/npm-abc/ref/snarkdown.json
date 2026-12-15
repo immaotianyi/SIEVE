@@ -1,0 +1,36 @@
+{
+ "fetch": [
+  {
+   "bytes": 7689,
+   "code": "200",
+   "ms": 800,
+   "sha256": "9a628a8e279ffa99a37b1664b40a3c9ba11c895a70d09bd5889cf0c4cbf2f8ad",
+   "status": 0,
+   "url": "https://registry.npmjs.org/snarkdown/-/snarkdown-2.0.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": true,
+  "entry": {
+   "ok": true,
+   "path": "dist/snarkdown.js"
+  },
+  "fail": [],
+  "files": 13,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "snarkdown",
+  "size": 39999,
+  "sri_verified": true,
+  "tgz_sha256": "9a628a8e279ffa99a37b1664b40a3c9ba11c895a70d09bd5889cf0c4cbf2f8ad",
+  "type_exists": true,
+  "type_path": "snarkdown.d.ts",
+  "version": "2.0.0"
+ }
+}

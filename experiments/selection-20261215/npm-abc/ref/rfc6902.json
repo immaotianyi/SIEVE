@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 35327,
+   "code": "200",
+   "ms": 640,
+   "sha256": "3772d155f2a22ca9b142438e888dc9c5d9cb0b6d0e54b9bc6e6e93d4c725e601",
+   "status": 0,
+   "url": "https://registry.npmjs.org/rfc6902/-/rfc6902-6.0.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "types"
+  ],
+  "files": 15,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "rfc6902",
+  "size": 127578,
+  "sri_verified": true,
+  "tgz_sha256": "3772d155f2a22ca9b142438e888dc9c5d9cb0b6d0e54b9bc6e6e93d4c725e601",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "6.0.0"
+ }
+}

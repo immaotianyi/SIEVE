@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 2400,
+   "code": "200",
+   "ms": 807,
+   "sha256": "c4556bea9c6926d60228513bc8deb46d92a8e0c460b8e614cc0283ba6fde8afd",
+   "status": 0,
+   "url": "https://registry.npmjs.org/multimatch/-/multimatch-8.0.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 3,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "dependencies"
+  ],
+  "files": 5,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "multimatch",
+  "size": 5691,
+  "sri_verified": true,
+  "tgz_sha256": "c4556bea9c6926d60228513bc8deb46d92a8e0c460b8e614cc0283ba6fde8afd",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "8.0.0"
+ }
+}

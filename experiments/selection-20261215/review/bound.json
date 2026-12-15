@@ -1,0 +1,182 @@
+{
+  "algorithmicsuperintelligence/openevolve": {
+    "scope": "sample",
+    "source_claim": "分阶段评估按阈值提前返回",
+    "limit": "未证明阈值本身有效",
+    "commit": "ec2f40ff47d6f463cd0685c8e4484b1baa49010e",
+    "blob_sha": "95c6df0add149a00fd86369cf42f6b0090e37450",
+    "excerpt_sha256": "84766c5fd5faa8d351cecf17c3e154f36dd7df8a5512b2ffa0e511fcba61f0bc",
+    "path": "openevolve/evaluator.py",
+    "lines": [
+      801,
+      815
+    ],
+    "source_claim_states": {
+      "capability": "VERIFIED",
+      "licence": "UNKNOWN",
+      "security": "UNKNOWN",
+      "integration": "UNKNOWN"
+    },
+    "adoption": "BLOCKED"
+  },
+  "karpathy/autoresearch": {
+    "scope": "sample",
+    "source_claim": "核算验证集每字节比特数",
+    "limit": "保留与回退主要由实验规约说明",
+    "commit": "228791fb499afffb54b46200aca536f79142f117",
+    "blob_sha": "06bea9165abd3ae94ea82dd733997aec7928f40c",
+    "excerpt_sha256": "b849239eea7ab2f0d00071e475a1656744063a0a7de0101147dc516bddb02007",
+    "path": "prepare.py",
+    "lines": [
+      344,
+      365
+    ],
+    "source_claim_states": {
+      "capability": "VERIFIED",
+      "licence": "UNKNOWN",
+      "security": "UNKNOWN",
+      "integration": "UNKNOWN"
+    },
+    "adoption": "BLOCKED"
+  },
+  "Future-House/paper-qa": {
+    "scope": "sample",
+    "source_claim": "为查询检索文献片段",
+    "limit": "片段相关不保证结论真实",
+    "commit": "c692d0dfeac4a0296599f7fe21a253a58b7ac12a",
+    "blob_sha": "82e6a8526fa39e61922d5a7e68a1f53d96a82247",
+    "excerpt_sha256": "cfdebb6ce2b1e3853fa50d82a4cf21445307693940168e8eb2936fa74476199d",
+    "path": "src/paperqa/docs.py",
+    "lines": [
+      521,
+      537
+    ],
+    "source_claim_states": {
+      "capability": "VERIFIED",
+      "licence": "UNKNOWN",
+      "security": "UNKNOWN",
+      "integration": "UNKNOWN"
+    },
+    "adoption": "BLOCKED"
+  },
+  "UKGovernmentBEIS/inspect_ai": {
+    "scope": "sample",
+    "source_claim": "执行指定评分器并传入样本目标",
+    "limit": "不保证评分器独立或目标正确",
+    "commit": "5b0fd593b6977e9a2ef33915256254cabd96cf79",
+    "blob_sha": "1960cc3e352d23e4a80704f4b7fe62a9626438c9",
+    "excerpt_sha256": "a40774b0c18e708864bb377b049de756884517061027042c8fa40e248ce64bdd",
+    "path": "src/inspect_ai/_eval/task/run.py",
+    "lines": [
+      3812,
+      3824
+    ],
+    "source_claim_states": {
+      "capability": "VERIFIED",
+      "licence": "UNKNOWN",
+      "security": "UNKNOWN",
+      "integration": "UNKNOWN"
+    },
+    "adoption": "BLOCKED"
+  },
+  "EvoScientist/EvoScientist": {
+    "scope": "sample",
+    "source_claim": "按观察簇和过程记录数过滤技能候选",
+    "limit": "不能证明采纳后有增益",
+    "commit": "963250a4b7fb097a29419f5e1634eafdf5100bad",
+    "blob_sha": "f04ea4d412b994c58892ed31746d375a09d94794",
+    "excerpt_sha256": "9d917caa728e027278b9332423266457bfc794982f396d483ae9dceb6ab4e865",
+    "path": "EvoScientist/memory/autoskills/candidates.py",
+    "lines": [
+      172,
+      183
+    ],
+    "source_claim_states": {
+      "capability": "VERIFIED",
+      "licence": "UNKNOWN",
+      "security": "UNKNOWN",
+      "integration": "UNKNOWN"
+    },
+    "adoption": "BLOCKED"
+  },
+  "asreview/asreview": {
+    "scope": "sample",
+    "source_claim": "以已标记录重训再给候选排序",
+    "limit": "模拟需要已有标签",
+    "commit": "45b09da33dfc2bd115e3a79b593a00031d206cf6",
+    "blob_sha": "05ad2299594f70fa37b073ea0604e8bb26bda368",
+    "excerpt_sha256": "3c2e9602b24f351fb1873afaf55a1f131ff0ed1aa633d347df5e6ca054bc3ade",
+    "path": "asreview/simulation/simulate.py",
+    "lines": [
+      292,
+      306
+    ],
+    "source_claim_states": {
+      "capability": "VERIFIED",
+      "licence": "UNKNOWN",
+      "security": "UNKNOWN",
+      "integration": "UNKNOWN"
+    },
+    "adoption": "BLOCKED"
+  },
+  "Virus-101/Repo-Scout": {
+    "scope": "diagnostic",
+    "source_claim": "混合排序后筛短名单再深入检查",
+    "limit": "源码检查不等于执行",
+    "commit": "6562b28e07e8f9141addb19e0913006a31490868",
+    "blob_sha": "848cc11845d9e24d35386b2b4d1097d65d059ed3",
+    "excerpt_sha256": "03edd9d8fc45419bf8fc9104bf7cfe3c755011e588adfd29194e3d31cdc410e2",
+    "path": "packages/discovery/src/engine.ts",
+    "lines": [
+      280,
+      302
+    ],
+    "source_claim_states": {
+      "capability": "VERIFIED",
+      "licence": "UNKNOWN",
+      "security": "UNKNOWN",
+      "integration": "UNKNOWN"
+    },
+    "adoption": "BLOCKED"
+  },
+  "gepa-ai/gepa": {
+    "scope": "diagnostic",
+    "source_claim": "默认比较子样本分数之和",
+    "limit": "不能证明跨任务改善",
+    "commit": "a1c0d0339aaac1b547448c3b7f0aa7eab63ecc47",
+    "blob_sha": "e67d9c6a7379304262c13b3de1de4770e90e1ea9",
+    "excerpt_sha256": "a9271e3a06f9875794a8cae4e9c20781fb74f0a046562010bf9ed631f7c0d266",
+    "path": "src/gepa/strategies/acceptance.py",
+    "lines": [
+      44,
+      53
+    ],
+    "source_claim_states": {
+      "capability": "VERIFIED",
+      "licence": "UNKNOWN",
+      "security": "UNKNOWN",
+      "integration": "UNKNOWN"
+    },
+    "adoption": "BLOCKED"
+  },
+  "immaotianyi/SIEVE": {
+    "scope": "self",
+    "source_claim": "检查命题状态和行动绑定",
+    "limit": "不验证来源内容",
+    "commit": "d61af96cf6b64fa03fc82552c5b940b1e0e2ec70",
+    "blob_sha": "138c7bbe0c9b9f9b6163bf1d6598faabc82f7f49",
+    "excerpt_sha256": "cef4bc8e287f35972ee883afd26c42ee83cb87b4e6c74635f2c16c96f73d334a",
+    "path": "agent/exchange.mjs",
+    "lines": [
+      86,
+      99
+    ],
+    "source_claim_states": {
+      "capability": "VERIFIED",
+      "licence": "UNKNOWN",
+      "security": "UNKNOWN",
+      "integration": "UNKNOWN"
+    },
+    "adoption": "BLOCKED"
+  }
+}

@@ -1,0 +1,6822 @@
+[
+ {
+  "B": {
+   "categories": 4,
+   "choice": "mri",
+   "chosen_bytes": 13261,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "arg": 13665,
+    "mri": 13261
+   },
+   "members": [
+    "arg",
+    "commander",
+    "minimist",
+    "meow",
+    "mri",
+    "cac"
+   ],
+   "minimum": 13261,
+   "optimal": [
+    "mri"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 5,
+   "choice": "mri",
+   "chosen_bytes": 13261,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "arg": 13665,
+    "mri": 13261
+   },
+   "members": [
+    "arg",
+    "meow",
+    "yargs",
+    "commander",
+    "mri",
+    "cac"
+   ],
+   "minimum": 13261,
+   "optimal": [
+    "mri"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 1,
+  "choice_changed": false,
+  "explore": "cacjs/cac",
+  "members_changed": true,
+  "seed": "sensitivity-0",
+  "task": "CLI"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "mri",
+   "chosen_bytes": 13261,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "arg": 13665,
+    "mri": 13261
+   },
+   "members": [
+    "arg",
+    "commander",
+    "minimist",
+    "meow",
+    "mri",
+    "yargs-parser"
+   ],
+   "minimum": 13261,
+   "optimal": [
+    "mri"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 5,
+   "choice": "mri",
+   "chosen_bytes": 13261,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "arg": 13665,
+    "mri": 13261
+   },
+   "members": [
+    "arg",
+    "commander",
+    "meow",
+    "yargs",
+    "mri",
+    "yargs-parser"
+   ],
+   "minimum": 13261,
+   "optimal": [
+    "mri"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 1,
+  "choice_changed": false,
+  "explore": "yargs/yargs-parser",
+  "members_changed": true,
+  "seed": "sensitivity-1",
+  "task": "CLI"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "mri",
+   "chosen_bytes": 13261,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "arg": 13665,
+    "mri": 13261
+   },
+   "members": [
+    "arg",
+    "minimist",
+    "cac",
+    "meow",
+    "mri",
+    "commander"
+   ],
+   "minimum": 13261,
+   "optimal": [
+    "mri"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 5,
+   "choice": "mri",
+   "chosen_bytes": 13261,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "arg": 13665,
+    "mri": 13261
+   },
+   "members": [
+    "arg",
+    "meow",
+    "yargs",
+    "minimist",
+    "mri",
+    "commander"
+   ],
+   "minimum": 13261,
+   "optimal": [
+    "mri"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 1,
+  "choice_changed": false,
+  "explore": "tj/commander.js",
+  "members_changed": true,
+  "seed": "sensitivity-2",
+  "task": "CLI"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "mri",
+   "chosen_bytes": 13261,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "arg": 13665,
+    "mri": 13261
+   },
+   "members": [
+    "arg",
+    "commander",
+    "minimist",
+    "meow",
+    "mri",
+    "sade"
+   ],
+   "minimum": 13261,
+   "optimal": [
+    "mri"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 5,
+   "choice": "mri",
+   "chosen_bytes": 13261,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "arg": 13665,
+    "mri": 13261
+   },
+   "members": [
+    "arg",
+    "meow",
+    "yargs",
+    "commander",
+    "mri",
+    "sade"
+   ],
+   "minimum": 13261,
+   "optimal": [
+    "mri"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 1,
+  "choice_changed": false,
+  "explore": "lukeed/sade",
+  "members_changed": true,
+  "seed": "sensitivity-4",
+  "task": "CLI"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "mri",
+   "chosen_bytes": 13261,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "arg": 13665,
+    "mri": 13261
+   },
+   "members": [
+    "arg",
+    "commander",
+    "minimist",
+    "meow",
+    "mri",
+    "cleye"
+   ],
+   "minimum": 13261,
+   "optimal": [
+    "mri"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 5,
+   "choice": "mri",
+   "chosen_bytes": 13261,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "arg": 13665,
+    "mri": 13261
+   },
+   "members": [
+    "commander",
+    "meow",
+    "yargs",
+    "arg",
+    "mri",
+    "cleye"
+   ],
+   "minimum": 13261,
+   "optimal": [
+    "mri"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 1,
+  "choice_changed": false,
+  "explore": "privatenumber/cleye",
+  "members_changed": true,
+  "seed": "sensitivity-5",
+  "task": "CLI"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": "mri",
+   "chosen_bytes": 13261,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "arg": 13665,
+    "mri": 13261
+   },
+   "members": [
+    "arg",
+    "commander",
+    "minimist",
+    "meow",
+    "mri",
+    "yargs"
+   ],
+   "minimum": 13261,
+   "optimal": [
+    "mri"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 5,
+   "choice": "mri",
+   "chosen_bytes": 13261,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "arg": 13665,
+    "mri": 13261
+   },
+   "members": [
+    "arg",
+    "commander",
+    "meow",
+    "minimist",
+    "mri",
+    "yargs"
+   ],
+   "minimum": 13261,
+   "optimal": [
+    "mri"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "yargs/yargs",
+  "members_changed": false,
+  "seed": "sensitivity-6",
+  "task": "CLI"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": "mri",
+   "chosen_bytes": 13261,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "arg": 13665,
+    "mri": 13261
+   },
+   "members": [
+    "commander",
+    "minimist",
+    "meow",
+    "yargs",
+    "arg",
+    "mri"
+   ],
+   "minimum": 13261,
+   "optimal": [
+    "mri"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 5,
+   "choice": "mri",
+   "chosen_bytes": 13261,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "arg": 13665,
+    "mri": 13261
+   },
+   "members": [
+    "commander",
+    "meow",
+    "yargs",
+    "minimist",
+    "arg",
+    "mri"
+   ],
+   "minimum": 13261,
+   "optimal": [
+    "mri"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "lukeed/mri",
+  "members_changed": false,
+  "seed": "sensitivity-9",
+  "task": "CLI"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": "mri",
+   "chosen_bytes": 13261,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "arg": 13665,
+    "mri": 13261
+   },
+   "members": [
+    "commander",
+    "minimist",
+    "meow",
+    "yargs",
+    "mri",
+    "arg"
+   ],
+   "minimum": 13261,
+   "optimal": [
+    "mri"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 5,
+   "choice": "mri",
+   "chosen_bytes": 13261,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "arg": 13665,
+    "mri": 13261
+   },
+   "members": [
+    "commander",
+    "meow",
+    "yargs",
+    "minimist",
+    "mri",
+    "arg"
+   ],
+   "minimum": 13261,
+   "optimal": [
+    "mri"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "vercel/arg",
+  "members_changed": false,
+  "seed": "sensitivity-12",
+  "task": "CLI"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": "mri",
+   "chosen_bytes": 13261,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "arg": 13665,
+    "mri": 13261
+   },
+   "members": [
+    "arg",
+    "commander",
+    "minimist",
+    "yargs",
+    "mri",
+    "meow"
+   ],
+   "minimum": 13261,
+   "optimal": [
+    "mri"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 5,
+   "choice": "mri",
+   "chosen_bytes": 13261,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "arg": 13665,
+    "mri": 13261
+   },
+   "members": [
+    "arg",
+    "commander",
+    "yargs",
+    "minimist",
+    "mri",
+    "meow"
+   ],
+   "minimum": 13261,
+   "optimal": [
+    "mri"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "sindresorhus/meow",
+  "members_changed": false,
+  "seed": "sensitivity-15",
+  "task": "CLI"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": "mri",
+   "chosen_bytes": 13261,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "arg": 13665,
+    "mri": 13261
+   },
+   "members": [
+    "arg",
+    "commander",
+    "meow",
+    "yargs",
+    "mri",
+    "minimist"
+   ],
+   "minimum": 13261,
+   "optimal": [
+    "mri"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 5,
+   "choice": "mri",
+   "chosen_bytes": 13261,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "arg": 13665,
+    "mri": 13261
+   },
+   "members": [
+    "arg",
+    "commander",
+    "meow",
+    "yargs",
+    "mri",
+    "minimist"
+   ],
+   "minimum": 13261,
+   "optimal": [
+    "mri"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "minimistjs/minimist",
+  "members_changed": false,
+  "seed": "sensitivity-18",
+  "task": "CLI"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "picocolors",
+   "chosen_bytes": 6373,
+   "decision": "optimal",
+   "discovered": 3,
+   "eligible": {
+    "ansi-colors": 26143,
+    "colorette": 17009,
+    "kleur": 20250,
+    "picocolors": 6373
+   },
+   "members": [
+    "chalk",
+    "colorette",
+    "colors",
+    "kleur",
+    "picocolors",
+    "cli-color"
+   ],
+   "minimum": 6373,
+   "optimal": [
+    "picocolors"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "picocolors",
+   "chosen_bytes": 6373,
+   "decision": "optimal",
+   "discovered": 3,
+   "eligible": {
+    "ansi-colors": 26143,
+    "colorette": 17009,
+    "kleur": 20250,
+    "picocolors": 6373
+   },
+   "members": [
+    "chalk",
+    "colors",
+    "colorette",
+    "kleur",
+    "picocolors",
+    "cli-color"
+   ],
+   "minimum": 6373,
+   "optimal": [
+    "picocolors"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "medikoo/cli-color",
+  "members_changed": false,
+  "seed": "sensitivity-0",
+  "task": "COLOR"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "ansis",
+   "chosen_bytes": null,
+   "decision": "false_positive",
+   "discovered": 2,
+   "eligible": {
+    "ansi-colors": 26143,
+    "colorette": 17009,
+    "kleur": 20250,
+    "picocolors": 6373
+   },
+   "members": [
+    "chalk",
+    "colorette",
+    "colors",
+    "cli-color",
+    "picocolors",
+    "ansis"
+   ],
+   "minimum": 6373,
+   "optimal": [
+    "picocolors"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "ansis",
+   "chosen_bytes": null,
+   "decision": "false_positive",
+   "discovered": 2,
+   "eligible": {
+    "ansi-colors": 26143,
+    "colorette": 17009,
+    "kleur": 20250,
+    "picocolors": 6373
+   },
+   "members": [
+    "colors",
+    "cli-color",
+    "chalk",
+    "colorette",
+    "picocolors",
+    "ansis"
+   ],
+   "minimum": 6373,
+   "optimal": [
+    "picocolors"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "webdiscus/ansis",
+  "members_changed": false,
+  "seed": "sensitivity-1",
+  "task": "COLOR"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "picocolors",
+   "chosen_bytes": 6373,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "ansi-colors": 26143,
+    "colorette": 17009,
+    "kleur": 20250,
+    "picocolors": 6373
+   },
+   "members": [
+    "chalk",
+    "colorette",
+    "colors",
+    "cli-color",
+    "picocolors",
+    "yoctocolors"
+   ],
+   "minimum": 6373,
+   "optimal": [
+    "picocolors"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "picocolors",
+   "chosen_bytes": 6373,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "ansi-colors": 26143,
+    "colorette": 17009,
+    "kleur": 20250,
+    "picocolors": 6373
+   },
+   "members": [
+    "chalk",
+    "colors",
+    "cli-color",
+    "kleur",
+    "picocolors",
+    "yoctocolors"
+   ],
+   "minimum": 6373,
+   "optimal": [
+    "picocolors"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "sindresorhus/yoctocolors",
+  "members_changed": true,
+  "seed": "sensitivity-2",
+  "task": "COLOR"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "picocolors",
+   "chosen_bytes": 6373,
+   "decision": "optimal",
+   "discovered": 3,
+   "eligible": {
+    "ansi-colors": 26143,
+    "colorette": 17009,
+    "kleur": 20250,
+    "picocolors": 6373
+   },
+   "members": [
+    "chalk",
+    "colorette",
+    "colors",
+    "cli-color",
+    "picocolors",
+    "ansi-colors"
+   ],
+   "minimum": 6373,
+   "optimal": [
+    "picocolors"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "picocolors",
+   "chosen_bytes": 6373,
+   "decision": "optimal",
+   "discovered": 3,
+   "eligible": {
+    "ansi-colors": 26143,
+    "colorette": 17009,
+    "kleur": 20250,
+    "picocolors": 6373
+   },
+   "members": [
+    "colors",
+    "cli-color",
+    "chalk",
+    "colorette",
+    "picocolors",
+    "ansi-colors"
+   ],
+   "minimum": 6373,
+   "optimal": [
+    "picocolors"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "doowb/ansi-colors",
+  "members_changed": false,
+  "seed": "sensitivity-3",
+  "task": "COLOR"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "picocolors",
+   "chosen_bytes": 6373,
+   "decision": "optimal",
+   "discovered": 3,
+   "eligible": {
+    "ansi-colors": 26143,
+    "colorette": 17009,
+    "kleur": 20250,
+    "picocolors": 6373
+   },
+   "members": [
+    "colorette",
+    "kleur",
+    "colors",
+    "cli-color",
+    "picocolors",
+    "chalk"
+   ],
+   "minimum": 6373,
+   "optimal": [
+    "picocolors"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "picocolors",
+   "chosen_bytes": 6373,
+   "decision": "optimal",
+   "discovered": 3,
+   "eligible": {
+    "ansi-colors": 26143,
+    "colorette": 17009,
+    "kleur": 20250,
+    "picocolors": 6373
+   },
+   "members": [
+    "colors",
+    "cli-color",
+    "colorette",
+    "kleur",
+    "picocolors",
+    "chalk"
+   ],
+   "minimum": 6373,
+   "optimal": [
+    "picocolors"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "chalk/chalk",
+  "members_changed": false,
+  "seed": "sensitivity-4",
+  "task": "COLOR"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "picocolors",
+   "chosen_bytes": 6373,
+   "decision": "optimal",
+   "discovered": 3,
+   "eligible": {
+    "ansi-colors": 26143,
+    "colorette": 17009,
+    "kleur": 20250,
+    "picocolors": 6373
+   },
+   "members": [
+    "chalk",
+    "colorette",
+    "cli-color",
+    "kleur",
+    "picocolors",
+    "colors"
+   ],
+   "minimum": 6373,
+   "optimal": [
+    "picocolors"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "picocolors",
+   "chosen_bytes": 6373,
+   "decision": "optimal",
+   "discovered": 3,
+   "eligible": {
+    "ansi-colors": 26143,
+    "colorette": 17009,
+    "kleur": 20250,
+    "picocolors": 6373
+   },
+   "members": [
+    "chalk",
+    "cli-color",
+    "colorette",
+    "kleur",
+    "picocolors",
+    "colors"
+   ],
+   "minimum": 6373,
+   "optimal": [
+    "picocolors"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "Marak/colors.js",
+  "members_changed": false,
+  "seed": "sensitivity-5",
+  "task": "COLOR"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "picocolors",
+   "chosen_bytes": 6373,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "ansi-colors": 26143,
+    "colorette": 17009,
+    "kleur": 20250,
+    "picocolors": 6373
+   },
+   "members": [
+    "chalk",
+    "colors",
+    "cli-color",
+    "ansi-styles",
+    "picocolors",
+    "colorette"
+   ],
+   "minimum": 6373,
+   "optimal": [
+    "picocolors"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "picocolors",
+   "chosen_bytes": 6373,
+   "decision": "optimal",
+   "discovered": 3,
+   "eligible": {
+    "ansi-colors": 26143,
+    "colorette": 17009,
+    "kleur": 20250,
+    "picocolors": 6373
+   },
+   "members": [
+    "chalk",
+    "colors",
+    "cli-color",
+    "kleur",
+    "picocolors",
+    "colorette"
+   ],
+   "minimum": 6373,
+   "optimal": [
+    "picocolors"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "jorgebucaran/colorette",
+  "members_changed": true,
+  "seed": "sensitivity-6",
+  "task": "COLOR"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "picocolors",
+   "chosen_bytes": 6373,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "ansi-colors": 26143,
+    "colorette": 17009,
+    "kleur": 20250,
+    "picocolors": 6373
+   },
+   "members": [
+    "chalk",
+    "colorette",
+    "colors",
+    "cli-color",
+    "picocolors",
+    "ansi-styles"
+   ],
+   "minimum": 6373,
+   "optimal": [
+    "picocolors"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "picocolors",
+   "chosen_bytes": 6373,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "ansi-colors": 26143,
+    "colorette": 17009,
+    "kleur": 20250,
+    "picocolors": 6373
+   },
+   "members": [
+    "chalk",
+    "colors",
+    "cli-color",
+    "kleur",
+    "picocolors",
+    "ansi-styles"
+   ],
+   "minimum": 6373,
+   "optimal": [
+    "picocolors"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "chalk/ansi-styles",
+  "members_changed": true,
+  "seed": "sensitivity-9",
+  "task": "COLOR"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "picocolors",
+   "chosen_bytes": 6373,
+   "decision": "optimal",
+   "discovered": 3,
+   "eligible": {
+    "ansi-colors": 26143,
+    "colorette": 17009,
+    "kleur": 20250,
+    "picocolors": 6373
+   },
+   "members": [
+    "chalk",
+    "colorette",
+    "colors",
+    "cli-color",
+    "picocolors",
+    "kleur"
+   ],
+   "minimum": 6373,
+   "optimal": [
+    "picocolors"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "picocolors",
+   "chosen_bytes": 6373,
+   "decision": "optimal",
+   "discovered": 3,
+   "eligible": {
+    "ansi-colors": 26143,
+    "colorette": 17009,
+    "kleur": 20250,
+    "picocolors": 6373
+   },
+   "members": [
+    "colors",
+    "cli-color",
+    "chalk",
+    "colorette",
+    "picocolors",
+    "kleur"
+   ],
+   "minimum": 6373,
+   "optimal": [
+    "picocolors"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "lukeed/kleur",
+  "members_changed": false,
+  "seed": "sensitivity-10",
+  "task": "COLOR"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "picocolors",
+   "chosen_bytes": 6373,
+   "decision": "optimal",
+   "discovered": 3,
+   "eligible": {
+    "ansi-colors": 26143,
+    "colorette": 17009,
+    "kleur": 20250,
+    "picocolors": 6373
+   },
+   "members": [
+    "chalk",
+    "colorette",
+    "colors",
+    "cli-color",
+    "kleur",
+    "picocolors"
+   ],
+   "minimum": 6373,
+   "optimal": [
+    "picocolors"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "picocolors",
+   "chosen_bytes": 6373,
+   "decision": "optimal",
+   "discovered": 3,
+   "eligible": {
+    "ansi-colors": 26143,
+    "colorette": 17009,
+    "kleur": 20250,
+    "picocolors": 6373
+   },
+   "members": [
+    "colors",
+    "cli-color",
+    "chalk",
+    "colorette",
+    "kleur",
+    "picocolors"
+   ],
+   "minimum": 6373,
+   "optimal": [
+    "picocolors"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "alexeyraspopov/picocolors",
+  "members_changed": false,
+  "seed": "sensitivity-18",
+  "task": "COLOR"
+ },
+ {
+  "B": {
+   "categories": 3,
+   "choice": "globrex",
+   "chosen_bytes": 14164,
+   "decision": "larger",
+   "discovered": 4,
+   "eligible": {
+    "glob-to-regexp": 18100,
+    "globrex": 14164,
+    "matcher": 17415,
+    "picomatch": 93759,
+    "wildcard": 13509
+   },
+   "members": [
+    "minimatch",
+    "micromatch",
+    "glob-to-regexp",
+    "matcher",
+    "globrex",
+    "picomatch"
+   ],
+   "minimum": 13509,
+   "optimal": [
+    "wildcard"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 3,
+   "choice": "globrex",
+   "chosen_bytes": 14164,
+   "decision": "larger",
+   "discovered": 4,
+   "eligible": {
+    "glob-to-regexp": 18100,
+    "globrex": 14164,
+    "matcher": 17415,
+    "picomatch": 93759,
+    "wildcard": 13509
+   },
+   "members": [
+    "micromatch",
+    "minimatch",
+    "glob-to-regexp",
+    "matcher",
+    "globrex",
+    "picomatch"
+   ],
+   "minimum": 13509,
+   "optimal": [
+    "wildcard"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "micromatch/picomatch",
+  "members_changed": false,
+  "seed": "sensitivity-0",
+  "task": "PATTERN"
+ },
+ {
+  "B": {
+   "categories": 3,
+   "choice": "globrex",
+   "chosen_bytes": 14164,
+   "decision": "larger",
+   "discovered": 3,
+   "eligible": {
+    "glob-to-regexp": 18100,
+    "globrex": 14164,
+    "matcher": 17415,
+    "picomatch": 93759,
+    "wildcard": 13509
+   },
+   "members": [
+    "minimatch",
+    "micromatch",
+    "glob-to-regexp",
+    "picomatch",
+    "globrex",
+    "anymatch"
+   ],
+   "minimum": 13509,
+   "optimal": [
+    "wildcard"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 3,
+   "choice": "globrex",
+   "chosen_bytes": 14164,
+   "decision": "larger",
+   "discovered": 3,
+   "eligible": {
+    "glob-to-regexp": 18100,
+    "globrex": 14164,
+    "matcher": 17415,
+    "picomatch": 93759,
+    "wildcard": 13509
+   },
+   "members": [
+    "micromatch",
+    "minimatch",
+    "glob-to-regexp",
+    "matcher",
+    "globrex",
+    "anymatch"
+   ],
+   "minimum": 13509,
+   "optimal": [
+    "wildcard"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "micromatch/anymatch",
+  "members_changed": true,
+  "seed": "sensitivity-1",
+  "task": "PATTERN"
+ },
+ {
+  "B": {
+   "categories": 3,
+   "choice": "wildcard",
+   "chosen_bytes": 13509,
+   "decision": "optimal",
+   "discovered": 4,
+   "eligible": {
+    "glob-to-regexp": 18100,
+    "globrex": 14164,
+    "matcher": 17415,
+    "picomatch": 93759,
+    "wildcard": 13509
+   },
+   "members": [
+    "minimatch",
+    "micromatch",
+    "glob-to-regexp",
+    "picomatch",
+    "globrex",
+    "wildcard"
+   ],
+   "minimum": 13509,
+   "optimal": [
+    "wildcard"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 3,
+   "choice": "wildcard",
+   "chosen_bytes": 13509,
+   "decision": "optimal",
+   "discovered": 4,
+   "eligible": {
+    "glob-to-regexp": 18100,
+    "globrex": 14164,
+    "matcher": 17415,
+    "picomatch": 93759,
+    "wildcard": 13509
+   },
+   "members": [
+    "micromatch",
+    "minimatch",
+    "glob-to-regexp",
+    "matcher",
+    "globrex",
+    "wildcard"
+   ],
+   "minimum": 13509,
+   "optimal": [
+    "wildcard"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "DamonOehlman/wildcard",
+  "members_changed": true,
+  "seed": "sensitivity-2",
+  "task": "PATTERN"
+ },
+ {
+  "B": {
+   "categories": 3,
+   "choice": "globrex",
+   "chosen_bytes": 14164,
+   "decision": "larger",
+   "discovered": 4,
+   "eligible": {
+    "glob-to-regexp": 18100,
+    "globrex": 14164,
+    "matcher": 17415,
+    "picomatch": 93759,
+    "wildcard": 13509
+   },
+   "members": [
+    "minimatch",
+    "glob-to-regexp",
+    "matcher",
+    "picomatch",
+    "globrex",
+    "micromatch"
+   ],
+   "minimum": 13509,
+   "optimal": [
+    "wildcard"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 3,
+   "choice": "globrex",
+   "chosen_bytes": 14164,
+   "decision": "larger",
+   "discovered": 4,
+   "eligible": {
+    "glob-to-regexp": 18100,
+    "globrex": 14164,
+    "matcher": 17415,
+    "picomatch": 93759,
+    "wildcard": 13509
+   },
+   "members": [
+    "minimatch",
+    "glob-to-regexp",
+    "picomatch",
+    "matcher",
+    "globrex",
+    "micromatch"
+   ],
+   "minimum": 13509,
+   "optimal": [
+    "wildcard"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "micromatch/micromatch",
+  "members_changed": false,
+  "seed": "sensitivity-4",
+  "task": "PATTERN"
+ },
+ {
+  "B": {
+   "categories": 3,
+   "choice": "globrex",
+   "chosen_bytes": 14164,
+   "decision": "larger",
+   "discovered": 4,
+   "eligible": {
+    "glob-to-regexp": 18100,
+    "globrex": 14164,
+    "matcher": 17415,
+    "picomatch": 93759,
+    "wildcard": 13509
+   },
+   "members": [
+    "minimatch",
+    "micromatch",
+    "picomatch",
+    "matcher",
+    "globrex",
+    "glob-to-regexp"
+   ],
+   "minimum": 13509,
+   "optimal": [
+    "wildcard"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 3,
+   "choice": "globrex",
+   "chosen_bytes": 14164,
+   "decision": "larger",
+   "discovered": 4,
+   "eligible": {
+    "glob-to-regexp": 18100,
+    "globrex": 14164,
+    "matcher": 17415,
+    "picomatch": 93759,
+    "wildcard": 13509
+   },
+   "members": [
+    "minimatch",
+    "micromatch",
+    "picomatch",
+    "matcher",
+    "globrex",
+    "glob-to-regexp"
+   ],
+   "minimum": 13509,
+   "optimal": [
+    "wildcard"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "fitzgen/glob-to-regexp",
+  "members_changed": false,
+  "seed": "sensitivity-5",
+  "task": "PATTERN"
+ },
+ {
+  "B": {
+   "categories": 3,
+   "choice": "globrex",
+   "chosen_bytes": 14164,
+   "decision": "larger",
+   "discovered": 3,
+   "eligible": {
+    "glob-to-regexp": 18100,
+    "globrex": 14164,
+    "matcher": 17415,
+    "picomatch": 93759,
+    "wildcard": 13509
+   },
+   "members": [
+    "minimatch",
+    "micromatch",
+    "glob-to-regexp",
+    "picomatch",
+    "globrex",
+    "nanomatch"
+   ],
+   "minimum": 13509,
+   "optimal": [
+    "wildcard"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 3,
+   "choice": "globrex",
+   "chosen_bytes": 14164,
+   "decision": "larger",
+   "discovered": 3,
+   "eligible": {
+    "glob-to-regexp": 18100,
+    "globrex": 14164,
+    "matcher": 17415,
+    "picomatch": 93759,
+    "wildcard": 13509
+   },
+   "members": [
+    "minimatch",
+    "micromatch",
+    "glob-to-regexp",
+    "picomatch",
+    "globrex",
+    "nanomatch"
+   ],
+   "minimum": 13509,
+   "optimal": [
+    "wildcard"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "micromatch/nanomatch",
+  "members_changed": false,
+  "seed": "sensitivity-6",
+  "task": "PATTERN"
+ },
+ {
+  "B": {
+   "categories": 3,
+   "choice": "globrex",
+   "chosen_bytes": 14164,
+   "decision": "larger",
+   "discovered": 4,
+   "eligible": {
+    "glob-to-regexp": 18100,
+    "globrex": 14164,
+    "matcher": 17415,
+    "picomatch": 93759,
+    "wildcard": 13509
+   },
+   "members": [
+    "minimatch",
+    "micromatch",
+    "glob-to-regexp",
+    "picomatch",
+    "globrex",
+    "matcher"
+   ],
+   "minimum": 13509,
+   "optimal": [
+    "wildcard"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 3,
+   "choice": "globrex",
+   "chosen_bytes": 14164,
+   "decision": "larger",
+   "discovered": 4,
+   "eligible": {
+    "glob-to-regexp": 18100,
+    "globrex": 14164,
+    "matcher": 17415,
+    "picomatch": 93759,
+    "wildcard": 13509
+   },
+   "members": [
+    "minimatch",
+    "micromatch",
+    "glob-to-regexp",
+    "picomatch",
+    "globrex",
+    "matcher"
+   ],
+   "minimum": 13509,
+   "optimal": [
+    "wildcard"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "sindresorhus/matcher",
+  "members_changed": false,
+  "seed": "sensitivity-7",
+  "task": "PATTERN"
+ },
+ {
+  "B": {
+   "categories": 3,
+   "choice": "globrex",
+   "chosen_bytes": 14164,
+   "decision": "larger",
+   "discovered": 4,
+   "eligible": {
+    "glob-to-regexp": 18100,
+    "globrex": 14164,
+    "matcher": 17415,
+    "picomatch": 93759,
+    "wildcard": 13509
+   },
+   "members": [
+    "minimatch",
+    "micromatch",
+    "picomatch",
+    "matcher",
+    "glob-to-regexp",
+    "globrex"
+   ],
+   "minimum": 13509,
+   "optimal": [
+    "wildcard"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 3,
+   "choice": "globrex",
+   "chosen_bytes": 14164,
+   "decision": "larger",
+   "discovered": 4,
+   "eligible": {
+    "glob-to-regexp": 18100,
+    "globrex": 14164,
+    "matcher": 17415,
+    "picomatch": 93759,
+    "wildcard": 13509
+   },
+   "members": [
+    "minimatch",
+    "micromatch",
+    "picomatch",
+    "matcher",
+    "glob-to-regexp",
+    "globrex"
+   ],
+   "minimum": 13509,
+   "optimal": [
+    "wildcard"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "terkelg/globrex",
+  "members_changed": false,
+  "seed": "sensitivity-9",
+  "task": "PATTERN"
+ },
+ {
+  "B": {
+   "categories": 3,
+   "choice": "globrex",
+   "chosen_bytes": 14164,
+   "decision": "larger",
+   "discovered": 4,
+   "eligible": {
+    "glob-to-regexp": 18100,
+    "globrex": 14164,
+    "matcher": 17415,
+    "picomatch": 93759,
+    "wildcard": 13509
+   },
+   "members": [
+    "micromatch",
+    "glob-to-regexp",
+    "picomatch",
+    "matcher",
+    "globrex",
+    "minimatch"
+   ],
+   "minimum": 13509,
+   "optimal": [
+    "wildcard"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 3,
+   "choice": "globrex",
+   "chosen_bytes": 14164,
+   "decision": "larger",
+   "discovered": 4,
+   "eligible": {
+    "glob-to-regexp": 18100,
+    "globrex": 14164,
+    "matcher": 17415,
+    "picomatch": 93759,
+    "wildcard": 13509
+   },
+   "members": [
+    "micromatch",
+    "glob-to-regexp",
+    "picomatch",
+    "matcher",
+    "globrex",
+    "minimatch"
+   ],
+   "minimum": 13509,
+   "optimal": [
+    "wildcard"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "isaacs/minimatch",
+  "members_changed": false,
+  "seed": "sensitivity-13",
+  "task": "PATTERN"
+ },
+ {
+  "B": {
+   "categories": 3,
+   "choice": "globrex",
+   "chosen_bytes": 14164,
+   "decision": "larger",
+   "discovered": 3,
+   "eligible": {
+    "glob-to-regexp": 18100,
+    "globrex": 14164,
+    "matcher": 17415,
+    "picomatch": 93759,
+    "wildcard": 13509
+   },
+   "members": [
+    "minimatch",
+    "micromatch",
+    "glob-to-regexp",
+    "picomatch",
+    "globrex",
+    "multimatch"
+   ],
+   "minimum": 13509,
+   "optimal": [
+    "wildcard"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 3,
+   "choice": "globrex",
+   "chosen_bytes": 14164,
+   "decision": "larger",
+   "discovered": 3,
+   "eligible": {
+    "glob-to-regexp": 18100,
+    "globrex": 14164,
+    "matcher": 17415,
+    "picomatch": 93759,
+    "wildcard": 13509
+   },
+   "members": [
+    "minimatch",
+    "micromatch",
+    "glob-to-regexp",
+    "picomatch",
+    "globrex",
+    "multimatch"
+   ],
+   "minimum": 13509,
+   "optimal": [
+    "wildcard"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "sindresorhus/multimatch",
+  "members_changed": false,
+  "seed": "sensitivity-14",
+  "task": "PATTERN"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "csv-reader",
+   "chosen_bytes": 24966,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "@fast-csv/parse": 85553,
+    "csv-reader": 24966,
+    "csv-string": 30345
+   },
+   "members": [
+    "papaparse",
+    "csvtojson",
+    "csv-parse",
+    "neat-csv",
+    "d3-dsv",
+    "csv-reader"
+   ],
+   "minimum": 24966,
+   "optimal": [
+    "csv-reader"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "csv-reader",
+   "chosen_bytes": 24966,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "@fast-csv/parse": 85553,
+    "csv-reader": 24966,
+    "csv-string": 30345
+   },
+   "members": [
+    "csvtojson",
+    "neat-csv",
+    "papaparse",
+    "csv-parse",
+    "d3-dsv",
+    "csv-reader"
+   ],
+   "minimum": 24966,
+   "optimal": [
+    "csv-reader"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "danielgindi/node-csv-reader",
+  "members_changed": false,
+  "seed": "sensitivity-0",
+  "task": "CSV"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "csv-string",
+   "chosen_bytes": 30345,
+   "decision": "larger",
+   "discovered": 1,
+   "eligible": {
+    "@fast-csv/parse": 85553,
+    "csv-reader": 24966,
+    "csv-string": 30345
+   },
+   "members": [
+    "csvtojson",
+    "csv-parse",
+    "neat-csv",
+    "csv-string",
+    "d3-dsv",
+    "papaparse"
+   ],
+   "minimum": 24966,
+   "optimal": [
+    "csv-reader"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "@fast-csv/parse",
+   "chosen_bytes": 85553,
+   "decision": "larger",
+   "discovered": 1,
+   "eligible": {
+    "@fast-csv/parse": 85553,
+    "csv-reader": 24966,
+    "csv-string": 30345
+   },
+   "members": [
+    "csvtojson",
+    "csv-parse",
+    "neat-csv",
+    "@fast-csv/parse",
+    "d3-dsv",
+    "papaparse"
+   ],
+   "minimum": 24966,
+   "optimal": [
+    "csv-reader"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": true,
+  "explore": "mholt/PapaParse",
+  "members_changed": true,
+  "seed": "sensitivity-1",
+  "task": "CSV"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "csv-string",
+   "chosen_bytes": 30345,
+   "decision": "larger",
+   "discovered": 1,
+   "eligible": {
+    "@fast-csv/parse": 85553,
+    "csv-reader": 24966,
+    "csv-string": 30345
+   },
+   "members": [
+    "papaparse",
+    "csvtojson",
+    "csv-parse",
+    "neat-csv",
+    "csv-string",
+    "d3-dsv"
+   ],
+   "minimum": 24966,
+   "optimal": [
+    "csv-reader"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "csv-string",
+   "chosen_bytes": 30345,
+   "decision": "larger",
+   "discovered": 2,
+   "eligible": {
+    "@fast-csv/parse": 85553,
+    "csv-reader": 24966,
+    "csv-string": 30345
+   },
+   "members": [
+    "csvtojson",
+    "csv-parse",
+    "neat-csv",
+    "@fast-csv/parse",
+    "csv-string",
+    "d3-dsv"
+   ],
+   "minimum": 24966,
+   "optimal": [
+    "csv-reader"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "d3/d3-dsv",
+  "members_changed": true,
+  "seed": "sensitivity-2",
+  "task": "CSV"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "miss",
+   "discovered": 0,
+   "eligible": {
+    "@fast-csv/parse": 85553,
+    "csv-reader": 24966,
+    "csv-string": 30345
+   },
+   "members": [
+    "papaparse",
+    "csv-parse",
+    "neat-csv",
+    "csvjson",
+    "d3-dsv",
+    "csvtojson"
+   ],
+   "minimum": 24966,
+   "optimal": [
+    "csv-reader"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "@fast-csv/parse",
+   "chosen_bytes": 85553,
+   "decision": "larger",
+   "discovered": 1,
+   "eligible": {
+    "@fast-csv/parse": 85553,
+    "csv-reader": 24966,
+    "csv-string": 30345
+   },
+   "members": [
+    "csv-parse",
+    "neat-csv",
+    "papaparse",
+    "@fast-csv/parse",
+    "d3-dsv",
+    "csvtojson"
+   ],
+   "minimum": 24966,
+   "optimal": [
+    "csv-reader"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": true,
+  "explore": "Keyang/node-csvtojson",
+  "members_changed": true,
+  "seed": "sensitivity-3",
+  "task": "CSV"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "@fast-csv/parse",
+   "chosen_bytes": 85553,
+   "decision": "larger",
+   "discovered": 1,
+   "eligible": {
+    "@fast-csv/parse": 85553,
+    "csv-reader": 24966,
+    "csv-string": 30345
+   },
+   "members": [
+    "papaparse",
+    "csvtojson",
+    "csv-parse",
+    "neat-csv",
+    "d3-dsv",
+    "@fast-csv/parse"
+   ],
+   "minimum": 24966,
+   "optimal": [
+    "csv-reader"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "@fast-csv/parse",
+   "chosen_bytes": 85553,
+   "decision": "larger",
+   "discovered": 1,
+   "eligible": {
+    "@fast-csv/parse": 85553,
+    "csv-reader": 24966,
+    "csv-string": 30345
+   },
+   "members": [
+    "csvtojson",
+    "neat-csv",
+    "papaparse",
+    "csv-parse",
+    "d3-dsv",
+    "@fast-csv/parse"
+   ],
+   "minimum": 24966,
+   "optimal": [
+    "csv-reader"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "C2FO/fast-csv",
+  "members_changed": false,
+  "seed": "sensitivity-4",
+  "task": "CSV"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "csv-parser",
+   "chosen_bytes": null,
+   "decision": "false_positive",
+   "discovered": 0,
+   "eligible": {
+    "@fast-csv/parse": 85553,
+    "csv-reader": 24966,
+    "csv-string": 30345
+   },
+   "members": [
+    "papaparse",
+    "csvtojson",
+    "csv-parse",
+    "neat-csv",
+    "d3-dsv",
+    "csv-parser"
+   ],
+   "minimum": 24966,
+   "optimal": [
+    "csv-reader"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "csv-parser",
+   "chosen_bytes": null,
+   "decision": "false_positive",
+   "discovered": 0,
+   "eligible": {
+    "@fast-csv/parse": 85553,
+    "csv-reader": 24966,
+    "csv-string": 30345
+   },
+   "members": [
+    "csvtojson",
+    "neat-csv",
+    "papaparse",
+    "csv-parse",
+    "d3-dsv",
+    "csv-parser"
+   ],
+   "minimum": 24966,
+   "optimal": [
+    "csv-reader"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "mafintosh/csv-parser",
+  "members_changed": false,
+  "seed": "sensitivity-5",
+  "task": "CSV"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "csv-string",
+   "chosen_bytes": 30345,
+   "decision": "larger",
+   "discovered": 1,
+   "eligible": {
+    "@fast-csv/parse": 85553,
+    "csv-reader": 24966,
+    "csv-string": 30345
+   },
+   "members": [
+    "papaparse",
+    "csvtojson",
+    "csv-parse",
+    "neat-csv",
+    "d3-dsv",
+    "csv-string"
+   ],
+   "minimum": 24966,
+   "optimal": [
+    "csv-reader"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "csv-string",
+   "chosen_bytes": 30345,
+   "decision": "larger",
+   "discovered": 2,
+   "eligible": {
+    "@fast-csv/parse": 85553,
+    "csv-reader": 24966,
+    "csv-string": 30345
+   },
+   "members": [
+    "csvtojson",
+    "csv-parse",
+    "neat-csv",
+    "@fast-csv/parse",
+    "d3-dsv",
+    "csv-string"
+   ],
+   "minimum": 24966,
+   "optimal": [
+    "csv-reader"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "Inist-CNRS/node-csv-string",
+  "members_changed": true,
+  "seed": "sensitivity-9",
+  "task": "CSV"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "@fast-csv/parse",
+   "chosen_bytes": 85553,
+   "decision": "larger",
+   "discovered": 1,
+   "eligible": {
+    "@fast-csv/parse": 85553,
+    "csv-reader": 24966,
+    "csv-string": 30345
+   },
+   "members": [
+    "papaparse",
+    "csvtojson",
+    "@fast-csv/parse",
+    "neat-csv",
+    "d3-dsv",
+    "csv-parse"
+   ],
+   "minimum": 24966,
+   "optimal": [
+    "csv-reader"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "@fast-csv/parse",
+   "chosen_bytes": 85553,
+   "decision": "larger",
+   "discovered": 1,
+   "eligible": {
+    "@fast-csv/parse": 85553,
+    "csv-reader": 24966,
+    "csv-string": 30345
+   },
+   "members": [
+    "csvtojson",
+    "neat-csv",
+    "papaparse",
+    "@fast-csv/parse",
+    "d3-dsv",
+    "csv-parse"
+   ],
+   "minimum": 24966,
+   "optimal": [
+    "csv-reader"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "adaltas/node-csv",
+  "members_changed": false,
+  "seed": "sensitivity-20",
+  "task": "CSV"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "@fast-csv/parse",
+   "chosen_bytes": 85553,
+   "decision": "larger",
+   "discovered": 1,
+   "eligible": {
+    "@fast-csv/parse": 85553,
+    "csv-reader": 24966,
+    "csv-string": 30345
+   },
+   "members": [
+    "papaparse",
+    "csvtojson",
+    "csv-parse",
+    "@fast-csv/parse",
+    "d3-dsv",
+    "neat-csv"
+   ],
+   "minimum": 24966,
+   "optimal": [
+    "csv-reader"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "@fast-csv/parse",
+   "chosen_bytes": 85553,
+   "decision": "larger",
+   "discovered": 1,
+   "eligible": {
+    "@fast-csv/parse": 85553,
+    "csv-reader": 24966,
+    "csv-string": 30345
+   },
+   "members": [
+    "csvtojson",
+    "csv-parse",
+    "papaparse",
+    "@fast-csv/parse",
+    "d3-dsv",
+    "neat-csv"
+   ],
+   "minimum": 24966,
+   "optimal": [
+    "csv-reader"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "sindresorhus/neat-csv",
+  "members_changed": false,
+  "seed": "sensitivity-22",
+  "task": "CSV"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "miss",
+   "discovered": 0,
+   "eligible": {
+    "@fast-csv/parse": 85553,
+    "csv-reader": 24966,
+    "csv-string": 30345
+   },
+   "members": [
+    "papaparse",
+    "csvtojson",
+    "csv-parse",
+    "neat-csv",
+    "d3-dsv",
+    "csvjson"
+   ],
+   "minimum": 24966,
+   "optimal": [
+    "csv-reader"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "miss",
+   "discovered": 0,
+   "eligible": {
+    "@fast-csv/parse": 85553,
+    "csv-reader": 24966,
+    "csv-string": 30345
+   },
+   "members": [
+    "csv-parse",
+    "neat-csv",
+    "papaparse",
+    "csvtojson",
+    "d3-dsv",
+    "csvjson"
+   ],
+   "minimum": 24966,
+   "optimal": [
+    "csv-reader"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "pradeep-mishra/csvjson",
+  "members_changed": false,
+  "seed": "sensitivity-34",
+  "task": "CSV"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "js-yaml",
+    "gray-matter",
+    "read-yaml",
+    "yaml-eslint-parser",
+    "yaml",
+    "yaml-ast-parser"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 5,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "js-yaml",
+    "gray-matter",
+    "read-yaml",
+    "yaml-eslint-parser",
+    "yaml",
+    "yaml-ast-parser"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "mulesoft-labs/yaml-ast-parser",
+  "members_changed": false,
+  "seed": "sensitivity-0",
+  "task": "YAML"
+ },
+ {
+  "B": {
+   "categories": 6,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "js-yaml",
+    "gray-matter",
+    "read-yaml",
+    "yaml-eslint-parser",
+    "yaml",
+    "yaml-loader"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 6,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "js-yaml",
+    "gray-matter",
+    "read-yaml",
+    "yaml-eslint-parser",
+    "yaml",
+    "yaml-loader"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "eemeli/yaml-loader",
+  "members_changed": false,
+  "seed": "sensitivity-1",
+  "task": "YAML"
+ },
+ {
+  "B": {
+   "categories": 6,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "js-yaml",
+    "read-yaml",
+    "yaml-eslint-parser",
+    "yaml-loader",
+    "yaml",
+    "gray-matter"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 6,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "js-yaml",
+    "read-yaml",
+    "yaml-eslint-parser",
+    "yaml-loader",
+    "yaml",
+    "gray-matter"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "jonschlinkert/gray-matter",
+  "members_changed": false,
+  "seed": "sensitivity-2",
+  "task": "YAML"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "js-yaml",
+    "gray-matter",
+    "read-yaml",
+    "yaml-eslint-parser",
+    "yaml",
+    "load-yaml-file"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 6,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "js-yaml",
+    "gray-matter",
+    "yaml-eslint-parser",
+    "yaml-loader",
+    "yaml",
+    "load-yaml-file"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 1,
+  "choice_changed": false,
+  "explore": "LinusU/load-yaml-file",
+  "members_changed": true,
+  "seed": "sensitivity-3",
+  "task": "YAML"
+ },
+ {
+  "B": {
+   "categories": 6,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "gray-matter",
+    "read-yaml",
+    "yaml-eslint-parser",
+    "yaml-loader",
+    "js-yaml",
+    "yaml"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 6,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "gray-matter",
+    "read-yaml",
+    "yaml-eslint-parser",
+    "yaml-loader",
+    "js-yaml",
+    "yaml"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "eemeli/yaml",
+  "members_changed": false,
+  "seed": "sensitivity-7",
+  "task": "YAML"
+ },
+ {
+  "B": {
+   "categories": 6,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "js-yaml",
+    "gray-matter",
+    "read-yaml",
+    "yaml-loader",
+    "yaml",
+    "yaml-eslint-parser"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 6,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "js-yaml",
+    "gray-matter",
+    "read-yaml",
+    "yaml-loader",
+    "yaml",
+    "yaml-eslint-parser"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "ota-meshi/yaml-eslint-parser",
+  "members_changed": false,
+  "seed": "sensitivity-8",
+  "task": "YAML"
+ },
+ {
+  "B": {
+   "categories": 6,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "js-yaml",
+    "gray-matter",
+    "yaml-eslint-parser",
+    "yaml-loader",
+    "yaml",
+    "read-yaml"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 6,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "js-yaml",
+    "gray-matter",
+    "yaml-eslint-parser",
+    "yaml-loader",
+    "yaml",
+    "read-yaml"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "jonschlinkert/read-yaml",
+  "members_changed": false,
+  "seed": "sensitivity-10",
+  "task": "YAML"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "js-yaml",
+    "gray-matter",
+    "read-yaml",
+    "yaml-eslint-parser",
+    "yaml",
+    "yamljs"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 6,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "gray-matter",
+    "read-yaml",
+    "yaml-eslint-parser",
+    "yaml-loader",
+    "yaml",
+    "yamljs"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 1,
+  "choice_changed": false,
+  "explore": "jeremyfa/yaml.js",
+  "members_changed": true,
+  "seed": "sensitivity-11",
+  "task": "YAML"
+ },
+ {
+  "B": {
+   "categories": 6,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "gray-matter",
+    "read-yaml",
+    "yaml-eslint-parser",
+    "yaml-loader",
+    "yaml",
+    "js-yaml"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 6,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "gray-matter",
+    "read-yaml",
+    "yaml-eslint-parser",
+    "yaml-loader",
+    "yaml",
+    "js-yaml"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "nodeca/js-yaml",
+  "members_changed": false,
+  "seed": "sensitivity-12",
+  "task": "YAML"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "js-yaml",
+    "gray-matter",
+    "read-yaml",
+    "yaml-eslint-parser",
+    "yaml",
+    "yaml-front-matter"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 6,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "js-yaml",
+    "read-yaml",
+    "yaml-eslint-parser",
+    "yaml-loader",
+    "yaml",
+    "yaml-front-matter"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 1,
+  "choice_changed": false,
+  "explore": "dworthen/js-yaml-front-matter",
+  "members_changed": true,
+  "seed": "sensitivity-19",
+  "task": "YAML"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": "snarkdown",
+   "chosen_bytes": 39999,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "markdown-wasm": 165140,
+    "snarkdown": 39999
+   },
+   "members": [
+    "marked",
+    "showdown",
+    "markdown-it",
+    "commonmark",
+    "snarkdown",
+    "remark-html"
+   ],
+   "minimum": 39999,
+   "optimal": [
+    "snarkdown"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 6,
+   "choice": "snarkdown",
+   "chosen_bytes": 39999,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "markdown-wasm": 165140,
+    "snarkdown": 39999
+   },
+   "members": [
+    "showdown",
+    "markdown-it",
+    "commonmark",
+    "markdown-wasm",
+    "snarkdown",
+    "remark-html"
+   ],
+   "minimum": 39999,
+   "optimal": [
+    "snarkdown"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 1,
+  "choice_changed": false,
+  "explore": "remarkjs/remark-html",
+  "members_changed": true,
+  "seed": "sensitivity-0",
+  "task": "MD"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": "snarkdown",
+   "chosen_bytes": 39999,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "markdown-wasm": 165140,
+    "snarkdown": 39999
+   },
+   "members": [
+    "marked",
+    "markdown-it",
+    "commonmark",
+    "remark-html",
+    "snarkdown",
+    "showdown"
+   ],
+   "minimum": 39999,
+   "optimal": [
+    "snarkdown"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 6,
+   "choice": "snarkdown",
+   "chosen_bytes": 39999,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "markdown-wasm": 165140,
+    "snarkdown": 39999
+   },
+   "members": [
+    "markdown-it",
+    "commonmark",
+    "remark-html",
+    "markdown-wasm",
+    "snarkdown",
+    "showdown"
+   ],
+   "minimum": 39999,
+   "optimal": [
+    "snarkdown"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 1,
+  "choice_changed": false,
+  "explore": "showdownjs/showdown",
+  "members_changed": true,
+  "seed": "sensitivity-1",
+  "task": "MD"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": "snarkdown",
+   "chosen_bytes": 39999,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "markdown-wasm": 165140,
+    "snarkdown": 39999
+   },
+   "members": [
+    "marked",
+    "showdown",
+    "commonmark",
+    "remark-html",
+    "snarkdown",
+    "markdown-it"
+   ],
+   "minimum": 39999,
+   "optimal": [
+    "snarkdown"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 6,
+   "choice": "snarkdown",
+   "chosen_bytes": 39999,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "markdown-wasm": 165140,
+    "snarkdown": 39999
+   },
+   "members": [
+    "showdown",
+    "commonmark",
+    "remark-html",
+    "markdown-wasm",
+    "snarkdown",
+    "markdown-it"
+   ],
+   "minimum": 39999,
+   "optimal": [
+    "snarkdown"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 1,
+  "choice_changed": false,
+  "explore": "markdown-it/markdown-it",
+  "members_changed": true,
+  "seed": "sensitivity-2",
+  "task": "MD"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "snarkdown",
+   "chosen_bytes": 39999,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "markdown-wasm": 165140,
+    "snarkdown": 39999
+   },
+   "members": [
+    "marked",
+    "showdown",
+    "markdown-it",
+    "commonmark",
+    "snarkdown",
+    "micromark"
+   ],
+   "minimum": 39999,
+   "optimal": [
+    "snarkdown"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 6,
+   "choice": "snarkdown",
+   "chosen_bytes": 39999,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "markdown-wasm": 165140,
+    "snarkdown": 39999
+   },
+   "members": [
+    "showdown",
+    "commonmark",
+    "remark-html",
+    "markdown-wasm",
+    "snarkdown",
+    "micromark"
+   ],
+   "minimum": 39999,
+   "optimal": [
+    "snarkdown"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 2,
+  "choice_changed": false,
+  "explore": "micromark/micromark",
+  "members_changed": true,
+  "seed": "sensitivity-3",
+  "task": "MD"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "snarkdown",
+   "chosen_bytes": 39999,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "markdown-wasm": 165140,
+    "snarkdown": 39999
+   },
+   "members": [
+    "showdown",
+    "markdown-it",
+    "markdown",
+    "commonmark",
+    "snarkdown",
+    "marked"
+   ],
+   "minimum": 39999,
+   "optimal": [
+    "snarkdown"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 5,
+   "choice": "snarkdown",
+   "chosen_bytes": 39999,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "markdown-wasm": 165140,
+    "snarkdown": 39999
+   },
+   "members": [
+    "showdown",
+    "markdown-it",
+    "commonmark",
+    "remark-html",
+    "snarkdown",
+    "marked"
+   ],
+   "minimum": 39999,
+   "optimal": [
+    "snarkdown"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 1,
+  "choice_changed": false,
+  "explore": "markedjs/marked",
+  "members_changed": true,
+  "seed": "sensitivity-4",
+  "task": "MD"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "snarkdown",
+   "chosen_bytes": 39999,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "markdown-wasm": 165140,
+    "snarkdown": 39999
+   },
+   "members": [
+    "marked",
+    "showdown",
+    "markdown-it",
+    "commonmark",
+    "snarkdown",
+    "markdown"
+   ],
+   "minimum": 39999,
+   "optimal": [
+    "snarkdown"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 5,
+   "choice": "snarkdown",
+   "chosen_bytes": 39999,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "markdown-wasm": 165140,
+    "snarkdown": 39999
+   },
+   "members": [
+    "showdown",
+    "markdown-it",
+    "commonmark",
+    "remark-html",
+    "snarkdown",
+    "markdown"
+   ],
+   "minimum": 39999,
+   "optimal": [
+    "snarkdown"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 1,
+  "choice_changed": false,
+  "explore": "evilstreak/markdown-js",
+  "members_changed": true,
+  "seed": "sensitivity-6",
+  "task": "MD"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": "snarkdown",
+   "chosen_bytes": 39999,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "markdown-wasm": 165140,
+    "snarkdown": 39999
+   },
+   "members": [
+    "marked",
+    "showdown",
+    "markdown-it",
+    "commonmark",
+    "snarkdown",
+    "markdown-wasm"
+   ],
+   "minimum": 39999,
+   "optimal": [
+    "snarkdown"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 6,
+   "choice": "snarkdown",
+   "chosen_bytes": 39999,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "markdown-wasm": 165140,
+    "snarkdown": 39999
+   },
+   "members": [
+    "showdown",
+    "markdown-it",
+    "commonmark",
+    "remark-html",
+    "snarkdown",
+    "markdown-wasm"
+   ],
+   "minimum": 39999,
+   "optimal": [
+    "snarkdown"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 1,
+  "choice_changed": false,
+  "explore": "rsms/markdown-wasm",
+  "members_changed": true,
+  "seed": "sensitivity-11",
+  "task": "MD"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "snarkdown",
+   "chosen_bytes": 39999,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "markdown-wasm": 165140,
+    "snarkdown": 39999
+   },
+   "members": [
+    "showdown",
+    "markdown-it",
+    "markdown",
+    "commonmark",
+    "marked",
+    "snarkdown"
+   ],
+   "minimum": 39999,
+   "optimal": [
+    "snarkdown"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 5,
+   "choice": "snarkdown",
+   "chosen_bytes": 39999,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "markdown-wasm": 165140,
+    "snarkdown": 39999
+   },
+   "members": [
+    "showdown",
+    "markdown-it",
+    "commonmark",
+    "remark-html",
+    "marked",
+    "snarkdown"
+   ],
+   "minimum": 39999,
+   "optimal": [
+    "snarkdown"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 1,
+  "choice_changed": false,
+  "explore": "developit/snarkdown",
+  "members_changed": true,
+  "seed": "sensitivity-14",
+  "task": "MD"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": "snarkdown",
+   "chosen_bytes": 39999,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "markdown-wasm": 165140,
+    "snarkdown": 39999
+   },
+   "members": [
+    "marked",
+    "showdown",
+    "markdown-it",
+    "remark-html",
+    "snarkdown",
+    "commonmark"
+   ],
+   "minimum": 39999,
+   "optimal": [
+    "snarkdown"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 6,
+   "choice": "snarkdown",
+   "chosen_bytes": 39999,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "markdown-wasm": 165140,
+    "snarkdown": 39999
+   },
+   "members": [
+    "showdown",
+    "markdown-it",
+    "remark-html",
+    "markdown-wasm",
+    "snarkdown",
+    "commonmark"
+   ],
+   "minimum": 39999,
+   "optimal": [
+    "snarkdown"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 1,
+  "choice_changed": false,
+  "explore": "commonmark/commonmark.js",
+  "members_changed": true,
+  "seed": "sensitivity-19",
+  "task": "MD"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "snarkdown",
+   "chosen_bytes": 39999,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "markdown-wasm": 165140,
+    "snarkdown": 39999
+   },
+   "members": [
+    "marked",
+    "showdown",
+    "markdown-it",
+    "commonmark",
+    "snarkdown",
+    "@ts-stack/markdown"
+   ],
+   "minimum": 39999,
+   "optimal": [
+    "snarkdown"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 6,
+   "choice": "snarkdown",
+   "chosen_bytes": 39999,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "markdown-wasm": 165140,
+    "snarkdown": 39999
+   },
+   "members": [
+    "markdown-it",
+    "commonmark",
+    "remark-html",
+    "markdown-wasm",
+    "snarkdown",
+    "@ts-stack/markdown"
+   ],
+   "minimum": 39999,
+   "optimal": [
+    "snarkdown"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 2,
+  "choice_changed": false,
+  "explore": "ts-stack/markdown",
+  "members_changed": true,
+  "seed": "sensitivity-41",
+  "task": "MD"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "superstruct",
+   "chosen_bytes": 182337,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "superstruct": 182337
+   },
+   "members": [
+    "ajv",
+    "zod",
+    "arktype",
+    "io-ts",
+    "valibot",
+    "superstruct"
+   ],
+   "minimum": 182337,
+   "optimal": [
+    "superstruct"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "superstruct",
+   "chosen_bytes": 182337,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "superstruct": 182337
+   },
+   "members": [
+    "ajv",
+    "arktype",
+    "zod",
+    "io-ts",
+    "valibot",
+    "superstruct"
+   ],
+   "minimum": 182337,
+   "optimal": [
+    "superstruct"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "ianstormtaylor/superstruct",
+  "members_changed": false,
+  "seed": "sensitivity-0",
+  "task": "SCHEMA"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "superstruct",
+   "chosen_bytes": 182337,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "superstruct": 182337
+   },
+   "members": [
+    "ajv",
+    "zod",
+    "valibot",
+    "yup",
+    "superstruct",
+    "arktype"
+   ],
+   "minimum": 182337,
+   "optimal": [
+    "superstruct"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "superstruct",
+   "chosen_bytes": 182337,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "superstruct": 182337
+   },
+   "members": [
+    "ajv",
+    "valibot",
+    "zod",
+    "io-ts",
+    "superstruct",
+    "arktype"
+   ],
+   "minimum": 182337,
+   "optimal": [
+    "superstruct"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "arktypeio/arktype",
+  "members_changed": true,
+  "seed": "sensitivity-1",
+  "task": "SCHEMA"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "superstruct",
+   "chosen_bytes": 182337,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "superstruct": 182337
+   },
+   "members": [
+    "ajv",
+    "zod",
+    "valibot",
+    "arktype",
+    "superstruct",
+    "yup"
+   ],
+   "minimum": 182337,
+   "optimal": [
+    "superstruct"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "superstruct",
+   "chosen_bytes": 182337,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "superstruct": 182337
+   },
+   "members": [
+    "ajv",
+    "valibot",
+    "arktype",
+    "io-ts",
+    "superstruct",
+    "yup"
+   ],
+   "minimum": 182337,
+   "optimal": [
+    "superstruct"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "jquense/yup",
+  "members_changed": true,
+  "seed": "sensitivity-2",
+  "task": "SCHEMA"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "superstruct",
+   "chosen_bytes": 182337,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "superstruct": 182337
+   },
+   "members": [
+    "ajv",
+    "zod",
+    "valibot",
+    "arktype",
+    "superstruct",
+    "runtypes"
+   ],
+   "minimum": 182337,
+   "optimal": [
+    "superstruct"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "superstruct",
+   "chosen_bytes": 182337,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "superstruct": 182337
+   },
+   "members": [
+    "ajv",
+    "valibot",
+    "arktype",
+    "io-ts",
+    "superstruct",
+    "runtypes"
+   ],
+   "minimum": 182337,
+   "optimal": [
+    "superstruct"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "runtypes/runtypes",
+  "members_changed": true,
+  "seed": "sensitivity-3",
+  "task": "SCHEMA"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "superstruct",
+   "chosen_bytes": 182337,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "superstruct": 182337
+   },
+   "members": [
+    "ajv",
+    "zod",
+    "valibot",
+    "arktype",
+    "superstruct",
+    "io-ts"
+   ],
+   "minimum": 182337,
+   "optimal": [
+    "superstruct"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "superstruct",
+   "chosen_bytes": 182337,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "superstruct": 182337
+   },
+   "members": [
+    "ajv",
+    "arktype",
+    "zod",
+    "valibot",
+    "superstruct",
+    "io-ts"
+   ],
+   "minimum": 182337,
+   "optimal": [
+    "superstruct"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "gcanti/io-ts",
+  "members_changed": false,
+  "seed": "sensitivity-4",
+  "task": "SCHEMA"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "superstruct",
+   "chosen_bytes": 182337,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "superstruct": 182337
+   },
+   "members": [
+    "ajv",
+    "valibot",
+    "yup",
+    "arktype",
+    "superstruct",
+    "zod"
+   ],
+   "minimum": 182337,
+   "optimal": [
+    "superstruct"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "superstruct",
+   "chosen_bytes": 182337,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "superstruct": 182337
+   },
+   "members": [
+    "ajv",
+    "valibot",
+    "arktype",
+    "io-ts",
+    "superstruct",
+    "zod"
+   ],
+   "minimum": 182337,
+   "optimal": [
+    "superstruct"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "colinhacks/zod",
+  "members_changed": true,
+  "seed": "sensitivity-7",
+  "task": "SCHEMA"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "superstruct",
+   "chosen_bytes": 182337,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "superstruct": 182337
+   },
+   "members": [
+    "ajv",
+    "zod",
+    "valibot",
+    "arktype",
+    "superstruct",
+    "joi"
+   ],
+   "minimum": 182337,
+   "optimal": [
+    "superstruct"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "superstruct",
+   "chosen_bytes": 182337,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "superstruct": 182337
+   },
+   "members": [
+    "ajv",
+    "valibot",
+    "arktype",
+    "io-ts",
+    "superstruct",
+    "joi"
+   ],
+   "minimum": 182337,
+   "optimal": [
+    "superstruct"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "hapijs/joi",
+  "members_changed": true,
+  "seed": "sensitivity-11",
+  "task": "SCHEMA"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "superstruct",
+   "chosen_bytes": 182337,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "superstruct": 182337
+   },
+   "members": [
+    "ajv",
+    "zod",
+    "valibot",
+    "arktype",
+    "superstruct",
+    "@sinclair/typebox"
+   ],
+   "minimum": 182337,
+   "optimal": [
+    "superstruct"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "superstruct",
+   "chosen_bytes": 182337,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "superstruct": 182337
+   },
+   "members": [
+    "valibot",
+    "arktype",
+    "ajv",
+    "zod",
+    "superstruct",
+    "@sinclair/typebox"
+   ],
+   "minimum": 182337,
+   "optimal": [
+    "superstruct"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "sinclairzx81/sinclair-typebox",
+  "members_changed": false,
+  "seed": "sensitivity-14",
+  "task": "SCHEMA"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "superstruct",
+   "chosen_bytes": 182337,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "superstruct": 182337
+   },
+   "members": [
+    "ajv",
+    "zod",
+    "arktype",
+    "io-ts",
+    "superstruct",
+    "valibot"
+   ],
+   "minimum": 182337,
+   "optimal": [
+    "superstruct"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "superstruct",
+   "chosen_bytes": 182337,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "superstruct": 182337
+   },
+   "members": [
+    "ajv",
+    "arktype",
+    "zod",
+    "io-ts",
+    "superstruct",
+    "valibot"
+   ],
+   "minimum": 182337,
+   "optimal": [
+    "superstruct"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "open-circle/valibot",
+  "members_changed": false,
+  "seed": "sensitivity-17",
+  "task": "SCHEMA"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "superstruct",
+   "chosen_bytes": 182337,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "superstruct": 182337
+   },
+   "members": [
+    "zod",
+    "valibot",
+    "arktype",
+    "@sinclair/typebox",
+    "superstruct",
+    "ajv"
+   ],
+   "minimum": 182337,
+   "optimal": [
+    "superstruct"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "superstruct",
+   "chosen_bytes": 182337,
+   "decision": "optimal",
+   "discovered": 1,
+   "eligible": {
+    "superstruct": 182337
+   },
+   "members": [
+    "valibot",
+    "arktype",
+    "zod",
+    "io-ts",
+    "superstruct",
+    "ajv"
+   ],
+   "minimum": 182337,
+   "optimal": [
+    "superstruct"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "ajv-validator/ajv",
+  "members_changed": true,
+  "seed": "sensitivity-25",
+  "task": "SCHEMA"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "fecha",
+    "dayjs",
+    "date-fns",
+    "sugar-date",
+    "dateformat",
+    "moment"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 5,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "date-fns",
+    "sugar-date",
+    "date-fns-tz",
+    "fecha",
+    "dateformat",
+    "moment"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 1,
+  "choice_changed": false,
+  "explore": "moment/moment",
+  "members_changed": true,
+  "seed": "sensitivity-0",
+  "task": "DATE"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "fecha",
+    "dayjs",
+    "date-fns",
+    "sugar-date",
+    "dateformat",
+    "date-and-time"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 5,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "dayjs",
+    "date-fns",
+    "sugar-date",
+    "date-fns-tz",
+    "dateformat",
+    "date-and-time"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 1,
+  "choice_changed": false,
+  "explore": "knowledgecode/date-and-time",
+  "members_changed": true,
+  "seed": "sensitivity-1",
+  "task": "DATE"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "dayjs",
+    "date-fns",
+    "sugar-date",
+    "date-fns-tz",
+    "dateformat",
+    "fecha"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 5,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "dayjs",
+    "date-fns",
+    "sugar-date",
+    "date-fns-tz",
+    "dateformat",
+    "fecha"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "taylorhakes/fecha",
+  "members_changed": false,
+  "seed": "sensitivity-2",
+  "task": "DATE"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "fecha",
+    "dayjs",
+    "sugar-date",
+    "date-fns-tz",
+    "dateformat",
+    "date-fns"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 5,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "dayjs",
+    "sugar-date",
+    "date-fns-tz",
+    "fecha",
+    "dateformat",
+    "date-fns"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "date-fns/date-fns",
+  "members_changed": false,
+  "seed": "sensitivity-3",
+  "task": "DATE"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "dayjs",
+    "date-fns",
+    "sugar-date",
+    "date-fns-tz",
+    "fecha",
+    "dateformat"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 5,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "dayjs",
+    "date-fns",
+    "sugar-date",
+    "date-fns-tz",
+    "fecha",
+    "dateformat"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "felixge/node-dateformat",
+  "members_changed": false,
+  "seed": "sensitivity-5",
+  "task": "DATE"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "fecha",
+    "dayjs",
+    "date-fns",
+    "date-fns-tz",
+    "dateformat",
+    "sugar-date"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 5,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "dayjs",
+    "date-fns",
+    "date-fns-tz",
+    "fecha",
+    "dateformat",
+    "sugar-date"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "andrewplummer/Sugar",
+  "members_changed": false,
+  "seed": "sensitivity-6",
+  "task": "DATE"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "fecha",
+    "dayjs",
+    "date-fns",
+    "sugar-date",
+    "dateformat",
+    "luxon"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 5,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "date-fns",
+    "sugar-date",
+    "date-fns-tz",
+    "fecha",
+    "dateformat",
+    "luxon"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 1,
+  "choice_changed": false,
+  "explore": "moment/luxon",
+  "members_changed": true,
+  "seed": "sensitivity-11",
+  "task": "DATE"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "fecha",
+    "moment",
+    "date-fns",
+    "sugar-date",
+    "dateformat",
+    "dayjs"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 5,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "date-fns",
+    "sugar-date",
+    "date-fns-tz",
+    "fecha",
+    "dateformat",
+    "dayjs"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 1,
+  "choice_changed": false,
+  "explore": "iamkun/dayjs",
+  "members_changed": true,
+  "seed": "sensitivity-12",
+  "task": "DATE"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "fecha",
+    "dayjs",
+    "date-fns",
+    "sugar-date",
+    "dateformat",
+    "date-fns-tz"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 5,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "dayjs",
+    "date-fns",
+    "sugar-date",
+    "fecha",
+    "dateformat",
+    "date-fns-tz"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "marnusw/date-fns-tz",
+  "members_changed": false,
+  "seed": "sensitivity-14",
+  "task": "DATE"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "fecha",
+    "dayjs",
+    "date-fns",
+    "sugar-date",
+    "dateformat",
+    "strftime"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 5,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "dayjs",
+    "date-fns",
+    "sugar-date",
+    "date-fns-tz",
+    "dateformat",
+    "strftime"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 1,
+  "choice_changed": false,
+  "explore": "samsonjs/strftime",
+  "members_changed": true,
+  "seed": "sensitivity-21",
+  "task": "DATE"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": "loglevel",
+   "chosen_bytes": 86169,
+   "decision": "unresolved",
+   "discovered": 1,
+   "eligible": {
+    "loglevel": 86169
+   },
+   "members": [
+    "pino",
+    "signale",
+    "debug",
+    "loglevelnext",
+    "loglevel",
+    "winston"
+   ],
+   "minimum": 86169,
+   "optimal": [
+    "loglevel"
+   ],
+   "outcome": "UNKNOWN",
+   "unknown": [
+    "loglevelnext"
+   ]
+  },
+  "C": {
+   "categories": 5,
+   "choice": "loglevel",
+   "chosen_bytes": 86169,
+   "decision": "unresolved",
+   "discovered": 1,
+   "eligible": {
+    "loglevel": 86169
+   },
+   "members": [
+    "pino",
+    "signale",
+    "debug",
+    "bunyan",
+    "loglevel",
+    "winston"
+   ],
+   "minimum": 86169,
+   "optimal": [
+    "loglevel"
+   ],
+   "outcome": "UNKNOWN",
+   "unknown": [
+    "loglevelnext"
+   ]
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "winstonjs/winston",
+  "members_changed": true,
+  "seed": "sensitivity-0",
+  "task": "LOG"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": "loglevel",
+   "chosen_bytes": 86169,
+   "decision": "unresolved",
+   "discovered": 1,
+   "eligible": {
+    "loglevel": 86169
+   },
+   "members": [
+    "winston",
+    "signale",
+    "bunyan",
+    "debug",
+    "loglevel",
+    "pino"
+   ],
+   "minimum": 86169,
+   "optimal": [
+    "loglevel"
+   ],
+   "outcome": "UNKNOWN",
+   "unknown": [
+    "loglevelnext"
+   ]
+  },
+  "C": {
+   "categories": 5,
+   "choice": "loglevel",
+   "chosen_bytes": 86169,
+   "decision": "unresolved",
+   "discovered": 1,
+   "eligible": {
+    "loglevel": 86169
+   },
+   "members": [
+    "winston",
+    "signale",
+    "debug",
+    "bunyan",
+    "loglevel",
+    "pino"
+   ],
+   "minimum": 86169,
+   "optimal": [
+    "loglevel"
+   ],
+   "outcome": "UNKNOWN",
+   "unknown": [
+    "loglevelnext"
+   ]
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "pinojs/pino",
+  "members_changed": false,
+  "seed": "sensitivity-1",
+  "task": "LOG"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": "loglevel",
+   "chosen_bytes": 86169,
+   "decision": "unresolved",
+   "discovered": 1,
+   "eligible": {
+    "loglevel": 86169
+   },
+   "members": [
+    "winston",
+    "pino",
+    "signale",
+    "debug",
+    "loglevel",
+    "loglevelnext"
+   ],
+   "minimum": 86169,
+   "optimal": [
+    "loglevel"
+   ],
+   "outcome": "UNKNOWN",
+   "unknown": [
+    "loglevelnext"
+   ]
+  },
+  "C": {
+   "categories": 5,
+   "choice": "loglevel",
+   "chosen_bytes": 86169,
+   "decision": "unresolved",
+   "discovered": 1,
+   "eligible": {
+    "loglevel": 86169
+   },
+   "members": [
+    "winston",
+    "pino",
+    "signale",
+    "debug",
+    "loglevel",
+    "loglevelnext"
+   ],
+   "minimum": 86169,
+   "optimal": [
+    "loglevel"
+   ],
+   "outcome": "UNKNOWN",
+   "unknown": [
+    "loglevelnext"
+   ]
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "shellscape/loglevelnext",
+  "members_changed": false,
+  "seed": "sensitivity-3",
+  "task": "LOG"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": "loglevel",
+   "chosen_bytes": 86169,
+   "decision": "unresolved",
+   "discovered": 1,
+   "eligible": {
+    "loglevel": 86169
+   },
+   "members": [
+    "winston",
+    "pino",
+    "signale",
+    "debug",
+    "loglevel",
+    "roarr"
+   ],
+   "minimum": 86169,
+   "optimal": [
+    "loglevel"
+   ],
+   "outcome": "UNKNOWN",
+   "unknown": [
+    "loglevelnext"
+   ]
+  },
+  "C": {
+   "categories": 5,
+   "choice": "loglevel",
+   "chosen_bytes": 86169,
+   "decision": "unresolved",
+   "discovered": 1,
+   "eligible": {
+    "loglevel": 86169
+   },
+   "members": [
+    "winston",
+    "signale",
+    "debug",
+    "pino",
+    "loglevel",
+    "roarr"
+   ],
+   "minimum": 86169,
+   "optimal": [
+    "loglevel"
+   ],
+   "outcome": "UNKNOWN",
+   "unknown": [
+    "loglevelnext"
+   ]
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "gajus/roarr",
+  "members_changed": false,
+  "seed": "sensitivity-4",
+  "task": "LOG"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": "loglevel",
+   "chosen_bytes": 86169,
+   "decision": "unresolved",
+   "discovered": 1,
+   "eligible": {
+    "loglevel": 86169
+   },
+   "members": [
+    "winston",
+    "pino",
+    "signale",
+    "debug",
+    "loglevel",
+    "bunyan"
+   ],
+   "minimum": 86169,
+   "optimal": [
+    "loglevel"
+   ],
+   "outcome": "UNKNOWN",
+   "unknown": [
+    "loglevelnext"
+   ]
+  },
+  "C": {
+   "categories": 5,
+   "choice": "loglevel",
+   "chosen_bytes": 86169,
+   "decision": "unresolved",
+   "discovered": 1,
+   "eligible": {
+    "loglevel": 86169
+   },
+   "members": [
+    "winston",
+    "signale",
+    "debug",
+    "pino",
+    "loglevel",
+    "bunyan"
+   ],
+   "minimum": 86169,
+   "optimal": [
+    "loglevel"
+   ],
+   "outcome": "UNKNOWN",
+   "unknown": [
+    "loglevelnext"
+   ]
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "trentm/node-bunyan",
+  "members_changed": false,
+  "seed": "sensitivity-5",
+  "task": "LOG"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": "loglevel",
+   "chosen_bytes": 86169,
+   "decision": "unresolved",
+   "discovered": 1,
+   "eligible": {
+    "loglevel": 86169
+   },
+   "members": [
+    "winston",
+    "pino",
+    "signale",
+    "debug",
+    "consola",
+    "loglevel"
+   ],
+   "minimum": 86169,
+   "optimal": [
+    "loglevel"
+   ],
+   "outcome": "UNKNOWN",
+   "unknown": [
+    "loglevelnext"
+   ]
+  },
+  "C": {
+   "categories": 5,
+   "choice": "loglevel",
+   "chosen_bytes": 86169,
+   "decision": "unresolved",
+   "discovered": 1,
+   "eligible": {
+    "loglevel": 86169
+   },
+   "members": [
+    "winston",
+    "pino",
+    "debug",
+    "signale",
+    "consola",
+    "loglevel"
+   ],
+   "minimum": 86169,
+   "optimal": [
+    "loglevel"
+   ],
+   "outcome": "UNKNOWN",
+   "unknown": [
+    "loglevelnext"
+   ]
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "pimterry/loglevel",
+  "members_changed": false,
+  "seed": "sensitivity-9",
+  "task": "LOG"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": "loglevel",
+   "chosen_bytes": 86169,
+   "decision": "unresolved",
+   "discovered": 1,
+   "eligible": {
+    "loglevel": 86169
+   },
+   "members": [
+    "winston",
+    "pino",
+    "signale",
+    "loglevelnext",
+    "loglevel",
+    "debug"
+   ],
+   "minimum": 86169,
+   "optimal": [
+    "loglevel"
+   ],
+   "outcome": "UNKNOWN",
+   "unknown": [
+    "loglevelnext"
+   ]
+  },
+  "C": {
+   "categories": 5,
+   "choice": "loglevel",
+   "chosen_bytes": 86169,
+   "decision": "unresolved",
+   "discovered": 1,
+   "eligible": {
+    "loglevel": 86169
+   },
+   "members": [
+    "winston",
+    "pino",
+    "signale",
+    "bunyan",
+    "loglevel",
+    "debug"
+   ],
+   "minimum": 86169,
+   "optimal": [
+    "loglevel"
+   ],
+   "outcome": "UNKNOWN",
+   "unknown": [
+    "loglevelnext"
+   ]
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "debug-js/debug",
+  "members_changed": true,
+  "seed": "sensitivity-10",
+  "task": "LOG"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": "loglevel",
+   "chosen_bytes": 86169,
+   "decision": "unresolved",
+   "discovered": 1,
+   "eligible": {
+    "loglevel": 86169
+   },
+   "members": [
+    "winston",
+    "pino",
+    "debug",
+    "consola",
+    "loglevel",
+    "signale"
+   ],
+   "minimum": 86169,
+   "optimal": [
+    "loglevel"
+   ],
+   "outcome": "UNKNOWN",
+   "unknown": [
+    "loglevelnext"
+   ]
+  },
+  "C": {
+   "categories": 5,
+   "choice": "loglevel",
+   "chosen_bytes": 86169,
+   "decision": "unresolved",
+   "discovered": 1,
+   "eligible": {
+    "loglevel": 86169
+   },
+   "members": [
+    "winston",
+    "pino",
+    "debug",
+    "bunyan",
+    "loglevel",
+    "signale"
+   ],
+   "minimum": 86169,
+   "optimal": [
+    "loglevel"
+   ],
+   "outcome": "UNKNOWN",
+   "unknown": [
+    "loglevelnext"
+   ]
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "klaudiosinani/signale",
+  "members_changed": true,
+  "seed": "sensitivity-12",
+  "task": "LOG"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": "loglevel",
+   "chosen_bytes": 86169,
+   "decision": "unresolved",
+   "discovered": 1,
+   "eligible": {
+    "loglevel": 86169
+   },
+   "members": [
+    "winston",
+    "pino",
+    "signale",
+    "debug",
+    "loglevel",
+    "log4js"
+   ],
+   "minimum": 86169,
+   "optimal": [
+    "loglevel"
+   ],
+   "outcome": "UNKNOWN",
+   "unknown": [
+    "loglevelnext"
+   ]
+  },
+  "C": {
+   "categories": 5,
+   "choice": "loglevel",
+   "chosen_bytes": 86169,
+   "decision": "unresolved",
+   "discovered": 1,
+   "eligible": {
+    "loglevel": 86169
+   },
+   "members": [
+    "pino",
+    "signale",
+    "debug",
+    "winston",
+    "loglevel",
+    "log4js"
+   ],
+   "minimum": 86169,
+   "optimal": [
+    "loglevel"
+   ],
+   "outcome": "UNKNOWN",
+   "unknown": [
+    "loglevelnext"
+   ]
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "log4js-node/log4js-node",
+  "members_changed": false,
+  "seed": "sensitivity-13",
+  "task": "LOG"
+ },
+ {
+  "B": {
+   "categories": 5,
+   "choice": "loglevel",
+   "chosen_bytes": 86169,
+   "decision": "unresolved",
+   "discovered": 1,
+   "eligible": {
+    "loglevel": 86169
+   },
+   "members": [
+    "winston",
+    "pino",
+    "signale",
+    "debug",
+    "loglevel",
+    "consola"
+   ],
+   "minimum": 86169,
+   "optimal": [
+    "loglevel"
+   ],
+   "outcome": "UNKNOWN",
+   "unknown": [
+    "loglevelnext"
+   ]
+  },
+  "C": {
+   "categories": 5,
+   "choice": "loglevel",
+   "chosen_bytes": 86169,
+   "decision": "unresolved",
+   "discovered": 1,
+   "eligible": {
+    "loglevel": 86169
+   },
+   "members": [
+    "winston",
+    "pino",
+    "debug",
+    "signale",
+    "loglevel",
+    "consola"
+   ],
+   "minimum": 86169,
+   "optimal": [
+    "loglevel"
+   ],
+   "outcome": "UNKNOWN",
+   "unknown": [
+    "loglevelnext"
+   ]
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "unjs/consola",
+  "members_changed": false,
+  "seed": "sensitivity-14",
+  "task": "LOG"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "mustache",
+   "chosen_bytes": 113734,
+   "decision": "larger",
+   "discovered": 2,
+   "eligible": {
+    "dot": 73848,
+    "mustache": 113734,
+    "string-template": 78908
+   },
+   "members": [
+    "nunjucks",
+    "lodash.template",
+    "string-template",
+    "mustache",
+    "pupa",
+    "handlebars"
+   ],
+   "minimum": 73848,
+   "optimal": [
+    "dot"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "miss",
+   "discovered": 1,
+   "eligible": {
+    "dot": 73848,
+    "mustache": 113734,
+    "string-template": 78908
+   },
+   "members": [
+    "nunjucks",
+    "lodash.template",
+    "ejs",
+    "string-template",
+    "pupa",
+    "handlebars"
+   ],
+   "minimum": 73848,
+   "optimal": [
+    "dot"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": true,
+  "explore": "handlebars-lang/handlebars.js",
+  "members_changed": true,
+  "seed": "sensitivity-0",
+  "task": "TEMPLATE"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "miss",
+   "discovered": 1,
+   "eligible": {
+    "dot": 73848,
+    "mustache": 113734,
+    "string-template": 78908
+   },
+   "members": [
+    "nunjucks",
+    "lodash.template",
+    "handlebars",
+    "string-template",
+    "pupa",
+    "liquidjs"
+   ],
+   "minimum": 73848,
+   "optimal": [
+    "dot"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "miss",
+   "discovered": 0,
+   "eligible": {
+    "dot": 73848,
+    "mustache": 113734,
+    "string-template": 78908
+   },
+   "members": [
+    "lodash.template",
+    "handlebars",
+    "nunjucks",
+    "ejs",
+    "pupa",
+    "liquidjs"
+   ],
+   "minimum": 73848,
+   "optimal": [
+    "dot"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "harttle/liquidjs",
+  "members_changed": true,
+  "seed": "sensitivity-1",
+  "task": "TEMPLATE"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "miss",
+   "discovered": 1,
+   "eligible": {
+    "dot": 73848,
+    "mustache": 113734,
+    "string-template": 78908
+   },
+   "members": [
+    "lodash.template",
+    "handlebars",
+    "string-template",
+    "liquidjs",
+    "pupa",
+    "nunjucks"
+   ],
+   "minimum": 73848,
+   "optimal": [
+    "dot"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "miss",
+   "discovered": 1,
+   "eligible": {
+    "dot": 73848,
+    "mustache": 113734,
+    "string-template": 78908
+   },
+   "members": [
+    "lodash.template",
+    "handlebars",
+    "ejs",
+    "string-template",
+    "pupa",
+    "nunjucks"
+   ],
+   "minimum": 73848,
+   "optimal": [
+    "dot"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "mozilla/nunjucks",
+  "members_changed": true,
+  "seed": "sensitivity-2",
+  "task": "TEMPLATE"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "mustache",
+   "chosen_bytes": 113734,
+   "decision": "larger",
+   "discovered": 2,
+   "eligible": {
+    "dot": 73848,
+    "mustache": 113734,
+    "string-template": 78908
+   },
+   "members": [
+    "nunjucks",
+    "lodash.template",
+    "handlebars",
+    "string-template",
+    "pupa",
+    "mustache"
+   ],
+   "minimum": 73848,
+   "optimal": [
+    "dot"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "mustache",
+   "chosen_bytes": 113734,
+   "decision": "larger",
+   "discovered": 1,
+   "eligible": {
+    "dot": 73848,
+    "mustache": 113734,
+    "string-template": 78908
+   },
+   "members": [
+    "nunjucks",
+    "lodash.template",
+    "handlebars",
+    "ejs",
+    "pupa",
+    "mustache"
+   ],
+   "minimum": 73848,
+   "optimal": [
+    "dot"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "janl/mustache.js",
+  "members_changed": true,
+  "seed": "sensitivity-5",
+  "task": "TEMPLATE"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "miss",
+   "discovered": 1,
+   "eligible": {
+    "dot": 73848,
+    "mustache": 113734,
+    "string-template": 78908
+   },
+   "members": [
+    "nunjucks",
+    "lodash.template",
+    "handlebars",
+    "ejs",
+    "pupa",
+    "string-template"
+   ],
+   "minimum": 73848,
+   "optimal": [
+    "dot"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "miss",
+   "discovered": 1,
+   "eligible": {
+    "dot": 73848,
+    "mustache": 113734,
+    "string-template": 78908
+   },
+   "members": [
+    "nunjucks",
+    "lodash.template",
+    "handlebars",
+    "ejs",
+    "pupa",
+    "string-template"
+   ],
+   "minimum": 73848,
+   "optimal": [
+    "dot"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "Matt-Esch/string-template",
+  "members_changed": false,
+  "seed": "sensitivity-8",
+  "task": "TEMPLATE"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "miss",
+   "discovered": 1,
+   "eligible": {
+    "dot": 73848,
+    "mustache": 113734,
+    "string-template": 78908
+   },
+   "members": [
+    "nunjucks",
+    "lodash.template",
+    "handlebars",
+    "string-template",
+    "pupa",
+    "ejs"
+   ],
+   "minimum": 73848,
+   "optimal": [
+    "dot"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "miss",
+   "discovered": 1,
+   "eligible": {
+    "dot": 73848,
+    "mustache": 113734,
+    "string-template": 78908
+   },
+   "members": [
+    "nunjucks",
+    "handlebars",
+    "lodash.template",
+    "string-template",
+    "pupa",
+    "ejs"
+   ],
+   "minimum": 73848,
+   "optimal": [
+    "dot"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "mde/ejs",
+  "members_changed": false,
+  "seed": "sensitivity-13",
+  "task": "TEMPLATE"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "miss",
+   "discovered": 1,
+   "eligible": {
+    "dot": 73848,
+    "mustache": 113734,
+    "string-template": 78908
+   },
+   "members": [
+    "nunjucks",
+    "handlebars",
+    "ejs",
+    "string-template",
+    "pupa",
+    "lodash.template"
+   ],
+   "minimum": 73848,
+   "optimal": [
+    "dot"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "miss",
+   "discovered": 1,
+   "eligible": {
+    "dot": 73848,
+    "mustache": 113734,
+    "string-template": 78908
+   },
+   "members": [
+    "nunjucks",
+    "handlebars",
+    "ejs",
+    "string-template",
+    "pupa",
+    "lodash.template"
+   ],
+   "minimum": 73848,
+   "optimal": [
+    "dot"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "lodash/lodash",
+  "members_changed": false,
+  "seed": "sensitivity-17",
+  "task": "TEMPLATE"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "miss",
+   "discovered": 1,
+   "eligible": {
+    "dot": 73848,
+    "mustache": 113734,
+    "string-template": 78908
+   },
+   "members": [
+    "nunjucks",
+    "lodash.template",
+    "handlebars",
+    "string-template",
+    "pupa",
+    "eta"
+   ],
+   "minimum": 73848,
+   "optimal": [
+    "dot"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "miss",
+   "discovered": 1,
+   "eligible": {
+    "dot": 73848,
+    "mustache": 113734,
+    "string-template": 78908
+   },
+   "members": [
+    "nunjucks",
+    "handlebars",
+    "lodash.template",
+    "string-template",
+    "pupa",
+    "eta"
+   ],
+   "minimum": 73848,
+   "optimal": [
+    "dot"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "bgub/eta",
+  "members_changed": false,
+  "seed": "sensitivity-24",
+  "task": "TEMPLATE"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": "dot",
+   "chosen_bytes": 73848,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "dot": 73848,
+    "mustache": 113734,
+    "string-template": 78908
+   },
+   "members": [
+    "nunjucks",
+    "lodash.template",
+    "handlebars",
+    "string-template",
+    "pupa",
+    "dot"
+   ],
+   "minimum": 73848,
+   "optimal": [
+    "dot"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": "dot",
+   "chosen_bytes": 73848,
+   "decision": "optimal",
+   "discovered": 2,
+   "eligible": {
+    "dot": 73848,
+    "mustache": 113734,
+    "string-template": 78908
+   },
+   "members": [
+    "nunjucks",
+    "handlebars",
+    "lodash.template",
+    "string-template",
+    "pupa",
+    "dot"
+   ],
+   "minimum": 73848,
+   "optimal": [
+    "dot"
+   ],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "olado/doT",
+  "members_changed": false,
+  "seed": "sensitivity-29",
+  "task": "TEMPLATE"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "miss",
+   "discovered": 1,
+   "eligible": {
+    "dot": 73848,
+    "mustache": 113734,
+    "string-template": 78908
+   },
+   "members": [
+    "nunjucks",
+    "lodash.template",
+    "handlebars",
+    "ejs",
+    "string-template",
+    "pupa"
+   ],
+   "minimum": 73848,
+   "optimal": [
+    "dot"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "miss",
+   "discovered": 1,
+   "eligible": {
+    "dot": 73848,
+    "mustache": 113734,
+    "string-template": 78908
+   },
+   "members": [
+    "nunjucks",
+    "lodash.template",
+    "handlebars",
+    "ejs",
+    "string-template",
+    "pupa"
+   ],
+   "minimum": 73848,
+   "optimal": [
+    "dot"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "sindresorhus/pupa",
+  "members_changed": false,
+  "seed": "sensitivity-39",
+  "task": "TEMPLATE"
+ },
+ {
+  "B": {
+   "categories": 3,
+   "choice": "microdiff",
+   "chosen_bytes": null,
+   "decision": "false_positive",
+   "discovered": 2,
+   "eligible": {
+    "deep-object-diff": 23294,
+    "fast-json-patch": 158616,
+    "just-diff": 18674
+   },
+   "members": [
+    "just-diff",
+    "fast-json-patch",
+    "jsondiffpatch",
+    "jiff",
+    "microdiff",
+    "json8-patch"
+   ],
+   "minimum": 18674,
+   "optimal": [
+    "just-diff"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 3,
+   "choice": "microdiff",
+   "chosen_bytes": null,
+   "decision": "false_positive",
+   "discovered": 2,
+   "eligible": {
+    "deep-object-diff": 23294,
+    "fast-json-patch": 158616,
+    "just-diff": 18674
+   },
+   "members": [
+    "jsondiffpatch",
+    "just-diff",
+    "fast-json-patch",
+    "json-diff",
+    "microdiff",
+    "json8-patch"
+   ],
+   "minimum": 18674,
+   "optimal": [
+    "just-diff"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "sonnyp/JSON8",
+  "members_changed": true,
+  "seed": "sensitivity-0",
+  "task": "DIFF"
+ },
+ {
+  "B": {
+   "categories": 3,
+   "choice": "microdiff",
+   "chosen_bytes": null,
+   "decision": "false_positive",
+   "discovered": 2,
+   "eligible": {
+    "deep-object-diff": 23294,
+    "fast-json-patch": 158616,
+    "just-diff": 18674
+   },
+   "members": [
+    "just-diff",
+    "fast-json-patch",
+    "jsondiffpatch",
+    "json-diff",
+    "microdiff",
+    "jiff"
+   ],
+   "minimum": 18674,
+   "optimal": [
+    "just-diff"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 3,
+   "choice": "microdiff",
+   "chosen_bytes": null,
+   "decision": "false_positive",
+   "discovered": 2,
+   "eligible": {
+    "deep-object-diff": 23294,
+    "fast-json-patch": 158616,
+    "just-diff": 18674
+   },
+   "members": [
+    "jsondiffpatch",
+    "just-diff",
+    "fast-json-patch",
+    "json-diff",
+    "microdiff",
+    "jiff"
+   ],
+   "minimum": 18674,
+   "optimal": [
+    "just-diff"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "cujojs/jiff",
+  "members_changed": false,
+  "seed": "sensitivity-1",
+  "task": "DIFF"
+ },
+ {
+  "B": {
+   "categories": 3,
+   "choice": "microdiff",
+   "chosen_bytes": null,
+   "decision": "false_positive",
+   "discovered": 3,
+   "eligible": {
+    "deep-object-diff": 23294,
+    "fast-json-patch": 158616,
+    "just-diff": 18674
+   },
+   "members": [
+    "just-diff",
+    "fast-json-patch",
+    "jsondiffpatch",
+    "jiff",
+    "microdiff",
+    "deep-object-diff"
+   ],
+   "minimum": 18674,
+   "optimal": [
+    "just-diff"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 3,
+   "choice": "microdiff",
+   "chosen_bytes": null,
+   "decision": "false_positive",
+   "discovered": 3,
+   "eligible": {
+    "deep-object-diff": 23294,
+    "fast-json-patch": 158616,
+    "just-diff": 18674
+   },
+   "members": [
+    "fast-json-patch",
+    "just-diff",
+    "jsondiffpatch",
+    "jiff",
+    "microdiff",
+    "deep-object-diff"
+   ],
+   "minimum": 18674,
+   "optimal": [
+    "just-diff"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "mattphillips/deep-object-diff",
+  "members_changed": false,
+  "seed": "sensitivity-2",
+  "task": "DIFF"
+ },
+ {
+  "B": {
+   "categories": 3,
+   "choice": "microdiff",
+   "chosen_bytes": null,
+   "decision": "false_positive",
+   "discovered": 2,
+   "eligible": {
+    "deep-object-diff": 23294,
+    "fast-json-patch": 158616,
+    "just-diff": 18674
+   },
+   "members": [
+    "fast-json-patch",
+    "jsondiffpatch",
+    "deep-diff",
+    "jiff",
+    "microdiff",
+    "just-diff"
+   ],
+   "minimum": 18674,
+   "optimal": [
+    "just-diff"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 3,
+   "choice": "microdiff",
+   "chosen_bytes": null,
+   "decision": "false_positive",
+   "discovered": 2,
+   "eligible": {
+    "deep-object-diff": 23294,
+    "fast-json-patch": 158616,
+    "just-diff": 18674
+   },
+   "members": [
+    "fast-json-patch",
+    "jsondiffpatch",
+    "jiff",
+    "json-diff",
+    "microdiff",
+    "just-diff"
+   ],
+   "minimum": 18674,
+   "optimal": [
+    "just-diff"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "angus-c/just",
+  "members_changed": true,
+  "seed": "sensitivity-4",
+  "task": "DIFF"
+ },
+ {
+  "B": {
+   "categories": 3,
+   "choice": "microdiff",
+   "chosen_bytes": null,
+   "decision": "false_positive",
+   "discovered": 2,
+   "eligible": {
+    "deep-object-diff": 23294,
+    "fast-json-patch": 158616,
+    "just-diff": 18674
+   },
+   "members": [
+    "fast-json-patch",
+    "jsondiffpatch",
+    "deep-diff",
+    "jiff",
+    "just-diff",
+    "microdiff"
+   ],
+   "minimum": 18674,
+   "optimal": [
+    "just-diff"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 3,
+   "choice": "microdiff",
+   "chosen_bytes": null,
+   "decision": "false_positive",
+   "discovered": 2,
+   "eligible": {
+    "deep-object-diff": 23294,
+    "fast-json-patch": 158616,
+    "just-diff": 18674
+   },
+   "members": [
+    "fast-json-patch",
+    "jsondiffpatch",
+    "jiff",
+    "json-diff",
+    "just-diff",
+    "microdiff"
+   ],
+   "minimum": 18674,
+   "optimal": [
+    "just-diff"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "AsyncBanana/microdiff",
+  "members_changed": true,
+  "seed": "sensitivity-5",
+  "task": "DIFF"
+ },
+ {
+  "B": {
+   "categories": 3,
+   "choice": "microdiff",
+   "chosen_bytes": null,
+   "decision": "false_positive",
+   "discovered": 2,
+   "eligible": {
+    "deep-object-diff": 23294,
+    "fast-json-patch": 158616,
+    "just-diff": 18674
+   },
+   "members": [
+    "just-diff",
+    "fast-json-patch",
+    "jsondiffpatch",
+    "jiff",
+    "microdiff",
+    "rfc6902"
+   ],
+   "minimum": 18674,
+   "optimal": [
+    "just-diff"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 3,
+   "choice": "microdiff",
+   "chosen_bytes": null,
+   "decision": "false_positive",
+   "discovered": 2,
+   "eligible": {
+    "deep-object-diff": 23294,
+    "fast-json-patch": 158616,
+    "just-diff": 18674
+   },
+   "members": [
+    "jsondiffpatch",
+    "just-diff",
+    "fast-json-patch",
+    "json-diff",
+    "microdiff",
+    "rfc6902"
+   ],
+   "minimum": 18674,
+   "optimal": [
+    "just-diff"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "chbrown/rfc6902",
+  "members_changed": true,
+  "seed": "sensitivity-7",
+  "task": "DIFF"
+ },
+ {
+  "B": {
+   "categories": 3,
+   "choice": "microdiff",
+   "chosen_bytes": null,
+   "decision": "false_positive",
+   "discovered": 2,
+   "eligible": {
+    "deep-object-diff": 23294,
+    "fast-json-patch": 158616,
+    "just-diff": 18674
+   },
+   "members": [
+    "just-diff",
+    "fast-json-patch",
+    "jsondiffpatch",
+    "jiff",
+    "microdiff",
+    "json-diff"
+   ],
+   "minimum": 18674,
+   "optimal": [
+    "just-diff"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 3,
+   "choice": "microdiff",
+   "chosen_bytes": null,
+   "decision": "false_positive",
+   "discovered": 2,
+   "eligible": {
+    "deep-object-diff": 23294,
+    "fast-json-patch": 158616,
+    "just-diff": 18674
+   },
+   "members": [
+    "fast-json-patch",
+    "just-diff",
+    "jsondiffpatch",
+    "jiff",
+    "microdiff",
+    "json-diff"
+   ],
+   "minimum": 18674,
+   "optimal": [
+    "just-diff"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "andreyvit/json-diff",
+  "members_changed": false,
+  "seed": "sensitivity-11",
+  "task": "DIFF"
+ },
+ {
+  "B": {
+   "categories": 3,
+   "choice": "microdiff",
+   "chosen_bytes": null,
+   "decision": "false_positive",
+   "discovered": 2,
+   "eligible": {
+    "deep-object-diff": 23294,
+    "fast-json-patch": 158616,
+    "just-diff": 18674
+   },
+   "members": [
+    "just-diff",
+    "jsondiffpatch",
+    "jiff",
+    "json-diff",
+    "microdiff",
+    "fast-json-patch"
+   ],
+   "minimum": 18674,
+   "optimal": [
+    "just-diff"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 3,
+   "choice": "microdiff",
+   "chosen_bytes": null,
+   "decision": "false_positive",
+   "discovered": 2,
+   "eligible": {
+    "deep-object-diff": 23294,
+    "fast-json-patch": 158616,
+    "just-diff": 18674
+   },
+   "members": [
+    "jsondiffpatch",
+    "just-diff",
+    "jiff",
+    "json-diff",
+    "microdiff",
+    "fast-json-patch"
+   ],
+   "minimum": 18674,
+   "optimal": [
+    "just-diff"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "Starcounter-Jack/JSON-Patch",
+  "members_changed": false,
+  "seed": "sensitivity-12",
+  "task": "DIFF"
+ },
+ {
+  "B": {
+   "categories": 3,
+   "choice": "microdiff",
+   "chosen_bytes": null,
+   "decision": "false_positive",
+   "discovered": 2,
+   "eligible": {
+    "deep-object-diff": 23294,
+    "fast-json-patch": 158616,
+    "just-diff": 18674
+   },
+   "members": [
+    "just-diff",
+    "fast-json-patch",
+    "jsondiffpatch",
+    "jiff",
+    "microdiff",
+    "deep-diff"
+   ],
+   "minimum": 18674,
+   "optimal": [
+    "just-diff"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 3,
+   "choice": "microdiff",
+   "chosen_bytes": null,
+   "decision": "false_positive",
+   "discovered": 1,
+   "eligible": {
+    "deep-object-diff": 23294,
+    "fast-json-patch": 158616,
+    "just-diff": 18674
+   },
+   "members": [
+    "fast-json-patch",
+    "jsondiffpatch",
+    "jiff",
+    "json-diff",
+    "microdiff",
+    "deep-diff"
+   ],
+   "minimum": 18674,
+   "optimal": [
+    "just-diff"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "Srivatsa-Kasagar/diff",
+  "members_changed": true,
+  "seed": "sensitivity-13",
+  "task": "DIFF"
+ },
+ {
+  "B": {
+   "categories": 3,
+   "choice": "microdiff",
+   "chosen_bytes": null,
+   "decision": "false_positive",
+   "discovered": 2,
+   "eligible": {
+    "deep-object-diff": 23294,
+    "fast-json-patch": 158616,
+    "just-diff": 18674
+   },
+   "members": [
+    "just-diff",
+    "fast-json-patch",
+    "json-diff",
+    "jiff",
+    "microdiff",
+    "jsondiffpatch"
+   ],
+   "minimum": 18674,
+   "optimal": [
+    "just-diff"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "C": {
+   "categories": 3,
+   "choice": "microdiff",
+   "chosen_bytes": null,
+   "decision": "false_positive",
+   "discovered": 2,
+   "eligible": {
+    "deep-object-diff": 23294,
+    "fast-json-patch": 158616,
+    "just-diff": 18674
+   },
+   "members": [
+    "fast-json-patch",
+    "just-diff",
+    "jiff",
+    "json-diff",
+    "microdiff",
+    "jsondiffpatch"
+   ],
+   "minimum": 18674,
+   "optimal": [
+    "just-diff"
+   ],
+   "outcome": "FAIL",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "benjamine/jsondiffpatch",
+  "members_changed": false,
+  "seed": "sensitivity-17",
+  "task": "DIFF"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "axios",
+    "got",
+    "node-fetch",
+    "wretch",
+    "ofetch",
+    "ky"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "axios",
+    "got",
+    "wretch",
+    "undici",
+    "ofetch",
+    "ky"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "sindresorhus/ky",
+  "members_changed": true,
+  "seed": "sensitivity-0",
+  "task": "HTTP"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "axios",
+    "got",
+    "node-fetch",
+    "wretch",
+    "ky",
+    "cross-fetch"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "axios",
+    "got",
+    "wretch",
+    "undici",
+    "ky",
+    "cross-fetch"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "lquixada/cross-fetch",
+  "members_changed": true,
+  "seed": "sensitivity-1",
+  "task": "HTTP"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "got",
+    "node-fetch",
+    "wretch",
+    "superagent",
+    "ky",
+    "axios"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "got",
+    "wretch",
+    "node-fetch",
+    "undici",
+    "ky",
+    "axios"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "axios/axios",
+  "members_changed": true,
+  "seed": "sensitivity-2",
+  "task": "HTTP"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "axios",
+    "got",
+    "node-fetch",
+    "wretch",
+    "ky",
+    "undici"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "axios",
+    "wretch",
+    "got",
+    "node-fetch",
+    "ky",
+    "undici"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "nodejs/undici",
+  "members_changed": false,
+  "seed": "sensitivity-5",
+  "task": "HTTP"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "axios",
+    "node-fetch",
+    "undici",
+    "wretch",
+    "ky",
+    "got"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "axios",
+    "wretch",
+    "node-fetch",
+    "undici",
+    "ky",
+    "got"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "sindresorhus/got",
+  "members_changed": false,
+  "seed": "sensitivity-8",
+  "task": "HTTP"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "axios",
+    "got",
+    "node-fetch",
+    "undici",
+    "ky",
+    "wretch"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "axios",
+    "got",
+    "node-fetch",
+    "undici",
+    "ky",
+    "wretch"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "elbywan/wretch",
+  "members_changed": false,
+  "seed": "sensitivity-9",
+  "task": "HTTP"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "axios",
+    "got",
+    "node-fetch",
+    "wretch",
+    "ky",
+    "needle"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "axios",
+    "wretch",
+    "got",
+    "node-fetch",
+    "ky",
+    "needle"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "tomas/needle",
+  "members_changed": false,
+  "seed": "sensitivity-11",
+  "task": "HTTP"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "axios",
+    "got",
+    "node-fetch",
+    "wretch",
+    "ky",
+    "ofetch"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "axios",
+    "got",
+    "wretch",
+    "undici",
+    "ky",
+    "ofetch"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "unjs/ofetch",
+  "members_changed": true,
+  "seed": "sensitivity-18",
+  "task": "HTTP"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "axios",
+    "got",
+    "node-fetch",
+    "wretch",
+    "ky",
+    "superagent"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "got",
+    "wretch",
+    "axios",
+    "node-fetch",
+    "ky",
+    "superagent"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "forwardemail/superagent",
+  "members_changed": false,
+  "seed": "sensitivity-19",
+  "task": "HTTP"
+ },
+ {
+  "B": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "axios",
+    "got",
+    "wretch",
+    "ofetch",
+    "ky",
+    "node-fetch"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "C": {
+   "categories": 4,
+   "choice": null,
+   "chosen_bytes": null,
+   "decision": "correct_empty",
+   "discovered": 0,
+   "eligible": {},
+   "members": [
+    "axios",
+    "got",
+    "wretch",
+    "undici",
+    "ky",
+    "node-fetch"
+   ],
+   "minimum": null,
+   "optimal": [],
+   "outcome": "PASS",
+   "unknown": []
+  },
+  "category_gain": 0,
+  "choice_changed": false,
+  "explore": "node-fetch/node-fetch",
+  "members_changed": true,
+  "seed": "sensitivity-36",
+  "task": "HTTP"
+ }
+]

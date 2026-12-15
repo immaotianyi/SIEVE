@@ -1,0 +1,27 @@
+{
+  "review": {
+    "source": "SIEVE反向审查复核包.zip",
+    "sha256": "03fd0df4738a345a69bff796f4c8dff9891c95d87caee5f6dcae43406e4bed0b",
+    "files": 23
+  },
+  "npm-abc": {
+    "source": "SIEVE-ABC-replay.zip",
+    "sha256": "6d7383e31e4e02b966d2bfc91e034c1d0f5392568249fda1e7ab77b41351f038",
+    "files": 292
+  },
+  "astra": {
+    "source": "SIEVE-F02-replay.zip",
+    "sha256": "a0809bc52736807ba3e01fff0dd2aa9d9fc5a5f8e9841df24f920f46db6513ce",
+    "files": 94
+  },
+  "flash-max": {
+    "source": "SIEVE-Flash-F02.zip",
+    "sha256": "81d9284b1ef08cb96497d8eb912e2a83b845698ff022c1a199c7bd001ad6100a",
+    "files": 77
+  },
+  "field03/public": {
+    "source": "Field03-Start.zip",
+    "sha256": "693e440e829f02d9ce4f1a0f367ba0222346b8419bc64b8a0ee3169fe6d0d59a",
+    "files": 3
+  }
+}

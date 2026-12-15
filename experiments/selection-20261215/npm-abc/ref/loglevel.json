@@ -1,0 +1,36 @@
+{
+ "fetch": [
+  {
+   "bytes": 22983,
+   "code": "200",
+   "ms": 1336,
+   "sha256": "9d9aadc0cb581318551ba42f04fe336e3876b42a294cae2d80500e49bdf728ee",
+   "status": 0,
+   "url": "https://registry.npmjs.org/loglevel/-/loglevel-1.9.2.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": true,
+  "entry": {
+   "ok": true,
+   "path": "lib/loglevel.js"
+  },
+  "fail": [],
+  "files": 15,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "loglevel",
+  "size": 86169,
+  "sri_verified": true,
+  "tgz_sha256": "9d9aadc0cb581318551ba42f04fe336e3876b42a294cae2d80500e49bdf728ee",
+  "type_exists": true,
+  "type_path": "index.d.ts",
+  "version": "1.9.2"
+ }
+}

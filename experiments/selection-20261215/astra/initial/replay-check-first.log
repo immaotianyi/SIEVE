@@ -1,0 +1,9 @@
+replayed {'reference': 320, 'public': 288, 'chosen': 120} mismatches 1
+Traceback (most recent call last):
+  File "<experiment>/verify.py", line 108, in <module>
+    if '--functional' in sys.argv:replay()
+                                  ~~~~~~^^
+  File "<experiment>/verify.py", line 104, in replay
+    assert not errors,errors[:8]
+           ^^^^^^^^^^
+AssertionError: [['JSON', 'h', 'reference', '"{\\"p\\":false,\\"s\\":\\"001\\",\\"b\\":[true,0,\\"中\\"]}"']]

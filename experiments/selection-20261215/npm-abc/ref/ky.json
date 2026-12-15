@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 161121,
+   "code": "200",
+   "ms": 857,
+   "sha256": "43089133844291528e77a3af94719bc3729f166c62a9ac9010517bb8b8819b3d",
+   "status": 0,
+   "url": "https://registry.npmjs.org/ky/-/ky-2.3.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "distribution/index.js"
+  },
+  "fail": [
+   "size"
+  ],
+  "files": 96,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "ky",
+  "size": 605752,
+  "sri_verified": true,
+  "tgz_sha256": "43089133844291528e77a3af94719bc3729f166c62a9ac9010517bb8b8819b3d",
+  "type_exists": true,
+  "type_path": "distribution/index.d.ts",
+  "version": "2.3.0"
+ }
+}

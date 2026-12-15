@@ -1,0 +1,14 @@
+A 1 95210 of 21000 accepted False
+Traceback (most recent call last):
+  File "<experiment>/follow.py", line 48, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "<experiment>/follow.py", line 46, in main
+    if not (path(a)/'seal.json').exists():run.do_arm(a)
+                                          ~~~~~~~~~~^^^
+  File "<experiment>/harness.py", line 39, in do_arm
+    first=ask(a,1,brief(a));sel,menu=extract(a,first)
+  File "<experiment>/follow.py", line 40, in ask
+    assert evidence['accepted']
+           ~~~~~~~~^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,17 @@
+{
+ "fetch": [
+  {
+   "bytes": 11808,
+   "code": "200",
+   "ms": 666,
+   "sha256": "522522df30a4f22f953ad0594c9da842f4aa91a6b6f0af15e6f00d24d3c8eb78",
+   "status": 0,
+   "url": "https://registry.npmjs.org/loglevelnext/-/loglevelnext-6.0.0.tgz"
+  }
+ ],
+ "proof": {
+  "eligible": null,
+  "error": "AssertionError",
+  "line": 42
+ }
+}

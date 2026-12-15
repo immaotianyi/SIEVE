@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 3652,
+   "code": "200",
+   "ms": 749,
+   "sha256": "bb629d6c832b73a127f1623867a2bf2f161fa0bb185dbecb632a878621b8f78f",
+   "status": 0,
+   "url": "https://registry.npmjs.org/anymatch/-/anymatch-3.1.3.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 2,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "dependencies"
+  ],
+  "files": 5,
+  "gyp": false,
+  "hooks": [],
+  "license": "ISC",
+  "name": "anymatch",
+  "size": 9654,
+  "sri_verified": true,
+  "tgz_sha256": "bb629d6c832b73a127f1623867a2bf2f161fa0bb185dbecb632a878621b8f78f",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "3.1.3"
+ }
+}

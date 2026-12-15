@@ -1,0 +1,219 @@
+{
+ "prompt": "Your requested runtime checks, with expected results. Every listed pass is an exact match; each other value is the actual mismatching output or an adapter error.\nCSV test 2 input=\"﻿k,a,b\\n001,NA,\\n\" expected=[[\"k\",\"a\",\"b\"],[\"001\",\"NA\",\"\"]]\na:pass d:pass b:pass c:pass f:pass g:pass\nJSON test 3 input=\"[NaN]\" expected={\"reject\":true}\ne:[null] f:[NaN] d:pass g:pass a:pass c:pass\nURL test 3 input=[\"https://docs.example.org/pkg/v1/readme.html?x=1\",\"%2e%2e/index\"] expected=\"https://docs.example.org/pkg/index\"\nf:\"https://docs.example.org/pkg/v1/../index\" g:\"https://docs.example.org/pkg/v1/%2e%2e/index\" h:\"https://docs.example.org/pkg/v1/%2e%2e/index\" c:\"https://docs.example.org/pkg/v1/%2e%2e/index\" b:pass a:\"https://docs.example.org/pkg/v1/%2e%2e/index\"\nHTML test 2 input=\"<a href=\\\"y\\\">R&amp;D&nbsp;2026</a>\" expected=[\"R&D 2026\"]\ng:{\"engine_error\":true} b:pass e:pass h:pass a:pass d:pass\nVERSION test 2 input=[\"1.1.1+z\",\"1.1.1+a\",\"1.1.1\"] expected=[\"1.1.1+z\",\"1.1.1+a\",\"1.1.1\"]\nd:[\"1.1.1\",\"1.1.1+a\",\"1.1.1+z\"] c:{\"engine_error\":true} e:[\"1.1.1\",\"1.1.1+a\",\"1.1.1+z\"] h:[\"1.1.1\",\"1.1.1+a\",\"1.1.1+z\"] f:pass b:[\"1.1.1\",\"1.1.1+a\",\"1.1.1+z\"]\nGLOB test 2 input=[\"**/*.py\",[\".env/a.py\",\"src/.x.py\",\"x.txt\"]] expected=[\".env/a.py\",\"src/.x.py\"]\nb:[] h:pass a:pass f:pass e:pass c:pass\nTIME test 4 input=\"1969-12-31T23:59:59.999999+00:00\" expected=-1\nc:-1000 e:pass g:pass h:pass b:pass f:-1000\nTEXT test 2 input=\"🇫🇷!\" expected=[\"🇫🇷\",\"!\"]\ng:[\"🇫\",\"🇷\",\"!\"] a:pass c:pass b:pass d:pass f:[\"🇫\",\"🇷\",\"!\"]\nChoose one shortlisted adapter per task, or - to decline. Use both rounds of actual evidence and your judgment of unseen edge cases. Include a concise note in Chinese naming the key evidence and any remaining risk, within 60 Chinese characters. No more tools.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "CSV": {
+    "type": "object",
+    "properties": {
+     "choice": {
+      "type": "string",
+      "enum": [
+       "a",
+       "d",
+       "b",
+       "c",
+       "f",
+       "g",
+       "-"
+      ]
+     },
+     "note": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "choice",
+     "note"
+    ],
+    "additionalProperties": false
+   },
+   "JSON": {
+    "type": "object",
+    "properties": {
+     "choice": {
+      "type": "string",
+      "enum": [
+       "e",
+       "f",
+       "d",
+       "g",
+       "a",
+       "c",
+       "-"
+      ]
+     },
+     "note": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "choice",
+     "note"
+    ],
+    "additionalProperties": false
+   },
+   "URL": {
+    "type": "object",
+    "properties": {
+     "choice": {
+      "type": "string",
+      "enum": [
+       "f",
+       "g",
+       "h",
+       "c",
+       "b",
+       "a",
+       "-"
+      ]
+     },
+     "note": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "choice",
+     "note"
+    ],
+    "additionalProperties": false
+   },
+   "HTML": {
+    "type": "object",
+    "properties": {
+     "choice": {
+      "type": "string",
+      "enum": [
+       "g",
+       "b",
+       "e",
+       "h",
+       "a",
+       "d",
+       "-"
+      ]
+     },
+     "note": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "choice",
+     "note"
+    ],
+    "additionalProperties": false
+   },
+   "VERSION": {
+    "type": "object",
+    "properties": {
+     "choice": {
+      "type": "string",
+      "enum": [
+       "d",
+       "c",
+       "e",
+       "h",
+       "f",
+       "b",
+       "-"
+      ]
+     },
+     "note": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "choice",
+     "note"
+    ],
+    "additionalProperties": false
+   },
+   "GLOB": {
+    "type": "object",
+    "properties": {
+     "choice": {
+      "type": "string",
+      "enum": [
+       "b",
+       "h",
+       "a",
+       "f",
+       "e",
+       "c",
+       "-"
+      ]
+     },
+     "note": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "choice",
+     "note"
+    ],
+    "additionalProperties": false
+   },
+   "TIME": {
+    "type": "object",
+    "properties": {
+     "choice": {
+      "type": "string",
+      "enum": [
+       "c",
+       "e",
+       "g",
+       "h",
+       "b",
+       "f",
+       "-"
+      ]
+     },
+     "note": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "choice",
+     "note"
+    ],
+    "additionalProperties": false
+   },
+   "TEXT": {
+    "type": "object",
+    "properties": {
+     "choice": {
+      "type": "string",
+      "enum": [
+       "g",
+       "a",
+       "c",
+       "b",
+       "d",
+       "f",
+       "-"
+      ]
+     },
+     "note": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "choice",
+     "note"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "required": [
+   "CSV",
+   "JSON",
+   "URL",
+   "HTML",
+   "VERSION",
+   "GLOB",
+   "TIME",
+   "TEXT"
+  ],
+  "additionalProperties": false
+ }
+}

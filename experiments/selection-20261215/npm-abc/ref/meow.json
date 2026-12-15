@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 92457,
+   "code": "200",
+   "ms": 984,
+   "sha256": "84becac6df564f4913b9ddc3748659843cb192f11a625587705f5dd9c10e7300",
+   "status": 0,
+   "url": "https://registry.npmjs.org/meow/-/meow-14.1.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "build/index.js"
+  },
+  "fail": [
+   "size",
+   "types"
+  ],
+  "files": 11,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "meow",
+  "size": 410886,
+  "sri_verified": true,
+  "tgz_sha256": "84becac6df564f4913b9ddc3748659843cb192f11a625587705f5dd9c10e7300",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "14.1.0"
+ }
+}

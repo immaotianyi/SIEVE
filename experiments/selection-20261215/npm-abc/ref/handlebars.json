@@ -1,0 +1,40 @@
+{
+ "fetch": [
+  {
+   "bytes": 712317,
+   "code": "200",
+   "ms": 2202,
+   "sha256": "14f356e6cadb5b064a156d2b39dd843abba8f4b1a38ee036935adecc1a13ad9f",
+   "status": 0,
+   "url": "https://registry.npmjs.org/handlebars/-/handlebars-4.7.10.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 4,
+   "optionalDependencies": 1,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "lib/index.js"
+  },
+  "fail": [
+   "dependencies",
+   "optionalDependencies",
+   "size"
+  ],
+  "files": 118,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "handlebars",
+  "size": 2957513,
+  "sri_verified": true,
+  "tgz_sha256": "14f356e6cadb5b064a156d2b39dd843abba8f4b1a38ee036935adecc1a13ad9f",
+  "type_exists": true,
+  "type_path": "types/index.d.ts",
+  "version": "4.7.10"
+ }
+}

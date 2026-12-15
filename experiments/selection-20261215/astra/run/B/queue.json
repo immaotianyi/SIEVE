@@ -1,0 +1,462 @@
+{
+ "selected": {
+  "CSV": "adbcfg",
+  "JSON": "efdgac",
+  "URL": "fghcba",
+  "HTML": "gbehad",
+  "VERSION": "dcehfb",
+  "GLOB": "bhafec",
+  "TIME": "ceghbf",
+  "TEXT": "gacbdf"
+ },
+ "records": {
+  "CSV": [
+   {
+    "repo": "pandas-dev/pandas#a",
+    "category": "dataframe",
+    "lane": "community",
+    "priority_interval": [
+     37.5,
+     62.5
+    ]
+   },
+   {
+    "repo": "sqlite/sqlite#d",
+    "category": "database",
+    "lane": "community",
+    "priority_interval": [
+     37.5,
+     62.5
+    ]
+   },
+   {
+    "repo": "numpy/numpy#b",
+    "category": "array",
+    "lane": "community",
+    "priority_interval": [
+     37.5,
+     62.5
+    ]
+   },
+   {
+    "repo": "ruby/csv#c",
+    "category": "record",
+    "lane": "community",
+    "priority_interval": [
+     0.0,
+     25.0
+    ]
+   },
+   {
+    "repo": "python/cpython#f",
+    "category": "record",
+    "lane": "relevance",
+    "priority_interval": [
+     75.0,
+     100.0
+    ]
+   },
+   {
+    "repo": "Perl/perl5#g",
+    "category": "tokenizer",
+    "lane": "explore",
+    "priority_interval": [
+     37.5,
+     62.5
+    ]
+   }
+  ],
+  "JSON": [
+   {
+    "repo": "jqlang/jq#e",
+    "category": "filter",
+    "lane": "community",
+    "priority_interval": [
+     37.5,
+     62.5
+    ]
+   },
+   {
+    "repo": "pydantic/pydantic-core#f",
+    "category": "typed",
+    "lane": "community",
+    "priority_interval": [
+     37.5,
+     62.5
+    ]
+   },
+   {
+    "repo": "sqlite/sqlite#d",
+    "category": "database",
+    "lane": "community",
+    "priority_interval": [
+     37.5,
+     62.5
+    ]
+   },
+   {
+    "repo": "dpranke/pyjson5#g",
+    "category": "extended",
+    "lane": "community",
+    "priority_interval": [
+     37.5,
+     62.5
+    ]
+   },
+   {
+    "repo": "nodejs/node#a",
+    "category": "runtime",
+    "lane": "relevance",
+    "priority_interval": [
+     75.0,
+     100.0
+    ]
+   },
+   {
+    "repo": "python/cpython#c",
+    "category": "runtime",
+    "lane": "explore",
+    "priority_interval": [
+     50.0,
+     75.0
+    ]
+   }
+  ],
+  "URL": [
+   {
+    "repo": "psf/requests#f",
+    "category": "client",
+    "lane": "community",
+    "priority_interval": [
+     75.0,
+     100.0
+    ]
+   },
+   {
+    "repo": "nodejs/node#g",
+    "category": "stdlib",
+    "lane": "community",
+    "priority_interval": [
+     75.0,
+     100.0
+    ]
+   },
+   {
+    "repo": "lxml/lxml#h",
+    "category": "markup",
+    "lane": "community",
+    "priority_interval": [
+     37.5,
+     62.5
+    ]
+   },
+   {
+    "repo": "ruby/uri#c",
+    "category": "stdlib",
+    "lane": "community",
+    "priority_interval": [
+     25.0,
+     50.0
+    ]
+   },
+   {
+    "repo": "nodejs/node#b",
+    "category": "web",
+    "lane": "relevance",
+    "priority_interval": [
+     37.5,
+     62.5
+    ]
+   },
+   {
+    "repo": "python/cpython#a",
+    "category": "stdlib",
+    "lane": "explore",
+    "priority_interval": [
+     50.0,
+     75.0
+    ]
+   }
+  ],
+  "HTML": [
+   {
+    "repo": "python/cpython#g",
+    "category": "xml",
+    "lane": "community",
+    "priority_interval": [
+     75.0,
+     100.0
+    ]
+   },
+   {
+    "repo": "lxml/lxml#b",
+    "category": "xpath",
+    "lane": "community",
+    "priority_interval": [
+     37.5,
+     62.5
+    ]
+   },
+   {
+    "repo": "kentfredric/HTML-Tree#e",
+    "category": "tree",
+    "lane": "community",
+    "priority_interval": [
+     37.5,
+     62.5
+    ]
+   },
+   {
+    "repo": "lxml/lxml#h",
+    "category": "xpath",
+    "lane": "community",
+    "priority_interval": [
+     37.5,
+     62.5
+    ]
+   },
+   {
+    "repo": "beautifulsoup/beautifulsoup4#a",
+    "category": "tree",
+    "lane": "relevance",
+    "priority_interval": [
+     0,
+     100.0
+    ]
+   },
+   {
+    "repo": "python/cpython#d",
+    "category": "events",
+    "lane": "explore",
+    "priority_interval": [
+     37.5,
+     62.5
+    ]
+   }
+  ],
+  "VERSION": [
+   {
+    "repo": "nodejs/node#d",
+    "category": "collation",
+    "lane": "community",
+    "priority_interval": [
+     75.0,
+     100.0
+    ]
+   },
+   {
+    "repo": "rubygems/rubygems#c",
+    "category": "package",
+    "lane": "community",
+    "priority_interval": [
+     50.0,
+     75.0
+    ]
+   },
+   {
+    "repo": "apple-oss-distributions/text_cmds#e",
+    "category": "system",
+    "lane": "community",
+    "priority_interval": [
+     37.5,
+     62.5
+    ]
+   },
+   {
+    "repo": "python/cpython#h",
+    "category": "natural",
+    "lane": "community",
+    "priority_interval": [
+     37.5,
+     62.5
+    ]
+   },
+   {
+    "repo": "npm/node-semver#f",
+    "category": "package",
+    "lane": "relevance",
+    "priority_interval": [
+     62.5,
+     87.5
+    ]
+   },
+   {
+    "repo": "git/git#b",
+    "category": "vcs",
+    "lane": "explore",
+    "priority_interval": [
+     37.5,
+     62.5
+    ]
+   }
+  ],
+  "GLOB": [
+   {
+    "repo": "nodejs/node#b",
+    "category": "pattern",
+    "lane": "community",
+    "priority_interval": [
+     75.0,
+     100.0
+    ]
+   },
+   {
+    "repo": "python/cpython#h",
+    "category": "walker",
+    "lane": "community",
+    "priority_interval": [
+     75.0,
+     100.0
+    ]
+   },
+   {
+    "repo": "python/cpython#a",
+    "category": "pattern",
+    "lane": "community",
+    "priority_interval": [
+     46.88,
+     71.88
+    ]
+   },
+   {
+    "repo": "BurntSushi/ripgrep#f",
+    "category": "walker",
+    "lane": "community",
+    "priority_interval": [
+     0.0,
+     25.0
+    ]
+   },
+   {
+    "repo": "python/cpython#e",
+    "category": "pattern",
+    "lane": "relevance",
+    "priority_interval": [
+     46.88,
+     71.88
+    ]
+   },
+   {
+    "repo": "git/git#c",
+    "category": "vcs",
+    "lane": "explore",
+    "priority_interval": [
+     37.5,
+     62.5
+    ]
+   }
+  ],
+  "TIME": [
+   {
+    "repo": "nodejs/node#c",
+    "category": "stdlib",
+    "lane": "community",
+    "priority_interval": [
+     75.0,
+     100.0
+    ]
+   },
+   {
+    "repo": "pandas-dev/pandas#e",
+    "category": "dataframe",
+    "lane": "community",
+    "priority_interval": [
+     37.5,
+     62.5
+    ]
+   },
+   {
+    "repo": "pydantic/pydantic-core#g",
+    "category": "typed",
+    "lane": "community",
+    "priority_interval": [
+     37.5,
+     62.5
+    ]
+   },
+   {
+    "repo": "dateutil/dateutil#h",
+    "category": "library",
+    "lane": "community",
+    "priority_interval": [
+     37.5,
+     62.5
+    ]
+   },
+   {
+    "repo": "dateutil/dateutil#b",
+    "category": "library",
+    "lane": "relevance",
+    "priority_interval": [
+     37.5,
+     62.5
+    ]
+   },
+   {
+    "repo": "sqlite/sqlite#f",
+    "category": "database",
+    "lane": "explore",
+    "priority_interval": [
+     37.5,
+     62.5
+    ]
+   }
+  ],
+  "TEXT": [
+   {
+    "repo": "nodejs/node#g",
+    "category": "scalar",
+    "lane": "community",
+    "priority_interval": [
+     75.0,
+     100.0
+    ]
+   },
+   {
+    "repo": "nodejs/node#a",
+    "category": "icu",
+    "lane": "community",
+    "priority_interval": [
+     37.5,
+     62.5
+    ]
+   },
+   {
+    "repo": "ruby/ruby#c",
+    "category": "runtime",
+    "lane": "community",
+    "priority_interval": [
+     37.5,
+     62.5
+    ]
+   },
+   {
+    "repo": "Perl/perl5#b",
+    "category": "regex",
+    "lane": "community",
+    "priority_interval": [
+     37.5,
+     62.5
+    ]
+   },
+   {
+    "repo": "jquast/wcwidth#d",
+    "category": "library",
+    "lane": "relevance",
+    "priority_interval": [
+     37.5,
+     62.5
+    ]
+   },
+   {
+    "repo": "sqlite/sqlite#f",
+    "category": "scalar",
+    "lane": "explore",
+    "priority_interval": [
+     0.0,
+     25.0
+    ]
+   }
+  ]
+ }
+}

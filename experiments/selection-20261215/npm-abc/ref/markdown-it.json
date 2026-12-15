@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 594614,
+   "code": "200",
+   "ms": 1808,
+   "sha256": "78843d5de9cb8f96d57c544fe737ec9b0bde8dd9389c7c1966bdd61fd7cfadc3",
+   "status": 0,
+   "url": "https://registry.npmjs.org/markdown-it/-/markdown-it-15.1.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 6,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "dist/markdown-it.mjs"
+  },
+  "fail": [
+   "dependencies",
+   "size"
+  ],
+  "files": 14,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "markdown-it",
+  "size": 2087571,
+  "sri_verified": true,
+  "tgz_sha256": "78843d5de9cb8f96d57c544fe737ec9b0bde8dd9389c7c1966bdd61fd7cfadc3",
+  "type_exists": true,
+  "type_path": "dist/markdown-it.d.cts",
+  "version": "15.1.0"
+ }
+}

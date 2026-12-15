@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 307543,
+   "code": "200",
+   "ms": 1316,
+   "sha256": "7d30727d09622fc7d9483153e369a7b8f3a879a10733cb45cbd7ac7e067dc4b4",
+   "status": 0,
+   "url": "https://registry.npmjs.org/csv-parse/-/csv-parse-7.0.3.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "lib/index.js"
+  },
+  "fail": [
+   "size"
+  ],
+  "files": 33,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "csv-parse",
+  "size": 1610302,
+  "sri_verified": true,
+  "tgz_sha256": "7d30727d09622fc7d9483153e369a7b8f3a879a10733cb45cbd7ac7e067dc4b4",
+  "type_exists": true,
+  "type_path": "dist/esm/index.d.ts",
+  "version": "7.0.3"
+ }
+}

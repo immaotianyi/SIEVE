@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 49960,
+   "code": "200",
+   "ms": 1300,
+   "sha256": "60c8fc44136317216855446383972d2d6e5f32a30c12b0db8a1af3eb44b55edf",
+   "status": 0,
+   "url": "https://registry.npmjs.org/yaml-front-matter/-/yaml-front-matter-4.1.1.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 2,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "dist/yamlFront.js"
+  },
+  "fail": [
+   "dependencies",
+   "types"
+  ],
+  "files": 20,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "yaml-front-matter",
+  "size": 213963,
+  "sri_verified": true,
+  "tgz_sha256": "60c8fc44136317216855446383972d2d6e5f32a30c12b0db8a1af3eb44b55edf",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "4.1.1"
+ }
+}

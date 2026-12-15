@@ -1,0 +1,385 @@
+{
+ "CSV": {
+  "test": "2",
+  "calls": {
+   "a": {
+    "ok": true,
+    "actual": [
+     [
+      "k",
+      "a",
+      "b"
+     ],
+     [
+      "001",
+      "NA",
+      ""
+     ]
+    ]
+   },
+   "d": {
+    "ok": true,
+    "actual": [
+     [
+      "k",
+      "a",
+      "b"
+     ],
+     [
+      "001",
+      "NA",
+      ""
+     ]
+    ]
+   },
+   "b": {
+    "ok": true,
+    "actual": [
+     [
+      "k",
+      "a",
+      "b"
+     ],
+     [
+      "001",
+      "NA",
+      ""
+     ]
+    ]
+   },
+   "c": {
+    "ok": true,
+    "actual": [
+     [
+      "k",
+      "a",
+      "b"
+     ],
+     [
+      "001",
+      "NA",
+      ""
+     ]
+    ]
+   },
+   "f": {
+    "ok": true,
+    "actual": [
+     [
+      "k",
+      "a",
+      "b"
+     ],
+     [
+      "001",
+      "NA",
+      ""
+     ]
+    ]
+   },
+   "g": {
+    "ok": true,
+    "actual": [
+     [
+      "k",
+      "a",
+      "b"
+     ],
+     [
+      "001",
+      "NA",
+      ""
+     ]
+    ]
+   }
+  }
+ },
+ "JSON": {
+  "test": "3",
+  "calls": {
+   "e": {
+    "ok": false,
+    "actual": [
+     null
+    ]
+   },
+   "f": {
+    "ok": false,
+    "actual": [
+     NaN
+    ]
+   },
+   "d": {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   "g": {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   "a": {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   },
+   "c": {
+    "ok": true,
+    "actual": {
+     "reject": true
+    }
+   }
+  }
+ },
+ "URL": {
+  "test": "3",
+  "calls": {
+   "f": {
+    "ok": false,
+    "actual": "https://docs.example.org/pkg/v1/../index"
+   },
+   "g": {
+    "ok": false,
+    "actual": "https://docs.example.org/pkg/v1/%2e%2e/index"
+   },
+   "h": {
+    "ok": false,
+    "actual": "https://docs.example.org/pkg/v1/%2e%2e/index"
+   },
+   "c": {
+    "ok": false,
+    "actual": "https://docs.example.org/pkg/v1/%2e%2e/index"
+   },
+   "b": {
+    "ok": true,
+    "actual": "https://docs.example.org/pkg/index"
+   },
+   "a": {
+    "ok": false,
+    "actual": "https://docs.example.org/pkg/v1/%2e%2e/index"
+   }
+  }
+ },
+ "HTML": {
+  "test": "2",
+  "calls": {
+   "g": {
+    "ok": false,
+    "actual": {
+     "engine_error": true
+    },
+    "exception": "ParseError",
+    "detail": "undefined entity: line 1, column 22"
+   },
+   "b": {
+    "ok": true,
+    "actual": [
+     "R&D 2026"
+    ]
+   },
+   "e": {
+    "ok": true,
+    "actual": [
+     "R&D 2026"
+    ]
+   },
+   "h": {
+    "ok": true,
+    "actual": [
+     "R&D 2026"
+    ]
+   },
+   "a": {
+    "ok": true,
+    "actual": [
+     "R&D 2026"
+    ]
+   },
+   "d": {
+    "ok": true,
+    "actual": [
+     "R&D 2026"
+    ]
+   }
+  }
+ },
+ "VERSION": {
+  "test": "2",
+  "calls": {
+   "d": {
+    "ok": false,
+    "actual": [
+     "1.1.1",
+     "1.1.1+a",
+     "1.1.1+z"
+    ]
+   },
+   "c": {
+    "ok": false,
+    "actual": {
+     "engine_error": true
+    },
+    "exception": "RuntimeError",
+    "detail": "('ruby', 1, '/System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib/ruby/2.6.0/rubygems/version.rb:212:in `initiali')"
+   },
+   "e": {
+    "ok": false,
+    "actual": [
+     "1.1.1",
+     "1.1.1+a",
+     "1.1.1+z"
+    ]
+   },
+   "h": {
+    "ok": false,
+    "actual": [
+     "1.1.1",
+     "1.1.1+a",
+     "1.1.1+z"
+    ]
+   },
+   "f": {
+    "ok": true,
+    "actual": [
+     "1.1.1+z",
+     "1.1.1+a",
+     "1.1.1"
+    ]
+   },
+   "b": {
+    "ok": false,
+    "actual": [
+     "1.1.1",
+     "1.1.1+a",
+     "1.1.1+z"
+    ]
+   }
+  }
+ },
+ "GLOB": {
+  "test": "2",
+  "calls": {
+   "b": {
+    "ok": false,
+    "actual": []
+   },
+   "h": {
+    "ok": true,
+    "actual": [
+     ".env/a.py",
+     "src/.x.py"
+    ]
+   },
+   "a": {
+    "ok": true,
+    "actual": [
+     ".env/a.py",
+     "src/.x.py"
+    ]
+   },
+   "f": {
+    "ok": true,
+    "actual": [
+     ".env/a.py",
+     "src/.x.py"
+    ]
+   },
+   "e": {
+    "ok": true,
+    "actual": [
+     ".env/a.py",
+     "src/.x.py"
+    ]
+   },
+   "c": {
+    "ok": true,
+    "actual": [
+     ".env/a.py",
+     "src/.x.py"
+    ]
+   }
+  }
+ },
+ "TIME": {
+  "test": "4",
+  "calls": {
+   "c": {
+    "ok": false,
+    "actual": -1000
+   },
+   "e": {
+    "ok": true,
+    "actual": -1
+   },
+   "g": {
+    "ok": true,
+    "actual": -1
+   },
+   "h": {
+    "ok": true,
+    "actual": -1
+   },
+   "b": {
+    "ok": true,
+    "actual": -1
+   },
+   "f": {
+    "ok": false,
+    "actual": -1000
+   }
+  }
+ },
+ "TEXT": {
+  "test": "2",
+  "calls": {
+   "g": {
+    "ok": false,
+    "actual": [
+     "🇫",
+     "🇷",
+     "!"
+    ]
+   },
+   "a": {
+    "ok": true,
+    "actual": [
+     "🇫🇷",
+     "!"
+    ]
+   },
+   "c": {
+    "ok": true,
+    "actual": [
+     "🇫🇷",
+     "!"
+    ]
+   },
+   "b": {
+    "ok": true,
+    "actual": [
+     "🇫🇷",
+     "!"
+    ]
+   },
+   "d": {
+    "ok": true,
+    "actual": [
+     "🇫🇷",
+     "!"
+    ]
+   },
+   "f": {
+    "ok": false,
+    "actual": [
+     "🇫",
+     "🇷",
+     "!"
+    ]
+   }
+  }
+ }
+}

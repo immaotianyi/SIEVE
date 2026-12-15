@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 25065,
+   "code": "200",
+   "ms": 607,
+   "sha256": "a2aeffad72f2a5236cb71f351ad09c6aff0c49cae0d90b17698d9872dd7502d5",
+   "status": 0,
+   "url": "https://registry.npmjs.org/cleye/-/cleye-2.7.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 3,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "dist/index.mjs"
+  },
+  "fail": [
+   "dependencies",
+   "size"
+  ],
+  "files": 12,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "cleye",
+  "size": 80173,
+  "sri_verified": true,
+  "tgz_sha256": "a2aeffad72f2a5236cb71f351ad09c6aff0c49cae0d90b17698d9872dd7502d5",
+  "type_exists": true,
+  "type_path": "dist/index.d.cts",
+  "version": "2.7.0"
+ }
+}

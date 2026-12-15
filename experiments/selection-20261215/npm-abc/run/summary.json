@@ -1,0 +1,260 @@
+{
+ "A": {
+  "archived": 2,
+  "categories": 36,
+  "claims": {
+   "FAILED": 48,
+   "UNKNOWN": 146,
+   "VERIFIED": 94
+  },
+  "disposition": {
+   "correct_empty": 3,
+   "false_positive": 3,
+   "optimal": 5,
+   "unresolved": 1
+  },
+  "events": 72,
+  "grade": {
+   "FAIL": 3,
+   "PASS": 8,
+   "UNKNOWN": 1
+  },
+  "local_bytes": 57170,
+  "local_ms": 2.957,
+  "manifest_bytes": 235407,
+  "pool_recall": [
+   20,
+   23
+  ],
+  "qualified": {
+   "FAIL": 3,
+   "PASS": 8,
+   "UNKNOWN": 1
+  },
+  "triage_accept": [
+   5,
+   8
+  ]
+ },
+ "AB": {
+  "new_false_positives": [],
+  "primary": {
+   "exact_sign_p": 0.5,
+   "loss": 2,
+   "tie": 9,
+   "unresolved": 1,
+   "win": 0
+  },
+  "qualified": {
+   "exact_sign_p": 1,
+   "loss": 0,
+   "tie": 10,
+   "unresolved": 1,
+   "win": 1
+  }
+ },
+ "AC": {
+  "new_false_positives": [],
+  "primary": {
+   "exact_sign_p": 0.5,
+   "loss": 2,
+   "tie": 9,
+   "unresolved": 1,
+   "win": 0
+  },
+  "qualified": {
+   "exact_sign_p": 1,
+   "loss": 1,
+   "tie": 9,
+   "unresolved": 1,
+   "win": 1
+  }
+ },
+ "B": {
+  "archived": 1,
+  "categories": 50,
+  "claims": {
+   "FAILED": 56,
+   "UNKNOWN": 146,
+   "VERIFIED": 86
+  },
+  "disposition": {
+   "correct_empty": 3,
+   "false_positive": 2,
+   "larger": 3,
+   "optimal": 3,
+   "unresolved": 1
+  },
+  "events": 72,
+  "grade": {
+   "FAIL": 5,
+   "PASS": 6,
+   "UNKNOWN": 1
+  },
+  "local_bytes": 200197,
+  "local_ms": 3765.419,
+  "manifest_bytes": 386454,
+  "pool_recall": [
+   14,
+   23
+  ],
+  "qualified": {
+   "FAIL": 2,
+   "PASS": 9,
+   "UNKNOWN": 1
+  },
+  "triage_accept": [
+   6,
+   8
+  ]
+ },
+ "BC": {
+  "new_false_positives": [],
+  "primary": {
+   "exact_sign_p": null,
+   "loss": 0,
+   "tie": 11,
+   "unresolved": 1,
+   "win": 0
+  },
+  "qualified": {
+   "exact_sign_p": 1,
+   "loss": 1,
+   "tie": 10,
+   "unresolved": 1,
+   "win": 0
+  }
+ },
+ "C": {
+  "archived": 1,
+  "categories": 52,
+  "claims": {
+   "FAILED": 56,
+   "UNKNOWN": 145,
+   "VERIFIED": 87
+  },
+  "disposition": {
+   "correct_empty": 3,
+   "false_positive": 2,
+   "larger": 2,
+   "miss": 1,
+   "optimal": 3,
+   "unresolved": 1
+  },
+  "events": 72,
+  "grade": {
+   "FAIL": 5,
+   "PASS": 6,
+   "UNKNOWN": 1
+  },
+  "local_bytes": 200411,
+  "local_ms": 3959.84,
+  "manifest_bytes": 386304,
+  "pool_recall": [
+   14,
+   23
+  ],
+  "qualified": {
+   "FAIL": 3,
+   "PASS": 8,
+   "UNKNOWN": 1
+  },
+  "triage_accept": [
+   5,
+   8
+  ]
+ },
+ "archives": {
+  "attempts": 121,
+  "bytes": 15334657,
+  "http": {
+   "200": 121
+  },
+  "ms": 136836
+ },
+ "categories_available": 53,
+ "github": {
+  "attempts": 6,
+  "bytes": 25331,
+  "http": {
+   "0": 6
+  },
+  "ms": 12808
+ },
+ "registry": {
+  "attempts": 120,
+  "bytes": 525352,
+  "http": {
+   "200": 120
+  },
+  "ms": 134416
+ },
+ "sensitivity": {
+  "by_task": {
+   "CLI": {
+    "optimal to optimal": 10
+   },
+   "COLOR": {
+    "false_positive to false_positive": 1,
+    "optimal to optimal": 9
+   },
+   "CSV": {
+    "false_positive to false_positive": 1,
+    "larger to larger": 6,
+    "miss to larger": 1,
+    "miss to miss": 1,
+    "optimal to optimal": 1
+   },
+   "DATE": {
+    "correct_empty to correct_empty": 10
+   },
+   "DIFF": {
+    "false_positive to false_positive": 10
+   },
+   "HTTP": {
+    "correct_empty to correct_empty": 10
+   },
+   "LOG": {
+    "unresolved to unresolved": 10
+   },
+   "MD": {
+    "optimal to optimal": 10
+   },
+   "PATTERN": {
+    "larger to larger": 9,
+    "optimal to optimal": 1
+   },
+   "SCHEMA": {
+    "optimal to optimal": 10
+   },
+   "TEMPLATE": {
+    "larger to larger": 1,
+    "larger to miss": 1,
+    "miss to miss": 7,
+    "optimal to optimal": 1
+   },
+   "YAML": {
+    "correct_empty to correct_empty": 10
+   }
+  },
+  "categories": {
+   "0": 97,
+   "1": 21,
+   "2": 2
+  },
+  "choices": 3,
+  "members": 55,
+  "primary": {
+   "loss": 0,
+   "tie": 110,
+   "unresolved": 10,
+   "win": 0
+  },
+  "qualified": {
+   "loss": 1,
+   "tie": 108,
+   "unresolved": 10,
+   "win": 1
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 1009319,
+   "code": "200",
+   "ms": 2507,
+   "sha256": "498078da47254917ea264631160880fec8936994de3e6271e9c75c542bd35832",
+   "status": 0,
+   "url": "https://registry.npmjs.org/luxon/-/luxon-3.7.2.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "build/es6/luxon.mjs"
+  },
+  "fail": [
+   "size",
+   "types"
+  ],
+  "files": 40,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "luxon",
+  "size": 4592735,
+  "sri_verified": true,
+  "tgz_sha256": "498078da47254917ea264631160880fec8936994de3e6271e9c75c542bd35832",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "3.7.2"
+ }
+}

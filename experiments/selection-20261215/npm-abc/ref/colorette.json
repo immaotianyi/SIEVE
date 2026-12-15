@@ -1,0 +1,36 @@
+{
+ "fetch": [
+  {
+   "bytes": 5063,
+   "code": "200",
+   "ms": 777,
+   "sha256": "3f7e2796633b00e3f05c5c19253afc38db5afb1c7a694bcd92bf4acb52264b62",
+   "status": 0,
+   "url": "https://registry.npmjs.org/colorette/-/colorette-2.0.20.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": true,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [],
+  "files": 6,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "colorette",
+  "size": 17009,
+  "sri_verified": true,
+  "tgz_sha256": "3f7e2796633b00e3f05c5c19253afc38db5afb1c7a694bcd92bf4acb52264b62",
+  "type_exists": true,
+  "type_path": "index.d.ts",
+  "version": "2.0.20"
+ }
+}

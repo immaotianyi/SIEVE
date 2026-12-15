@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 161047,
+   "code": "200",
+   "ms": 1369,
+   "sha256": "94f0bdd714c55103ef2496e0c65ee11cb3a7bb6547b92ca28bc4915375870041",
+   "status": 0,
+   "url": "https://registry.npmjs.org/wretch/-/wretch-3.1.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "dist/index.js"
+  },
+  "fail": [
+   "size"
+  ],
+  "files": 211,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "wretch",
+  "size": 956500,
+  "sri_verified": true,
+  "tgz_sha256": "94f0bdd714c55103ef2496e0c65ee11cb3a7bb6547b92ca28bc4915375870041",
+  "type_exists": true,
+  "type_path": "dist/index.d.ts",
+  "version": "3.1.0"
+ }
+}

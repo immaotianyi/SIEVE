@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 217611,
+   "code": "200",
+   "ms": 1474,
+   "sha256": "b2f0b3a893bbb8cc5efb6814f08b1499e19e31d5dd73683f5893382f48f6e7b3",
+   "status": 0,
+   "url": "https://registry.npmjs.org/ajv/-/ajv-8.20.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 4,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "dist/ajv.js"
+  },
+  "fail": [
+   "dependencies",
+   "size"
+  ],
+  "files": 466,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "ajv",
+  "size": 1033496,
+  "sri_verified": true,
+  "tgz_sha256": "b2f0b3a893bbb8cc5efb6814f08b1499e19e31d5dd73683f5893382f48f6e7b3",
+  "type_exists": true,
+  "type_path": "dist/ajv.d.ts",
+  "version": "8.20.0"
+ }
+}

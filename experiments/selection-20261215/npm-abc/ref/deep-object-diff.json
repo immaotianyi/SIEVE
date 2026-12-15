@@ -1,0 +1,36 @@
+{
+ "fetch": [
+  {
+   "bytes": 4857,
+   "code": "200",
+   "ms": 609,
+   "sha256": "f1bd7e4be81c487d1ba5fd7644bcacb5542222fd4786e585c41593d1ac7b581e",
+   "status": 0,
+   "url": "https://registry.npmjs.org/deep-object-diff/-/deep-object-diff-1.1.9.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": true,
+  "entry": {
+   "ok": true,
+   "path": "mjs/index.js"
+  },
+  "fail": [],
+  "files": 24,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "deep-object-diff",
+  "size": 23294,
+  "sri_verified": true,
+  "tgz_sha256": "f1bd7e4be81c487d1ba5fd7644bcacb5542222fd4786e585c41593d1ac7b581e",
+  "type_exists": true,
+  "type_path": "index.d.ts",
+  "version": "1.1.9"
+ }
+}

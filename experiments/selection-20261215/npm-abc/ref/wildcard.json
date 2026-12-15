@@ -1,0 +1,36 @@
+{
+ "fetch": [
+  {
+   "bytes": 4073,
+   "code": "200",
+   "ms": 1503,
+   "sha256": "18bac160cb5e07d9fd1c038b2468a6511f6bdce887f5fee1002bc427cbfe6856",
+   "status": 0,
+   "url": "https://registry.npmjs.org/wildcard/-/wildcard-2.0.1.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": true,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [],
+  "files": 13,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "wildcard",
+  "size": 13509,
+  "sri_verified": true,
+  "tgz_sha256": "18bac160cb5e07d9fd1c038b2468a6511f6bdce887f5fee1002bc427cbfe6856",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "2.0.1"
+ }
+}

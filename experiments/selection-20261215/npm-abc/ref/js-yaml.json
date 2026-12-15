@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 399082,
+   "code": "200",
+   "ms": 1635,
+   "sha256": "c4b440830c97caff8ac4c911007693c9bfa5a44595e0fcc24ac446897f7c2e95",
+   "status": 0,
+   "url": "https://registry.npmjs.org/js-yaml/-/js-yaml-5.6.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 1,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "dist/js-yaml.mjs"
+  },
+  "fail": [
+   "dependencies",
+   "size"
+  ],
+  "files": 13,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "js-yaml",
+  "size": 1667998,
+  "sri_verified": true,
+  "tgz_sha256": "c4b440830c97caff8ac4c911007693c9bfa5a44595e0fcc24ac446897f7c2e95",
+  "type_exists": true,
+  "type_path": "dist/js-yaml.d.ts",
+  "version": "5.6.0"
+ }
+}

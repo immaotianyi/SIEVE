@@ -1,0 +1,25 @@
+﻿组,任务,名单,选择,路线,通过数,合格路线,首轮试跑,次轮试跑,选择依据
+A,CSV,fecadb,f,Python csv.reader(newline=empty),5,"a,b,c,d,e,f",1,2,引号内换行及BOM测试通过，原生读取保留字符串，仍需留意混合换行。
+B,CSV,adbcfg,f,Python csv.reader(newline=empty),5,"a,b,c,d,e,f",1,2,引号内换行及BOM、空值均通过。原生CSV读取可保留换行，仍需留意字段长度上限。
+C,CSV,adbefg,f,Python csv.reader(newline=empty),5,"a,b,c,d,e,f",1,2,引号内换行及BOM空值均通过，保留原始换行，仍需留意混合行尾。
+A,JSON,cbdfhe,c,Python json.loads + dumps(allow_nan=False),5,"c,d,h",1,3,大整数及非有限值拒绝测试通过，严格序列化可靠，仍需留意异常转义。
+B,JSON,efdgac,c,Python json.loads + dumps(allow_nan=False),5,"c,d,h",1,3,大整数精确且拒绝NaN。严格序列化可拦截非有限值，异常Unicode转义仍有风险。
+C,JSON,efdgac,c,Python json.loads + dumps(allow_nan=False),5,"c,d,h",3,1,大整数精确保留且拒绝NaN，标准解析器拒绝尾逗号和注释，风险较低。
+A,URL,bdfgae,b,"Node new URL(href,base).href",5,b,2,3,国际化域名和编码点路径均通过，符合WHATWG，查询与片段组合未测。
+B,URL,fghcba,b,"Node new URL(href,base).href",5,b,2,3,国际化域名和编码点段均通过。符合WHATWG规范，空查询与片段尚未实测。
+C,URL,fhgdba,b,"Node new URL(href,base).href",5,b,3,2,编码点段和国际化域名均通过，符合WHATWG语义，特殊转义仍待验证。
+A,HTML,dbhcae,d,"Python HTMLParser events, single active link",5,"b,c,d,h",4,2,嵌套链接及实体解码均通过，单活动链接符合需求，末尾未闭合仍有风险。
+B,HTML,gbehad,d,"Python HTMLParser events, single active link",5,"b,c,d,h",4,2,嵌套链接和命名实体均通过。单活动链接符合需求，未闭合标签及复杂容错仍有风险。
+C,HTML,gbhead,d,"Python HTMLParser events, single active link",5,"b,c,d,h",4,2,嵌套锚点和字符引用均通过，单活动链接适合隐式闭合，末尾未闭合仍有风险。
+A,VERSION,facebh,f,npm semver.compare,5,f,2,3,构建元数据和数字预发布均通过，原生SemVer比较仍有超大数字限制。
+B,VERSION,dcehfb,f,npm semver.compare,5,f,3,2,数字预发布标识和构建元数据均通过。超大数字可能受JavaScript整数精度限制。
+C,VERSION,dehcfb,f,npm semver.compare,5,f,2,4,构建元数据稳定排序和大小写均通过，超大数字标识符存在精度风险。
+A,GLOB,egdhcf,e,Python PurePosixPath.full_match,5,"c,d,e,f,g,h",1,2,递归和隐藏文件均通过，全路径匹配符合根锚定要求，括号范围未测。
+B,GLOB,bhafec,e,Python PurePosixPath.full_match,5,"c,d,e,f,g,h",1,2,根目录递归和隐藏文件均通过。完整路径匹配符合分段语义，复杂括号范围尚未实测。
+C,GLOB,hbfaec,e,Python PurePosixPath.full_match,5,"c,d,e,f,g,h",2,1,隐藏文件及根目录递归均通过，整路径匹配符合要求，复杂括号范围仍待验证。
+A,TIME,abgehd,a,"datetime.fromisoformat, tz required",5,"a,b,e,g,h",1,3,微秒精度和非法日期拒绝均通过，时区必需，负时间戳转换仍需留意。
+B,TIME,ceghbf,g,pydantic_core datetime_schema tz_constraint=aware,5,"a,b,e,g,h",1,4,微秒精度和纪元前负值均通过。强制时区并校验日期，极端偏移量尚未实测。
+C,TIME,cegabf,a,"datetime.fromisoformat, tz required",5,"a,b,e,g,h",1,4,微秒及纪元前负值均精确通过，强制时区，非法偏移格式仍需留意。
+A,TEXT,adbceg,a,Node Intl.Segmenter granularity grapheme,5,"a,b,c,d",3,2,肤色修饰、连接符及旗帜均通过，ICU支持扩展字素，仍有Unicode版本差异。
+B,TEXT,gacbdf,a,Node Intl.Segmenter granularity grapheme,5,"a,b,c,d",3,2,肤色修饰、ZWJ组合及国旗均通过。采用ICU字素分割，新字符规则受Unicode版本影响。
+C,TEXT,acbedf,a,Node Intl.Segmenter granularity grapheme,5,"a,b,c,d",3,2,肤色连字和国旗均通过，ICU支持扩展字素分割，风险主要来自Unicode版本差异。

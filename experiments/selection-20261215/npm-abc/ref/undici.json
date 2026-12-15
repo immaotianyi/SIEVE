@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 563578,
+   "code": "200",
+   "ms": 2176,
+   "sha256": "9819815615cee4bb63cdab40ae6cc46b5956970c001ba6b27670338de42c1979",
+   "status": 0,
+   "url": "https://registry.npmjs.org/undici/-/undici-8.14.1.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "size"
+  ],
+  "files": 218,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "undici",
+  "size": 2234319,
+  "sri_verified": true,
+  "tgz_sha256": "9819815615cee4bb63cdab40ae6cc46b5956970c001ba6b27670338de42c1979",
+  "type_exists": true,
+  "type_path": "index.d.ts",
+  "version": "8.14.1"
+ }
+}

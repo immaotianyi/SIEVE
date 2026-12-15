@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 652190,
+   "code": "200",
+   "ms": 1881,
+   "sha256": "4997e59e134f01f8b7fbd7ff94e71fe61ee46d6646f404a3344f758c4a5a31f8",
+   "status": 0,
+   "url": "https://registry.npmjs.org/axios/-/axios-1.22.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 3,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "dependencies",
+   "size"
+  ],
+  "files": 94,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "axios",
+  "size": 2301821,
+  "sri_verified": true,
+  "tgz_sha256": "4997e59e134f01f8b7fbd7ff94e71fe61ee46d6646f404a3344f758c4a5a31f8",
+  "type_exists": true,
+  "type_path": "index.d.ts",
+  "version": "1.22.0"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 138719,
+   "code": "200",
+   "ms": 1237,
+   "sha256": "06fa9b00eee7d9f606dcf1e2c1b3b3def321688f590191323b7fb96e7170241f",
+   "status": 0,
+   "url": "https://registry.npmjs.org/papaparse/-/papaparse-5.7.2.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "papaparse.js"
+  },
+  "fail": [
+   "size",
+   "types"
+  ],
+  "files": 27,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "papaparse",
+  "size": 555700,
+  "sri_verified": true,
+  "tgz_sha256": "06fa9b00eee7d9f606dcf1e2c1b3b3def321688f590191323b7fb96e7170241f",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "5.7.2"
+ }
+}

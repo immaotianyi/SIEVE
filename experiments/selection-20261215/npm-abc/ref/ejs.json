@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 60774,
+   "code": "200",
+   "ms": 944,
+   "sha256": "1e77def2bb9a66761aded08e3354b02d92f1b15e791596fd74992fd7bef34adf",
+   "status": 0,
+   "url": "https://registry.npmjs.org/ejs/-/ejs-7.0.2.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "lib/esm/ejs.js"
+  },
+  "fail": [
+   "size"
+  ],
+  "files": 16,
+  "gyp": false,
+  "hooks": [],
+  "license": "Apache-2.0",
+  "name": "ejs",
+  "size": 218428,
+  "sri_verified": true,
+  "tgz_sha256": "1e77def2bb9a66761aded08e3354b02d92f1b15e791596fd74992fd7bef34adf",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "7.0.2"
+ }
+}

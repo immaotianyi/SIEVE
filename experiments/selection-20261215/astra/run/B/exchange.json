@@ -1,0 +1,474 @@
+{
+ "CSV": {
+  "verification": {
+   "a": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "d": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "b": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "c": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "f": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "g": {
+    "capability": "FAILED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   }
+  },
+  "diagnostic": {
+   "diagnosed": true,
+   "completed": 1,
+   "pending": null,
+   "actions": 12,
+   "counts": {
+    "OK": 12,
+    "FAILED": 0,
+    "UNKNOWN": 0
+   },
+   "claims": 24,
+   "codes": [
+    "CLAIM_UNKNOWN",
+    "COUNTEREVIDENCE"
+   ],
+   "trust": "UNVERIFIED_AGENT_REPORT",
+   "adoption": "BLOCKED",
+   "promotion": "NONE"
+  }
+ },
+ "JSON": {
+  "verification": {
+   "e": {
+    "capability": "FAILED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "f": {
+    "capability": "FAILED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "d": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "g": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "a": {
+    "capability": "FAILED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "c": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   }
+  },
+  "diagnostic": {
+   "diagnosed": true,
+   "completed": 1,
+   "pending": null,
+   "actions": 12,
+   "counts": {
+    "OK": 12,
+    "FAILED": 0,
+    "UNKNOWN": 0
+   },
+   "claims": 24,
+   "codes": [
+    "CLAIM_UNKNOWN",
+    "COUNTEREVIDENCE"
+   ],
+   "trust": "UNVERIFIED_AGENT_REPORT",
+   "adoption": "BLOCKED",
+   "promotion": "NONE"
+  }
+ },
+ "URL": {
+  "verification": {
+   "f": {
+    "capability": "FAILED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "g": {
+    "capability": "FAILED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "h": {
+    "capability": "FAILED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "c": {
+    "capability": "FAILED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "b": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "a": {
+    "capability": "FAILED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   }
+  },
+  "diagnostic": {
+   "diagnosed": true,
+   "completed": 1,
+   "pending": null,
+   "actions": 12,
+   "counts": {
+    "OK": 12,
+    "FAILED": 0,
+    "UNKNOWN": 0
+   },
+   "claims": 24,
+   "codes": [
+    "CLAIM_UNKNOWN",
+    "COUNTEREVIDENCE"
+   ],
+   "trust": "UNVERIFIED_AGENT_REPORT",
+   "adoption": "BLOCKED",
+   "promotion": "NONE"
+  }
+ },
+ "HTML": {
+  "verification": {
+   "g": {
+    "capability": "FAILED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "b": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "e": {
+    "capability": "FAILED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "h": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "a": {
+    "capability": "FAILED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "d": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   }
+  },
+  "diagnostic": {
+   "diagnosed": true,
+   "completed": 1,
+   "pending": null,
+   "actions": 12,
+   "counts": {
+    "OK": 12,
+    "FAILED": 0,
+    "UNKNOWN": 0
+   },
+   "claims": 24,
+   "codes": [
+    "CLAIM_UNKNOWN",
+    "COUNTEREVIDENCE"
+   ],
+   "trust": "UNVERIFIED_AGENT_REPORT",
+   "adoption": "BLOCKED",
+   "promotion": "NONE"
+  }
+ },
+ "VERSION": {
+  "verification": {
+   "d": {
+    "capability": "FAILED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "c": {
+    "capability": "FAILED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "e": {
+    "capability": "FAILED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "h": {
+    "capability": "FAILED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "f": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "b": {
+    "capability": "FAILED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   }
+  },
+  "diagnostic": {
+   "diagnosed": true,
+   "completed": 1,
+   "pending": null,
+   "actions": 12,
+   "counts": {
+    "OK": 12,
+    "FAILED": 0,
+    "UNKNOWN": 0
+   },
+   "claims": 24,
+   "codes": [
+    "CLAIM_UNKNOWN",
+    "COUNTEREVIDENCE"
+   ],
+   "trust": "UNVERIFIED_AGENT_REPORT",
+   "adoption": "BLOCKED",
+   "promotion": "NONE"
+  }
+ },
+ "GLOB": {
+  "verification": {
+   "b": {
+    "capability": "FAILED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "h": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "a": {
+    "capability": "FAILED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "f": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "e": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "c": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   }
+  },
+  "diagnostic": {
+   "diagnosed": true,
+   "completed": 1,
+   "pending": null,
+   "actions": 12,
+   "counts": {
+    "OK": 12,
+    "FAILED": 0,
+    "UNKNOWN": 0
+   },
+   "claims": 24,
+   "codes": [
+    "CLAIM_UNKNOWN",
+    "COUNTEREVIDENCE"
+   ],
+   "trust": "UNVERIFIED_AGENT_REPORT",
+   "adoption": "BLOCKED",
+   "promotion": "NONE"
+  }
+ },
+ "TIME": {
+  "verification": {
+   "c": {
+    "capability": "FAILED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "e": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "g": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "h": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "b": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "f": {
+    "capability": "FAILED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   }
+  },
+  "diagnostic": {
+   "diagnosed": true,
+   "completed": 1,
+   "pending": null,
+   "actions": 12,
+   "counts": {
+    "OK": 12,
+    "FAILED": 0,
+    "UNKNOWN": 0
+   },
+   "claims": 24,
+   "codes": [
+    "CLAIM_UNKNOWN",
+    "COUNTEREVIDENCE"
+   ],
+   "trust": "UNVERIFIED_AGENT_REPORT",
+   "adoption": "BLOCKED",
+   "promotion": "NONE"
+  }
+ },
+ "TEXT": {
+  "verification": {
+   "g": {
+    "capability": "FAILED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "a": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "c": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "b": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "d": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   },
+   "f": {
+    "capability": "FAILED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+   }
+  },
+  "diagnostic": {
+   "diagnosed": true,
+   "completed": 1,
+   "pending": null,
+   "actions": 12,
+   "counts": {
+    "OK": 12,
+    "FAILED": 0,
+    "UNKNOWN": 0
+   },
+   "claims": 24,
+   "codes": [
+    "CLAIM_UNKNOWN",
+    "COUNTEREVIDENCE"
+   ],
+   "trust": "UNVERIFIED_AGENT_REPORT",
+   "adoption": "BLOCKED",
+   "promotion": "NONE"
+  }
+ }
+}

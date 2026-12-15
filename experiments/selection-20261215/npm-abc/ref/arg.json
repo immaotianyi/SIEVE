@@ -1,0 +1,36 @@
+{
+ "fetch": [
+  {
+   "bytes": 5620,
+   "code": "200",
+   "ms": 561,
+   "sha256": "29ba6d44f32304eac371359bc06eee8c0523593da9fe52e3bf604d015fc1f88d",
+   "status": 0,
+   "url": "https://registry.npmjs.org/arg/-/arg-5.0.2.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": true,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [],
+  "files": 5,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "arg",
+  "size": 13665,
+  "sri_verified": true,
+  "tgz_sha256": "29ba6d44f32304eac371359bc06eee8c0523593da9fe52e3bf604d015fc1f88d",
+  "type_exists": true,
+  "type_path": "index.d.ts",
+  "version": "5.0.2"
+ }
+}

@@ -1,0 +1,13 @@
+study,arm,model,effort,status,requests,checkpoint1,checkpoint2,checkpoint3,input_including_cache,cache_read_subset,output_including_reasoning,total,observed_ms,tasks_passed,tasks_failed,tasks_unknown,cases_passed
+astra,A,gpt-6.3-astra,medium,GRADED,3,11599,23679,36879,36388,23535,491,36879,28892,8,0,0,40
+astra,B,gpt-6.3-astra,medium,GRADED,3,11583,23825,37310,36797,23883,513,37310,27234,8,0,0,40
+astra,C,gpt-6.3-astra,medium,GRADED,3,11583,23860,37204,36780,23934,424,37204,72147,8,0,0,40
+flash-max,A,deepseek-flash,max,BUDGET_STOP,1,95210,,,17666,14976,77544,95210,311179,,,,
+flash-max,B,deepseek-flash,max,BUDGET_STOP,1,63009,,,17869,15104,45140,63009,176045,,,,
+flash-max,C,deepseek-flash,max,BUDGET_STOP,1,56761,,,17869,15744,38892,56761,156303,,,,
+flash-low,A,deepseek-flash,low,BUDGET_STOP,1,37424,,,17666,0,19758,37424,76241,,,,
+flash-low,B,deepseek-flash,low,BUDGET_STOP,1,21206,,,17869,15104,3337,21206,12657,,,,
+flash-low,C,deepseek-flash,low,BUDGET_STOP,1,37248,,,17869,15744,19379,37248,74089,,,,
+single,A,deepseek-flash,low,GRADED,1,49982,,,17955,14976,32027,49982,115800,8,0,0,40
+single,B,deepseek-flash,low,GRADED,1,42780,,,17963,15616,24817,42780,91319,8,0,0,40
+single,C,deepseek-flash,low,GRADED,1,48582,,,17961,15616,30621,48582,112857,8,0,0,40

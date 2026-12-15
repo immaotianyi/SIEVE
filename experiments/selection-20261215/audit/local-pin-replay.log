@@ -1,0 +1,17 @@
+select_pool OK
+sensitivity OK
+diagnostic OK
+Exchange paired controls OK
+Headroom and archive OK
+R12 accounting OK
+checked package hashes
+31 controls passed
+A policy sealed
+A score sealed
+B policy sealed
+B score sealed
+C policy sealed
+C score sealed
+{"A": {"grade": {"PASS": 8, "FAIL": 3, "UNKNOWN": 1}, "disposition": {"optimal": 5, "false_positive": 3, "correct_empty": 3, "unresolved": 1}, "qualified": {"PASS": 8, "FAIL": 3, "UNKNOWN": 1}, "pool_recall": [20, 23], "categories": 36, "local_bytes": 57170, "manifest_bytes": 235407, "local_ms": 3.401, "claims": {"VERIFIED": 94, "UNKNOWN": 146, "FAILED": 48}, "events": 72, "archived": 2, "triage_accept": [5, 8]}, "B": {"grade": {"PASS": 6, "FAIL": 5, "UNKNOWN": 1}, "disposition": {"optimal": 3, "false_positive": 2, "larger": 3, "correct_empty": 3, "unresolved": 1}, "qualified": {"PASS": 9, "FAIL": 2, "UNKNOWN": 1}, "pool_recall": [14, 23], "categories": 50, "local_bytes": 200197, "manifest_bytes": 386454, "local_ms": 3398.929, "claims": {"FAILED": 56, "UNKNOWN": 146, "VERIFIED": 86}, "events": 72, "archived": 1, "triage_accept": [6, 8]}, "C": {"grade": {"PASS": 6, "FAIL": 5, "UNKNOWN": 1}, "disposition": {"optimal": 3, "false_positive": 2, "larger": 2, "correct_empty": 3, "unresolved": 1, "miss": 1}, "qualified": {"PASS": 8, "FAIL": 3, "UNKNOWN": 1}, "pool_recall": [14, 23], "categories": 52, "local_bytes": 200411, "manifest_bytes": 386304, "local_ms": 2873.096, "claims": {"FAILED": 56, "UNKNOWN": 145, "VERIFIED": 87}, "events": 72, "archived": 1, "triage_accept": [5, 8]}, "AB": {"primary": {"win": 0, "loss": 2, "tie": 9, "unresolved": 1, "exact_sign_p": 0.5}, "qualified": {"win": 1, "loss": 0, "tie": 10, "unresolved": 1, "exact_sign_p": 1}, "new_false_positives": []}, "BC": {"primary": {"win": 0, "loss": 0, "tie": 11, "unresolved": 1, "exact_sign_p": null}, "qualified": {"win": 0, "loss": 1, "tie": 10, "unresolved": 1, "exact_sign_p": 1}, "new_false_positives": []}, "AC": {"primary": {"win": 0, "loss": 2, "tie": 9, "unresolved": 1, "exact_sign_p": 0.5}, "qualified": {"win": 1, "loss": 1, "tie": 9, "unresolved": 1, "exact_sign_p": 1}, "new_false_positives": []}, "registry": {"attempts": 120, "bytes": 525352, "ms": 134416, "http": {"200": 120}}, "archives": {"attempts": 121, "bytes": 15334657, "ms": 136836, "http": {"200": 121}}, "github": {"attempts": 6, "bytes": 25331, "ms": 12808, "http": {"0": 6}}, "categories_available": 53, "sensitivity": {"primary": {"win": 0, "loss": 0, "tie": 110, "unresolved": 10}, "qualified": {"win": 1, "loss": 1, "tie": 108, "unresolved": 10}, "categories": {"1": 21, "0": 97, "2": 2}, "choices": 3, "members": 55, "by_task": {"CLI": {"optimal to optimal": 10}, "COLOR": {"optimal to optimal": 9, "false_positive to false_positive": 1}, "PATTERN": {"larger to larger": 9, "optimal to optimal": 1}, "CSV": {"optimal to optimal": 1, "larger to larger": 6, "miss to larger": 1, "false_positive to false_positive": 1, "miss to miss": 1}, "YAML": {"correct_empty to correct_empty": 10}, "MD": {"optimal to optimal": 10}, "SCHEMA": {"optimal to optimal": 10}, "DATE": {"correct_empty to correct_empty": 10}, "LOG": {"unresolved to unresolved": 10}, "TEMPLATE": {"larger to miss": 1, "miss to miss": 7, "larger to larger": 1, "optimal to optimal": 1}, "DIFF": {"false_positive to false_positive": 10}, "HTTP": {"correct_empty to correct_empty": 10}}}}
+MATCH: all rosters, observations, forecasts, evaluations, gates, and sensitivity results. Timing excluded.
+Matched all nine outbound prompts, 16 SIEVE queues, 16 Exchange receipts and two outcome gates.

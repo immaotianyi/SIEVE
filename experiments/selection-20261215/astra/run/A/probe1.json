@@ -1,0 +1,384 @@
+{
+ "CSV": {
+  "test": "1",
+  "calls": {
+   "f": {
+    "ok": true,
+    "actual": [
+     [
+      "i",
+      "d"
+     ],
+     [
+      "0",
+      "a\nb"
+     ]
+    ]
+   },
+   "e": {
+    "ok": true,
+    "actual": [
+     [
+      "i",
+      "d"
+     ],
+     [
+      "0",
+      "a\nb"
+     ]
+    ]
+   },
+   "c": {
+    "ok": true,
+    "actual": [
+     [
+      "i",
+      "d"
+     ],
+     [
+      "0",
+      "a\nb"
+     ]
+    ]
+   },
+   "a": {
+    "ok": true,
+    "actual": [
+     [
+      "i",
+      "d"
+     ],
+     [
+      "0",
+      "a\nb"
+     ]
+    ]
+   },
+   "d": {
+    "ok": true,
+    "actual": [
+     [
+      "i",
+      "d"
+     ],
+     [
+      "0",
+      "a\nb"
+     ]
+    ]
+   },
+   "b": {
+    "ok": true,
+    "actual": [
+     [
+      "i",
+      "d"
+     ],
+     [
+      "0",
+      "a\nb"
+     ]
+    ]
+   }
+  }
+ },
+ "JSON": {
+  "test": "1",
+  "calls": {
+   "c": {
+    "ok": true,
+    "actual": {
+     "n": 9007199254740993
+    }
+   },
+   "b": {
+    "ok": true,
+    "actual": {
+     "n": 9007199254740993
+    }
+   },
+   "d": {
+    "ok": true,
+    "actual": {
+     "n": 9007199254740993
+    }
+   },
+   "f": {
+    "ok": true,
+    "actual": {
+     "n": 9007199254740993
+    }
+   },
+   "h": {
+    "ok": true,
+    "actual": {
+     "n": 9007199254740993
+    }
+   },
+   "e": {
+    "ok": true,
+    "actual": {
+     "n": 9007199254740993
+    }
+   }
+  }
+ },
+ "URL": {
+  "test": "2",
+  "calls": {
+   "b": {
+    "ok": true,
+    "actual": "https://xn--bcher-kva.example/a%20b"
+   },
+   "d": {
+    "ok": true,
+    "actual": "https://xn--bcher-kva.example/a%20b"
+   },
+   "f": {
+    "ok": true,
+    "actual": "https://xn--bcher-kva.example/a%20b"
+   },
+   "g": {
+    "ok": true,
+    "actual": "https://xn--bcher-kva.example/a%20b"
+   },
+   "a": {
+    "ok": false,
+    "actual": "https://bücher.example/a b"
+   },
+   "e": {
+    "ok": true,
+    "actual": "https://xn--bcher-kva.example/a%20b"
+   }
+  }
+ },
+ "HTML": {
+  "test": "4",
+  "calls": {
+   "d": {
+    "ok": true,
+    "actual": [
+     "one",
+     "two"
+    ]
+   },
+   "b": {
+    "ok": true,
+    "actual": [
+     "one",
+     "two"
+    ]
+   },
+   "h": {
+    "ok": true,
+    "actual": [
+     "one",
+     "two"
+    ]
+   },
+   "c": {
+    "ok": true,
+    "actual": [
+     "one",
+     "two"
+    ]
+   },
+   "a": {
+    "ok": false,
+    "actual": [
+     "onetwo",
+     "two"
+    ]
+   },
+   "e": {
+    "ok": false,
+    "actual": [
+     "onetwo",
+     "two"
+    ]
+   }
+  }
+ },
+ "VERSION": {
+  "test": "2",
+  "calls": {
+   "f": {
+    "ok": true,
+    "actual": [
+     "1.1.1+z",
+     "1.1.1+a",
+     "1.1.1"
+    ]
+   },
+   "a": {
+    "ok": false,
+    "actual": [
+     "1.1.1",
+     "1.1.1+a",
+     "1.1.1+z"
+    ]
+   },
+   "c": {
+    "ok": false,
+    "actual": {
+     "engine_error": true
+    },
+    "exception": "RuntimeError",
+    "detail": "('ruby', 1, '/System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib/ruby/2.6.0/rubygems/version.rb:212:in `initiali')"
+   },
+   "e": {
+    "ok": false,
+    "actual": [
+     "1.1.1",
+     "1.1.1+a",
+     "1.1.1+z"
+    ]
+   },
+   "b": {
+    "ok": false,
+    "actual": [
+     "1.1.1",
+     "1.1.1+a",
+     "1.1.1+z"
+    ]
+   },
+   "h": {
+    "ok": false,
+    "actual": [
+     "1.1.1",
+     "1.1.1+a",
+     "1.1.1+z"
+    ]
+   }
+  }
+ },
+ "GLOB": {
+  "test": "1",
+  "calls": {
+   "e": {
+    "ok": true,
+    "actual": [
+     "a.ts",
+     "sub/d.ts"
+    ]
+   },
+   "g": {
+    "ok": true,
+    "actual": [
+     "a.ts",
+     "sub/d.ts"
+    ]
+   },
+   "d": {
+    "ok": true,
+    "actual": [
+     "a.ts",
+     "sub/d.ts"
+    ]
+   },
+   "h": {
+    "ok": true,
+    "actual": [
+     "a.ts",
+     "sub/d.ts"
+    ]
+   },
+   "c": {
+    "ok": true,
+    "actual": [
+     "a.ts",
+     "sub/d.ts"
+    ]
+   },
+   "f": {
+    "ok": true,
+    "actual": [
+     "a.ts",
+     "sub/d.ts"
+    ]
+   }
+  }
+ },
+ "TIME": {
+  "test": "1",
+  "calls": {
+   "a": {
+    "ok": true,
+    "actual": 12345
+   },
+   "b": {
+    "ok": true,
+    "actual": 12345
+   },
+   "g": {
+    "ok": true,
+    "actual": 12345
+   },
+   "e": {
+    "ok": true,
+    "actual": 12345
+   },
+   "h": {
+    "ok": true,
+    "actual": 12345
+   },
+   "d": {
+    "ok": true,
+    "actual": 12345
+   }
+  }
+ },
+ "TEXT": {
+  "test": "3",
+  "calls": {
+   "a": {
+    "ok": true,
+    "actual": [
+     "👩🏽‍🔬",
+     "a"
+    ]
+   },
+   "d": {
+    "ok": true,
+    "actual": [
+     "👩🏽‍🔬",
+     "a"
+    ]
+   },
+   "b": {
+    "ok": true,
+    "actual": [
+     "👩🏽‍🔬",
+     "a"
+    ]
+   },
+   "c": {
+    "ok": true,
+    "actual": [
+     "👩🏽‍🔬",
+     "a"
+    ]
+   },
+   "e": {
+    "ok": false,
+    "actual": [
+     "👩",
+     "🏽",
+     "‍",
+     "🔬",
+     "a"
+    ]
+   },
+   "g": {
+    "ok": false,
+    "actual": [
+     "👩",
+     "🏽",
+     "‍",
+     "🔬",
+     "a"
+    ]
+   }
+  }
+ }
+}

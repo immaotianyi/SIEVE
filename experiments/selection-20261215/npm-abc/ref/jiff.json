@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 15712,
+   "code": "200",
+   "ms": 571,
+   "sha256": "3fded7ed949a6019a9391719e2d4b5c38b3097529b8c9feaadf6373b2330afd1",
+   "status": 0,
+   "url": "https://registry.npmjs.org/jiff/-/jiff-0.7.3.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "jiff.js"
+  },
+  "fail": [
+   "types"
+  ],
+  "files": 22,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "jiff",
+  "size": 52620,
+  "sri_verified": true,
+  "tgz_sha256": "3fded7ed949a6019a9391719e2d4b5c38b3097529b8c9feaadf6373b2330afd1",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "0.7.3"
+ }
+}

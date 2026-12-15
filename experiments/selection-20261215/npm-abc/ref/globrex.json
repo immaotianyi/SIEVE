@@ -1,0 +1,36 @@
+{
+ "fetch": [
+  {
+   "bytes": 4872,
+   "code": "200",
+   "ms": 653,
+   "sha256": "cb8c2f6bc5d54fcd7a6a39f6efb964eba510768e61ca34e079062ca69ff56160",
+   "status": 0,
+   "url": "https://registry.npmjs.org/globrex/-/globrex-0.1.2.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": true,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [],
+  "files": 4,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "globrex",
+  "size": 14164,
+  "sri_verified": true,
+  "tgz_sha256": "cb8c2f6bc5d54fcd7a6a39f6efb964eba510768e61ca34e079062ca69ff56160",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "0.1.2"
+ }
+}

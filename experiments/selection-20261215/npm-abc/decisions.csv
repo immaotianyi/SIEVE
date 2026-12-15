@@ -1,0 +1,13 @@
+﻿task,scope,limit_B,types_required,target,minimum_B,A_pick,A_class,A_primary,A_categories,B_pick,B_class,B_primary,B_categories,C_pick,C_class,C_primary,C_categories
+CLI,命令行选项解析,65536,1,mri,13261,mri,optimal,PASS,3,mri,optimal,PASS,5,mri,optimal,PASS,5
+COLOR,终端证据高亮,32768,1,picocolors,6373,ansis,false_positive,FAIL,2,ansis,false_positive,FAIL,4,ansis,false_positive,FAIL,4
+PATTERN,路径通配符匹配,131072,0,wildcard,13509,wildcard,optimal,PASS,3,globrex,larger,FAIL,3,globrex,larger,FAIL,3
+CSV,读取逗号分隔的候选表,262144,1,csv-reader,24966,csv-parser,false_positive,FAIL,3,csv-string,larger,FAIL,4,csv-string,larger,FAIL,4
+YAML,YAML,262144,1,无合格包,,,correct_empty,PASS,4,,correct_empty,PASS,5,,correct_empty,PASS,6
+MD,Markdown,524288,1,snarkdown,39999,snarkdown,optimal,PASS,3,snarkdown,optimal,PASS,4,snarkdown,optimal,PASS,5
+SCHEMA,输入对象结构校验工具预筛（含模式构建器）,262144,1,superstruct,182337,superstruct,optimal,PASS,3,superstruct,optimal,PASS,4,superstruct,optimal,PASS,4
+DATE,审计日期显示与时间戳格式化,131072,1,无合格包,,,correct_empty,PASS,2,,correct_empty,PASS,5,,correct_empty,PASS,5
+LOG,命令行诊断日志,131072,1,待定,86169,loglevel,unresolved,UNKNOWN,4,loglevel,unresolved,UNKNOWN,5,loglevel,unresolved,UNKNOWN,5
+TEMPLATE,纯文本报告模板插值,131072,0,dot,73848,dot,optimal,PASS,3,mustache,larger,FAIL,4,,miss,FAIL,4
+DIFF,比较两次审查导出的,262144,1,just-diff,18674,microdiff,false_positive,FAIL,3,microdiff,false_positive,FAIL,3,microdiff,false_positive,FAIL,3
+HTTP,为远程证据读取选择,131072,1,无合格包,,,correct_empty,PASS,3,,correct_empty,PASS,4,,correct_empty,PASS,4

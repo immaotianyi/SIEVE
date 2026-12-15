@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 52575,
+   "code": "200",
+   "ms": 843,
+   "sha256": "308f16a324f6d0c889c1a388858868d84e1b4eb4e2bf856caa001f01c1c55bdf",
+   "status": 0,
+   "url": "https://registry.npmjs.org/commander/-/commander-15.1.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "size"
+  ],
+  "files": 12,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "commander",
+  "size": 207052,
+  "sri_verified": true,
+  "tgz_sha256": "308f16a324f6d0c889c1a388858868d84e1b4eb4e2bf856caa001f01c1c55bdf",
+  "type_exists": true,
+  "type_path": "typings/index.d.ts",
+  "version": "15.1.0"
+ }
+}

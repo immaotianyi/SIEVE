@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 20057,
+   "code": "200",
+   "ms": 3191,
+   "sha256": "1fbce3643fc3ba1fef4a7e80ad4e3476b41b12ac7d2ef74cf4f4edafceec8eb8",
+   "status": 0,
+   "url": "https://registry.npmjs.org/nanomatch/-/nanomatch-1.2.13.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 11,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "dependencies"
+  ],
+  "files": 9,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "nanomatch",
+  "size": 86258,
+  "sri_verified": true,
+  "tgz_sha256": "1fbce3643fc3ba1fef4a7e80ad4e3476b41b12ac7d2ef74cf4f4edafceec8eb8",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "1.2.13"
+ }
+}

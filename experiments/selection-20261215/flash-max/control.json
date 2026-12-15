@@ -1,0 +1,208 @@
+{
+ "CSV": {
+  "passed": {
+   "a": 5,
+   "b": 5,
+   "c": 5,
+   "d": 5,
+   "e": 5,
+   "f": 5,
+   "g": 3,
+   "h": 1
+  },
+  "eligible": [
+   "a",
+   "b",
+   "c",
+   "d",
+   "e",
+   "f"
+  ],
+  "fixed_queue": {
+   "B": "adbcfg",
+   "C": "adbefg"
+  },
+  "qualified_available": {
+   "B": 5,
+   "C": 5
+  }
+ },
+ "JSON": {
+  "passed": {
+   "a": 4,
+   "b": 4,
+   "c": 5,
+   "d": 5,
+   "e": 4,
+   "f": 4,
+   "g": 3,
+   "h": 5
+  },
+  "eligible": [
+   "c",
+   "d",
+   "h"
+  ],
+  "fixed_queue": {
+   "B": "efdgac",
+   "C": "efdgac"
+  },
+  "qualified_available": {
+   "B": 2,
+   "C": 2
+  }
+ },
+ "URL": {
+  "passed": {
+   "a": 1,
+   "b": 5,
+   "c": 1,
+   "d": 3,
+   "e": 3,
+   "f": 3,
+   "g": 1,
+   "h": 1
+  },
+  "eligible": [
+   "b"
+  ],
+  "fixed_queue": {
+   "B": "fghcba",
+   "C": "fhgdba"
+  },
+  "qualified_available": {
+   "B": 1,
+   "C": 1
+  }
+ },
+ "HTML": {
+  "passed": {
+   "a": 4,
+   "b": 5,
+   "c": 5,
+   "d": 5,
+   "e": 3,
+   "f": 1,
+   "g": 1,
+   "h": 5
+  },
+  "eligible": [
+   "b",
+   "c",
+   "d",
+   "h"
+  ],
+  "fixed_queue": {
+   "B": "gbehad",
+   "C": "gbhead"
+  },
+  "qualified_available": {
+   "B": 3,
+   "C": 3
+  }
+ },
+ "VERSION": {
+  "passed": {
+   "a": 3,
+   "b": 0,
+   "c": 3,
+   "d": 0,
+   "e": 0,
+   "f": 5,
+   "g": 1,
+   "h": 0
+  },
+  "eligible": [
+   "f"
+  ],
+  "fixed_queue": {
+   "B": "dcehfb",
+   "C": "dehcfb"
+  },
+  "qualified_available": {
+   "B": 1,
+   "C": 1
+  }
+ },
+ "GLOB": {
+  "passed": {
+   "a": 1,
+   "b": 2,
+   "c": 5,
+   "d": 5,
+   "e": 5,
+   "f": 5,
+   "g": 5,
+   "h": 5
+  },
+  "eligible": [
+   "c",
+   "d",
+   "e",
+   "f",
+   "g",
+   "h"
+  ],
+  "fixed_queue": {
+   "B": "bhafec",
+   "C": "hbfaec"
+  },
+  "qualified_available": {
+   "B": 4,
+   "C": 4
+  }
+ },
+ "TIME": {
+  "passed": {
+   "a": 5,
+   "b": 5,
+   "c": 1,
+   "d": 3,
+   "e": 5,
+   "f": 1,
+   "g": 5,
+   "h": 5
+  },
+  "eligible": [
+   "a",
+   "b",
+   "e",
+   "g",
+   "h"
+  ],
+  "fixed_queue": {
+   "B": "ceghbf",
+   "C": "cegabf"
+  },
+  "qualified_available": {
+   "B": 4,
+   "C": 4
+  }
+ },
+ "TEXT": {
+  "passed": {
+   "a": 5,
+   "b": 5,
+   "c": 5,
+   "d": 5,
+   "e": 1,
+   "f": 0,
+   "g": 0,
+   "h": 0
+  },
+  "eligible": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "fixed_queue": {
+   "B": "gacbdf",
+   "C": "acbedf"
+  },
+  "qualified_available": {
+   "B": 4,
+   "C": 4
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "fetch": [
+  {
+   "bytes": 48788,
+   "code": "200",
+   "ms": 583,
+   "sha256": "f8779f8d6552018c711cf821283c69245bc5aa64271b333fa1ba9f964364c298",
+   "status": 0,
+   "url": "https://registry.npmjs.org/yargs/-/yargs-18.2.1.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 6,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.mjs"
+  },
+  "fail": [
+   "dependencies",
+   "size",
+   "types"
+  ],
+  "files": 58,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "yargs",
+  "size": 236570,
+  "sri_verified": true,
+  "tgz_sha256": "f8779f8d6552018c711cf821283c69245bc5aa64271b333fa1ba9f964364c298",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "18.2.1"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "fetch": [
+  {
+   "bytes": 24326,
+   "code": "200",
+   "ms": 610,
+   "sha256": "697b463be3cdbd9ffc8f4194fd5019a69ddf95875fb703d78b2b115cc9e740a8",
+   "status": 0,
+   "url": "https://registry.npmjs.org/picomatch/-/picomatch-4.0.7.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": true,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [],
+  "files": 10,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "picomatch",
+  "size": 93759,
+  "sri_verified": true,
+  "tgz_sha256": "697b463be3cdbd9ffc8f4194fd5019a69ddf95875fb703d78b2b115cc9e740a8",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "4.0.7"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "fetch": [
+  {
+   "bytes": 19209,
+   "code": "200",
+   "ms": 599,
+   "sha256": "fd297ac4d9f00b0fa808be5f3dc2b8f5d96569db58d52fa954dbdb20ae9be15c",
+   "status": 0,
+   "url": "https://registry.npmjs.org/@fast-csv/parse/-/parse-5.0.8.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": true,
+  "entry": {
+   "ok": true,
+   "path": "build/src/index.js"
+  },
+  "fail": [],
+  "files": 54,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "@fast-csv/parse",
+  "size": 85553,
+  "sri_verified": true,
+  "tgz_sha256": "fd297ac4d9f00b0fa808be5f3dc2b8f5d96569db58d52fa954dbdb20ae9be15c",
+  "type_exists": true,
+  "type_path": "build/src/index.d.ts",
+  "version": "5.0.8"
+ }
+}

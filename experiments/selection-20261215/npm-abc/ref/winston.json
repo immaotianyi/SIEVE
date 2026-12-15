@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 51363,
+   "code": "200",
+   "ms": 806,
+   "sha256": "4183f422c69153b58b8595d3ec06c523087ca1a978006e1a6db63e199c18748e",
+   "status": 0,
+   "url": "https://registry.npmjs.org/winston/-/winston-3.19.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 11,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "lib/winston.js"
+  },
+  "fail": [
+   "dependencies",
+   "size"
+  ],
+  "files": 40,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "winston",
+  "size": 274893,
+  "sri_verified": true,
+  "tgz_sha256": "4183f422c69153b58b8595d3ec06c523087ca1a978006e1a6db63e199c18748e",
+  "type_exists": true,
+  "type_path": "index.d.ts",
+  "version": "3.19.0"
+ }
+}

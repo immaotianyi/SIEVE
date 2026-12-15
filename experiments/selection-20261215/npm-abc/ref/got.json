@@ -1,0 +1,40 @@
+{
+ "fetch": [
+  {
+   "bytes": 129364,
+   "code": "200",
+   "ms": 1892,
+   "sha256": "f4c0be7ef5b3ad016ce9f6bb13ca646ec92f1c178bf1a23525f6f80046645eff",
+   "status": 0,
+   "url": "https://registry.npmjs.org/got/-/got-16.3.2.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 10,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "dist/source/index.js"
+  },
+  "fail": [
+   "dependencies",
+   "size",
+   "types"
+  ],
+  "files": 55,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "got",
+  "size": 534847,
+  "sri_verified": true,
+  "tgz_sha256": "f4c0be7ef5b3ad016ce9f6bb13ca646ec92f1c178bf1a23525f6f80046645eff",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "16.3.2"
+ }
+}

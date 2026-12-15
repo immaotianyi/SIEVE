@@ -1,0 +1,96 @@
+{
+  "archive": {
+    "cases": 22,
+    "export_regression": {
+      "after": 6,
+      "before": 4,
+      "cases": 8,
+      "export_probe_us": 20414,
+      "lost": [],
+      "recovered": [
+        "T7",
+        "T8"
+      ],
+      "regression_passed": true,
+      "scope": "DISCLOSED_R42_ONLY",
+      "unknown": [
+        "T5",
+        "T6"
+      ],
+      "wrong": []
+    },
+    "files": 46,
+    "groups": {
+      "additional": {
+        "baseline": 2,
+        "diagnostic": 5,
+        "unknown_ids": [
+          "N2"
+        ]
+      },
+      "regression": {
+        "baseline": 5,
+        "diagnostic": 7,
+        "unknown_ids": [
+          "K8"
+        ]
+      },
+      "transfer": {
+        "baseline": 4,
+        "diagnostic": 4,
+        "gained": [
+          "T1",
+          "T2"
+        ],
+        "improved_modules": 1,
+        "lost": [
+          "T7",
+          "T8"
+        ],
+        "transfer_passed": false,
+        "unknown_ids": [
+          "T5",
+          "T6",
+          "T7",
+          "T8"
+        ]
+      }
+    },
+    "promotion": "NONE",
+    "scope": "ARCHIVED_RECORD_CONSISTENCY_ONLY"
+  },
+  "preflight": [
+    {
+      "passes": 4,
+      "exit": 2,
+      "state": "BLOCKED_PROMOTION_UNREACHABLE",
+      "n": 8,
+      "required_wins": 6,
+      "max_wins": 4
+    },
+    {
+      "passes": 3,
+      "exit": 0,
+      "state": "REACHABLE_NOT_PROVEN",
+      "n": 10,
+      "required_wins": 7,
+      "max_wins": 7
+    },
+    {
+      "passes": 4,
+      "exit": 2,
+      "state": "BLOCKED_PROMOTION_UNREACHABLE",
+      "n": 10,
+      "required_wins": 7,
+      "max_wins": 6
+    },
+    {
+      "passes": 5,
+      "exit": 2,
+      "state": "BLOCKED_PROMOTION_UNREACHABLE",
+      "n": 10,
+      "required_wins": 7,
+      "max_wins": 5
+    }
+  ]
+}

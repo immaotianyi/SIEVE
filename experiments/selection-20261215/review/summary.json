@@ -1,0 +1,29 @@
+{
+  "feedback": {
+    "codes": [
+      "CLAIM_UNKNOWN",
+      "COUNTEREVIDENCE",
+      "ACQUISITION_GAP",
+      "LOW_STRENGTH"
+    ],
+    "reported_actions": 61,
+    "reported_claims": 18,
+    "action_count_verified": false,
+    "trust": "UNVERIFIED_AGENT_REPORT",
+    "external_calls_by_sieve": 0,
+    "semantic_credit": "NOT_MEASURED",
+    "adoption": "BLOCKED",
+    "promotion": "NONE",
+    "human_approval": "NOT_GIVEN"
+  },
+  "checked": true,
+  "completed": 1,
+  "pending": null,
+  "pinned_head_checked": true,
+  "stop_reason": "COMPLETED",
+  "outcomes": {
+    "OK": 57,
+    "FAILED": 4,
+    "UNKNOWN": 0
+  }
+}

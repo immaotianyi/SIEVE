@@ -1,0 +1,36 @@
+{
+ "fetch": [
+  {
+   "bytes": 2625,
+   "code": "200",
+   "ms": 575,
+   "sha256": "d3aedb2807967b7eb37fd11b03b7e3701e725af79c650d0812ff7213f8f882d9",
+   "status": 0,
+   "url": "https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": true,
+  "entry": {
+   "ok": true,
+   "path": "picocolors.js"
+  },
+  "fail": [],
+  "files": 7,
+  "gyp": false,
+  "hooks": [],
+  "license": "ISC",
+  "name": "picocolors",
+  "size": 6373,
+  "sri_verified": true,
+  "tgz_sha256": "d3aedb2807967b7eb37fd11b03b7e3701e725af79c650d0812ff7213f8f882d9",
+  "type_exists": true,
+  "type_path": "picocolors.d.ts",
+  "version": "1.1.1"
+ }
+}

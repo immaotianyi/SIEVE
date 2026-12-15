@@ -1,0 +1,40 @@
+{
+ "fetch": [
+  {
+   "bytes": 70571,
+   "code": "200",
+   "ms": 1158,
+   "sha256": "3090e95e3191664d98026043cad0fec9d91e428d53208c0b1a5e2fc757bcc192",
+   "status": 0,
+   "url": "https://registry.npmjs.org/needle/-/needle-3.5.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 2,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "lib/needle.js"
+  },
+  "fail": [
+   "dependencies",
+   "size",
+   "types"
+  ],
+  "files": 60,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "needle",
+  "size": 329849,
+  "sri_verified": true,
+  "tgz_sha256": "3090e95e3191664d98026043cad0fec9d91e428d53208c0b1a5e2fc757bcc192",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "3.5.0"
+ }
+}

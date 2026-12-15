@@ -1,0 +1,12 @@
+awaiting A 1
+Traceback (most recent call last):
+  File "<experiment>/harness.py", line 97, in <module>
+    do_arm(a);accept(a)
+    ~~~~~~^^^
+  File "<experiment>/harness.py", line 39, in do_arm
+    first=ask(a,1,brief(a));sel,menu=extract(a,first)
+                                     ~~~~~~~^^^^^^^^^
+  File "<experiment>/design.py", line 41, in extract
+    assert len(ids)==len(set(ids))==6 and set(ids)<=set(T[k]),(k,ids)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('TEXT', 'ad bceg')

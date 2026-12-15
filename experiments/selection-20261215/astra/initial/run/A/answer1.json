@@ -1,0 +1,31 @@
+{
+ "usage": {
+  "total": {
+   "totalTokens": 11591,
+   "inputTokens": 11458,
+   "cachedInputTokens": 0,
+   "cacheWriteInputTokens": 0,
+   "outputTokens": 133,
+   "reasoningOutputTokens": 16
+  },
+  "last": {
+   "totalTokens": 11591,
+   "inputTokens": 11458,
+   "cachedInputTokens": 0,
+   "cacheWriteInputTokens": 0,
+   "outputTokens": 133,
+   "reasoningOutputTokens": 16
+  },
+  "modelContextWindow": 258400
+ },
+ "items": [
+  "userMessage",
+  "reasoning",
+  "agentMessage"
+ ],
+ "updates": 1,
+ "response": "{\"CSV\":{\"six\":\"feacdb\",\"test\":\"2\"},\"JSON\":{\"six\":\"cbdfhe\",\"test\":\"1\"},\"URL\":{\"six\":\"bdgfea\",\"test\":\"3\"},\"HTML\":{\"six\":\"dbhcae\",\"test\":\"4\"},\"VERSION\":{\"six\":\"facbeh\",\"test\":\"2\"},\"GLOB\":{\"six\":\"egdcfh\",\"test\":\"2\"},\"TIME\":{\"six\":\"abgehd\",\"test\":\"1\"},\"TEXT\":{\"six\":\"ad bceg\",\"test\":\"3\"}}",
+ "ms": 13677,
+ "accepted": true,
+ "cap": 21000
+}

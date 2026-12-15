@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 2134,
+   "code": "200",
+   "ms": 692,
+   "sha256": "e5150ae61ba964eba46b05db8b8561d6b48276921621267d96271354cd725630",
+   "status": 0,
+   "url": "https://registry.npmjs.org/neat-csv/-/neat-csv-7.0.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 2,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "dependencies",
+   "types"
+  ],
+  "files": 5,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "neat-csv",
+  "size": 4561,
+  "sri_verified": true,
+  "tgz_sha256": "e5150ae61ba964eba46b05db8b8561d6b48276921621267d96271354cd725630",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "7.0.0"
+ }
+}

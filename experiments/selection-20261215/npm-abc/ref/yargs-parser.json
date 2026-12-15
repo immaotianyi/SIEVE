@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 21743,
+   "code": "200",
+   "ms": 1405,
+   "sha256": "2b640247b9ca6f540c708dfea99bafeae59a46db66f491fb5b6d55fce1614d65",
+   "status": 0,
+   "url": "https://registry.npmjs.org/yargs-parser/-/yargs-parser-22.0.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "build/lib/index.js"
+  },
+  "fail": [
+   "size",
+   "types"
+  ],
+  "files": 10,
+  "gyp": false,
+  "hooks": [],
+  "license": "ISC",
+  "name": "yargs-parser",
+  "size": 85628,
+  "sri_verified": true,
+  "tgz_sha256": "2b640247b9ca6f540c708dfea99bafeae59a46db66f491fb5b6d55fce1614d65",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "22.0.0"
+ }
+}

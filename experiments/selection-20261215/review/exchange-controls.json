@@ -1,0 +1,46 @@
+{
+  "real": {
+    "codes": [
+      "NO_COUNTEREVIDENCE_REPORTED"
+    ],
+    "reported_actions": 1,
+    "reported_claims": 1,
+    "action_count_verified": false,
+    "trust": "UNVERIFIED_AGENT_REPORT",
+    "external_calls_by_sieve": 0,
+    "semantic_credit": "NOT_MEASURED",
+    "adoption": "BLOCKED",
+    "promotion": "NONE",
+    "human_approval": "NOT_GIVEN"
+  },
+  "invented": {
+    "codes": [
+      "NO_COUNTEREVIDENCE_REPORTED"
+    ],
+    "reported_actions": 1,
+    "reported_claims": 1,
+    "action_count_verified": false,
+    "trust": "UNVERIFIED_AGENT_REPORT",
+    "external_calls_by_sieve": 0,
+    "semantic_credit": "NOT_MEASURED",
+    "adoption": "BLOCKED",
+    "promotion": "NONE",
+    "human_approval": "NOT_GIVEN"
+  },
+  "unknown": {
+    "codes": [
+      "CLAIM_UNKNOWN",
+      "NO_COUNTEREVIDENCE_REPORTED"
+    ],
+    "reported_actions": 1,
+    "reported_claims": 1,
+    "action_count_verified": false,
+    "trust": "UNVERIFIED_AGENT_REPORT",
+    "external_calls_by_sieve": 0,
+    "semantic_credit": "NOT_MEASURED",
+    "adoption": "BLOCKED",
+    "promotion": "NONE",
+    "human_approval": "NOT_GIVEN"
+  },
+  "omitted": "REJECTED"
+}

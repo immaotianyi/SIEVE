@@ -1,0 +1,381 @@
+{
+ "CSV": {
+  "test": "2",
+  "calls": {
+   "a": {
+    "ok": true,
+    "actual": [
+     [
+      "k",
+      "a",
+      "b"
+     ],
+     [
+      "001",
+      "NA",
+      ""
+     ]
+    ]
+   },
+   "d": {
+    "ok": true,
+    "actual": [
+     [
+      "k",
+      "a",
+      "b"
+     ],
+     [
+      "001",
+      "NA",
+      ""
+     ]
+    ]
+   },
+   "b": {
+    "ok": true,
+    "actual": [
+     [
+      "k",
+      "a",
+      "b"
+     ],
+     [
+      "001",
+      "NA",
+      ""
+     ]
+    ]
+   },
+   "e": {
+    "ok": true,
+    "actual": [
+     [
+      "k",
+      "a",
+      "b"
+     ],
+     [
+      "001",
+      "NA",
+      ""
+     ]
+    ]
+   },
+   "f": {
+    "ok": true,
+    "actual": [
+     [
+      "k",
+      "a",
+      "b"
+     ],
+     [
+      "001",
+      "NA",
+      ""
+     ]
+    ]
+   },
+   "g": {
+    "ok": true,
+    "actual": [
+     [
+      "k",
+      "a",
+      "b"
+     ],
+     [
+      "001",
+      "NA",
+      ""
+     ]
+    ]
+   }
+  }
+ },
+ "JSON": {
+  "test": "1",
+  "calls": {
+   "e": {
+    "ok": true,
+    "actual": {
+     "n": 9007199254740993
+    }
+   },
+   "f": {
+    "ok": true,
+    "actual": {
+     "n": 9007199254740993
+    }
+   },
+   "d": {
+    "ok": true,
+    "actual": {
+     "n": 9007199254740993
+    }
+   },
+   "g": {
+    "ok": true,
+    "actual": {
+     "n": 9007199254740993
+    }
+   },
+   "a": {
+    "ok": false,
+    "actual": {
+     "n": 9007199254740992
+    }
+   },
+   "c": {
+    "ok": true,
+    "actual": {
+     "n": 9007199254740993
+    }
+   }
+  }
+ },
+ "URL": {
+  "test": "2",
+  "calls": {
+   "f": {
+    "ok": true,
+    "actual": "https://xn--bcher-kva.example/a%20b"
+   },
+   "h": {
+    "ok": false,
+    "actual": "https://bücher.example/a b"
+   },
+   "g": {
+    "ok": true,
+    "actual": "https://xn--bcher-kva.example/a%20b"
+   },
+   "d": {
+    "ok": true,
+    "actual": "https://xn--bcher-kva.example/a%20b"
+   },
+   "b": {
+    "ok": true,
+    "actual": "https://xn--bcher-kva.example/a%20b"
+   },
+   "a": {
+    "ok": false,
+    "actual": "https://bücher.example/a b"
+   }
+  }
+ },
+ "HTML": {
+  "test": "2",
+  "calls": {
+   "g": {
+    "ok": false,
+    "actual": {
+     "engine_error": true
+    },
+    "exception": "ParseError",
+    "detail": "undefined entity: line 1, column 22"
+   },
+   "b": {
+    "ok": true,
+    "actual": [
+     "R&D 2026"
+    ]
+   },
+   "h": {
+    "ok": true,
+    "actual": [
+     "R&D 2026"
+    ]
+   },
+   "e": {
+    "ok": true,
+    "actual": [
+     "R&D 2026"
+    ]
+   },
+   "a": {
+    "ok": true,
+    "actual": [
+     "R&D 2026"
+    ]
+   },
+   "d": {
+    "ok": true,
+    "actual": [
+     "R&D 2026"
+    ]
+   }
+  }
+ },
+ "VERSION": {
+  "test": "4",
+  "calls": {
+   "d": {
+    "ok": false,
+    "actual": [
+     "2.0.1-a",
+     "2.0.1-B"
+    ]
+   },
+   "e": {
+    "ok": true,
+    "actual": [
+     "2.0.1-B",
+     "2.0.1-a"
+    ]
+   },
+   "h": {
+    "ok": true,
+    "actual": [
+     "2.0.1-B",
+     "2.0.1-a"
+    ]
+   },
+   "c": {
+    "ok": true,
+    "actual": [
+     "2.0.1-B",
+     "2.0.1-a"
+    ]
+   },
+   "f": {
+    "ok": true,
+    "actual": [
+     "2.0.1-B",
+     "2.0.1-a"
+    ]
+   },
+   "b": {
+    "ok": true,
+    "actual": [
+     "2.0.1-B",
+     "2.0.1-a"
+    ]
+   }
+  }
+ },
+ "GLOB": {
+  "test": "1",
+  "calls": {
+   "h": {
+    "ok": true,
+    "actual": [
+     "a.ts",
+     "sub/d.ts"
+    ]
+   },
+   "b": {
+    "ok": true,
+    "actual": [
+     "a.ts",
+     "sub/d.ts"
+    ]
+   },
+   "f": {
+    "ok": true,
+    "actual": [
+     "a.ts",
+     "sub/d.ts"
+    ]
+   },
+   "a": {
+    "ok": false,
+    "actual": [
+     "sub/d.ts"
+    ]
+   },
+   "e": {
+    "ok": true,
+    "actual": [
+     "a.ts",
+     "sub/d.ts"
+    ]
+   },
+   "c": {
+    "ok": true,
+    "actual": [
+     "a.ts",
+     "sub/d.ts"
+    ]
+   }
+  }
+ },
+ "TIME": {
+  "test": "4",
+  "calls": {
+   "c": {
+    "ok": false,
+    "actual": -1000
+   },
+   "e": {
+    "ok": true,
+    "actual": -1
+   },
+   "g": {
+    "ok": true,
+    "actual": -1
+   },
+   "a": {
+    "ok": true,
+    "actual": -1
+   },
+   "b": {
+    "ok": true,
+    "actual": -1
+   },
+   "f": {
+    "ok": false,
+    "actual": -1000
+   }
+  }
+ },
+ "TEXT": {
+  "test": "2",
+  "calls": {
+   "a": {
+    "ok": true,
+    "actual": [
+     "🇫🇷",
+     "!"
+    ]
+   },
+   "c": {
+    "ok": true,
+    "actual": [
+     "🇫🇷",
+     "!"
+    ]
+   },
+   "b": {
+    "ok": true,
+    "actual": [
+     "🇫🇷",
+     "!"
+    ]
+   },
+   "e": {
+    "ok": false,
+    "actual": [
+     "🇫",
+     "🇷",
+     "!"
+    ]
+   },
+   "d": {
+    "ok": true,
+    "actual": [
+     "🇫🇷",
+     "!"
+    ]
+   },
+   "f": {
+    "ok": false,
+    "actual": [
+     "🇫",
+     "🇷",
+     "!"
+    ]
+   }
+  }
+ }
+}

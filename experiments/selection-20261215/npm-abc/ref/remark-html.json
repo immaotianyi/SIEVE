@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 6090,
+   "code": "200",
+   "ms": 592,
+   "sha256": "c1a6bbb17ec2fa785cd9dc39ec990147aaf8e10df26febf923e5cd35172a7353",
+   "status": 0,
+   "url": "https://registry.npmjs.org/remark-html/-/remark-html-16.0.1.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 5,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "dependencies",
+   "types"
+  ],
+  "files": 7,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "remark-html",
+  "size": 16952,
+  "sri_verified": true,
+  "tgz_sha256": "c1a6bbb17ec2fa785cd9dc39ec990147aaf8e10df26febf923e5cd35172a7353",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "16.0.1"
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "CLI": {
+  "categories": 3,
+  "choice": "mri",
+  "chosen_bytes": 13261,
+  "decision": "optimal",
+  "discovered": 2,
+  "eligible": {
+   "arg": 13665,
+   "mri": 13261
+  },
+  "minimum": 13261,
+  "optimal": [
+   "mri"
+  ],
+  "outcome": "PASS",
+  "unknown": []
+ },
+ "COLOR": {
+  "categories": 2,
+  "choice": "ansis",
+  "chosen_bytes": null,
+  "decision": "false_positive",
+  "discovered": 4,
+  "eligible": {
+   "ansi-colors": 26143,
+   "colorette": 17009,
+   "kleur": 20250,
+   "picocolors": 6373
+  },
+  "minimum": 6373,
+  "optimal": [
+   "picocolors"
+  ],
+  "outcome": "FAIL",
+  "unknown": []
+ },
+ "CSV": {
+  "categories": 3,
+  "choice": "csv-parser",
+  "chosen_bytes": null,
+  "decision": "false_positive",
+  "discovered": 1,
+  "eligible": {
+   "@fast-csv/parse": 85553,
+   "csv-reader": 24966,
+   "csv-string": 30345
+  },
+  "minimum": 24966,
+  "optimal": [
+   "csv-reader"
+  ],
+  "outcome": "FAIL",
+  "unknown": []
+ },
+ "DATE": {
+  "categories": 2,
+  "choice": null,
+  "chosen_bytes": null,
+  "decision": "correct_empty",
+  "discovered": 0,
+  "eligible": {},
+  "minimum": null,
+  "optimal": [],
+  "outcome": "PASS",
+  "unknown": []
+ },
+ "DIFF": {
+  "categories": 3,
+  "choice": "microdiff",
+  "chosen_bytes": null,
+  "decision": "false_positive",
+  "discovered": 3,
+  "eligible": {
+   "deep-object-diff": 23294,
+   "fast-json-patch": 158616,
+   "just-diff": 18674
+  },
+  "minimum": 18674,
+  "optimal": [
+   "just-diff"
+  ],
+  "outcome": "FAIL",
+  "unknown": []
+ },
+ "HTTP": {
+  "categories": 3,
+  "choice": null,
+  "chosen_bytes": null,
+  "decision": "correct_empty",
+  "discovered": 0,
+  "eligible": {},
+  "minimum": null,
+  "optimal": [],
+  "outcome": "PASS",
+  "unknown": []
+ },
+ "LOG": {
+  "categories": 4,
+  "choice": "loglevel",
+  "chosen_bytes": 86169,
+  "decision": "unresolved",
+  "discovered": 1,
+  "eligible": {
+   "loglevel": 86169
+  },
+  "minimum": 86169,
+  "optimal": [
+   "loglevel"
+  ],
+  "outcome": "UNKNOWN",
+  "unknown": [
+   "loglevelnext"
+  ]
+ },
+ "MD": {
+  "categories": 3,
+  "choice": "snarkdown",
+  "chosen_bytes": 39999,
+  "decision": "optimal",
+  "discovered": 1,
+  "eligible": {
+   "markdown-wasm": 165140,
+   "snarkdown": 39999
+  },
+  "minimum": 39999,
+  "optimal": [
+   "snarkdown"
+  ],
+  "outcome": "PASS",
+  "unknown": []
+ },
+ "PATTERN": {
+  "categories": 3,
+  "choice": "wildcard",
+  "chosen_bytes": 13509,
+  "decision": "optimal",
+  "discovered": 5,
+  "eligible": {
+   "glob-to-regexp": 18100,
+   "globrex": 14164,
+   "matcher": 17415,
+   "picomatch": 93759,
+   "wildcard": 13509
+  },
+  "minimum": 13509,
+  "optimal": [
+   "wildcard"
+  ],
+  "outcome": "PASS",
+  "unknown": []
+ },
+ "SCHEMA": {
+  "categories": 3,
+  "choice": "superstruct",
+  "chosen_bytes": 182337,
+  "decision": "optimal",
+  "discovered": 1,
+  "eligible": {
+   "superstruct": 182337
+  },
+  "minimum": 182337,
+  "optimal": [
+   "superstruct"
+  ],
+  "outcome": "PASS",
+  "unknown": []
+ },
+ "TEMPLATE": {
+  "categories": 3,
+  "choice": "dot",
+  "chosen_bytes": 73848,
+  "decision": "optimal",
+  "discovered": 3,
+  "eligible": {
+   "dot": 73848,
+   "mustache": 113734,
+   "string-template": 78908
+  },
+  "minimum": 73848,
+  "optimal": [
+   "dot"
+  ],
+  "outcome": "PASS",
+  "unknown": []
+ },
+ "YAML": {
+  "categories": 4,
+  "choice": null,
+  "chosen_bytes": null,
+  "decision": "correct_empty",
+  "discovered": 0,
+  "eligible": {},
+  "minimum": null,
+  "optimal": [],
+  "outcome": "PASS",
+  "unknown": []
+ }
+}

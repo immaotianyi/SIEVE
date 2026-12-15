@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 3002,
+   "code": "200",
+   "ms": 587,
+   "sha256": "58a67fc814d6a3d131d504e918a365d9832d6c2801a5202b0bec217cafcc1375",
+   "status": 0,
+   "url": "https://registry.npmjs.org/read-yaml/-/read-yaml-1.1.0.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 2,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "index.js"
+  },
+  "fail": [
+   "dependencies",
+   "types"
+  ],
+  "files": 4,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "read-yaml",
+  "size": 7634,
+  "sri_verified": true,
+  "tgz_sha256": "58a67fc814d6a3d131d504e918a365d9832d6c2801a5202b0bec217cafcc1375",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "1.1.0"
+ }
+}

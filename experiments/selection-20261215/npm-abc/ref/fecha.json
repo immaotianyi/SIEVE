@@ -1,0 +1,38 @@
+{
+ "fetch": [
+  {
+   "bytes": 27327,
+   "code": "200",
+   "ms": 714,
+   "sha256": "d41ef3f7fd17cc5a1725aab659600af53ece2b886ea5fd66eac7d25a523a07a8",
+   "status": 0,
+   "url": "https://registry.npmjs.org/fecha/-/fecha-4.2.3.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 0,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "lib/fecha.umd.js"
+  },
+  "fail": [
+   "size"
+  ],
+  "files": 11,
+  "gyp": false,
+  "hooks": [],
+  "license": "MIT",
+  "name": "fecha",
+  "size": 143859,
+  "sri_verified": true,
+  "tgz_sha256": "d41ef3f7fd17cc5a1725aab659600af53ece2b886ea5fd66eac7d25a523a07a8",
+  "type_exists": true,
+  "type_path": "lib/fecha.d.ts",
+  "version": "4.2.3"
+ }
+}

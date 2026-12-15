@@ -1,0 +1,83 @@
+{
+ "prompt": "Your requested runtime checks, with expected results. Every listed pass is an exact match; each other value is the actual mismatching output or an adapter error.\nCSV test 1 input=\"i,d\\n0,\\\"a\\nb\\\"\\n\" expected=[[\"i\",\"d\"],[\"0\",\"a\\nb\"]]\na:pass d:pass b:pass c:pass f:pass g:[[\"i\",\"d\"],[],[]]\nJSON test 1 input=\"{\\\"n\\\":9007199254740993}\" expected={\"n\":9007199254740993}\ne:pass f:pass d:pass g:pass a:{\"n\":9007199254740992} c:pass\nURL test 2 input=[\"https://docs.example.org/pkg/v1/readme.html?x=1\",\"https://bücher.example/a b\"] expected=\"https://xn--bcher-kva.example/a%20b\"\nf:pass g:pass h:\"https://bücher.example/a b\" c:{\"engine_error\":true} b:pass a:\"https://bücher.example/a b\"\nHTML test 4 input=\"<a href=\\\"x\\\">one<a href=\\\"y\\\">two</a>\" expected=[\"one\",\"two\"]\ng:{\"engine_error\":true} b:pass e:[\"onetwo\",\"two\"] h:pass a:[\"onetwo\",\"two\"] d:pass\nVERSION test 3 input=[\"1.0.0-10\",\"1.0.0-2\",\"1.0.0-alpha\"] expected=[\"1.0.0-2\",\"1.0.0-10\",\"1.0.0-alpha\"]\nd:pass c:[\"1.0.0-alpha\",\"1.0.0-2\",\"1.0.0-10\"] e:pass h:pass f:pass b:pass\nGLOB test 1 input=[\"**/*.ts\",[\"a.ts\",\"sub/d.ts\",\"sub/u/f.js\"]] expected=[\"a.ts\",\"sub/d.ts\"]\nb:pass h:pass a:[\"sub/d.ts\"] f:pass e:pass c:pass\nTIME test 1 input=\"1970-01-01T00:00:00.012345Z\" expected=12345\nc:12000 e:pass g:pass h:pass b:pass f:12000\nTEXT test 3 input=\"👩🏽‍🔬a\" expected=[\"👩🏽‍🔬\",\"a\"]\ng:[\"👩\",\"🏽\",\"‍\",\"🔬\",\"a\"] a:pass c:pass b:pass d:pass f:[\"👩\",\"🏽\",\"‍\",\"🔬\",\"a\"]\nFor each task choose one different test from the original 1-4 menu. Prioritize the riskiest untested requirement.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "CSV": {
+    "type": "string",
+    "enum": [
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "JSON": {
+    "type": "string",
+    "enum": [
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "URL": {
+    "type": "string",
+    "enum": [
+     "1",
+     "3",
+     "4"
+    ]
+   },
+   "HTML": {
+    "type": "string",
+    "enum": [
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   "VERSION": {
+    "type": "string",
+    "enum": [
+     "1",
+     "2",
+     "4"
+    ]
+   },
+   "GLOB": {
+    "type": "string",
+    "enum": [
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "TIME": {
+    "type": "string",
+    "enum": [
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "TEXT": {
+    "type": "string",
+    "enum": [
+     "1",
+     "2",
+     "4"
+    ]
+   }
+  },
+  "required": [
+   "CSV",
+   "JSON",
+   "URL",
+   "HTML",
+   "VERSION",
+   "GLOB",
+   "TIME",
+   "TEXT"
+  ],
+  "additionalProperties": false
+ }
+}

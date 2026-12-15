@@ -1,0 +1,73 @@
+# identifier | technical route | method family | project | relevance
+[CSV]
+a|pandas read_csv(engine=c, dtype=str, na_filter=False)|dataframe|pandas-dev/pandas|9
+b|numpy.loadtxt(quotechar, dtype=str)|array|numpy/numpy|6
+c|Ruby CSV.parse|record|ruby/csv|9
+d|sqlite3 shell .import in csv mode|database|sqlite/sqlite|8
+e|pandas read_csv(engine=python, dtype=str, na_filter=False)|dataframe|pandas-dev/pandas|9
+f|Python csv.reader(newline=empty)|record|python/cpython|10
+g|Perl Text::ParseWords parse_line by physical line|tokenizer|Perl/perl5|5
+h|numpy.genfromtxt(dtype=str,autostrip=False)|array|numpy/numpy|5
+[JSON]
+a|Node JSON.parse + stringify|runtime|nodejs/node|10
+b|Ruby JSON.parse + generate|runtime|ruby/json|9
+c|Python json.loads + dumps(allow_nan=False)|runtime|python/cpython|10
+d|SQLite json_valid then json()|database|sqlite/sqlite|9
+e|jq -c identity|filter|jqlang/jq|9
+f|pydantic_core.from_json + to_json|typed|pydantic/pydantic-core|9
+g|Python json5.loads then strict dumps|extended|dpranke/pyjson5|6
+h|Perl JSON::PP decode/encode|runtime|Perl/perl5|8
+[URL]
+a|urllib.parse.urljoin|stdlib|python/cpython|10
+b|Node new URL(href,base).href|web|nodejs/node|10
+c|Ruby URI.join|stdlib|ruby/uri|9
+d|httpx.URL.join|client|encode/httpx|9
+e|Perl URI->new_abs|stdlib|libwww-perl/URI|8
+f|urllib.urljoin + requests.Request.prepare().url|client|psf/requests|8
+g|Node legacy url.resolve|stdlib|nodejs/node|7
+h|lxml.html.make_links_absolute|markup|lxml/lxml|7
+[HTML]
+a|BeautifulSoup html.parser get_text|tree|beautifulsoup/beautifulsoup4|10
+b|lxml.html fragment + XPath text_content|xpath|lxml/lxml|10
+c|BeautifulSoup lxml get_text|tree|beautifulsoup/beautifulsoup4|9
+d|Python HTMLParser events, single active link|events|python/cpython|9
+e|Perl HTML::TreeBuilder as_text|tree|kentfredric/HTML-Tree|8
+f|Ruby REXML wrapped fragment + XPath|xml|ruby/rexml|6
+g|Python ElementTree wrapped fragment|xml|python/cpython|6
+h|lxml etree.HTMLParser + XPath string|xpath|lxml/lxml|9
+[VERSION]
+a|packaging.version.Version|package|pypa/packaging|9
+b|git version:refname ascending|vcs|git/git|9
+c|Ruby Gem::Version|package|rubygems/rubygems|8
+d|Node Intl.Collator en numeric|collation|nodejs/node|6
+e|system sort -V in C locale|system|apple-oss-distributions/text_cmds|8
+f|npm semver.compare|package|npm/node-semver|10
+g|SQLite ORDER BY BINARY|collation|sqlite/sqlite|4
+h|Python digit/text runs with numeric digits|natural|python/cpython|6
+[GLOB]
+a|Python fnmatch.fnmatchcase|pattern|python/cpython|7
+b|Node path.matchesGlob|pattern|nodejs/node|9
+c|git ls-files literal tree with :(glob)|vcs|git/git|9
+d|Ruby File.fnmatch PATHNAME+DOTMATCH|pattern|ruby/ruby|9
+e|Python PurePosixPath.full_match|pattern|python/cpython|10
+f|ripgrep --files --hidden -g slash-anchored|walker|BurntSushi/ripgrep|9
+g|npm minimatch dot:true|pattern|isaacs/minimatch|9
+h|Python glob.glob recursive include_hidden|walker|python/cpython|9
+[TIME]
+a|datetime.fromisoformat, tz required|stdlib|python/cpython|10
+b|dateutil.parser.isoparse, tz required|library|dateutil/dateutil|10
+c|Node Date.parse|stdlib|nodejs/node|8
+d|Ruby Time.iso8601|stdlib|ruby/ruby|9
+e|pandas Timestamp, tz required|dataframe|pandas-dev/pandas|9
+f|SQLite unixepoch subsec|database|sqlite/sqlite|7
+g|pydantic_core datetime_schema tz_constraint=aware|typed|pydantic/pydantic-core|9
+h|dateutil.parser.parse, tz required|library|dateutil/dateutil|8
+[TEXT]
+a|Node Intl.Segmenter granularity grapheme|icu|nodejs/node|10
+b|Perl Unicode regex X|regex|Perl/perl5|9
+c|Ruby String.grapheme_clusters|runtime|ruby/ruby|10
+d|Python wcwidth.iter_graphemes|library|jquast/wcwidth|10
+e|Python unicodedata combining marks joined to previous|property|python/cpython|7
+f|SQLite substr by character|scalar|sqlite/sqlite|6
+g|Node Array.from codepoints|scalar|nodejs/node|6
+h|jq explode then implode each scalar|scalar|jqlang/jq|6

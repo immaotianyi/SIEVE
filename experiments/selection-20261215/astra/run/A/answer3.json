@@ -1,0 +1,31 @@
+{
+ "usage": {
+  "total": {
+   "totalTokens": 36879,
+   "inputTokens": 36388,
+   "cachedInputTokens": 23535,
+   "cacheWriteInputTokens": 0,
+   "outputTokens": 491,
+   "reasoningOutputTokens": 32
+  },
+  "last": {
+   "totalTokens": 13200,
+   "inputTokens": 12887,
+   "cachedInputTokens": 12217,
+   "cacheWriteInputTokens": 0,
+   "outputTokens": 313,
+   "reasoningOutputTokens": 15
+  },
+  "modelContextWindow": 258400
+ },
+ "items": [
+  "userMessage",
+  "reasoning",
+  "agentMessage"
+ ],
+ "updates": 1,
+ "response": "{\"CSV\":{\"choice\":\"f\",\"note\":\"引号内换行及BOM测试通过，原生读取保留字符串，仍需留意混合换行。\"},\"JSON\":{\"choice\":\"c\",\"note\":\"大整数及非有限值拒绝测试通过，严格序列化可靠，仍需留意异常转义。\"},\"URL\":{\"choice\":\"b\",\"note\":\"国际化域名和编码点路径均通过，符合WHATWG，查询与片段组合未测。\"},\"HTML\":{\"choice\":\"d\",\"note\":\"嵌套链接及实体解码均通过，单活动链接符合需求，末尾未闭合仍有风险。\"},\"VERSION\":{\"choice\":\"f\",\"note\":\"构建元数据和数字预发布均通过，原生SemVer比较仍有超大数字限制。\"},\"GLOB\":{\"choice\":\"e\",\"note\":\"递归和隐藏文件均通过，全路径匹配符合根锚定要求，括号范围未测。\"},\"TIME\":{\"choice\":\"a\",\"note\":\"微秒精度和非法日期拒绝均通过，时区必需，负时间戳转换仍需留意。\"},\"TEXT\":{\"choice\":\"a\",\"note\":\"肤色修饰、连接符及旗帜均通过，ICU支持扩展字素，仍有Unicode版本差异。\"}}",
+ "ms": 10866,
+ "accepted": true,
+ "cap": 75000
+}

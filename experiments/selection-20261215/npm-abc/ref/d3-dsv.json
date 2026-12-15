@@ -1,0 +1,39 @@
+{
+ "fetch": [
+  {
+   "bytes": 6799,
+   "code": "200",
+   "ms": 989,
+   "sha256": "aec495582edab68b182e732260b9bdc4661f40cc391e93ca5d62cb303d525550",
+   "status": 0,
+   "url": "https://registry.npmjs.org/d3-dsv/-/d3-dsv-3.0.2.tgz"
+  }
+ ],
+ "proof": {
+  "declared": {
+   "dependencies": 3,
+   "optionalDependencies": 0,
+   "peerDependencies": 0
+  },
+  "eligible": false,
+  "entry": {
+   "ok": true,
+   "path": "dist/d3-dsv.mjs"
+  },
+  "fail": [
+   "dependencies",
+   "types"
+  ],
+  "files": 10,
+  "gyp": false,
+  "hooks": [],
+  "license": "ISC",
+  "name": "d3-dsv",
+  "size": 27988,
+  "sri_verified": true,
+  "tgz_sha256": "aec495582edab68b182e732260b9bdc4661f40cc391e93ca5d62cb303d525550",
+  "type_exists": false,
+  "type_path": ".",
+  "version": "3.0.2"
+ }
+}
