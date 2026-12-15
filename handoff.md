@@ -1,5 +1,9 @@
 # SIEVE — live agent handoff
 
+## R38 predictions sealed • observations still NOT RUN
+
+[All eight predictions and receipts](experiments/r38-runtime-reference/predictions.json). Runner `001bbd125b21e9c2a69227c20e67839ef6a28bd6`. 11/11 controls passed. 4/4 pinned GitHub documentation reads rehashed, 4/4 installed AST sources read. Prediction SHA-256 `7cde1c16716b6b926c061b0a2def645c3e9a098e704abba66c0fc1851a332cc7`. Five definite predictions, K5/K7/K8 UNKNOWN. No imported target during prediction. Twelve of sixteen logical units used. Next verify the public seal, run the isolated controls and keyword calls once, score all eight, run headroom, and finish the private Exchange record. No policy, admission or readiness change.
+
 ## R38 runtime recorder frozen • controls pending
 
 Contract commit `1ddb15cfb61209e5d43254bc02d1fc3988e23ece`. [Recorder](experiments/r38-runtime-reference/run.py), [predictor](experiments/r38-runtime-reference/predictor.py), [separate oracle](experiments/r38-runtime-reference/oracle.py), [controls](experiments/r38-runtime-reference/test_reference.py). No predictor, runtime cases or answer retrieval run at this checkpoint. Next run the negative controls, read four pinned manual files and inspect four local sources. Commit the answer vector before the oracle. No global gate or Champion change.

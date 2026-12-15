@@ -1,0 +1,263 @@
+{
+  "channels": [
+    {
+      "blob": "d5b6af8c1928eff6cb08032b44af8f4698f90851",
+      "bytes": 11219,
+      "commit": "0fb18b02c8ad56299d6a2910be0bab8ad601ef24",
+      "elapsed_ms": 547,
+      "module": "base64",
+      "path": "Doc/library/base64.rst",
+      "repo": "python/cpython",
+      "route": "manual",
+      "verified": true
+    },
+    {
+      "bytes": 20635,
+      "elapsed_us": 8069,
+      "module": "base64",
+      "path": "base64.py",
+      "route": "installed_source",
+      "sha256": "8d1f608dbf030d11d6ec4df9e4c55b73fb68cdfbd9f53a7c91684a93b55564b5",
+      "verified": true
+    },
+    {
+      "blob": "6e6ca7cef3391f343f9e957cc890b875aee8f671",
+      "bytes": 40506,
+      "commit": "0fb18b02c8ad56299d6a2910be0bab8ad601ef24",
+      "elapsed_ms": 402,
+      "module": "statistics",
+      "path": "Doc/library/statistics.rst",
+      "repo": "python/cpython",
+      "route": "manual",
+      "verified": true
+    },
+    {
+      "bytes": 50227,
+      "elapsed_us": 7925,
+      "module": "statistics",
+      "path": "statistics.py",
+      "route": "installed_source",
+      "sha256": "5845851a5833a1436bfdfd19001f7cd6b4d95a438b76c47162897106d29449c6",
+      "verified": true
+    },
+    {
+      "blob": "e2952ce3cc2ca375a3879fa41b2920b2b3ad44cb",
+      "bytes": 11438,
+      "commit": "0fb18b02c8ad56299d6a2910be0bab8ad601ef24",
+      "elapsed_ms": 444,
+      "module": "textwrap",
+      "path": "Doc/library/textwrap.rst",
+      "repo": "python/cpython",
+      "route": "manual",
+      "verified": true
+    },
+    {
+      "bytes": 19718,
+      "elapsed_us": 1257,
+      "module": "textwrap",
+      "path": "textwrap.py",
+      "route": "installed_source",
+      "sha256": "62867e40cdea6669b361f72af4d7daf0359f207c92cbeddfc7c7506397c1f31c",
+      "verified": true
+    },
+    {
+      "blob": "6c3059381776c93d1f8160b94f5d6f04cfef0590",
+      "bytes": 28781,
+      "commit": "0fb18b02c8ad56299d6a2910be0bab8ad601ef24",
+      "elapsed_ms": 459,
+      "module": "json",
+      "path": "Doc/library/json.rst",
+      "repo": "python/cpython",
+      "route": "manual",
+      "verified": true
+    },
+    {
+      "bytes": 14020,
+      "elapsed_us": 688,
+      "module": "json",
+      "path": "json/__init__.py",
+      "route": "installed_source",
+      "sha256": "d5d41e2c29049515d295d81a6d40b4890fbec8d8482cfb401630f8ef2f77e4d5",
+      "verified": true
+    }
+  ],
+  "code": {
+    "contract.json": "4d11fe9603a4567b9275bc58e487adcbfae84ac35fa00cfddf36efa2a0fc98d0",
+    "oracle.py": "7263bc6592140ca1366eab529e3526777dda93ba34e997c75b8b2920ab5f3ba7",
+    "predictor.py": "0caa54ea88aa938d22625ebda27df92f0dbea1b7a8f6215740fdfcf419181ea8",
+    "run.py": "d6777de446801aa3dc56cad83fffc42c27c61930a67b340124ffa0b3660937b3"
+  },
+  "python": "3.12.16",
+  "rows": [
+    {
+      "answer": "YES",
+      "function": "b64decode",
+      "id": "K1",
+      "keyword": "validate",
+      "manual": [
+        "YES",
+        [
+          65,
+          65
+        ]
+      ],
+      "module": "base64",
+      "source": [
+        "YES",
+        [
+          65,
+          88
+        ]
+      ]
+    },
+    {
+      "answer": "NO",
+      "function": "urlsafe_b64decode",
+      "id": "K2",
+      "keyword": "validate",
+      "manual": [
+        "NO",
+        [
+          108,
+          108
+        ]
+      ],
+      "module": "base64",
+      "source": [
+        "NO",
+        [
+          121,
+          134
+        ]
+      ]
+    },
+    {
+      "answer": "YES",
+      "function": "quantiles",
+      "id": "K3",
+      "keyword": "method",
+      "manual": [
+        "YES",
+        [
+          575,
+          575
+        ]
+      ],
+      "module": "statistics",
+      "source": [
+        "YES",
+        [
+          825,
+          865
+        ]
+      ]
+    },
+    {
+      "answer": "NO",
+      "function": "median",
+      "id": "K4",
+      "keyword": "method",
+      "manual": [
+        "NO",
+        [
+          261,
+          261
+        ]
+      ],
+      "module": "statistics",
+      "source": [
+        "NO",
+        [
+          601,
+          622
+        ]
+      ]
+    },
+    {
+      "answer": "UNKNOWN",
+      "function": "shorten",
+      "id": "K5",
+      "keyword": "placeholder",
+      "manual": [
+        "UNKNOWN",
+        [
+          54,
+          54
+        ]
+      ],
+      "module": "textwrap",
+      "source": [
+        "UNKNOWN",
+        [
+          398,
+          411
+        ]
+      ]
+    },
+    {
+      "answer": "YES",
+      "function": "indent",
+      "id": "K6",
+      "keyword": "predicate",
+      "manual": [
+        "YES",
+        [
+          106,
+          106
+        ]
+      ],
+      "module": "textwrap",
+      "source": [
+        "YES",
+        [
+          470,
+          485
+        ]
+      ]
+    },
+    {
+      "answer": "UNKNOWN",
+      "function": "dumps",
+      "id": "K7",
+      "keyword": "sort_keys",
+      "manual": [
+        "UNKNOWN",
+        [
+          207,
+          207
+        ]
+      ],
+      "module": "json",
+      "source": [
+        "YES",
+        [
+          183,
+          238
+        ]
+      ]
+    },
+    {
+      "answer": "UNKNOWN",
+      "function": "loads",
+      "id": "K8",
+      "keyword": "sort_keys",
+      "manual": [
+        "UNKNOWN",
+        [
+          284,
+          284
+        ]
+      ],
+      "module": "json",
+      "source": [
+        "UNKNOWN",
+        [
+          299,
+          359
+        ]
+      ]
+    }
+  ],
+  "schema": "SIEVE-R38-PREDICTIONS-1",
+  "target_imports": 0
+}
