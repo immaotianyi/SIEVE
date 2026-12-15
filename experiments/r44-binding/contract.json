@@ -1,0 +1,10 @@
+{
+  "id":"R44-BINDING-DIAGNOSIS",
+  "base":"31c7f6981e797a02567270fea11dbe1494cf655a",
+  "purpose":"Diagnose both lost R42 passes against the exact installed file, before designing a correction. Development evidence only. No new task labels.",
+  "scope":"Frozen heapq.merge probes T7 reverse and T8 sorted. Linux CPython 3.12.16 only. Reuse and verify the archived R42 prediction and source hashes. No import of heapq, target execution or regrading.",
+  "hypotheses":["A module-level wildcard import makes R39 unique_binding reject every function in the same scope.","A separate duplicate, decorator or rebinding of merge causes the rejection independently."],
+  "test":"Check both archived source answers against both frozen readers. Remove just one wildcard from a deep copy of the syntax tree, leaving everything else identical. Attribute the paired loss only if both source answers recover at the same recorded definition. Confirm a deliberately shadowing wildcard, explicit rebind and decorator remain unresolved under the unchanged guarded rule. No edited tree is a valid evidence source.",
+  "budget":{"logical_limit":4,"archive_integrity":1,"source_read":1,"two_rule_ablation_batch":1,"counterexample_batch":1,"target_calls":0,"external_requests":0,"dependencies":0,"retries":0},
+  "stop":"Report competing explanations, any failed control and exact spans. No acceptance of a policy, relaxation of a guard or change to the historical archive. Any correction needs a separate frozen design."
+}
