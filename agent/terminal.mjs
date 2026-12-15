@@ -6,7 +6,7 @@ import {join, resolve, dirname, isAbsolute} from 'node:path';
 import {createInterface} from 'node:readline/promises';
 import {stdin, stdout} from 'node:process';
 import {outside, readJsonFile} from './local-io.mjs';
-import {initialize, diagnoseSession, pending as currentTask, update} from './session-store.mjs';
+import {initialize, diagnoseSession, review, pending as currentTask, update} from './session-store.mjs';
 import {privateStat} from '../operational/journal.mjs';
 
 const [platform, parent, option] = process.argv.slice(2);
@@ -23,6 +23,7 @@ const help = `SIEVE · ${platform} 本地工作台
   ${entry} start TASK.json   冻结要求和预算
   ${entry} finish RESULT.json  记录全部结果和诊断
   ${entry} abort "原因"       保留中断记录
+  ${entry} review            逐条复核最新结果，选择仅在本次显示
   ${entry} feedback-packet   生成汇总，不会发送
 私有会话位于 ${dir}
 start 和 finish 也接受 - 从标准输入读取 JSON。请单独保存每次返回的 head。`;
@@ -110,6 +111,24 @@ async function begin(task) {
   }
 }
 
+async function showReview(ask) {
+  const report = await review(dir);
+  const format = levels => Object.entries(levels).map(([k,n]) => k + '×' + n).join('、') || '无';
+  console.log(`本次自报行动 ${report.reported_actions}/${report.max_actions} · ${report.stop_reason}`);
+  for (const r of report.requirements) {
+    console.log(`第 ${r.position} 条 · ${r.state} · 证据 ${format(r.evidence)} · 反证 ${format(r.counterevidence)}`);
+  }
+  console.log('按原始要求的顺序列示。合并的要求不能区分多个候选，请分项核对。');
+  console.log('本次有可复用的 SIEVE 改进线索吗？只显示建议，不保存选择或发送内容。');
+  const selected = (await ask('1 无实质发现    2 待验证    3 可复现待授权    回车跳过  ')).trim();
+  const advice = {
+    '1': '无需提交反馈。',
+    '2': '先在本机记录可能原因、竞争解释和反例，确定如何复现。',
+    '3': '用脱敏样例记录版本、步骤、预期、实际结果和局限。公开前需要明确授权。'
+  };
+  if (Object.hasOwn(advice, selected)) console.log(advice[selected]);
+}
+
 async function main() {
   if (option === '--help') { console.log(help); return; }
   await openSession();
@@ -123,10 +142,11 @@ async function main() {
       if (!rl || !report.ok) return;
       const pending = report.pending_task_id;
       console.log(pending ? '\n1  提交结果 JSON    2  记录中断    3  用法    4  查看任务与模板路径    0  退出'
-                          : '\n1  新建研究任务    2  导入任务 JSON    3  用法    0  退出');
+                          : '\n1  新建研究任务    2  导入任务 JSON    3  用法    5  复核最新结果    0  退出');
       const choice = (await ask('选择  ')).trim();
       if (choice === '0' || choice === '') return;
       try {
+        if (!pending && choice === '5') { await showReview(ask); continue; }
         if (pending && choice === '4') {
           const task = await currentTask(dir);
           console.log(JSON.stringify(task, null, 2));
@@ -145,7 +165,8 @@ async function main() {
           const end = await update(dir, 'finish', data);
           console.log('已记录。请独立保存 head。\n' + end.head);
           console.log('诊断  ' + (end.feedback.codes.join(' · ') || '无诊断码'));
-          console.log('收尾复核：本次有可复现的 SIEVE 改进线索吗？区分无发现、待验证、可复现待授权。请勿上传私有账本。');
+          try { await showReview(ask); }
+          catch { console.error('结果已保存，复核未完成。请勿重复提交。'); }
         } else {
           const reason = (await ask('中断原因（留空取消）  ')).trim();
           if (!reason) continue;

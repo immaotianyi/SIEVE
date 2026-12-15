@@ -5,7 +5,7 @@ import {open, rename, mkdir, lstat} from 'node:fs/promises';
 import {join, resolve} from 'node:path';
 import {hex, privateStat} from '../operational/journal.mjs';
 import {outside, readJsonFile} from './local-io.mjs';
-import {init, inspect, pendingTask, start, finish, abort, doctor, feedbackPacket} from './exchange.mjs';
+import {init, inspect, pendingTask, lastReview, start, finish, abort, doctor, feedbackPacket} from './exchange.mjs';
 
 export const SCHEMA = 'SIEVE-AGENT-SESSION-1';
 const stateFile = dir => join(dir, 'session.json');
@@ -101,6 +101,11 @@ export async function status(dir) {
 export async function pending(dir) {
   const state = await load(resolve(dir));
   return pendingTask(state.ledger, state.head, progress(state));
+}
+
+export async function review(dir, choice) {
+  const state = await load(resolve(dir));
+  return lastReview(state.ledger, state.head, progress(state), choice);
 }
 
 export async function packet(dir) {

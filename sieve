@@ -34,7 +34,7 @@ fi
 case "${1:-}" in
   --check) [ "$#" = 1 ] || exit 2; exec node "$base/agent/smoke.mjs" ;;
   --help|-h|help) exec node "$base/agent/terminal.mjs" "$label" "$parent" --help ;;
-  status|pending|doctor|start|finish|abort|feedback-packet)
+  status|pending|doctor|review|start|finish|abort|feedback-packet)
     cmd="$1"; shift
     exec node "$base/agent/session.mjs" "$cmd" "$parent/session" "$@" ;;
   '') exec node "$base/agent/terminal.mjs" "$label" "$parent" ;;

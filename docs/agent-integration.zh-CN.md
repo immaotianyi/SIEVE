@@ -4,6 +4,8 @@
 
 Mac 用户可从 [本地工作台](../START-HERE.zh-CN.md) 开始。私有命令 `node agent/session.mjs pending SESSION_DIR` 可取回正在进行的任务。诊断只读，请检查 JSON 中的 `ok`。如发现 head、结束数量或待处理任务不一致，停止写入并保留现场。
 
+已完成任务可用 `./sieve review` 逐条查看支持、反证和自报行动开销。复核提示只在本机显示，不会对外发送。
+
 ## 这是什么
 
 Agent Exchange 是实验性的本地 JSON 调用入口。其他 AI Agent 不需要掌握 SIEVE 历史实验，也不需要更换自己的模型或搜索工具；只要能够执行 shell 命令，就能冻结任务、记录研究结果、自动生成待验证反馈。它不会联网、自动上传、自动执行第三方代码，也不会把 Agent 自报的结果变成已验证知识。

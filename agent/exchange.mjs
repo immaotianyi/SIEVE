@@ -1,6 +1,7 @@
 // External-agent observation intake only. No external dispatch, review authority or promotion.
 import {randomUUID} from "node:crypto";
 import {createLedger,readJournal,append,withLock,digest,same,hex} from "../operational/journal.mjs";
+import {projectReview} from "./review.mjs";
 import {readJsonFile} from "./local-io.mjs";
 import {lstat,readdir} from "node:fs/promises";
 import {hostname} from "node:os";
@@ -164,6 +165,17 @@ async function pendingTask(path,expected,progress){
  need(s.pending,"no pending task");
  return s.pending.task;
 }
+// Only a verified final START/FINISH pair is eligible. Do not report an earlier
+// success when a more recent task was interrupted or still needs an outcome.
+async function lastReview(path,expected,progress,choice){
+ need(hex(expected),"external expected head required");
+ const j=await readJournal(path);need(j.head===expected,"expected head mismatch");
+ const s=replay(j.events,progress);
+ need(!j.locked&&!j.recovery_locked&&!s.pending,"busy or pending ledger; no local review");
+ need(j.events.at(-1).type==="AGENT_FINISH","latest task has no finished result");
+ const task=j.events.at(-2).payload.task,result=j.events.at(-1).payload.result;
+ return {...projectReview(task,result,choice),...authority(),publication:"EXPLICIT_OPERATOR_CONSENT_REQUIRED"};
+}
 // Deliberately lossy public packet: fixed vocabulary and aggregate counts only.
 // It does not include tasks, identifiers, locators, raw reports, or the ledger head.
 async function feedbackPacket(path,expected,progress){
@@ -235,4 +247,4 @@ async function doctor(path){
  out.hint=out.ok?"journal readable; no lock observed; writability not tested":"read only; do not delete journal entries or locks without manual review";
  return out;
 }
-export {SCHEMA,init,inspect,pendingTask,start,finish,abort,feedbackPacket,validateTask,validateResult,diagnose,taskKey,doctor};
+export {SCHEMA,init,inspect,pendingTask,lastReview,start,finish,abort,feedbackPacket,validateTask,validateResult,diagnose,taskKey,doctor};

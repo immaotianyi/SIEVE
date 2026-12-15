@@ -1,5 +1,9 @@
 # SIEVE — live agent handoff
 
+## R41 private review implementation • local controls passed
+
+[Contract](experiments/r41-local-review/contract.json) at `d03cf89aeec6af90097c474fac4033f22bf85461`. [Projection](agent/review.mjs) and [five controls](agent/review.test.mjs). Reproduced issue #4's public mixed E1/E2 case, preserved LOW_STRENGTH=0 and the fixed packet. Real Linux R39 review presented its four frozen requirements, including the coverage counterexample. A local pseudo-terminal exercised finish, review and the optional choices. Choices are neither persisted nor approved. No real-world feedback-yield measurement or automatic publication. Next verify the exact hosted jobs and retain the unresolved field hypothesis. M0 inherited checks retained, M1–M4 partial, R17 unsigned, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED, DESF 0.3.1-preprod retained, business CLOSED.
+
 ## R40 hosted replay passed • R41 local review frozen
 
 [GitHub Actions](https://github.com/immaotianyi/SIEVE/actions/runs/49426626083), code `e1b27a05c6e62ec59ae7932fa78bb2a6478fb2c2`, [job evidence](experiments/r40-replay/results.json). 149 macOS checks, 150 Ubuntu and local Linux checks passed. [R41 contract](experiments/r41-local-review/contract.json) tests a read-only completion aid prompted by issue #4. No feedback publication, independent field trial or change to the global gate. Next exercise mixed-strength, privacy, pending and interruption cases.

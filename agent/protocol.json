@@ -16,7 +16,7 @@
   },
   "convenience": {
     "smoke": "node agent/smoke.mjs",
-    "session_helper": "node agent/session.mjs init SESSION_DIR | start SESSION_DIR TASK_JSON_OR_- | finish SESSION_DIR RESULT_JSON_OR_- | abort SESSION_DIR REASON | status SESSION_DIR | doctor SESSION_DIR | pending SESSION_DIR (private) | feedback-packet SESSION_DIR",
+    "session_helper": "node agent/session.mjs init SESSION_DIR | start SESSION_DIR TASK_JSON_OR_- | finish SESSION_DIR RESULT_JSON_OR_- | abort SESSION_DIR REASON | status SESSION_DIR | doctor SESSION_DIR | pending SESSION_DIR (private) | review SESSION_DIR [CHOICE] | feedback-packet SESSION_DIR",
     "note": "Convenience wrappers only: same validators, same expected-head checks, same authority. The session helper keeps an independently retained head in SESSION_DIR/session.json.",
     "macos": "bash ./SIEVE.command --check for isolated smoke, bash ./SIEVE.command for the private interactive session",
     "linux": "./sieve --check for isolated smoke, ./sieve to open, ./sieve --help for usage"

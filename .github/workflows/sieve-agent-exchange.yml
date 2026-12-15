@@ -51,7 +51,7 @@ jobs:
         run: |
           cd "SIEVE 本地"
           ./SIEVE.command --check
-          node --test agent/exchange-ux.test.mjs agent/session.test.mjs agent/macos.test.mjs agent/linux.test.mjs
+          node --test agent/exchange-ux.test.mjs agent/session.test.mjs agent/macos.test.mjs agent/linux.test.mjs agent/review.test.mjs
       - name: Historical DESF and synthetic archive integrity
         run: |
           cd "SIEVE 本地"

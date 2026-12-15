@@ -82,6 +82,10 @@ The existing [guarded native CLI](../operational/README.md) is a separate, narro
 
 Consider whether the outcome revealed a reusable improvement to SIEVE. Distinguish no finding, a hypothesis needing validation, and a reproducible candidate awaiting permission. For the last case, preserve a public synthetic example, pinned version, expected and observed outcomes, competing explanations and limits. Keep private data out of drafts. Counts alone do not justify publishing. This caller-side checklist addresses the observation in issue #4. Its usefulness has not been independently measured.
 
+Run `./sieve review` after finishing a task, or `node agent/session.mjs review SESSION_DIR` for an explicit session. Review a single observation in its original requirement order. Elevating E-levels into a numeric quality score would hide mixed coverage. This view keeps the reported counts by strength and direction separate. Identify each candidate with its own requirement if you need a candidate-level comparison.
+
+An optional argument, `NO_FINDING`, `NEEDS_VALIDATION` or `REPRODUCIBLE_AWAITING_CONSENT`, selects a follow-up suggestion. The choice is ephemeral and grants no authority. The command does not save the response, upload data, modify the aggregate packet or select a disposition on the caller's behalf. It refuses an empty, locked, stale, pending or aborted latest observation. Review is local and can still be sensitive. Do not publish it automatically.
+
 ## Feedback to maintainers
 
 The local queue is the first half of the flywheel. To share a reproducible, public, redacted observation, use the repository's feedback issue template manually after inspecting all fields. The maintainers must reproduce the observation, freeze a candidate and independent acceptance contract, compare complete versions, and approve any accepted change. A report is not a training signal, authorized policy, or promotion.
