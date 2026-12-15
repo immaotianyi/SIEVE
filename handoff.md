@@ -1,5 +1,9 @@
 # SIEVE — live agent handoff
 
+## R45 • export helper and guards ready
+
+[Contract](experiments/r45-exports/contract.json) at `7d3d94fc0478feadeef624c0b77a5518bc01b2b2`. All nine [controls](experiments/r45-exports/test_exports.py) passed, including an actual _bisect collision. [Opt-in reader](sieve_live/stdlib_binding.py) and [isolated helper](sieve_live/_stdlib_exports.py) leave the prior classifier unchanged. Next [replay](experiments/r45-exports/replay.py) the archived eight once under the original interpreter. No score yet. M0 verified historically, M1–M4 partial, R17 unsigned, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED, DESF 0.3.1-preprod retained, business CLOSED.
+
 ## R44 diagnosis complete • R45 export check frozen
 
 [R44](experiments/r44-binding/README.md) reproduced T7–T8 on the original bytes. Only the wildcard at heapq.py:583 was removed on a syntax-tree copy. Both answers came back. Three counterexamples abstained for both keys. [R45](experiments/r45-exports/contract.json) requires separate export evidence without changing the old reader. Next test the fixed dependency pairs and real shadow control before any replay. M0 verified historically, M1–M4 partial, R17 unsigned, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED, DESF 0.3.1-preprod retained, business CLOSED.

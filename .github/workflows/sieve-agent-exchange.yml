@@ -7,6 +7,9 @@ on:
       - 'sieve'
       - 'evaluation/*verify_runtime.py'
       - 'sieve_live/keyword_evidence.py'
+      - 'sieve_live/stdlib_binding.py'
+      - 'sieve_live/_stdlib_exports.py'
+      - 'experiments/r45-exports/test_exports.py'
       - 'experiments/r38-runtime-reference/**'
       - 'experiments/r39-forwarding/**'
       - 'experiments/r40-replay/manifest.json'
@@ -21,6 +24,9 @@ on:
       - 'sieve'
       - 'evaluation/*verify_runtime.py'
       - 'sieve_live/keyword_evidence.py'
+      - 'sieve_live/stdlib_binding.py'
+      - 'sieve_live/_stdlib_exports.py'
+      - 'experiments/r45-exports/test_exports.py'
       - 'experiments/r38-runtime-reference/**'
       - 'experiments/r39-forwarding/**'
       - 'experiments/r40-replay/manifest.json'
@@ -69,6 +75,7 @@ jobs:
           (cd experiments/r38-runtime-reference && python3 -B -m unittest -v test_reference)
           (cd experiments/r39-forwarding && python3 -B -m unittest -v test_forwarding)
           (cd experiments/r42-module-transfer && python3 -B -m unittest -v test_transfer)
+          (cd experiments/r45-exports && python3 -B -m unittest -v test_exports)
       - name: Inherited native infrastructure controls
         run: |
           cd "SIEVE 本地"
