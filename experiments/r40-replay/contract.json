@@ -1,0 +1,7 @@
+{
+ "id":"R40-OFFLINE-REPLAY-1",
+ "purpose":"Make the R38/R39 diagnostic outcomes independently recomputable from archived records on both hosted platforms, without re-running the runtime targets or downloading inputs.",
+ "criteria":["Pin the complete input and score artifacts by SHA-256 before adding the verifier. Do not import the experimental graders.","Independently derive typed runtime outcomes from control status, error kind and queried-key attribution. Reject incomplete cases, row substitution, broken seals, invalid evidence, grade edits, mismatched authority and headroom drift.","Verify exact inherited results, channel claims, per-cohort scores and UNKNOWNs. Exercise negative controls for both digests and semantic consistency. Add the checks to cross-platform CI."],
+ "budget":{"live_research":0,"api_target_execution":0,"network_in_verifier":false,"max_local_runs":8,"hosted_ci_runs_per_revision":1},
+ "limits":"Offline consistency only. No authentication of operator, unseen data, unarchived source bytes or semantic improvement. Never migrate old evidence or promote a policy."
+}

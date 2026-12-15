@@ -1,5 +1,9 @@
 # SIEVE — live agent handoff
 
+## R39 measured • R40 verification frozen
+
+[R39 results](experiments/r39-forwarding/README.md) at the sealed prediction revision `6715f31871e2803c79f3bf50a10ce8989d1d96c5`. Recovery 5→7/8 on disclosed rows, 2→5/6 on additional calls. Zero wrong definite decisions. K8/N2 remain UNKNOWN. No gain on the new module, no default or promotion, 15/16 logical units. Linux SIEVE doctor showed two completed tasks, no pending item, matching head. [R40](experiments/r40-replay/contract.json) pins the records for independent offline arithmetic and evidence checks on both hosts. M0 historical checks passed, M1–M4 partial, R17 unsigned, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED, DESF 0.3.1-preprod retained. Business CLOSED.
+
 ## R39-F1 predictions sealed • six new runtime pairs NOT RUN
 
 [Predictions](experiments/r39-forwarding/predictions.json) SHA-256 `3c595835aafeaa2c9bf466150dee5c4a854af0718496bc6f30c63833bb50a766`, code `12ecf5d20aa71180c01bbed39d422241cf023616`. All 8 control groups passed. One pinned difflib manual fetched and rehashed, four prior manuals reused, all five source files bound, R38 baseline regenerated exactly. 12/16 logical units. Both views sealed on 8 regression and 6 additional cases. Next check remote bytes, observe six control and keyword pairs, score separately and run additional baseline headroom. No global or production changes.

@@ -1,0 +1,81 @@
+{
+  "additional": {
+    "baseline": {
+      "counts": {
+        "PASS": 2,
+        "UNKNOWN": 4
+      },
+      "outcomes": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "PASS",
+        "PASS"
+      ]
+    },
+    "diagnostic": {
+      "counts": {
+        "PASS": 5,
+        "UNKNOWN": 1
+      },
+      "outcomes": [
+        "PASS",
+        "UNKNOWN",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ]
+    }
+  },
+  "diagnostic_passed": true,
+  "gates": {
+    "both_directions": true,
+    "no_false_decisions": true,
+    "original_passes_preserved": true,
+    "recovered": true,
+    "references_complete": true
+  },
+  "losses": [],
+  "promotion": "NONE",
+  "recovered_ids": [
+    "K5",
+    "K7"
+  ],
+  "regression": {
+    "baseline": {
+      "counts": {
+        "PASS": 5,
+        "UNKNOWN": 3
+      },
+      "outcomes": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "UNKNOWN",
+        "PASS",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    "diagnostic": {
+      "counts": {
+        "PASS": 7,
+        "UNKNOWN": 1
+      },
+      "outcomes": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "UNKNOWN"
+      ]
+    }
+  },
+  "scope": "shared-input regression and additional calls only"
+}

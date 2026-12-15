@@ -1,0 +1,14 @@
+{
+ "status":"DIAGNOSTIC_PASSED_NO_PROMOTION",
+ "controls":8,
+ "predictions_commit":"6715f31871e2803c79f3bf50a10ce8989d1d96c5",
+ "pin_checked_before_fresh_calls":true,
+ "regression":{"n":8,"baseline_correct":5,"after_correct":7,"remaining_unknown":["K8"],"false_decisions":0},
+ "additional":{"n":6,"baseline_correct":2,"after_correct":5,"remaining_unknown":["N2"],"false_decisions":0,"strict_improvements":["N1","N3","N4"],"ties":3},
+ "new_module_changed":false,
+ "logical_units":15,
+ "limit":16,
+ "exchange_completed":true,
+ "stop":"Preflight BLOCKED_PROMOTION_UNREACHABLE for both denominators. No competition. Keep course correction experimental. Additional inspection needs new tasks and separate approval for any business use.",
+ "champion":"DESF 0.3.1-preprod","M1_M4":"PARTIAL","M5":"NOT_GIVEN","absolute":"NOT_DEMONSTRATED","promotion":"NONE","business":"CLOSED"
+}
