@@ -1,0 +1,70 @@
+{
+  "source_sha256": "6d43277e5c76fc0f073cd388fcff852d14d068f6bb6d4886c340f8b75a1229a9",
+  "matched": true,
+  "old": [
+    [
+      "YES",
+      [
+        316,
+        394
+      ]
+    ],
+    [
+      "NO",
+      [
+        316,
+        394
+      ]
+    ]
+  ],
+  "guarded": [
+    [
+      "UNKNOWN",
+      null
+    ],
+    [
+      "UNKNOWN",
+      null
+    ]
+  ],
+  "ablations": [
+    {
+      "module": "_heapq",
+      "line": 583,
+      "answers": [
+        [
+          "YES",
+          [
+            316,
+            394
+          ]
+        ],
+        [
+          "NO",
+          [
+            316,
+            394
+          ]
+        ]
+      ]
+    }
+  ],
+  "paired_recovery": true,
+  "controls": {
+    "possible_shadow": [
+      "UNKNOWN",
+      "UNKNOWN"
+    ],
+    "rebind": [
+      "UNKNOWN",
+      "UNKNOWN"
+    ],
+    "decorator": [
+      "UNKNOWN",
+      "UNKNOWN"
+    ]
+  },
+  "all_abstained": true,
+  "target_imports": 0,
+  "promotion": "NONE"
+}

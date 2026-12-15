@@ -1,5 +1,9 @@
 # SIEVE — live agent handoff
 
+## R44 diagnosis complete • R45 export check frozen
+
+[R44](experiments/r44-binding/README.md) reproduced T7–T8 on the original bytes. Only the wildcard at heapq.py:583 was removed on a syntax-tree copy. Both answers came back. Three counterexamples abstained for both keys. [R45](experiments/r45-exports/contract.json) requires separate export evidence without changing the old reader. Next test the fixed dependency pairs and real shadow control before any replay. M0 verified historically, M1–M4 partial, R17 unsigned, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED, DESF 0.3.1-preprod retained, business CLOSED.
+
 ## R44 • source binding diagnosis frozen
 
 [Protocol](experiments/r44-binding/contract.json) for R42 T7–T8. Restored the complete 649-file tree at `31c7f6981e797a02567270fea11dbe1494cf655a`. Historical DESF verification and 28 tests, launch smoke check and 37-file archive passed. This fresh Linux workspace has a new private session. Next compare the exact installed source and one-node syntax-tree variations. No target invocation or new release evidence. M0 verified historically, M1–M4 partial, R17 unsigned, M5 NOT_GIVEN, absolute NOT_DEMONSTRATED, DESF 0.3.1-preprod retained, business CLOSED.
