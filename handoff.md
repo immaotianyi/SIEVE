@@ -1,5 +1,9 @@
 # SIEVE — live agent handoff
 
+## R40 hosted replay passed • R41 local review frozen
+
+[GitHub Actions](https://github.com/immaotianyi/SIEVE/actions/runs/49426626083), code `e1b27a05c6e62ec59ae7932fa78bb2a6478fb2c2`, [job evidence](experiments/r40-replay/results.json). 149 macOS checks, 150 Ubuntu and local Linux checks passed. [R41 contract](experiments/r41-local-review/contract.json) tests a read-only completion aid prompted by issue #4. No feedback publication, independent field trial or change to the global gate. Next exercise mixed-strength, privacy, pending and interruption cases.
+
 ## R40 offline verifier • local pass, hosted check pending
 
 [Verifier](evaluation/verify_runtime.py) and [9 control groups](evaluation/test_verify_runtime.py) independently recomputed 28 pinned files and two cohorts (8 + 6), including the original UNKNOWNs. No prediction code imported or measured target calls repeated by the verifier. New `./sieve --verify-evidence` is independent of the private ledger. R39 records do not separately store the runtime exception class, so a message is weaker than a fresh invocation. Next inspect actual CI for this exact implementation. All previous global decisions retained.

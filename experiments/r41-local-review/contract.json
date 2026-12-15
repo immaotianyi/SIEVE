@@ -1,0 +1,14 @@
+{
+ "id":"R41-LOCAL-REVIEW",
+ "base":"e1b27a05c6e62ec59ae7932fa78bb2a6478fb2c2",
+ "motivation":"Issue #4 asks for an explicit review after a task. Aggregate LOW_STRENGTH does not describe a mixed E1/E2 claim. R38 and R39 also returned different diagnostic codes without a structured per-requirement view.",
+ "scope":"A private read-only caller aid for the most recent finished observation. Do not alter the public packet, stored events, raw commands, authorization or policy. Test interface mechanisms only. No efficacy claim.",
+ "acceptance":[
+    "Run the published synthetic mixed-strength scenario. Confirm no change to LOW_STRENGTH or other existing codes. Preserve the E1 and E2 levels separately. No numeric quality score.",
+    "Output every frozen requirement in original order with distinct evidence and counterevidence counts, UNKNOWN, reported attempts and budget. Do not invent candidate-level coverage for a grouped requirement. No task text, locator, raw result, pin, ID or private path in review output.",
+    "No material finding, needs validation, or reproducible awaiting consent is a caller decision. Never infer a choice, upload, create an issue, or use it as approval.",
+    "Reject empty, interrupted, pending, locked and stale sessions. Do not fall back silently to older work. Leave the state, journal and packet byte-identical.",
+    "Run the local session review on the R39 observation and check both hosted platforms. Record UI and API coverage separately from field effectiveness."
+ ],
+ "budget":{"new_external_research":0,"publication_of_feedback":0,"third_party_execution":0,"dependencies":0,"local_suites_max":8,"hosted_per_revision":1}
+}

@@ -1,0 +1,15 @@
+{
+ "status":"OFFLINE_RECORDS_VERIFIED",
+ "contract_commit":"0b1869c6d97b69d1abed4aa1bf87ce50d7ff704a",
+ "tested_commit":"e1b27a05c6e62ec59ae7932fa78bb2a6478fb2c2",
+ "run":"https://github.com/immaotianyi/SIEVE/actions/runs/49426626083",
+ "manifest_entries":28,
+ "case_count":14,
+ "groups_in_order":["exchange","helper and platform","DESF","replay controls","R38 controls","R39 controls","operational"],
+ "local_linux":{"passed":150,"failed":0},
+ "job_logs":[
+  {"id":152140558514,"runner":"macos-latest","passed":[7,21,28,9,11,8,65],"total":149,"failed":0,"skipped":0},
+  {"id":152140559183,"runner":"ubuntu-latest","passed":[7,21,28,9,11,8,66],"total":150,"failed":0,"skipped":0}
+ ],
+ "boundary":"Archived records consistent. Original Linux outcomes were not repeated on macOS. No adoption or change to the Champion."
+}
